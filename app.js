@@ -723,6 +723,26 @@
     history.replaceState(null, "", location.pathname + location.search);
   }
 
+  // ---------------------------------------------------------------- phone app (PWA)
+  function setupApp() {
+    if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+      navigator.serviceWorker.register("sw.js").catch((e) => console.warn("sw", e));
+    }
+    // Android / desktop Chrome & Edge offer a real install prompt
+    let deferred = null;
+    const btn = $("install-btn");
+    window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); deferred = e; btn.classList.remove("hidden"); });
+    btn.addEventListener("click", async () => {
+      if (!deferred) return;
+      deferred.prompt(); await deferred.userChoice; deferred = null; btn.classList.add("hidden");
+    });
+    window.addEventListener("appinstalled", () => btn.classList.add("hidden"));
+    // When opened from the home screen, refresh data each time the app comes back to the front
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible") { loadFeed(); loadWeather(); }
+    });
+  }
+
   // ---------------------------------------------------------------- boot
   function renderAll() {
     tickClock(); applyTheme(); renderTransfer(); renderReminders(); renderBills(); renderCountdowns();
@@ -742,6 +762,7 @@
     importFromLink();
     renderAll();
     setupMusic();
+    setupApp();
     await Promise.allSettled([loadFeed(), loadWeather()]);
     setInterval(tickClock, 15000);
     setInterval(loadFeed, 10 * 60 * 1000);

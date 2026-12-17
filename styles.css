@@ -332,3 +332,23 @@ code { background: var(--chip); padding: 1px 5px; border-radius: 5px; font-size:
 .markets li.mk-group:first-child { padding-top: 0; }
 .gas-hist { display: flex; align-items: center; gap: 10px; margin-top: 8px; }
 .gas-hist svg { width: 90px; height: 26px; }
+
+/* phone / installed app */
+@media (display-mode: standalone) {
+  .topbar { padding-top: max(28px, calc(env(safe-area-inset-top) + 12px)); }
+  .foot { padding-bottom: max(30px, calc(env(safe-area-inset-bottom) + 16px)); }
+}
+@media (max-width: 600px) {
+  .topbar { padding-top: 18px; gap: 10px; }
+  .top-right { align-items: flex-start; width: 100%; }
+  .clock { display: none; }
+  .controls { justify-content: flex-start; }
+  .theme-pick span { display: none; }
+  .music input[type=range] { width: 64px; }
+  .glance { padding: 14px 16px 12px; }
+  .glance h2 { font-size: 1.6rem; }
+  .glance-list li { font-size: 1.06rem; }
+  .grid { grid-template-columns: 1fr; padding-top: 12px; }
+  .wx-temp { font-size: 2.8rem; }
+  .now-playing { left: 10px; right: 10px; bottom: max(10px, env(safe-area-inset-bottom)); text-align: center; }
+}
