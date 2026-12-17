@@ -565,15 +565,39 @@
   }
 
   function renderGolf() {
-    const g = FEED?.golf;
-    const stale = g?.state === "post" && g.end && (Date.now() - new Date(g.end)) > 2 * 86400000;
-    if (!g?.event || stale) { $("golf").innerHTML = `<div class="empty">No PGA Tour event this week. Check out the countdowns below.</div>`; $("golf-status").textContent = ""; return; }
-    $("golf-status").textContent = g.detail || "";
-    const lb = (g.leaders || []).filter((p) => p.name);
-    $("golf").innerHTML = `<div class="golf-ev">${esc(g.event)}</div>
-      <div class="small muted">${g.state === "pre" ? "Starts " + fmt.date(g.date) : esc(g.detail || "")}</div>
-      ${g.state !== "pre" && lb.length ? `<ol class="golf-lb">${lb.map((p, i) => `<li><span class="pos">${i + 1}</span><span>${esc(p.name)}</span><span class="sc">${esc(p.score ?? "")}</span></li>`).join("")}</ol>` : ""}`;
+    const tours = FEED?.golf_tours || (FEED?.golf ? [{ tour: "PGA Tour", ...FEED.golf }] : []);
+    const now = Date.now(), day = 86400000;
+    const rel = tours.filter((g) => g.event).map((g) => {
+      const start = new Date(g.date).getTime(), end = g.end ? new Date(g.end).getTime() + day : start + 4 * day;
+      let kind = null;
+      if (g.state === "in") kind = "live";
+      else if (g.state === "post" && now - end < 3 * day) kind = "final";
+      else if (g.state === "pre" && start - now < 21 * day) kind = "next";
+      return { ...g, kind, start };
+    });
+    const show = rel.filter((g) => g.kind).sort((a, b) => ({ live: 0, final: 1, next: 2 }[a.kind] - { live: 0, final: 1, next: 2 }[b.kind]) || a.start - b.start);
+    const lb = (g) => (g.leaders || []).filter((p) => p.name).slice(0, 3);
+    let html = show.map((g) => `<div class="golf-ev-row">
+        <div class="golf-tour">${esc(g.tour)} · <span class="${g.kind === "live" ? "live" : ""}">${g.kind === "live" ? "LIVE · " + esc(g.detail || "") : g.kind === "final" ? "Final" : "Starts " + prettyYmd(g.date.slice(0, 10))}</span></div>
+        <div class="golf-ev">${esc(g.event)}</div>
+        ${g.kind !== "next" && lb(g).length ? `<ol class="golf-lb">${lb(g).map((p, i) => `<li><span class="pos">${i + 1}</span><span>${esc(p.name)}</span><span class="sc">${esc(p.score ?? "")}</span></li>`).join("")}</ol>` : ""}
+      </div>`).join("");
+    if (!html) {
+      const nxt = rel.filter((g) => g.state === "pre").sort((a, b) => a.start - b.start)[0];
+      html = `<div class="empty">Off-season.${nxt ? ` Next up: <b>${esc(nxt.event)}</b> (${esc(nxt.tour)}), ${prettyYmd(nxt.date.slice(0, 10))}.` : ""}</div>`;
+    }
+    $("golf").innerHTML = html;
+    $("golf-status").textContent = show.some((g) => g.kind === "live") ? "Live now" : "";
+    // golf headlines (incl. Optum Golf Games & other TV events)
+    const groups = FEED?.golf_news || [];
+    const items = [], seen = new Set(), max = Math.max(0, ...groups.map((g) => g.items.length));
+    for (let i = 0; i < max; i++) groups.forEach((g) => { const it = g.items[i]; if (it && !seen.has(it.title)) { seen.add(it.title); items.push({ ...it, topic: g.label }); } });
+    const golfFromNews = (FEED?.news || []).find((g) => g.label === "Golf")?.items || [];
+    const list = (items.length ? items : golfFromNews).slice(0, 4);
+    $("golf-news").innerHTML = list.length ? list.map((i) => `<li><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a>
+      <div class="src">${esc(i.topic && i.topic !== "Golf" ? i.topic + " · " : "")}${esc(i.source || "")}${i.published ? " · " + fmt.ago(i.published) : ""}</div></li>`).join("") : `<li class="empty">No golf headlines right now.</li>`;
   }
+
 
   // ---------------------------------------------------------------- news
   function tabbedList(groups, tabsEl, listEl, key, compact) {
@@ -968,7 +992,8 @@
     set("card-links", `${parseLines(settings().links).length} shortcuts`);
     const cd = countdownList()[0];
     const g = FEED?.golf;
-    set("card-golf", g?.event && g.state === "in" ? g.event : cd ? `${cd.name} in ${cd.days} day${cd.days === 1 ? "" : "s"}` : "");
+    const live = (FEED?.golf_tours || []).find((t) => t.state === "in");
+    set("card-golf", live ? `LIVE: ${live.event}` : "Tours, results & headlines");
   }
   let wasPhone = null;
   window.addEventListener("resize", () => { const p = isPhone(); if (p !== wasPhone) { wasPhone = p; renderSports(); renderNews(); } });

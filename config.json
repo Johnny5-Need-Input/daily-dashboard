@@ -179,5 +179,57 @@
     "fuel": "REGULAR_UNLEADED",
     "show": 6,
     "refresh_minutes": 120
-  }
+  },
+  "alerts": {
+    "enabled": true,
+    "brief_time": "05:15",
+    "quiet_start": "22:00",
+    "quiet_end": "05:00",
+    "game_heads_up_minutes": 60,
+    "gas_drop_cents": 5,
+    "birthday_days": [
+      14,
+      7,
+      1,
+      0
+    ],
+    "weather_alerts": true,
+    "game_alerts": true,
+    "final_scores": true,
+    "gas_alerts": true
+  },
+  "golf_tours": [
+    {
+      "id": "pga",
+      "label": "PGA Tour"
+    },
+    {
+      "id": "eur",
+      "label": "DP World Tour"
+    },
+    {
+      "id": "lpga",
+      "label": "LPGA"
+    },
+    {
+      "id": "champions-tour",
+      "label": "Champions Tour"
+    },
+    {
+      "id": "ntw",
+      "label": "Korn Ferry Tour"
+    }
+  ],
+  "golf_topics": [
+    {
+      "label": "Golf",
+      "query": "golf PGA Tour OR \"DP World Tour\" OR LPGA",
+      "days": 3
+    },
+    {
+      "label": "Optum Golf Games",
+      "query": "\"Optum Golf Games\"",
+      "days": 21
+    }
+  ]
 }

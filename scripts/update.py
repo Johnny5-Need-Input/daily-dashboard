@@ -443,6 +443,17 @@ def main():
                 teams.append(old_teams[t["short"]])
     feed["teams"] = teams
     section("golf", lambda: fetch_golf(cfg.get("golf_tour", "pga")))
+
+    def all_tours():
+        out = []
+        for t in cfg.get("golf_tours", []):
+            try:
+                out.append({"tour": t["label"], **fetch_golf(t["id"])})
+            except Exception as e:
+                log(f"golf {t['id']} failed: {e}")
+        return out or None
+    section("golf_tours", all_tours)
+    section("golf_news", lambda: fetch_topics(cfg.get("golf_topics", []), 4))
     section("markets", lambda: fetch_markets(cfg["markets"]))
 
     os.makedirs(os.path.dirname(FEED_PATH), exist_ok=True)
