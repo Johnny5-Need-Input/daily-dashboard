@@ -20,9 +20,11 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+        with:
+          ref: main            # always start from the newest version, not the one from when the run was queued
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -39,8 +41,16 @@ jobs:
           git add data/
           if git diff --cached --quiet; then
             echo "No changes"
-          else
-            git commit -m "Update dashboard data"
-            git pull --rebase --autostash
-            git push
+            exit 0
           fi
+          git commit -m "Update dashboard data"
+          # If something else was saved meanwhile (an upload or another run),
+          # keep the fresh data from this run and try again.
+          for attempt in 1 2 3; do
+            if git pull --rebase -X theirs origin main && git push origin HEAD:main; then
+              echo "Saved"; exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((attempt * 10))
+          done
+          echo "Could not save after 3 tries"; exit 1
