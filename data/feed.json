@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-17T22:00:10+00:00",
+ "generated": "2026-12-17T22:35:01+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-17T22:00:10+00:00",
+  "updated": "2026-12-17T22:35:01+00:00",
   "state": {
    "regular": 2.9473,
    "midgrade": 3.4869,
@@ -37,22 +37,22 @@
    "label": "San Antonio",
    "items": [
     {
-     "title": "KENS 5 News at 4 PM",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTFlwT3RCbjdiSl9YOG1iXzVIZTFpMjJGc0xsb1pQU1VwenMzSENZUTFkNFRQXzQ0NlhUZ0ZiOWlXOHg2S3d1YzNaUE9zVXotUC12cGlpNm9yV2N6cVUxanM5b3pZRkN4NURGWWEtMjJLYVRydjYyU1ZXVV9NWDRzejFGTkhRQTRscnpKdzNSQVoxZlhxYzJrM3MzVkJJRFBCcGxKejhJMzU?oc=5",
-     "source": "kens5.com",
-     "published": "2026-12-17T21:58:05+00:00"
+     "title": "San Antonio City Council rejects mayor\u2019s bid to strengthen veteran housing protections",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdTFiaFZtb3hkd0tVdmZicll1bUF0emxCU0REUjZidTRIdFlxQ1RmMnVJS2YxXzdRY2tBdERzRktHd2V2RDhmWnA2TjRZVk90d3o2WXM0N1diY0pNV1l2MzFlU3B3QjNvdWRQQTZYLWVxNGk1Tk1sZl9zclk3LUl2LUs5MHR2Y2RXWWVwLXNqWWxwR0JkeV9yQU5yX0ZuQ2V1LUNrSk5JZUViaWM4WWtwNUxMd0VvdXdyR3dWWERFUkN5R1FaSHlfdWhVc2RvQW8?oc=5",
+     "source": "San Antonio Current",
+     "published": "2026-12-17T22:28:22+00:00"
     },
     {
-     "title": "Classic car showroom sparks memories for 88-year-old",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd3JLOTI0cGg0QXVOU24zZklycllXM21oMDI0MW1VMG9lZ1VwWXRaUFE0bU5RYTZxcmFTaEx6T0xHUzdZTmo5M0RyQmNFRmVtdzVCOExFb3hWenBhTlFHaFFzZWphdDhIMWdZek1xa1Btc3V2SFBGcjBvbjhpLVV6RGllS21pWWtzSGdJRUkxX1hIN0lfeVE?oc=5",
+     "title": "Lt. Gen Darrel Jones was here to tell us more about how Blue Skies can be the perfect pl",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWHVSSlN2UHA2TWJmZ2ZuY3BfMFlPY0s1SW5WQi1idDVCRVRpbHpEbVJHWnA0OUVvbTBlRVljd20wNG9VclNVRm9lV2FINXl3YmNOYnllc2FNY2FHNjAtZEVIaWVld1RUWDdoZFpVeXl3eUdoeGFhQ3QwcXBFZndwSnk4dHUwT1JrQTkzS3MxS2JOa1dmWmUtcWozZUZ4WThuNEZOckJJNnJLNXg2UkszcFlnbzk4UFhUeXlScHBEWWQwdDg?oc=5",
      "source": "WOAI",
-     "published": "2026-12-17T21:49:12+00:00"
+     "published": "2026-12-17T22:24:12+00:00"
     },
     {
-     "title": "San Antonio Zoo rolls out holiday wish lists for its animals",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMXk3UUVac1RPcVBSbmV2cWcyQzJ2V1pXZkdYcTJnc09nYmNPTEp1dUxFVk1oVkM1TmxLVi1xNXcwaUxLN1R6eWtzVHc1SDZnc2pJRHRFTk42SU1Hd3hJMHItZ3VWYXBwMXMyNE1uYmNnQ0JLcTRrdnprbk41NzZsbWJrZmJrMnZJMnB1Wldlb2IxTWVjLTdoVU94b09HQQ?oc=5",
-     "source": "KABB",
-     "published": "2026-12-17T21:30:08+00:00"
+     "title": "The Santa Ana Wildlife Refuge is a construction site now",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONUEzM2ZvX0FWcFdHMGQwcXBkS0g4dVF1RVFoZHBIZnVycDNIeDlVeFVQWEFyWmp5Tm5ud2RCc3pBTmRvRjVOck12LXVvcTl1SDM3dmw4MFMyUEplOUJYV0VsUGprWWhZWmVsalFkRndLdGZQbTNKNGdkc1J3VnBRZ2JRSjFNUE5zVmxWdFVwSzNMY1ZvZU10c3liazZwNG9k?oc=5",
+     "source": "San Antonio Current",
+     "published": "2026-12-17T22:21:40+00:00"
     }
    ]
   },
@@ -60,28 +60,34 @@
    "label": "Bruins",
    "items": [
     {
-     "title": "Former Bruins Forward Gets Fresh Start with the Oilers",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYzNRSHhYZWUtVks2UnJLQlVqMDN5Z0I2cUQwWm00NG5rNzhKZEZnLWN6NC1nYnQ1bGQ5LXRmZFFLZDFkVGlONEdlb0dXSVBJZUlJSHZ3WmZsSFIwLUprUWVFLWVtSTNxcjBXTTFWd1J2TTVGWV9MMEpOeVB6YTFtRmY1TTdTalp4SVFBOE1n?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-17T20:36:04+00:00"
+     "title": "Bruins Have Potential Trade Option In Canucks Young Forward",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWHdndl85LWpnRXd5YnFORFpGQ3U0V2EyVWs5NXBMS2NkTkdDbjM0cTZTWDRGYXlFRHJncFo0SEZSaDRnUjlDTHgzMnF3b3l3bENwcnBFZEhjX253U0lVQklSMm9YNFZuZWtNQ3dPcThVcjFEX1l6UmlXeUhEX3NmSVhJZUQwLURmVTZTVG9rcC1na3VFVEZaNFRBbHVwZjlZaFpCd1hBSDFxOFdyZV8xdVFMWmp3QQ?oc=5",
+     "source": "The Hockey News",
+     "published": "2026-12-17T22:32:30+00:00"
     },
     {
-     "title": "What Would it Take for the Bruins to Get Zach Werenski? | Bruins Beat",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZHJVMi1sOUhqZk0teFM1ejN0NEFXWWtFam1xbk9aSl95RzU4MTQtbzNRM2Q4dE1fR2dwQW1SaDZNQkxPcWp5d3VPNEhCMDZVSHRycldFSHhEY1dqQ0FvZlUxTGVzQkJaRG44ckp5elRiMDF3emdPa1hQTldQSmJwLXA4NGJzRTNMbDZBbXNLUVBfWm9kZmpxY3U5QmplNm5ibWc?oc=5",
-     "source": "BVM Sports",
-     "published": "2026-12-17T20:05:34+00:00"
-    },
-    {
-     "title": "Blues at Bruins Game Central: How to Watch, Lines, Injury Updates",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlpXZFpUS1hrT0FCSzhuRDZON3drOHgtcVV1MmNaVXVXdWpETmtxMTQ0TE1aUW84ZjhrdWJVLTN4QTR4ZjVHeDVVMEQyUWp6THJobkJuRVFlSFkzUFNaQm9ReFowN0Rmdnp1MWxJcmhEUmJSREdrc3p6Znl5X1cwbjIwRldPcHQ2b3E2VldSYlVsX2lsRTNPa2FMVTQ0TzQ?oc=5",
+     "title": "Boston Bruins Activate Forward, Place Defenseman on Injured Reserve",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTU1LMjJIWFBLeVhYYlBGMmZPbThqcWt1U3BNb2RRdVBrbzVyd3Q5Q1F4OU1wQzNDTHY3enJEcDNJOS1Yd1A0ckxjT2htdF9lUWxXcy13c3BHcGtTZ2JRV1NuNjREdzlEamVzRk9yZDdycVA2bUxrTW1YQXFNNnRkWnJRQkstTlVBa2VuOU40ODIwM0hRalNJTl8xdVBXQ2VVNG5YcmRLVHJna1ZNb1p5aFIweTJ2WFNQT0xyRA?oc=5",
      "source": "Sports Illustrated",
-     "published": "2026-12-17T19:49:48+00:00"
+     "published": "2026-12-17T22:25:08+00:00"
+    },
+    {
+     "title": "Bruins activate David Pastrnak, place Hampus Lindholm on IR",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOczR5UG5md3JuQXJrYldoVXRZVlRCWW0tal84aGlXNkZ4cVJQNjZWY3BxcV9ZeW5mdU52X0pfRS1KaWl6YnlpbnFqdVp5LW92TjdHYTBYMHFOUTdtWXFsYVVYaVZwWDFkdkZkbHB4eG1rTFMzVjFzaHdzZmxVNjBWYTdvQ3pzbHY4dm01RGZMb2s5WWEycmpDUWZmRkQ?oc=5",
+     "source": "Sportsnet.ca",
+     "published": "2026-12-17T22:15:00+00:00"
     }
    ]
   },
   {
    "label": "Spurs",
    "items": [
+    {
+     "title": "As Spurs Deal With Key Injuries, Youngsters Make the Most of Opportunity",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlZOVHZTX3BON3EtYndEVGNQWjRqbEZRZ0JUYTZMLXJpYVJXRU5qTFRwTW0zNTJyQkM5a2x5VDJ2V1ZPcDNoV210aFpRUnNlUWc3Q3QwZmVYYVhFODZWRVdEMnZPdEE5bVcwNmR4cTZFM1pnMWpaMXhweXZuNmJWYjQzSkRUWUd6c3laTG1RQmNoSldnVHlTRDVicUJqWGFocmR1aC1iXzY?oc=5",
+     "source": "Sports Illustrated",
+     "published": "2026-12-17T22:26:26+00:00"
+    },
     {
      "title": "What we learned from the Spurs win over the Raptors",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaXczZld4MUZyWk5YRlpVWDVkdmp2TGt6TUtkS2RSbEVyNExKQXJXd0hmSjdJQVAwZ3VPMWMzTk5lenprbGRaT3BPOFJuSC10N0o3el9KZWFHbGNmSFJxOUx5eGlWZVhGWWNFckdGeUJhNk56VnozTzJjeDBoZXRoZ1hXbC1xN1dXS2hhZklEU2ttUHFxdHB0N25QaDVmM2FJSlMwTEluLUQ?oc=5",
@@ -93,12 +99,6 @@
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaTFBNXdwaENrRDF2Yl9ORVhmMjVyakJEeWY2TVR4bmtEU1FWQlB0ckpGUXpHMXRCY3FUd2NMVmRkOFdLYklYN2hQM0ZXc0poeTM2b0FNdjJvT0E2clEwenAwZS1DZm1PR2htRV8wa18yZ3Y3SEpZMWk1OGw5elFvdjZMOUlla0pZVE9BREhFUUVwREowRXh6Z21OWGM2b0pwWmp6U1NHa3lqQQ?oc=5",
      "source": "San Antonio Express-News",
      "published": "2026-12-17T19:25:46+00:00"
-    },
-    {
-     "title": "San Antonio Spurs Beat Raptors As Victor Wembanyama Blocks 8",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUlkVmd3MlMyVnpjNVRpTndZWXVXRlJKMVdYS19XTUlFTkp5NXRGbndENkk1V2tLT0xpNFJEcE5yZ2VIUEQ2bks2elpteHgwRlFKWGRrbFQ1UzB6OFBIbDlZbVdXUnYzSy1keVFBTkI0QndxQUJyTjF3STFqcU9SNXBoX25UYnFrLWNDZklwcEN4Y1pjUndoTk1iVU0wTzVqUnkzRGRjVDdVWElKOUlla1BmcDBodkNJemc?oc=5",
-     "source": "Yardbarker",
-     "published": "2026-12-17T19:24:49+00:00"
     }
    ]
   },
@@ -106,22 +106,22 @@
    "label": "Cowboys",
    "items": [
     {
-     "title": "Hangin' With The 'Boys: Missing Ingredients",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZFZJNEZRSWQ1VjA5aGtBU0NlRTB4QWgtRlpKWWdpU1FkY2xVUHN5UnRFQ01DTHRyUF9BZ215R2g5NjJEakR3VFlsS0oyb1pGR21LcE5RS2paY2loeFNfNUxvbEJLaXZFcWpXX2szVU9tOE9Zb25OdS1YTDdneUVxWmpn?oc=5",
-     "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-     "published": "2026-12-17T21:48:21+00:00"
+     "title": "Can Cowboys pull of an upset against Rams?",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWjZBLWpraHNXQS1YdkdPOHlBdU96RTdUU2thWWZyUGZkVjJkank4ZkNDWFV5SWlENVFCT3N6Nk44OTU3ZHhwUXJINDMxZlRlb2RWcmRLVmhfaWZnb01VcEtQMlpZU1FLRUktLUtIalZibVBISkdDbXc4NGJpa2stTFJIeUFYRTRNOExjVTlIbWQ3ZVJ1NHpITF9qdmVvNURWVUxwdkh5S1Y5ZkRTNUFxUGRzUFEwdzhRNXc?oc=5",
+     "source": "NBC Sports",
+     "published": "2026-12-17T22:20:34+00:00"
     },
     {
-     "title": "Dallas Cowboys Hit With KaVontae Turpin Injury News",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVHF0cG1YU1Fsc0lTd0N6cFNyZzVvQU94OWFnWUQzOW5Kbkl0c1o1ZWwxZHMwM0ZYTm5HRWFwcWU3NG91ZWNRZkMxbEUwTm41dUZJR0EzYWh4VnVzbHJ5VDFpZjBJSHB5MUpJTmtSUWI1alh1UWVna09kd3hWa1pPUFVYaHJKUXgtRTFFdmVZMVNsclUtZkY2NGctWlNXamFJYXIwWnN2TlRPb0doMVE?oc=5",
-     "source": "Yardbarker",
-     "published": "2026-12-17T21:46:45+00:00"
+     "title": "Cowboys Legend Troy Aikman Explains Why Firing Brian Schottenheimer Isn't Enough",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLVRabUxJenktLU93MGVEQVNOYVZxeURfeEZWdWRZUXVLeDBkTWFKbHFfd1VJOXRpb0h4b0lJYUFUUW9XR3oxdlFtSjh1WmJZbnR6TkNtOUx0WGZ1WDNUVng1T0xZVllrLVRDSE9WWHBvWUF4aVhxRGF1ektBdHg4QVFpVDE1a1dWbDc2MW9KVXJwY0R6clJadGVlaGhERll6VWFhbjJfd3ZzcVl2anhWd01SYw?oc=5",
+     "source": "Sports Illustrated",
+     "published": "2026-12-17T22:20:00+00:00"
     },
     {
-     "title": "News | Dallas Cowboys' Jerry Jones doubles down on land in growing North Texas area",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR2RHb3Fld0JCZzZQMlVlOEJwMnlxd0hIZ2NJTWR0TC03bk9EaDJiazVrOVEyNGJHbV9BYngteEpxQWtmUkVuMGxKeVdDQzJVUHhZZnVkcndRbzRBNmliU2h3N2syYjlQZXFwSjVNN0c5d0FQbUgtLTh6QWlYbmpzQlFEbEZtLU1sQ0JEelRRa2FGWjFzMmpRZmxxbEF4bXFTTHZlclpxdEJ1ZlZROVZHcjlHSmMxZw?oc=5",
-     "source": "CoStar",
-     "published": "2026-12-17T21:44:03+00:00"
+     "title": "2027 Gold Cup: Dallas Cowboys stadium named host for final",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYjJickZIcFQxN2Z4TUFPVy15VVZEUVo4cDJ3QThUekNfVHA3UWpLN0JxQnphX01laG9qVy1Wa1hPVUZrSVZZWE93Z2dVNG53elg3WUU3TF9vS0ZIVWRmWkRyaTJIS09OelRWT05yMjc0bm1GOTZHMHQzTTllRUpyUk93VHBINzB2bnZMdlBCT29OZw?oc=5",
+     "source": "Soccer America",
+     "published": "2026-12-17T22:12:50+00:00"
     }
    ]
   },
@@ -129,22 +129,22 @@
    "label": "Notre Dame",
    "items": [
     {
+     "title": "Former Clemson QB Commit to Enter Portal",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOV8wSVlpZDhXbWM2SHcydVU2ODBHVmJOdnoyaHFXeWZuamtuX1BFdW9XMHEwdGFOSWg4cFJvYUU2aXNyMmljM2JydWtyUGRhN1FjTjBEMTFZV1RQWEhzNWFnMkdxbmd5Yld3dXpnVXRoSGxOZUw3bk5ZUVRNMllNd3FVc3FSX3ZkeWtqMVdkOA?oc=5",
+     "source": "The Clemson Insider",
+     "published": "2026-12-17T22:25:12+00:00"
+    },
+    {
+     "title": "Notre Dame in the NFL (December update): Rookie pass-catchers showing out for playoff contenders",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSGxZZXRzWFlOYndKbUd2WGE2cnJabzIyQXBsZEw2cDI1SnFhVDdaY09WX0t6TVlLa1RBOVZudXY3cFl0V0FibWRKeXZwUi02Q0kwZEJUWEVlaHRXaEkxOXptVlZCX0Ixa3Y5SUVBY25hb2RyWGxySUFsdGxKZkFjWkV1ejdwaWlyaFJ0ejBfOTZPaTh0UkpDaFEtdDBaaFlGSFQtN0pTdXJCb3lpNkJ4eXR1SkxSNF9xazJ4WEVpZE1rRFVJMWZ3S29PQnIxajBlWnd1dFVueUQ0NnZKTXM0WnZkRWFHdw?oc=5",
+     "source": "On3",
+     "published": "2026-12-17T22:17:20+00:00"
+    },
+    {
      "title": "Notre Dame Faces Coaching Departure as Bivin Heads to Coastal Carolina",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSVZMMFBYZFVPTzJVUnY0NDJ5SXFFMGtST3laX0JkTUtITU9tZGEwLTUzU1dTSEY0TDJaUjM0NUtPUmUxeFNheEpBbTRvclhmQWM5c3JJd0NXcXhfVHhKZGU5MEZkWFA4YXBnbnpEeWR5ZlBmdHI0bDhkT2F3TEs0ZmxsdkhpWjdVMi1ST01sNA?oc=5",
      "source": "Sports Illustrated",
      "published": "2026-12-17T21:57:22+00:00"
-    },
-    {
-     "title": "Leonard Moore becomes 5th two-time unanimous All-American in Notre Dame Football history",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSENZVjV3UkRZVmhzSHU1NDIwNE12ZDBNZWVwQTNMclBtaXl0bF9qMllKMWpib05jdUx1T0J1cVRrVnNYaUhiMzhzaGlWYmFVM1pkbUxEcDFqaExoajU0bjU0bFdUTVF0dGtqc2FveEp2M2dRd1QyVDBKS243ZjRHMXpMSlJUQzJhTGdJRFE0VXZsdlZVVXFjT24zS3BUeWVBcjlJMWdPaFlHYTQyWm5ZdTBrdWgzbWV0NDUyZg?oc=5",
-     "source": "WSBT",
-     "published": "2026-12-17T21:56:13+00:00"
-    },
-    {
-     "title": "Taking Stock: An Early Look at the Market of 2027 Portal Quarterbacks",
-     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOS1UxMTJ0RTdsdWZtdTBZNmNyRGVNUUd5ODlwSm1nbmVzc1VDRFpLN3I1TjlLVVpxVGN0ZDR5WXRuZW01TEthLXg3SDN2UXBiRnBxZldZREZkTXNWOFF1akhUWWNINFRXaGhVX2tSQTF2d2hURUlLZ1hoNjU1Tzk0bWIwaGxjUFZLMi1XRk5EQkh3MVNZTmdONHczR3RJQlU0S3p0UmZLdjFzVTV6aGhQa241cVBiNmJJdENvSnp4SDI1X1VHeE9GUXRUTGIxSkFsZ0Y2eUhFMU5uaUFTMmdGRmg5NWlwZWRiODgzZnZ0UTc4V21QV1ZmRDlLeHMwc0hBLXBWU1dsbmFXTDdIakUtVzN2R3RteTBFREpZdy1Ha05FUm8?oc=5",
-     "source": "247Sports",
-     "published": "2026-12-17T21:33:50+00:00"
     }
    ]
   },
@@ -530,9 +530,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 45925.05,
-   "change": 1936.510937500003,
-   "change_pct": 4.402307916497432,
+   "price": 45622.92,
+   "change": 1634.3809374999983,
+   "change_pct": 3.715469920876048,
    "currency": "USD",
    "spark": [
     60494.7109,
@@ -556,15 +556,15 @@
     45696.6406,
     44234.3945,
     43988.5391,
-    45925.0508
+    45622.9219
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1488.78,
-   "change": 129.94064453124997,
-   "change_pct": 9.562620041014723,
+   "price": 1473.16,
+   "change": 114.32064453125008,
+   "change_pct": 8.413109619702883,
    "currency": "USD",
    "spark": [
     1687.7418,
@@ -588,15 +588,15 @@
     1383.4368,
     1379.5851,
     1358.8394,
-    1488.78
+    1473.16
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7789,
-   "change": 0.04581198348999027,
-   "change_pct": 6.249179151513895,
+   "price": 0.7717,
+   "change": 0.03861198348999029,
+   "change_pct": 5.267032419082391,
    "currency": "USD",
    "spark": [
     0.9429,
@@ -620,15 +620,15 @@
     0.745,
     0.7413,
     0.7331,
-    0.7789
+    0.7717
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 57.84,
-   "change": 3.6859281921386753,
-   "change_pct": 6.806373129644526,
+   "price": 57.21,
+   "change": 3.0559281921386727,
+   "change_pct": 5.643025704477232,
    "currency": "USD",
    "spark": [
     70.9328,
@@ -652,7 +652,7 @@
     55.7936,
     54.8685,
     54.1541,
-    57.84
+    57.21
    ]
   }
  ]
