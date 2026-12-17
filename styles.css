@@ -352,3 +352,37 @@ code { background: var(--chip); padding: 1px 5px; border-radius: 5px; font-size:
   .wx-temp { font-size: 2.8rem; }
   .now-playing { left: 10px; right: 10px; bottom: max(10px, env(safe-area-inset-bottom)); text-align: center; }
 }
+
+/* selling toolkit */
+.watch li .pr { line-height: 1.45; }
+.fine { display: block; color: var(--muted); font-size: .72rem; font-weight: 400; }
+.watch li .acts { grid-column: 2; grid-row: 3; display: flex; gap: 6px; margin-top: 4px; }
+.watch li button.del { grid-column: 3; grid-row: 1 / span 2; align-self: center; }
+.mini { font: inherit; font-size: .74rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; cursor: pointer;
+  background: transparent; color: var(--text); border: 1px solid var(--card-border); }
+.mini.good { color: var(--good); border-color: color-mix(in srgb, var(--good) 50%, transparent); }
+.panel { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-end; margin: 8px 0 4px; padding: 10px; border-radius: 10px; background: var(--chip); }
+.panel label { display: flex; flex-direction: column; gap: 3px; font-size: .74rem; color: var(--muted); flex: 1 1 90px; }
+.panel label input { width: 100%; }
+.panel label.check { flex-direction: row; align-items: center; gap: 6px; flex-basis: 100%; color: var(--text); font-size: .84rem; }
+.panel label.check input { width: auto; }
+.panel .fine { flex-basis: 100%; margin: 0; }
+.preview { margin-top: 6px; line-height: 1.45; }
+.fee-settings { margin-top: 8px; font-size: .84rem; }
+.fee-settings summary, details summary { cursor: pointer; color: var(--accent); }
+.sales-total { font-size: .84rem; margin-bottom: 6px; }
+#sales-log details { border-top: 1px dashed var(--card-border); padding: 6px 0; }
+#sales-log summary { display: flex; justify-content: space-between; gap: 10px; font-size: .86rem; color: var(--text); list-style: none; }
+#sales-log summary::-webkit-details-marker { display: none; }
+#sales-log summary span:first-child::before { content: "▸ "; color: var(--accent); }
+#sales-log details[open] summary span:first-child::before { content: "▾ "; }
+.sales { list-style: none; padding: 0; margin: 6px 0 0; }
+.sales li { display: flex; justify-content: space-between; gap: 10px; padding: 5px 0; font-size: .84rem; }
+.sales li > span:last-child { white-space: nowrap; display: flex; align-items: center; gap: 4px; }
+.sales button.del { background: none; border: 0; color: var(--muted); cursor: pointer; font-size: .95rem; }
+.watch li button.mini { margin: 0; font-size: .74rem; font-weight: 600; padding: 3px 10px; border-radius: 999px;
+  background: transparent; color: var(--text); border: 1px solid var(--card-border); }
+.watch li button.mini.good { color: var(--good); border-color: color-mix(in srgb, var(--good) 50%, transparent); }
+.watch li .panel button.btn { margin: 0; font-size: .84rem; padding: 7px 14px; border-radius: 10px;
+  background: var(--accent); color: var(--bg); border: 1px solid var(--accent); }
+.watch li .panel button.btn.ghost { background: transparent; color: var(--text); border-color: var(--card-border); }

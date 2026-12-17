@@ -159,6 +159,19 @@
               <button class="btn">Add</button>
             </div>
           </form>
+          <div class="small muted preview" id="watch-preview"></div>
+          <details class="fee-settings" id="fee-details"><summary>eBay fee settings</summary>
+            <form id="fee-form" class="panel">
+              <label>Fee %<input name="fee" type="number" step="0.01" min="0" max="30"></label>
+              <label>Avg buyer sales tax %<input name="tax" type="number" step="0.01" min="0" max="15"></label>
+              <label>Usual shipping $<input name="ship" type="number" step="0.01" min="0"></label>
+              <label class="check"><input name="buyerShip" type="checkbox"> Buyer pays shipping</label>
+              <button class="btn">Save</button>
+              <p class="fine">eBay takes 13.6% of the buyer's total (price + shipping + sales tax) plus $0.40 per order ($0.30 if $10 or less) in most categories, action figures included. Change these if eBay's fees change or you have a Store.</p>
+            </form>
+          </details>
+          <div class="sub-h">Sales log</div>
+          <div id="sales-log"></div>
           <div class="link-row" id="col-links"></div>
         </div>
       </div>

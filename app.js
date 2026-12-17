@@ -497,49 +497,161 @@
   const ebaySold = (name) => `https://www.ebay.com/sch/i.html?_nkw=${encodeURIComponent(name)}&LH_Sold=1&LH_Complete=1`;
   const ebayNew = (name) => `https://www.ebay.com/sch/i.html?_nkw=${encodeURIComponent(name)}&_sop=15`;
   const KIND = { want: "Want", own: "Own", sell: "Selling" };
+
+  // ----- eBay fee math (U.S. eBay, most categories incl. action figures)
+  // Final value fee = fee% of the buyer's total (item + shipping charged + sales tax) + per-order fee
+  // ($0.30 if the order is $10 or less, $0.40 above). All editable under "Fee settings".
+  const SELL_DEFAULTS = { fee: 13.6, tax: 8.25, ship: 8, buyerShip: true };
+  const sellCfg = () => ({ ...SELL_DEFAULTS, ...store.get("sellcfg", {}) });
+  function payout(price, ship) {
+    const c = sellCfg();
+    ship = ship ?? c.ship;
+    const charged = price + (c.buyerShip ? ship : 0);
+    const total = charged * (1 + c.tax / 100);
+    const fee = total * c.fee / 100 + (total <= 10 ? 0.30 : 0.40);
+    return { fee, net: charged - fee - ship, ship };
+  }
+  function breakEven(paid, ship) {
+    let lo = 0, hi = Math.max(50, paid * 3 + 50);
+    for (let k = 0; k < 40; k++) { const mid = (lo + hi) / 2; payout(mid, ship).net >= paid ? hi = mid : lo = mid; }
+    return hi;
+  }
+  const signed = (n) => `<b class="${n >= 0 ? "up" : "down"}">${n >= 0 ? "+" : "−"}${fmt.money(Math.abs(n))}</b>`;
+  let openPanel = null; // "edit:3" or "sold:3"
+
   function renderWatch() {
     const list = store.get("watch", []);
     const order = { sell: 0, own: 1, want: 2 };
     const sorted = list.map((w, i) => ({ ...w, i })).sort((a, b) => order[a.kind] - order[b.kind]);
     $("watchlist").innerHTML = sorted.length ? sorted.map((w) => {
-      let money = "";
+      let money = "", actions = "", panel = "";
       if (w.kind === "want" && w.price) money = `<span class="pr">buy at ≤ ${fmt.money(w.price)}</span>`;
       if (w.kind === "own" && w.price) money = `<span class="pr">paid ${fmt.money(w.price)}</span>`;
       if (w.kind === "sell") {
-        const profit = w.ask && w.price ? w.ask - w.price : null;
-        money = `<span class="pr">${w.ask ? "ask " + fmt.money(w.ask) : ""}${w.price ? ` · paid ${fmt.money(w.price)}` : ""}${profit != null ? ` · <b class="${profit >= 0 ? "up" : "down"}">${profit >= 0 ? "+" : "−"}${fmt.money(Math.abs(profit))}</b>` : ""}</span>`;
+        if (w.ask) {
+          const p = payout(w.ask, w.ship);
+          const profit = w.price != null ? p.net - w.price : null;
+          money = `<span class="pr">ask ${fmt.money(w.ask)} → you keep <b>${fmt.money(p.net)}</b>${profit != null ? ` · profit ${signed(profit)}` : ""}
+            <span class="fine">eBay fee ${fmt.money(p.fee)} · shipping ${fmt.money(p.ship)}${w.price != null ? ` · paid ${fmt.money(w.price)} · break-even ask ${fmt.money(breakEven(w.price, w.ship))}` : ""}</span></span>`;
+        } else money = `<span class="pr">add an asking price to see your profit</span>`;
+        actions = `<span class="acts"><button class="mini" data-act="edit" data-i="${w.i}">Edit</button><button class="mini good" data-act="sold" data-i="${w.i}">✓ Sold</button></span>`;
+        if (openPanel === `edit:${w.i}`) panel = `<form class="panel" data-form="edit" data-i="${w.i}">
+            <label>Ask $<input name="ask" type="number" step="0.01" min="0" value="${w.ask ?? ""}"></label>
+            <label>Paid $<input name="paid" type="number" step="0.01" min="0" value="${w.price ?? ""}"></label>
+            <label>Shipping $<input name="ship" type="number" step="0.01" min="0" value="${w.ship ?? sellCfg().ship}"></label>
+            <button class="btn">Save</button><button type="button" class="btn ghost" data-act="close">Cancel</button></form>`;
+        if (openPanel === `sold:${w.i}`) panel = `<form class="panel" data-form="sold" data-i="${w.i}">
+            <label>Sold for $<input name="sold" type="number" step="0.01" min="0" value="${w.ask ?? ""}" required></label>
+            <label>Shipping I paid $<input name="ship" type="number" step="0.01" min="0" value="${w.ship ?? sellCfg().ship}"></label>
+            <button class="btn">Record sale</button><button type="button" class="btn ghost" data-act="close">Cancel</button></form>`;
       }
       const links = w.kind === "want"
         ? `<a href="${ebayNew(w.name)}" target="_blank" rel="noopener">cheapest listings</a>`
         : `<a href="${ebaySold(w.name)}" target="_blank" rel="noopener">what it sold for</a> · <a href="${ebayNew(w.name)}" target="_blank" rel="noopener">current listings</a>`;
       return `<li><span class="tag ${w.kind}">${KIND[w.kind] || w.kind}</span>
-        <span class="name">${esc(w.name)}<span class="links">${links}</span></span>${money}
-        <button data-del="${w.i}" title="Remove">×</button></li>`;
+        <span class="name">${esc(w.name)}<span class="links">${links}</span></span>${money}${actions}
+        <button class="del" data-del="${w.i}" title="Remove">×</button>${panel}</li>`;
     }).join("") : `<li class="empty">Add figures you're selling (paid + asking price), own, or want (target price).</li>`;
-    const sell = list.filter((w) => w.kind === "sell");
-    const tot = sell.reduce((a, w) => a + (w.ask || 0), 0), cost = sell.reduce((a, w) => a + (w.price || 0), 0);
-    $("watch-summary").innerHTML = sell.length ? `${sell.length} for sale · asking ${fmt.money(tot)}${cost ? ` · est. profit <b class="${tot - cost >= 0 ? "up" : "down"}">${fmt.money(tot - cost)}</b>` : ""}` : "";
+
+    const sell = list.filter((w) => w.kind === "sell" && w.ask);
+    const keep = sell.reduce((a, w) => a + payout(w.ask, w.ship).net, 0);
+    const cost = sell.reduce((a, w) => a + (w.price || 0), 0);
+    $("watch-summary").innerHTML = sell.length ? `${sell.length} for sale · asking ${fmt.money(sell.reduce((a, w) => a + w.ask, 0))} · you'd keep ${fmt.money(keep)} · profit ${signed(keep - cost)}` : "";
     const links = CFG.collectibles_links || [];
     $("col-links").innerHTML = links.map((l) => `<a class="btn ghost" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join("");
+    renderSales();
   }
+
+  function renderSales() {
+    const sales = store.get("sales", []);
+    const box = $("sales-log");
+    if (!sales.length) { box.innerHTML = `<p class="small muted">When something sells, tap <b>✓ Sold</b>. Your sales, fees and profit add up here by month.</p>`; return; }
+    const byMonth = {};
+    sales.forEach((x) => { const m = x.date.slice(0, 7); (byMonth[m] ||= []).push(x); });
+    const months = Object.keys(byMonth).sort().reverse();
+    const mName = (m) => new Date(m + "-15T12:00:00Z").toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
+    const sum = (arr, k) => arr.reduce((a, x) => a + (x[k] || 0), 0);
+    const all = sales;
+    box.innerHTML = `<div class="sales-total">All time: <b>${all.length}</b> sold · sales ${fmt.money(sum(all, "sold"))} · eBay fees ${fmt.money(sum(all, "fee"))} · profit ${signed(sum(all, "profit"))}</div>` +
+      months.slice(0, 6).map((m) => {
+        const arr = byMonth[m];
+        return `<details ${m === months[0] ? "open" : ""}><summary><span>${mName(m)}</span><span>${arr.length} sold · profit ${signed(sum(arr, "profit"))}</span></summary>
+          <ul class="sales">${arr.map((x) => `<li><span>${esc(x.name)}<span class="fine">${prettyYmd(x.date)} · sold ${fmt.money(x.sold)} · fee ${fmt.money(x.fee)} · ship ${fmt.money(x.ship)}${x.paid != null ? ` · paid ${fmt.money(x.paid)}` : ""}</span></span>
+            <span>${signed(x.profit)}<button class="del" data-undo="${sales.indexOf(x)}" title="Undo this sale">↺</button></span></li>`).join("")}</ul></details>`;
+      }).join("");
+  }
+
   $("watchlist").addEventListener("click", (e) => {
-    const i = e.target.dataset.del; if (i == null) return;
-    const list = store.get("watch", []); list.splice(i, 1); store.set("watch", list); renderWatch();
+    const b = e.target.closest("button"); if (!b) return;
+    if (b.dataset.del != null) {
+      const list = store.get("watch", []); list.splice(+b.dataset.del, 1); store.set("watch", list); openPanel = null; renderWatch(); return;
+    }
+    if (b.dataset.act === "close") { openPanel = null; renderWatch(); return; }
+    if (b.dataset.act) { const key = `${b.dataset.act}:${b.dataset.i}`; openPanel = openPanel === key ? null : key; renderWatch(); }
   });
+  $("watchlist").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const f = e.target, i = +f.dataset.i, list = store.get("watch", []), w = list[i];
+    if (!w) return;
+    const num = (n) => { const v = parseFloat(f[n].value); return isNaN(v) ? null : v; };
+    if (f.dataset.form === "edit") {
+      w.ask = num("ask"); w.price = num("paid"); w.ship = num("ship");
+    } else {
+      const sold = num("sold"); if (sold == null) return;
+      const p = payout(sold, num("ship"));
+      const sales = store.get("sales", []);
+      sales.push({ name: w.name, sold, ship: p.ship, fee: +p.fee.toFixed(2), net: +p.net.toFixed(2), paid: w.price,
+        profit: +(p.net - (w.price || 0)).toFixed(2), date: todayYmd() });
+      store.set("sales", sales);
+      list.splice(i, 1);
+    }
+    store.set("watch", list); openPanel = null; renderWatch();
+  });
+  $("sales-log").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-undo]"); if (!b) return;
+    const sales = store.get("sales", []); const [x] = sales.splice(+b.dataset.undo, 1); store.set("sales", sales);
+    // put it back on the for-sale list
+    const list = store.get("watch", []); list.push({ name: x.name, kind: "sell", price: x.paid ?? null, ask: x.sold, ship: x.ship }); store.set("watch", list);
+    renderWatch();
+  });
+
   const syncWatchForm = () => {
     const k = $("watch-kind").value;
     $("watch-price").placeholder = k === "want" ? "Target $" : "Paid $";
     $("watch-ask").classList.toggle("hidden", k !== "sell");
     $("watch-ask").parentElement.classList.toggle("no-ask", k !== "sell");
+    const ask = parseFloat($("watch-ask").value), paid = parseFloat($("watch-price").value);
+    const pv = $("watch-preview");
+    if (k === "sell" && ask > 0) {
+      const p = payout(ask);
+      pv.innerHTML = `At ${fmt.money(ask)} you'd keep <b>${fmt.money(p.net)}</b> after a ${fmt.money(p.fee)} eBay fee and ${fmt.money(p.ship)} shipping` +
+        (paid >= 0 ? ` · profit ${signed(p.net - paid)} · break-even ${fmt.money(breakEven(paid))}` : "");
+    } else if (k === "sell" && paid >= 0) pv.innerHTML = `To break even you'd need to ask at least <b>${fmt.money(breakEven(paid))}</b>.`;
+    else pv.innerHTML = "";
   };
-  $("watch-kind").addEventListener("change", syncWatchForm); syncWatchForm();
+  ["watch-kind", "watch-ask", "watch-price"].forEach((id) => $(id).addEventListener("input", syncWatchForm));
+  syncWatchForm();
   $("add-watch").addEventListener("submit", (e) => {
     e.preventDefault();
     const name = $("watch-name").value.trim(); if (!name) return;
     const list = store.get("watch", []);
-    list.push({ name, kind: $("watch-kind").value, price: parseFloat($("watch-price").value) || null, ask: parseFloat($("watch-ask").value) || null });
-    store.set("watch", list); $("watch-name").value = ""; $("watch-price").value = ""; $("watch-ask").value = ""; renderWatch();
+    const num = (id) => { const v = parseFloat($(id).value); return isNaN(v) ? null : v; };
+    list.push({ name, kind: $("watch-kind").value, price: num("watch-price"), ask: num("watch-ask") });
+    store.set("watch", list); $("watch-name").value = ""; $("watch-price").value = ""; $("watch-ask").value = ""; syncWatchForm(); renderWatch();
   });
+
+  // fee settings (inline)
+  function renderFeeSettings() {
+    const c = sellCfg(), f = $("fee-form");
+    f.fee.value = c.fee; f.tax.value = c.tax; f.ship.value = c.ship; f.buyerShip.checked = c.buyerShip;
+  }
+  $("fee-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const f = e.target, v = (n, d) => { const x = parseFloat(f[n].value); return isNaN(x) ? d : x; };
+    store.set("sellcfg", { fee: v("fee", 13.6), tax: v("tax", 8.25), ship: v("ship", 8), buyerShip: f.buyerShip.checked });
+    $("fee-details").open = false; renderWatch(); syncWatchForm();
+  });
+  renderFeeSettings();
 
   // ---------------------------------------------------------------- commute + links
   function renderCommute() {
