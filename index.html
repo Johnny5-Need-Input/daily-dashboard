@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Daily Driver</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=IM+Fell+English:ital@0;1&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="dark">
+  <div class="bg-layer" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="hello">
+      <div class="eyebrow" id="today-date">—</div>
+      <h1 id="greeting">Good morning</h1>
+      <p class="oneliner" id="oneliner">Loading your day…</p>
+    </div>
+    <div class="top-right">
+      <div class="clock" id="clock">--:--</div>
+      <div class="controls">
+        <label class="theme-pick">
+          <span>Theme</span>
+          <select id="theme-select">
+            <option value="auto">Auto (game-day team)</option>
+            <option value="dark">Dark &amp; clean</option>
+            <option value="collector">Collector</option>
+            <option value="golf">Golf course</option>
+            <option value="bruins">Bruins</option>
+            <option value="spurs">Spurs</option>
+            <option value="cowboys">Cowboys</option>
+            <option value="irish">Notre Dame</option>
+          </select>
+        </label>
+        <div class="music" id="music-box">
+          <button class="btn ghost" id="music-btn" title="Background music">♫ Music: Off</button>
+          <button class="btn ghost hidden" id="music-skip" title="Next piece">⏭</button>
+          <input type="range" id="music-vol" min="0" max="100" value="40" title="Volume">
+        </div>
+        <button class="btn ghost" id="open-settings" title="Settings">⚙ Settings</button>
+      </div>
+    </div>
+  </header>
+
+  <section id="gameday" class="gameday hidden"></section>
+  <section id="alerts" class="alerts hidden"></section>
+
+  <main class="grid">
+    <!-- Weather -->
+    <article class="card span-2" id="card-weather">
+      <div class="card-head"><h2>Weather</h2><span class="meta" id="wx-place"></span></div>
+      <div class="wx-now">
+        <div class="wx-temp"><span id="wx-icon">⛅</span><span id="wx-temp">--°</span></div>
+        <div class="wx-desc">
+          <div id="wx-cond">—</div>
+          <div class="muted" id="wx-feels">Feels like --°</div>
+          <div class="chips" id="wx-chips"></div>
+        </div>
+      </div>
+      <div class="wx-hourly" id="wx-hourly"></div>
+      <div class="wx-daily" id="wx-daily"></div>
+    </article>
+
+    <!-- Gas -->
+    <article class="card" id="card-gas">
+      <div class="card-head"><h2>Gas</h2><span class="meta" id="gas-src"></span></div>
+      <div class="gas-main">
+        <div class="big" id="gas-price">$-.--</div>
+        <div class="muted" id="gas-label">Regular unleaded</div>
+      </div>
+      <div class="gas-rows" id="gas-rows"></div>
+      <div class="verdict" id="gas-verdict"></div>
+      <div class="sub-h">Cheapest regular near you <span class="muted" id="gas-stations-meta"></span></div>
+      <ul class="stations" id="gas-stations"></ul>
+      <div class="link-row">
+        <a class="btn" target="_blank" rel="noopener" href="https://www.gasbuddy.com/gasprices/texas/san-antonio">GasBuddy: SA cheapest</a>
+        <a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/gas+station+cheap+gas/">Map near me</a>
+      </div>
+    </article>
+
+    <!-- Today -->
+    <article class="card" id="card-today">
+      <div class="card-head"><h2>Today</h2><span class="meta" id="sun-times"></span></div>
+      <div id="transfer-box" class="transfer"></div>
+      <div class="sub-h">Reminders</div>
+      <ul class="checklist" id="reminders"></ul>
+      <form class="add-row" id="add-reminder">
+        <input placeholder="Add a reminder…" id="reminder-text" maxlength="120">
+        <button class="btn">Add</button>
+      </form>
+      <div class="sub-h">Bills &amp; paydays</div>
+      <ul class="plain" id="bills"></ul>
+      <button class="link-btn" data-open="settings-bills">+ Manage bills &amp; paydays</button>
+    </article>
+
+    <!-- Sports -->
+    <article class="card span-2" id="card-sports">
+      <div class="card-head"><h2>Your teams</h2><span class="meta" id="sports-updated"></span></div>
+      <div class="teams" id="teams"></div>
+    </article>
+
+    <!-- Golf + countdowns -->
+    <article class="card" id="card-golf">
+      <div class="card-head"><h2>Golf</h2><span class="meta" id="golf-status"></span></div>
+      <div id="golf"></div>
+      <div class="sub-h">Countdowns</div>
+      <ul class="plain countdowns" id="countdowns"></ul>
+      <button class="link-btn" data-open="settings-countdowns">+ Add a countdown</button>
+    </article>
+
+    <!-- News -->
+    <article class="card span-2" id="card-news">
+      <div class="card-head"><h2>Your news</h2><span class="meta" id="news-updated"></span></div>
+      <div class="tabs" id="news-tabs"></div>
+      <ul class="headlines" id="news-list"></ul>
+    </article>
+
+    <!-- Markets -->
+    <article class="card" id="card-markets">
+      <div class="card-head"><h2>Markets</h2><span class="meta" id="mk-updated"></span></div>
+      <ul class="markets" id="markets"></ul>
+    </article>
+
+    <!-- Collectibles -->
+    <article class="card span-2" id="card-collect">
+      <div class="card-head"><h2>Collectibles</h2><span class="meta">NECA &amp; more</span></div>
+      <div class="collect-grid">
+        <div>
+          <div class="tabs small" id="col-tabs"></div>
+          <ul class="headlines compact" id="col-list"></ul>
+        </div>
+        <div>
+          <div class="sub-h">My figures <span class="muted">(selling / own / want)</span></div>
+          <div class="small muted" id="watch-summary"></div>
+          <ul class="watch" id="watchlist"></ul>
+          <form class="add-row stack" id="add-watch">
+            <input id="watch-name" placeholder="Figure name, e.g. NECA Ultimate Predator" maxlength="100" required>
+            <div class="row">
+              <select id="watch-kind"><option value="sell">Selling</option><option value="own">Own</option><option value="want">Want</option></select>
+              <input id="watch-price" type="number" step="0.01" min="0" placeholder="Paid $" aria-label="Price">
+              <input id="watch-ask" type="number" step="0.01" min="0" placeholder="Ask $" aria-label="Asking price">
+              <button class="btn">Add</button>
+            </div>
+          </form>
+          <div class="link-row" id="col-links"></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Commute -->
+    <article class="card" id="card-commute">
+      <div class="card-head"><h2>Commute &amp; traffic</h2></div>
+      <div class="link-row col">
+        <a class="btn" id="route-work" target="_blank" rel="noopener" href="#">Route to work</a>
+        <a class="btn ghost" id="route-home" target="_blank" rel="noopener" href="#">Route home</a>
+        <a class="btn ghost" target="_blank" rel="noopener" href="https://its.txdot.gov/its/District/SAT/cameras">TransGuide traffic cameras</a>
+        <a class="btn ghost" target="_blank" rel="noopener" href="https://drivetexas.org/">DriveTexas road conditions</a>
+      </div>
+      <p class="muted small" id="commute-note"></p>
+    </article>
+
+    <!-- H-E-B -->
+    <article class="card" id="card-heb">
+      <div class="card-head"><h2>H-E-B deals</h2><span class="meta">New ad every Wednesday</span></div>
+      <div id="heb-week" class="transfer"></div>
+      <div class="link-row col">
+        <a class="btn" target="_blank" rel="noopener" href="https://www.heb.com/weekly-ad">This week's ad</a>
+        <a class="btn ghost" target="_blank" rel="noopener" href="https://www.heb.com/digital-coupon/coupon-selection/all-coupons">Digital coupons</a>
+        <a class="btn ghost" target="_blank" rel="noopener" href="https://www.heb.com/static-page/meal-deal">Meal deals</a>
+      </div>
+      <div class="sub-h">H-E-B news</div>
+      <ul class="headlines compact" id="heb-news"></ul>
+    </article>
+
+    <!-- Quick links -->
+    <article class="card" id="card-links">
+      <div class="card-head"><h2>Quick launch</h2><button class="link-btn" data-open="settings-links">Edit</button></div>
+      <div class="quick" id="quick-links"></div>
+    </article>
+  </main>
+
+  <footer class="foot">
+    <span id="feed-updated">Data not loaded yet</span>
+    <span>·</span>
+    <span>Weather: Open-Meteo &amp; NWS · Scores: ESPN · News: Google News · Gas: AAA / EIA</span>
+    <span>·</span>
+    <span>Music: public-domain recordings from Musopen &amp; Kimiko Ishizaka's Open Goldberg Variations</span>
+  </footer>
+
+  <!-- Settings -->
+  <dialog id="settings">
+    <form method="dialog" class="settings-form" id="settings-form">
+      <div class="card-head"><h2>Settings</h2><button class="btn ghost" value="close">Close</button></div>
+      <p class="muted small">Everything here is saved only in this browser. It is never put on the public website.</p>
+
+      <fieldset>
+        <legend>You</legend>
+        <label>Your first name <input name="name" maxlength="40"></label>
+        <label>Vehicle tank size (gallons) <input name="tank" type="number" min="1" max="60" step="0.5"></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Commute</legend>
+        <label>Home address <input name="home" maxlength="200" placeholder="Only stored in this browser"></label>
+        <label>Work address <input name="work" maxlength="200"></label>
+      </fieldset>
+
+      <fieldset id="settings-bills">
+        <legend>Bills &amp; paydays</legend>
+        <p class="muted small">One per line: <code>Name | day of month</code>, e.g. <code>Car payment | 15</code>. For paydays every other week: <code>Payday | every 14 | 2026-12-19</code> (a known payday).</p>
+        <textarea name="bills" rows="5"></textarea>
+      </fieldset>
+
+      <fieldset id="settings-countdowns">
+        <legend>Countdowns</legend>
+        <p class="muted small">One per line: <code>Name | YYYY-MM-DD</code>, or <code>Name | MM-DD</code> to repeat every year (birthdays).</p>
+        <textarea name="countdowns" rows="5"></textarea>
+      </fieldset>
+
+      <fieldset id="settings-links">
+        <legend>Quick-launch links</legend>
+        <p class="muted small">One per line: <code>Name | https://…</code></p>
+        <textarea name="links" rows="6"></textarea>
+      </fieldset>
+
+      <fieldset>
+        <legend>Background image</legend>
+        <p class="muted small">Optional image URL (for example a background you made in Canva). Leave blank to use the theme's own background.</p>
+        <input name="bg" maxlength="500" placeholder="https://…">
+      </fieldset>
+
+      <div class="row end">
+        <button class="btn" value="save" id="save-settings">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="now-playing hidden" id="now-playing"></div>
+  <script src="data/config.js"></script>
+  <script src="data/feed.js"></script>
+  <script src="music.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

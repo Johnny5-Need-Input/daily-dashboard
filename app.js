@@ -1,0 +1,696 @@
+/* Daily Driver dashboard. Plain JavaScript, no build step. */
+(() => {
+  "use strict";
+
+  // ---------------------------------------------------------------- helpers
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem("dd." + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+    set(k, v) { try { localStorage.setItem("dd." + k, JSON.stringify(v)); } catch { /* storage unavailable */ } },
+  };
+  const fetchJSON = async (url, opts) => {
+    const r = await fetch(url, opts);
+    if (!r.ok) throw new Error(r.status + " " + url);
+    return r.json();
+  };
+
+  let CFG = null, FEED = null, WX = null, AQI = null, ALERTS = [];
+  let TZ = "America/Chicago";
+
+  const fmt = {
+    time: (d) => new Date(d).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", timeZone: TZ }),
+    hour: (d) => new Date(d).toLocaleTimeString("en-US", { hour: "numeric", timeZone: TZ }),
+    day: (d) => new Date(d).toLocaleDateString("en-US", { weekday: "short", timeZone: TZ }),
+    date: (d) => new Date(d).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: TZ }),
+    money: (n, dp = 2) => n == null ? "—" : "$" + Number(n).toFixed(dp),
+    ago: (iso) => {
+      if (!iso) return "";
+      const m = Math.round((Date.now() - new Date(iso)) / 60000);
+      if (m < 1) return "just now";
+      if (m < 60) return m + " min ago";
+      const h = Math.round(m / 60);
+      return h < 24 ? h + " hr ago" : Math.round(h / 24) + " d ago";
+    },
+  };
+  // Calendar date (YYYY-MM-DD) in the dashboard's time zone
+  const ymd = (d) => new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(d));
+  const todayYmd = () => ymd(Date.now());
+  const daysBetween = (a, b) => Math.round((Date.parse(b + "T12:00:00Z") - Date.parse(a + "T12:00:00Z")) / 86400000);
+  const addDays = (ymdStr, n) => { const d = new Date(ymdStr + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+  const weekdayOf = (ymdStr) => new Date(ymdStr + "T12:00:00Z").getUTCDay();
+  const prettyYmd = (s) => new Date(s + "T12:00:00Z").toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" });
+
+  // ---------------------------------------------------------------- settings
+  const DEFAULT_LINKS = [
+    "Gmail | https://mail.google.com",
+    "Calendar | https://calendar.google.com",
+    "ESPN | https://www.espn.com",
+    "YouTube | https://www.youtube.com",
+    "eBay | https://www.ebay.com",
+    "H-E-B | https://www.heb.com",
+    "NECA | https://necaonline.com",
+    "Radar | https://radar.weather.gov/station/kewx/standard",
+  ].join("\n");
+
+  const settings = () => ({
+    name: store.get("name", ""),
+    tank: store.get("tank", 15),
+    home: store.get("home", ""),
+    work: store.get("work", ""),
+    bills: store.get("bills", null) ?? ((CFG && CFG.default_bills) || []).join("\n"),
+    countdowns: store.get("countdowns", null),
+    links: store.get("links", DEFAULT_LINKS),
+    bg: store.get("bg", ""),
+  });
+
+  const parseLines = (txt) => (txt || "").split("\n").map((l) => l.split("|").map((p) => p.trim())).filter((p) => p[0]);
+
+  // ---------------------------------------------------------------- theme
+  const TEAM_THEME = { Bruins: "bruins", Spurs: "spurs", Cowboys: "cowboys", "Notre Dame": "irish" };
+  function teamsPlayingToday() {
+    if (!FEED?.teams) return [];
+    const t = todayYmd();
+    return FEED.teams.filter((tm) => tm.live || (tm.next && ymd(tm.next.date) === t) || (tm.last && ymd(tm.last.date) === t));
+  }
+  function applyTheme() {
+    const choice = store.get("theme", "auto");
+    $("theme-select").value = choice;
+    let theme = choice;
+    if (choice === "auto") {
+      const playing = teamsPlayingToday();
+      theme = playing.length ? (TEAM_THEME[playing[0].short] || "dark") : "dark";
+    }
+    document.body.dataset.theme = theme;
+    const s = settings();
+    const bg = s.bg || (CFG?.backgrounds || {})[theme] || "";
+    document.documentElement.style.setProperty("--bg-image", bg ? `url("${bg.replace(/"/g, "")}")` : "none");
+    document.body.classList.toggle("has-bg", !!bg);
+  }
+  $("theme-select").addEventListener("change", (e) => { store.set("theme", e.target.value); applyTheme(); });
+
+  // ---------------------------------------------------------------- clock
+  function tickClock() {
+    const now = new Date();
+    $("clock").textContent = now.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", timeZone: TZ });
+    $("today-date").textContent = now.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric", timeZone: TZ });
+    const h = +now.toLocaleString("en-US", { hour: "numeric", hour12: false, timeZone: TZ });
+    const name = settings().name;
+    const part = h < 12 ? "Good morning" : h < 17 ? "Good afternoon" : "Good evening";
+    $("greeting").textContent = name ? `${part}, ${name}` : part;
+  }
+
+  // ---------------------------------------------------------------- weather
+  const WMO = {
+    0: ["Clear", "☀️", "🌙"], 1: ["Mostly clear", "🌤️", "🌙"], 2: ["Partly cloudy", "⛅", "☁️"], 3: ["Overcast", "☁️", "☁️"],
+    45: ["Fog", "🌫️"], 48: ["Freezing fog", "🌫️"], 51: ["Light drizzle", "🌦️"], 53: ["Drizzle", "🌦️"], 55: ["Heavy drizzle", "🌧️"],
+    56: ["Freezing drizzle", "🌧️"], 57: ["Freezing drizzle", "🌧️"], 61: ["Light rain", "🌦️"], 63: ["Rain", "🌧️"], 65: ["Heavy rain", "🌧️"],
+    66: ["Freezing rain", "🌧️"], 67: ["Freezing rain", "🌧️"], 71: ["Light snow", "🌨️"], 73: ["Snow", "🌨️"], 75: ["Heavy snow", "❄️"],
+    77: ["Snow grains", "🌨️"], 80: ["Showers", "🌦️"], 81: ["Showers", "🌧️"], 82: ["Heavy showers", "⛈️"], 85: ["Snow showers", "🌨️"],
+    86: ["Snow showers", "❄️"], 95: ["Thunderstorms", "⛈️"], 96: ["Storms & hail", "⛈️"], 99: ["Storms & hail", "⛈️"],
+  };
+  const wmo = (c, isDay = 1) => { const w = WMO[c] || ["—", "🌡️"]; return { text: w[0], icon: (!isDay && w[2]) ? w[2] : w[1] }; };
+  const aqiLabel = (v) => v <= 50 ? ["Good", "good"] : v <= 100 ? ["Moderate", "warn"] : v <= 150 ? ["Unhealthy for sensitive", "bad"] : ["Unhealthy", "bad"];
+
+  async function loadWeather() {
+    const L = CFG.location;
+    const base = `latitude=${L.latitude}&longitude=${L.longitude}&timezone=${encodeURIComponent(TZ)}`;
+    const url = `https://api.open-meteo.com/v1/forecast?${base}` +
+      "&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m,wind_gusts_10m,is_day" +
+      "&hourly=temperature_2m,precipitation_probability,weather_code,is_day" +
+      "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset,uv_index_max" +
+      "&temperature_unit=fahrenheit&wind_speed_unit=mph&forecast_days=7";
+    const [wx, aq, al] = await Promise.allSettled([
+      fetchJSON(url),
+      fetchJSON(`https://air-quality-api.open-meteo.com/v1/air-quality?${base}&current=us_aqi`),
+      fetchJSON(`https://api.weather.gov/alerts/active?point=${L.latitude},${L.longitude}`, { headers: { Accept: "application/geo+json" } }),
+    ]);
+    if (wx.status === "fulfilled" && wx.value?.current) WX = wx.value;
+    else { try { WX = await nwsWeather(L); } catch (e) { console.warn("weather", e); } }
+    if (aq.status === "fulfilled") AQI = aq.value?.current?.us_aqi ?? null;
+    if (al.status === "fulfilled") ALERTS = (al.value.features || []).map((f) => f.properties);
+    renderWeather(); renderAlerts(); renderOneLiner();
+  }
+
+  // Backup source: National Weather Service, reshaped to look like Open-Meteo's data
+  function nwsCode(txt, isDay) {
+    const t = (txt || "").toLowerCase();
+    if (/thunder|t-storm/.test(t)) return 95;
+    if (/snow/.test(t)) return 73;
+    if (/sleet|freezing|ice/.test(t)) return 66;
+    if (/shower/.test(t)) return 80;
+    if (/drizzle/.test(t)) return 53;
+    if (/rain/.test(t)) return /light|slight/.test(t) ? 61 : 63;
+    if (/fog|haze|smoke/.test(t)) return 45;
+    if (/mostly cloudy|overcast/.test(t) || t === "cloudy") return 3;
+    if (/partly/.test(t)) return 2;
+    if (/mostly (sunny|clear)/.test(t)) return 1;
+    return 0;
+  }
+  async function nwsWeather(L) {
+    const H = { headers: { Accept: "application/geo+json" } };
+    const pt = (await fetchJSON(`https://api.weather.gov/points/${L.latitude},${L.longitude}`, H)).properties;
+    const [hr, fc] = await Promise.all([fetchJSON(pt.forecastHourly, H), fetchJSON(pt.forecast, H)]);
+    const hp = hr.properties.periods.slice(0, 48), fp = fc.properties.periods;
+    const pop = (p) => p.probabilityOfPrecipitation?.value ?? 0;
+    const h0 = hp[0];
+    const days = [];
+    fp.forEach((p, i) => {
+      const day = ymd(p.startTime);
+      let d = days.find((x) => x.time === day);
+      if (!d) { d = { time: day, max: null, min: null, code: nwsCode(p.shortForecast, p.isDaytime), pop: 0 }; days.push(d); }
+      if (p.isDaytime) { d.max = p.temperature; d.code = nwsCode(p.shortForecast, true); } else d.min = p.temperature;
+      d.pop = Math.max(d.pop, pop(p));
+    });
+    days.forEach((d, i) => { if (d.max == null) d.max = hp.filter((h) => ymd(h.startTime) === d.time).reduce((m, h) => Math.max(m, h.temperature), -99); if (d.min == null) d.min = days[i + 1]?.min ?? d.max - 15; });
+    const D = days.slice(0, 7);
+    return {
+      source: "nws",
+      current: { temperature_2m: h0.temperature, apparent_temperature: h0.temperature, relative_humidity_2m: h0.relativeHumidity?.value ?? "--",
+        weather_code: nwsCode(h0.shortForecast), wind_speed_10m: parseInt(h0.windSpeed) || 0, wind_gusts_10m: 0, is_day: h0.isDaytime ? 1 : 0 },
+      hourly: { time: hp.map((h) => h.startTime), temperature_2m: hp.map((h) => h.temperature), precipitation_probability: hp.map(pop),
+        weather_code: hp.map((h) => nwsCode(h.shortForecast)), is_day: hp.map((h) => (h.isDaytime ? 1 : 0)) },
+      daily: { time: D.map((d) => d.time), weather_code: D.map((d) => d.code), temperature_2m_max: D.map((d) => d.max), temperature_2m_min: D.map((d) => d.min),
+        precipitation_probability_max: D.map((d) => d.pop), sunrise: [], sunset: [], uv_index_max: [] },
+    };
+  }
+
+  function renderWeather() {
+    $("wx-place").textContent = CFG.location.name;
+    if (!WX) { $("wx-cond").textContent = "Weather unavailable right now"; return; }
+    const c = WX.current, d = WX.daily, h = WX.hourly;
+    const w = wmo(c.weather_code, c.is_day);
+    $("wx-icon").textContent = w.icon;
+    $("wx-temp").textContent = Math.round(c.temperature_2m) + "°";
+    $("wx-cond").textContent = w.text;
+    $("wx-feels").textContent = `Feels like ${Math.round(c.apparent_temperature)}° · High ${Math.round(d.temperature_2m_max[0])}° / Low ${Math.round(d.temperature_2m_min[0])}°`;
+    const chips = [
+      `<span class="chip">💨 ${Math.round(c.wind_speed_10m)} mph${c.wind_gusts_10m > c.wind_speed_10m + 8 ? `, gusts ${Math.round(c.wind_gusts_10m)}` : ""}</span>`,
+      `<span class="chip">💧 ${c.relative_humidity_2m}%</span>`,
+    ];
+    if (d.uv_index_max[0] != null) chips.push(`<span class="chip ${d.uv_index_max[0] >= 8 ? "bad" : d.uv_index_max[0] >= 6 ? "warn" : ""}">UV ${Math.round(d.uv_index_max[0])}</span>`);
+    if (AQI != null) { const [lbl, cls] = aqiLabel(AQI); chips.push(`<span class="chip ${cls}">Air ${Math.round(AQI)} · ${lbl}</span>`); }
+    $("wx-chips").innerHTML = chips.join("");
+    $("sun-times").textContent = d.sunrise[0] ? `☀ ${fmt.time(d.sunrise[0])} · 🌙 ${fmt.time(d.sunset[0])}` : "";
+
+    // next 12 hours
+    const nowMs = Date.now();
+    let start = h.time.findIndex((t) => new Date(t).getTime() + 3600000 > nowMs);
+    if (start < 0) start = 0;
+    const hrs = [];
+    for (let i = start; i < Math.min(start + 12, h.time.length); i++) {
+      const p = h.precipitation_probability[i] ?? 0;
+      hrs.push(`<div class="hr"><div class="t">${i === start ? "Now" : fmt.hour(h.time[i]).replace(" ", "")}</div>
+        <div>${wmo(h.weather_code[i], h.is_day[i]).icon}</div><div class="v">${Math.round(h.temperature_2m[i])}°</div>
+        <div class="rain" style="width:${Math.max(4, p * 0.4)}px;opacity:${p ? 1 : 0.15}"></div><div class="p">${p}%</div></div>`);
+    }
+    $("wx-hourly").innerHTML = hrs.join("");
+    $("wx-daily").innerHTML = d.time.map((t, i) => `<div class="day"><div class="d">${i === 0 ? "Today" : prettyYmd(t).slice(0, 3)}</div>
+      <div class="i">${wmo(d.weather_code[i]).icon}</div><div><span class="hi">${Math.round(d.temperature_2m_max[i])}°</span>
+      <span class="lo">${Math.round(d.temperature_2m_min[i])}°</span></div><div class="p">${d.precipitation_probability_max[i] ?? 0}%</div></div>`).join("");
+  }
+
+  function renderAlerts() {
+    const box = $("alerts");
+    if (!ALERTS.length) { box.classList.add("hidden"); return; }
+    box.classList.remove("hidden");
+    box.innerHTML = ALERTS.slice(0, 4).map((a) => {
+      const severe = ["Extreme", "Severe"].includes(a.severity);
+      return `<div class="alert ${severe ? "severe" : ""}"><b>⚠ ${esc(a.event)}</b>
+        <span class="small">${esc(a.headline || "")}</span>
+        <details><summary>Details &amp; what to do</summary><p>${esc(a.description || "")}\n\n${esc(a.instruction || "")}</p></details></div>`;
+    }).join("");
+  }
+
+  // ---------------------------------------------------------------- gas
+  function gasPick() {
+    const g = FEED?.gas;
+    if (!g) return null;
+    if (g.metro?.regular) return { price: g.metro.regular, label: `Regular · ${g.metro.name} avg`, weekAgo: g.metro.week_ago_regular, g };
+    if (g.state?.regular) return { price: g.state.regular, label: "Regular · Texas avg", weekAgo: g.state.week_ago_regular, g };
+    const hist = g.eia?.history;
+    if (hist?.length) return { price: hist[hist.length - 1].value, label: `Regular · ${g.eia.area} avg (weekly)`, weekAgo: hist.length > 1 ? hist[hist.length - 2].value : null, g };
+    return null;
+  }
+  function renderGas() {
+    const p = gasPick();
+    if (!p) { $("gas-price").textContent = "—"; $("gas-label").textContent = "Gas prices load after the first update runs"; return; }
+    const g = p.g;
+    $("gas-price").textContent = fmt.money(p.price);
+    $("gas-label").textContent = p.label;
+    $("gas-src").textContent = `${g.source || ""} · ${fmt.ago(g.updated)}`;
+    const rows = [];
+    if (g.state?.regular && g.metro) rows.push(["Texas avg (regular)", fmt.money(g.state.regular)]);
+    const src = g.metro || g.state;
+    if (src?.midgrade) rows.push(["Midgrade", fmt.money(src.midgrade)]);
+    if (src?.premium) rows.push(["Premium", fmt.money(src.premium)]);
+    if (src?.diesel) rows.push(["Diesel", fmt.money(src.diesel)]);
+    const us = g.eia?.us_history;
+    if (us?.length) rows.push(["U.S. avg (weekly)", fmt.money(us[us.length - 1].value)]);
+    $("gas-rows").innerHTML = rows.map(([a, b]) => `<div><span class="muted">${a}</span><span>${b}</span></div>`).join("");
+
+    const tank = Number(settings().tank) || 15;
+    const fill = fmt.money(p.price * tank);
+    let verdict;
+    if (p.weekAgo) {
+      const diff = p.price - p.weekAgo;
+      const cents = Math.abs(diff * 100).toFixed(0);
+      if (diff >= 0.03) verdict = `📈 Up ${cents}¢ from a week ago. <b>Fill up today</b> if you're under half a tank.`;
+      else if (diff <= -0.03) verdict = `📉 Down ${cents}¢ from a week ago. <b>If you can wait, wait</b>; prices are falling.`;
+      else verdict = `➖ About the same as last week (${diff >= 0 ? "+" : "−"}${cents}¢). <b>Fill up whenever</b> it's convenient.`;
+    } else verdict = "Trend shows up after a few days of data.";
+    renderStations();
+    $("gas-verdict").innerHTML = `${verdict}<div class="small muted" style="margin-top:6px">A ${tank}-gal fill-up ≈ <b>${fill}</b> at this price.</div>`;
+  }
+
+  function renderStations() {
+    const st = FEED?.gas_stations;
+    const box = $("gas-stations");
+    if (!st?.stations?.length) {
+      box.innerHTML = `<li class="empty small">Station-by-station prices appear once a Google Maps key is added (see README). Until then, use the buttons below.</li>`;
+      return;
+    }
+    const best = st.stations[0].price;
+    box.innerHTML = st.stations.map((x, i) => `<li>
+      <a href="${esc(x.maps)}" target="_blank" rel="noopener"><b>${esc(x.name)}</b><span class="addr">${esc(x.address || "")}${x.miles != null ? ` · ${x.miles.toFixed(1)} mi` : ""}</span></a>
+      <span class="sp ${i === 0 ? "best" : ""}">${fmt.money(x.price, 2)}${i > 0 && x.price > best ? `<small>+${Math.round((x.price - best) * 100)}¢</small>` : ""}</span></li>`).join("");
+    $("gas-stations-meta").textContent = st.updated ? "updated " + fmt.ago(st.updated) : "";
+  }
+
+  // ---------------------------------------------------------------- today
+  function renderTransfer() {
+    const days = CFG.work_schedule?.transfer_days || [];
+    const label = CFG.work_schedule?.transfer_label || "Transfer day";
+    const t = todayYmd();
+    const box = $("transfer-box");
+    if (!days.length) { box.classList.add("hidden"); return; }
+    if (days.includes(weekdayOf(t))) {
+      box.className = "transfer on";
+      box.innerHTML = `<b>🚚 ${esc(label)}</b><div class="small">Scheduled transfer between warehouses today.</div>`;
+    } else {
+      let n = 1; while (n < 8 && !days.includes(weekdayOf(addDays(t, n)))) n++;
+      box.className = "transfer";
+      box.innerHTML = `<b>Next transfer: ${prettyYmd(addDays(t, n))}</b><div class="small muted">${n === 1 ? "Tomorrow" : `In ${n} days`}</div>`;
+    }
+  }
+
+  function renderReminders() {
+    const list = store.get("reminders", []);
+    $("reminders").innerHTML = list.length ? list.map((r, i) => `<li class="${r.done ? "done" : ""}">
+      <input type="checkbox" data-i="${i}" ${r.done ? "checked" : ""}><span>${esc(r.text)}</span><button data-del="${i}" title="Remove">×</button></li>`).join("")
+      : `<li class="empty">Nothing yet. Add one below.</li>`;
+  }
+  $("reminders").addEventListener("change", (e) => {
+    const i = e.target.dataset.i; if (i == null) return;
+    const list = store.get("reminders", []); list[i].done = e.target.checked; store.set("reminders", list); renderReminders();
+  });
+  $("reminders").addEventListener("click", (e) => {
+    const i = e.target.dataset.del; if (i == null) return;
+    const list = store.get("reminders", []); list.splice(i, 1); store.set("reminders", list); renderReminders();
+  });
+  $("add-reminder").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const v = $("reminder-text").value.trim(); if (!v) return;
+    const list = store.get("reminders", []); list.push({ text: v, done: false }); store.set("reminders", list);
+    $("reminder-text").value = ""; renderReminders();
+  });
+
+  function nextBillDates() {
+    const t = todayYmd();
+    const out = [];
+    for (const [name, a, b] of parseLines(settings().bills)) {
+      let next = null;
+      const every = /^every\s+(\d+)/i.exec(a || "");
+      if (every && /^\d{4}-\d{2}-\d{2}$/.test(b || "")) {
+        const step = +every[1]; let d = b;
+        const gap = daysBetween(d, t);
+        if (gap > 0) d = addDays(d, Math.ceil(gap / step) * step);
+        next = d;
+      } else if (/^\d{1,2}$/.test(a || "")) {
+        const dom = Math.min(+a, 28) === +a ? +a : +a; // allow 1–31
+        const [y, m] = t.split("-").map(Number);
+        const mk = (yy, mm) => {
+          const last = new Date(Date.UTC(yy, mm, 0)).getUTCDate();
+          return `${yy}-${String(mm).padStart(2, "0")}-${String(Math.min(dom, last)).padStart(2, "0")}`;
+        };
+        next = mk(y, m);
+        if (next < t) next = m === 12 ? mk(y + 1, 1) : mk(y, m + 1);
+      }
+      if (next) out.push({ name, date: next, days: daysBetween(t, next) });
+    }
+    return out.sort((x, y) => x.days - y.days);
+  }
+  function renderBills() {
+    const bills = nextBillDates();
+    $("bills").innerHTML = bills.length ? bills.slice(0, 6).map((b) => `<li class="${b.days === 0 ? "today" : b.days <= 3 ? "soon" : ""}">
+      <span>${esc(b.name)}</span><span class="when">${b.days === 0 ? "Today" : b.days === 1 ? "Tomorrow" : `${prettyYmd(b.date)} · ${b.days}d`}</span></li>`).join("")
+      : `<li class="empty">Add bills and paydays in Settings. They stay in this browser only.</li>`;
+  }
+
+  // ---------------------------------------------------------------- countdowns
+  function countdownList() {
+    const s = settings();
+    const lines = s.countdowns == null ? (CFG.countdowns || []).map((c) => [c.label, c.date]) : parseLines(s.countdowns);
+    const t = todayYmd(), y = +t.slice(0, 4);
+    return lines.map(([name, d]) => {
+      d = d || "";
+      // "MM-DD" = every year (birthdays, holidays)
+      if (/^\d{2}-\d{2}$/.test(d)) d = `${y}-${d}` >= t ? `${y}-${d}` : `${y + 1}-${d}`;
+      return [name, d];
+    }).filter(([, d]) => /^\d{4}-\d{2}-\d{2}$/.test(d) && d >= t)
+      .map(([name, d]) => ({ name, date: d, days: daysBetween(t, d) })).sort((a, b) => a.days - b.days);
+  }
+  function renderCountdowns() {
+    const list = countdownList();
+    $("countdowns").innerHTML = list.length ? list.slice(0, 6).map((c) => `<li class="${c.days === 0 ? "today" : ""}"><span>${esc(c.name)}</span>
+      <span class="when">${c.days === 0 ? "Today!" : `${c.days} day${c.days === 1 ? "" : "s"}`}</span></li>`).join("") : `<li class="empty">No countdowns yet.</li>`;
+  }
+
+  // ---------------------------------------------------------------- sports
+  const VERB = { nhl: "take the ice", nba: "take the hardwood", nfl: "take the field", ncaaf: "take the field" };
+  function gameLine(g) {
+    if (!g) return "";
+    const vs = g.home ? "vs" : "@";
+    if (g.state === "in") return `<span class="live-dot"></span><b>${esc(g.score ?? "")}–${esc(g.opp_score ?? "")}</b> ${vs} ${esc(g.opponent)} · ${esc(g.detail || "Live")}`;
+    if (g.state === "post" || g.completed) return `<span class="res-${g.result || ""}">${g.result || ""}</span> ${esc(g.score ?? "")}–${esc(g.opp_score ?? "")} ${vs} ${esc(g.opponent)} <span class="muted">· ${fmt.date(g.date)}</span>`;
+    const when = ymd(g.date) === todayYmd() ? `Today ${fmt.time(g.date)}` : `${fmt.date(g.date)}, ${fmt.time(g.date)}`;
+    return `${vs} ${esc(g.opponent)} · ${when}${g.tv ? ` <span class="muted">· ${esc(g.tv)}</span>` : ""}`;
+  }
+  function renderSports() {
+    const teams = FEED?.teams || [];
+    $("sports-updated").textContent = FEED ? "Updated " + fmt.ago(FEED.generated) : "";
+    $("teams").innerHTML = teams.length ? teams.map((t) => `<div class="team">
+      <div class="team-top">${t.logo ? `<img src="${esc(t.logo)}" alt="">` : ""}<div><div class="n">${esc(t.short)}</div>
+      <div class="r">${esc(t.record || "")}${t.standing ? " · " + esc(t.standing) : ""}</div></div></div>
+      ${t.live ? `<div class="game"><div class="lbl">Live</div>${gameLine(t.live)}</div>` : ""}
+      ${t.last ? `<div class="game"><div class="lbl">Last</div>${gameLine(t.last)}</div>` : ""}
+      <div class="game"><div class="lbl">Next</div>${t.next ? gameLine(t.next) : '<span class="muted">No game scheduled</span>'}</div>
+    </div>`).join("") : `<div class="empty">Scores load after the first update runs.</div>`;
+
+    // game-day banner
+    const playing = teamsPlayingToday();
+    const gd = $("gameday");
+    if (!playing.length) { gd.classList.add("hidden"); }
+    else {
+      gd.classList.remove("hidden");
+      gd.innerHTML = playing.map((t) => {
+        const g = t.live || (t.next && ymd(t.next.date) === todayYmd() ? t.next : t.last);
+        let line;
+        if (t.live) line = `<span class="live">LIVE</span> · ${esc(t.live.score)}–${esc(t.live.opp_score)} ${t.live.home ? "vs" : "@"} ${esc(t.live.opponent)} · ${esc(t.live.detail || "")}`;
+        else if (g.state === "pre") line = `Tonight: ${t.short} ${g.home ? "vs" : "@"} ${esc(g.opponent)} · ${fmt.time(g.date)}${g.tv ? " · " + esc(g.tv) : ""}`;
+        else line = `Final: ${g.result === "W" ? "Win" : g.result === "L" ? "Loss" : ""} ${esc(g.score)}–${esc(g.opp_score)} ${g.home ? "vs" : "@"} ${esc(g.opponent)}`;
+        return `<div class="gd-item">${t.logo ? `<img src="${esc(t.logo)}" alt="">` : ""}<div><div class="gd-title">${esc(t.short)} game day</div><div>${line}</div></div></div>`;
+      }).join("");
+    }
+  }
+
+  function renderGolf() {
+    const g = FEED?.golf;
+    if (!g?.event) { $("golf").innerHTML = `<div class="empty">No PGA Tour event this week. Check out the countdowns below.</div>`; $("golf-status").textContent = ""; return; }
+    $("golf-status").textContent = g.detail || "";
+    const lb = (g.leaders || []).filter((p) => p.name);
+    $("golf").innerHTML = `<div class="golf-ev">${esc(g.event)}</div>
+      <div class="small muted">${g.state === "pre" ? "Starts " + fmt.date(g.date) : esc(g.detail || "")}</div>
+      ${g.state !== "pre" && lb.length ? `<ol class="golf-lb">${lb.map((p, i) => `<li><span class="pos">${i + 1}</span><span>${esc(p.name)}</span><span class="sc">${esc(p.score ?? "")}</span></li>`).join("")}</ol>` : ""}`;
+  }
+
+  // ---------------------------------------------------------------- news
+  function tabbedList(groups, tabsEl, listEl, key, compact) {
+    if (!groups?.length) { listEl.innerHTML = `<li class="empty">Headlines load after the first update runs.</li>`; return; }
+    let active = store.get(key, "All");
+    const labels = ["All", ...groups.map((g) => g.label)];
+    if (!labels.includes(active)) active = "All";
+    tabsEl.innerHTML = labels.map((l) => `<button class="tab ${l === active ? "active" : ""}" data-l="${esc(l)}">${esc(l)}</button>`).join("");
+    let items;
+    if (active === "All") {
+      // round-robin so every topic shows up near the top
+      items = []; const max = Math.max(...groups.map((g) => g.items.length));
+      for (let i = 0; i < max; i++) groups.forEach((g) => g.items[i] && items.push({ ...g.items[i], topic: g.label }));
+      items = items.slice(0, compact ? 8 : 12);
+    } else items = (groups.find((g) => g.label === active)?.items || []).map((i) => ({ ...i, topic: active }));
+    listEl.innerHTML = items.length ? items.map((i) => `<li><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a>
+      <div class="src">${esc(i.topic)} · ${esc(i.source || "")}${i.published ? " · " + fmt.ago(i.published) : ""}</div></li>`).join("")
+      : `<li class="empty">Nothing new in the last few days.</li>`;
+    tabsEl.onclick = (e) => { const l = e.target.dataset.l; if (!l) return; store.set(key, l); tabbedList(groups, tabsEl, listEl, key, compact); };
+  }
+  function renderNews() {
+    $("news-updated").textContent = FEED ? "Updated " + fmt.ago(FEED.generated) : "";
+    tabbedList(FEED?.news, $("news-tabs"), $("news-list"), "newsTab", false);
+    tabbedList(FEED?.collectibles, $("col-tabs"), $("col-list"), "colTab", true);
+    const heb = (FEED?.heb || []).flatMap((g) => g.items).slice(0, 4);
+    $("heb-news").innerHTML = heb.length ? heb.map((i) => `<li><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a>
+      <div class="src">${esc(i.source || "")}${i.published ? " · " + fmt.ago(i.published) : ""}</div></li>`).join("") : `<li class="empty">No H-E-B news right now.</li>`;
+  }
+
+  function renderHebWeek() {
+    // H-E-B weekly ad runs Wednesday through Tuesday
+    const t = todayYmd();
+    const back = (weekdayOf(t) - 3 + 7) % 7;
+    const start = addDays(t, -back), next = addDays(start, 7);
+    $("heb-week").innerHTML = `<b>${back === 0 ? "🆕 New ad out today!" : "This week's ad"}</b>
+      <div class="small muted">Runs ${prettyYmd(start)} – ${prettyYmd(addDays(start, 6))} · next ad ${prettyYmd(next)}</div>`;
+  }
+
+  // ---------------------------------------------------------------- markets
+  function spark(vals, up) {
+    if (!vals || vals.length < 2) return "";
+    const min = Math.min(...vals), max = Math.max(...vals), w = 72, h = 26, r = max - min || 1;
+    const pts = vals.map((v, i) => `${(i / (vals.length - 1)) * w},${h - 2 - ((v - min) / r) * (h - 4)}`).join(" ");
+    return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none"><polyline fill="none" stroke="var(${up ? "--good" : "--bad"})" stroke-width="1.6" points="${pts}"/></svg>`;
+  }
+  function renderMarkets() {
+    const m = FEED?.markets || [];
+    $("mk-updated").textContent = FEED ? fmt.ago(FEED.generated) : "";
+    $("markets").innerHTML = m.length ? m.map((q) => {
+      if (q.error || q.price == null) return `<li><span class="lbl">${esc(q.label)}</span><span></span><span class="chg muted">n/a</span></li>`;
+      const up = (q.change ?? 0) >= 0;
+      const px = q.price >= 1000 ? q.price.toLocaleString("en-US", { maximumFractionDigits: 0 }) : q.price.toFixed(2);
+      return `<li><div><div class="lbl">${esc(q.label)}</div><div class="px">${q.symbol.includes("USD") || q.symbol.endsWith("=F") ? "$" : ""}${px}</div></div>
+        ${spark(q.spark, up)}<span class="chg ${up ? "up" : "down"}">${up ? "▲" : "▼"} ${Math.abs(q.change_pct ?? 0).toFixed(2)}%</span></li>`;
+    }).join("") : `<li class="empty">Market data loads after the first update runs.</li>`;
+  }
+
+  // ---------------------------------------------------------------- collectibles
+  const ebaySold = (name) => `https://www.ebay.com/sch/i.html?_nkw=${encodeURIComponent(name)}&LH_Sold=1&LH_Complete=1`;
+  const ebayNew = (name) => `https://www.ebay.com/sch/i.html?_nkw=${encodeURIComponent(name)}&_sop=15`;
+  const KIND = { want: "Want", own: "Own", sell: "Selling" };
+  function renderWatch() {
+    const list = store.get("watch", []);
+    const order = { sell: 0, own: 1, want: 2 };
+    const sorted = list.map((w, i) => ({ ...w, i })).sort((a, b) => order[a.kind] - order[b.kind]);
+    $("watchlist").innerHTML = sorted.length ? sorted.map((w) => {
+      let money = "";
+      if (w.kind === "want" && w.price) money = `<span class="pr">buy at ≤ ${fmt.money(w.price)}</span>`;
+      if (w.kind === "own" && w.price) money = `<span class="pr">paid ${fmt.money(w.price)}</span>`;
+      if (w.kind === "sell") {
+        const profit = w.ask && w.price ? w.ask - w.price : null;
+        money = `<span class="pr">${w.ask ? "ask " + fmt.money(w.ask) : ""}${w.price ? ` · paid ${fmt.money(w.price)}` : ""}${profit != null ? ` · <b class="${profit >= 0 ? "up" : "down"}">${profit >= 0 ? "+" : "−"}${fmt.money(Math.abs(profit))}</b>` : ""}</span>`;
+      }
+      const links = w.kind === "want"
+        ? `<a href="${ebayNew(w.name)}" target="_blank" rel="noopener">cheapest listings</a>`
+        : `<a href="${ebaySold(w.name)}" target="_blank" rel="noopener">what it sold for</a> · <a href="${ebayNew(w.name)}" target="_blank" rel="noopener">current listings</a>`;
+      return `<li><span class="tag ${w.kind}">${KIND[w.kind] || w.kind}</span>
+        <span class="name">${esc(w.name)}<span class="links">${links}</span></span>${money}
+        <button data-del="${w.i}" title="Remove">×</button></li>`;
+    }).join("") : `<li class="empty">Add figures you're selling (paid + asking price), own, or want (target price).</li>`;
+    const sell = list.filter((w) => w.kind === "sell");
+    const tot = sell.reduce((a, w) => a + (w.ask || 0), 0), cost = sell.reduce((a, w) => a + (w.price || 0), 0);
+    $("watch-summary").innerHTML = sell.length ? `${sell.length} for sale · asking ${fmt.money(tot)}${cost ? ` · est. profit <b class="${tot - cost >= 0 ? "up" : "down"}">${fmt.money(tot - cost)}</b>` : ""}` : "";
+    const links = CFG.collectibles_links || [];
+    $("col-links").innerHTML = links.map((l) => `<a class="btn ghost" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join("");
+  }
+  $("watchlist").addEventListener("click", (e) => {
+    const i = e.target.dataset.del; if (i == null) return;
+    const list = store.get("watch", []); list.splice(i, 1); store.set("watch", list); renderWatch();
+  });
+  const syncWatchForm = () => {
+    const k = $("watch-kind").value;
+    $("watch-price").placeholder = k === "want" ? "Target $" : "Paid $";
+    $("watch-ask").classList.toggle("hidden", k !== "sell");
+    $("watch-ask").parentElement.classList.toggle("no-ask", k !== "sell");
+  };
+  $("watch-kind").addEventListener("change", syncWatchForm); syncWatchForm();
+  $("add-watch").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const name = $("watch-name").value.trim(); if (!name) return;
+    const list = store.get("watch", []);
+    list.push({ name, kind: $("watch-kind").value, price: parseFloat($("watch-price").value) || null, ask: parseFloat($("watch-ask").value) || null });
+    store.set("watch", list); $("watch-name").value = ""; $("watch-price").value = ""; $("watch-ask").value = ""; renderWatch();
+  });
+
+  // ---------------------------------------------------------------- commute + links
+  function renderCommute() {
+    const s = settings();
+    const dir = (from, to) => `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(from)}&destination=${encodeURIComponent(to)}&travelmode=driving`;
+    const ok = s.home && s.work;
+    $("route-work").href = ok ? dir(s.home, s.work) : "#";
+    $("route-home").href = ok ? dir(s.work, s.home) : "#";
+    $("route-work").classList.toggle("hidden", !ok);
+    $("route-home").classList.toggle("hidden", !ok);
+    $("commute-note").textContent = ok ? "Routes open in Google Maps with live traffic." : "Add your home and work addresses in Settings for one-tap routes. They stay in this browser only.";
+  }
+  function renderLinks() {
+    const links = parseLines(settings().links).filter(([, u]) => /^https?:\/\//i.test(u || ""));
+    $("quick-links").innerHTML = links.map(([n, u]) => {
+      let host = ""; try { host = new URL(u).hostname; } catch { /* bad url */ }
+      return `<a href="${esc(u)}" target="_blank" rel="noopener"><img alt="" src="https://www.google.com/s2/favicons?domain=${esc(host)}&sz=64">${esc(n)}</a>`;
+    }).join("") || `<div class="empty">Add links in Settings.</div>`;
+  }
+
+  // ---------------------------------------------------------------- old-English one-liner
+  const ORD = ["", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
+  function oldHour(iso) {
+    const h24 = +new Date(iso).toLocaleString("en-US", { hour: "numeric", hour12: false, timeZone: TZ }) % 24;
+    const min = +new Date(iso).toLocaleString("en-US", { minute: "numeric", timeZone: TZ });
+    const h12 = ORD[h24 % 12 || 12];
+    const part = h24 < 12 ? "in the morn" : h24 < 17 ? "past noon" : "at eventide";
+    return `${min >= 30 ? "half past " : ""}${h12} o'the clock ${part}`;
+  }
+  function renderOneLiner() {
+    if (!CFG) return;
+    const s = settings();
+    const parts = [];
+    const nowH = +new Date().toLocaleString("en-US", { hour: "numeric", hour12: false, timeZone: TZ });
+    const salute = nowH < 12 ? "Good morrow" : nowH < 17 ? "Good day" : "Good even";
+    let open = `${salute}${s.name ? ", " + s.name : ""}.`;
+
+    if (WX) {
+      const d = WX.daily, h = WX.hourly;
+      const hi = Math.round(d.temperature_2m_max[0]), lo = Math.round(d.temperature_2m_min[0]);
+      const cond = wmo(d.weather_code[0]).text.toLowerCase();
+      let wx = `The heavens promise ${hi}° at their warmest and ${lo}° at their coldest, with ${cond.replace("mostly clear", "fair skies").replace("clear", "fair skies").replace("overcast", "a grey and brooding sky")}`;
+      const t = todayYmd();
+      const rainIdx = h.time.findIndex((tt, i) => ymd(tt) === t && new Date(tt).getTime() > Date.now() - 3600000 && (h.precipitation_probability[i] ?? 0) >= 40);
+      if (rainIdx >= 0) wx += `, and rain like to fall near ${oldHour(h.time[rainIdx])}`;
+      if (lo <= 35) wx += "; a bitter chill doth linger, so bundle thyself";
+      else if (hi >= 100) wx += "; the sun is merciless, so drink deep of water";
+      parts.push(wx);
+    }
+    const sev = ALERTS.find((a) => a.event);
+    if (sev) parts.push(`take heed, for a ${sev.event.toLowerCase()} is proclaimed upon the land`);
+    const gp = gasPick();
+    if (gp) parts.push(`fuel doth fetch ${fmt.money(gp.price)} the gallon${gp.weekAgo && gp.price - gp.weekAgo >= 0.03 ? " and climbeth still" : gp.weekAgo && gp.price - gp.weekAgo <= -0.03 ? " and falleth" : ""}`);
+    const days = CFG.work_schedule?.transfer_days || [];
+    if (days.includes(weekdayOf(todayYmd()))) parts.push("'tis a day of transfers betwixt thy warehouses");
+
+    for (const t of (FEED?.teams || [])) {
+      const verb = VERB[(t.league || "").toLowerCase()] || "take the field";
+      if (t.live) { parts.push(`the ${t.short} do battle with ${t.live.opponent} even now, ${t.live.score} to ${t.live.opp_score}`); continue; }
+      if (t.next && ymd(t.next.date) === todayYmd()) { parts.push(`the ${t.short} ${verb} against ${t.next.opponent} at ${oldHour(t.next.date)}`); continue; }
+      if (t.last?.completed && daysBetween(ymd(t.last.date), todayYmd()) === 1) {
+        parts.push(t.last.result === "W" ? `rejoice, for the ${t.short} did vanquish ${t.last.opponent} yester-eve, ${t.last.score} to ${t.last.opp_score}`
+          : t.last.result === "L" ? `alas, the ${t.short} fell to ${t.last.opponent} yester-eve, ${t.last.score} to ${t.last.opp_score}` : `the ${t.short} did battle ${t.last.opponent} yester-eve`);
+      }
+    }
+    const due = nextBillDates().filter((b) => b.days <= 1);
+    due.forEach((b) => parts.push(`mind thou: ${b.name} cometh ${b.days === 0 ? "this very day" : "on the morrow"}`));
+    if (weekdayOf(todayYmd()) === 3) parts.push("and H-E-B hath posted a fresh bill of wares");
+
+    if (!parts.length) { $("oneliner").textContent = `${open} Thy dashboard awaketh; tidings shall follow anon.`; return; }
+    const cap = (x) => x.charAt(0).toUpperCase() + x.slice(1);
+    const body = parts.map((p, i) => i === 0 ? cap(p) : p).join("; ");
+    $("oneliner").textContent = `${open} ${body}. Fare thee well this day.`;
+  }
+
+  // ---------------------------------------------------------------- settings dialog
+  const dlg = $("settings"), form = $("settings-form");
+  function openSettings(sectionId) {
+    const s = settings();
+    form.name.value = s.name; form.tank.value = s.tank; form.home.value = s.home; form.work.value = s.work;
+    form.bills.value = s.bills;
+    form.countdowns.value = s.countdowns ?? (CFG.countdowns || []).map((c) => `${c.label} | ${c.date}`).join("\n");
+    form.links.value = s.links; form.bg.value = s.bg;
+    dlg.showModal();
+    if (sectionId) setTimeout(() => $(sectionId)?.scrollIntoView({ block: "start" }), 30);
+  }
+  $("open-settings").addEventListener("click", () => openSettings());
+  document.querySelectorAll("[data-open]").forEach((b) => b.addEventListener("click", () => openSettings(b.dataset.open)));
+  $("save-settings").addEventListener("click", () => {
+    store.set("name", form.name.value.trim());
+    store.set("tank", parseFloat(form.tank.value) || 15);
+    store.set("home", form.home.value.trim());
+    store.set("work", form.work.value.trim());
+    store.set("bills", form.bills.value);
+    store.set("countdowns", form.countdowns.value);
+    store.set("links", form.links.value);
+    store.set("bg", form.bg.value.trim());
+    renderAll();
+  });
+
+  // ---------------------------------------------------------------- music
+  function setupMusic() {
+    if (!window.DDMusic) return;
+    const btn = $("music-btn"), vol = $("music-vol"), np = $("now-playing");
+    vol.value = store.get("musicVol", 40);
+    DDMusic.setVolume(vol.value / 100);
+    const skip = $("music-skip");
+    const show = (on) => { btn.textContent = on ? "♫ Music: On" : "♫ Music: Off"; btn.classList.toggle("on", on); skip.classList.toggle("hidden", !on); };
+    skip.addEventListener("click", () => DDMusic.skip());
+    DDMusic.onChange((label) => { np.textContent = label; np.classList.toggle("hidden", !label); });
+    btn.addEventListener("click", () => {
+      if (DDMusic.isPlaying()) { DDMusic.stop(); store.set("music", false); show(false); }
+      else { DDMusic.start(); store.set("music", true); show(true); }
+    });
+    vol.addEventListener("input", () => { DDMusic.setVolume(vol.value / 100); store.set("musicVol", +vol.value); });
+    // Browsers only allow sound after you interact with the page, so if music was
+    // on last time, it resumes on your first click or key press.
+    if (store.get("music", false)) {
+      btn.textContent = "♫ Music: tap anywhere";
+      const resume = (e) => {
+        if (e.target.closest?.("#music-btn, #music-skip")) { window.removeEventListener("pointerdown", resume); window.removeEventListener("keydown", resume); return; }
+        window.removeEventListener("pointerdown", resume); window.removeEventListener("keydown", resume);
+        if (!DDMusic.isPlaying()) { DDMusic.start(); show(true); }
+      };
+      window.addEventListener("pointerdown", resume); window.addEventListener("keydown", resume);
+    }
+  }
+
+  // ---------------------------------------------------------------- personal import
+  // A link ending in #import=<code> loads personal settings into THIS browser only.
+  // The part after # is never sent to any server, and it is removed from the address bar right away.
+  function importFromLink() {
+    const m = /#import=([^&]+)/.exec(location.hash);
+    if (!m) return;
+    try {
+      const data = JSON.parse(decodeURIComponent(escape(atob(m[1].replace(/-/g, "+").replace(/_/g, "/")))));
+      if (data.bills) {
+        const cur = store.get("bills", "") || "";
+        const add = data.bills.filter((l) => !cur.includes(l.split("|")[0].trim()));
+        store.set("bills", [cur, ...add].filter(Boolean).join("\n"));
+      }
+      if (data.countdowns) {
+        const cur = store.get("countdowns", null) ?? (CFG.countdowns || []).map((c) => `${c.label} | ${c.date}`).join("\n");
+        const add = data.countdowns.filter((l) => !cur.includes(l.split("|")[0].trim()));
+        store.set("countdowns", [cur, ...add].filter(Boolean).join("\n"));
+      }
+      if (data.name) store.set("name", data.name);
+    } catch (e) { console.warn("import", e); }
+    history.replaceState(null, "", location.pathname + location.search);
+  }
+
+  // ---------------------------------------------------------------- boot
+  function renderAll() {
+    tickClock(); applyTheme(); renderTransfer(); renderReminders(); renderBills(); renderCountdowns();
+    renderGas(); renderSports(); renderGolf(); renderNews(); renderHebWeek(); renderMarkets();
+    renderWatch(); renderCommute(); renderLinks(); renderWeather(); renderAlerts(); renderOneLiner();
+    $("feed-updated").textContent = FEED?.generated ? `Data updated ${fmt.ago(FEED.generated)}` : "Waiting for the first data update";
+  }
+  async function loadFeed() {
+    try { FEED = await fetchJSON("data/feed.json?t=" + Date.now()); }
+    catch (e) { if (window.DD_FEED) FEED = window.DD_FEED; else console.warn("feed", e); }
+    renderAll();
+  }
+  async function boot() {
+    try { CFG = await fetchJSON("config.json?t=" + Date.now()); } catch {
+      if (window.DD_CONFIG) CFG = window.DD_CONFIG; else CFG = { location: { name: "San Antonio, TX", latitude: 29.4241, longitude: -98.4936, timezone: "America/Chicago" } }; }
+    TZ = CFG.location.timezone || TZ;
+    importFromLink();
+    renderAll();
+    setupMusic();
+    await Promise.allSettled([loadFeed(), loadWeather()]);
+    setInterval(tickClock, 15000);
+    setInterval(loadFeed, 10 * 60 * 1000);
+    setInterval(loadWeather, 15 * 60 * 1000);
+  }
+  boot();
+})();
