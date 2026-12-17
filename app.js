@@ -835,7 +835,9 @@
   }
   $("open-settings").addEventListener("click", () => openSettings());
   document.querySelectorAll("[data-open]").forEach((b) => b.addEventListener("click", () => openSettings(b.dataset.open)));
-  $("save-settings").addEventListener("click", () => {
+  // Save whenever the settings window closes (Save, Close, or Esc) so nothing is lost
+  dlg.addEventListener("close", () => saveSettings());
+  function saveSettings() {
     store.set("name", form.name.value.trim());
     store.set("theme", form.theme.value);
     store.set("musicVol", +form.vol.value); $("music-vol").value = form.vol.value; window.DDMusic && DDMusic.setVolume(form.vol.value / 100);
@@ -849,7 +851,7 @@
     store.set("links", form.links.value);
     store.set("bg", form.bg.value.trim());
     renderAll();
-  });
+  }
 
   // ---------------------------------------------------------------- phone & collapsible cards
   const isPhone = () => window.matchMedia("(max-width: 600px)").matches;
