@@ -48,7 +48,7 @@
           <input type="range" id="music-vol" min="0" max="100" value="40" title="Volume">
         </div>
         <button class="btn hidden" id="install-btn" title="Install as an app">📲 Install app</button>
-        <button class="btn ghost" id="open-settings" title="Settings">⚙ Settings</button>
+        <button class="btn ghost" id="open-settings" title="Settings">⚙<span class="lbl-wide"> Settings</span></button>
       </div>
     </div>
   </header>
@@ -101,7 +101,7 @@
         <div class="big" id="gas-price">$-.--</div>
         <div class="muted" id="gas-label">Regular unleaded</div>
       </div>
-      <div class="gas-rows" id="gas-rows"></div>
+      <details class="more-prices"><summary>Other grades &amp; averages</summary><div class="gas-rows" id="gas-rows"></div></details>
       <div class="verdict" id="gas-verdict"></div>
       <div class="sub-h">Cheapest regular near you <span class="muted" id="gas-stations-meta"></span></div>
       <ul class="stations" id="gas-stations"></ul>
@@ -133,7 +133,7 @@
     </article>
 
     <!-- Golf + countdowns -->
-    <article class="card" id="card-golf">
+    <article class="card collapsible" id="card-golf">
       <div class="card-head"><h2>Golf</h2><span class="meta" id="golf-status"></span></div>
       <div id="golf"></div>
       <div class="sub-h">Countdowns</div>
@@ -142,20 +142,20 @@
     </article>
 
     <!-- News -->
-    <article class="card span-2" id="card-news">
+    <article class="card span-2 collapsible" id="card-news">
       <div class="card-head"><h2>Your news</h2><span class="meta" id="news-updated"></span></div>
       <div class="tabs" id="news-tabs"></div>
       <ul class="headlines" id="news-list"></ul>
     </article>
 
     <!-- Markets -->
-    <article class="card" id="card-markets">
+    <article class="card collapsible" id="card-markets">
       <div class="card-head"><h2>Markets</h2><span class="meta" id="mk-updated"></span></div>
       <ul class="markets" id="markets"></ul>
     </article>
 
     <!-- Collectibles -->
-    <article class="card span-2" id="card-collect">
+    <article class="card span-2 collapsible" id="card-collect">
       <div class="card-head"><h2>Collectibles</h2><span class="meta">NECA &amp; more</span></div>
       <div class="collect-grid">
         <div>
@@ -194,7 +194,7 @@
     </article>
 
     <!-- Commute -->
-    <article class="card" id="card-commute">
+    <article class="card collapsible" id="card-commute">
       <div class="card-head"><h2>Commute &amp; traffic</h2></div>
       <div class="link-row col">
         <a class="btn" id="route-work" target="_blank" rel="noopener" href="#">Route to work</a>
@@ -206,11 +206,11 @@
     </article>
 
     <!-- H-E-B -->
-    <article class="card" id="card-heb">
+    <article class="card collapsible" id="card-heb">
       <div class="card-head"><h2>H-E-B deals</h2><span class="meta">New ad every Wednesday</span></div>
       <div id="heb-week" class="transfer"></div>
       <div class="link-row col">
-        <a class="btn" target="_blank" rel="noopener" href="https://www.heb.com/weekly-ad">This week's ad</a>
+        <a class="btn" target="_blank" rel="noopener" href="https://www.heb.com/weekly-ad">Open the weekly ad</a>
         <a class="btn ghost" target="_blank" rel="noopener" href="https://www.heb.com/digital-coupon/coupon-selection/all-coupons">Digital coupons</a>
         <a class="btn ghost" target="_blank" rel="noopener" href="https://www.heb.com/static-page/meal-deal">Meal deals</a>
       </div>
@@ -219,7 +219,7 @@
     </article>
 
     <!-- Quick links -->
-    <article class="card" id="card-links">
+    <article class="card collapsible" id="card-links">
       <div class="card-head"><h2>Quick launch</h2><button class="link-btn" data-open="settings-links">Edit</button></div>
       <div class="quick" id="quick-links"></div>
     </article>
@@ -238,6 +238,15 @@
     <form method="dialog" class="settings-form" id="settings-form">
       <div class="card-head"><h2>Settings</h2><button class="btn ghost" value="close">Close</button></div>
       <p class="muted small">Everything here is saved only in this browser. It is never put on the public website.</p>
+
+      <fieldset>
+        <legend>Look &amp; sound</legend>
+        <label>Theme <select name="theme">
+          <option value="auto">Auto (game-day team)</option><option value="dark">Dark &amp; clean</option><option value="collector">Collector</option>
+          <option value="golf">Golf course</option><option value="bruins">Bruins</option><option value="spurs">Spurs</option>
+          <option value="cowboys">Cowboys</option><option value="irish">Notre Dame</option></select></label>
+        <label>Music volume <input name="vol" type="range" min="0" max="100"></label>
+      </fieldset>
 
       <fieldset>
         <legend>You</legend>

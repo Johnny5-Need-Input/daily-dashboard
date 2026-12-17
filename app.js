@@ -324,7 +324,7 @@
     if (hist?.series?.length >= 2) {
       verdict += `<div class="gas-hist">${spark(hist.series.map((x) => x.v), hist.series[hist.series.length - 1].v <= hist.series[0].v)}
         <span class="small muted">${hist.days}-day trend · low ${fmt.money(hist.min)} · high ${fmt.money(hist.max)}</span></div>`;
-    } else verdict += `<div class="small muted" style="margin-top:4px">Price history is being saved daily; the 30-day comparison builds from here.</div>`;
+    } else verdict += `<div class="small muted gas-hist-note" style="margin-top:4px">Price history is being saved daily; the 30-day comparison builds from here.</div>`;
     renderStations();
     $("gas-verdict").innerHTML = `${verdict}<div class="small muted" style="margin-top:6px">A ${tank}-gal fill-up ≈ <b>${fill}</b> at this price.</div>`;
   }
@@ -333,7 +333,7 @@
     const st = FEED?.gas_stations;
     const box = $("gas-stations");
     if (!st?.stations?.length) {
-      box.innerHTML = `<li class="empty small">Station-by-station prices appear once a Google Maps key is added (see README). Until then, use the buttons below.</li>`;
+      box.innerHTML = `<li class="empty small gas-stations-hint">Station-by-station prices appear once a Google Maps key is added (see README). Until then, use the buttons below.</li>`;
       return;
     }
     const best = st.stations[0].price;
@@ -440,11 +440,21 @@
     if (g.state === "in") return `<span class="live-dot"></span><b>${esc(g.score ?? "")}–${esc(g.opp_score ?? "")}</b> ${vs} ${esc(g.opponent)} · ${esc(g.detail || "Live")}`;
     if (g.state === "post" || g.completed) return `<span class="res-${g.result || ""}">${g.result || ""}</span> ${esc(g.score ?? "")}–${esc(g.opp_score ?? "")} ${vs} ${esc(g.opponent)} <span class="muted">· ${fmt.date(g.date)}</span>`;
     const when = ymd(g.date) === todayYmd() ? `Today ${fmt.time(g.date)}` : `${fmt.date(g.date)}, ${fmt.time(g.date)}`;
-    return `${vs} ${esc(g.opponent)} · ${when}${g.tv ? ` <span class="muted">· ${esc(g.tv)}</span>` : ""}`;
+    return `${vs} ${esc(g.opponent)} · ${when}${g.tv ? ` <span class="muted">· ${esc(g.tv.split(",")[0])}</span>` : ""}`;
   }
   function renderSports() {
     const teams = FEED?.teams || [];
     $("sports-updated").textContent = FEED ? "Updated " + fmt.ago(FEED.generated) : "";
+    const phone = isPhone();
+    if (phone && teams.length) {
+      $("teams").innerHTML = teams.map((t) => {
+        const g = t.live || t.last;
+        const res = t.live ? `<span class="live-dot"></span>${esc(t.live.score)}–${esc(t.live.opp_score)} ${t.live.home ? "vs" : "@"} ${esc(t.live.opponent)}`
+          : t.last ? `<span class="res-${t.last.result || ""}">${t.last.result || ""}</span> ${esc(t.last.score)}–${esc(t.last.opp_score)} ${t.last.home ? "vs" : "@"} ${esc(t.last.opponent)}` : "";
+        const nx = t.next ? `Next: ${ymd(t.next.date) === todayYmd() ? "<b>Today " + fmt.time(t.next.date) + "</b>" : fmt.date(t.next.date) + " " + fmt.time(t.next.date)} ${t.next.home ? "vs" : "@"} ${esc(t.next.opponent)}${t.next.tv ? " · " + esc(t.next.tv.split(",")[0]) : ""}` : "No game scheduled";
+        return `<div class="team-row">${t.logo ? `<img src="${esc(t.logo)}" alt="">` : ""}<div><div class="l1"><b>${esc(t.short)}</b> <span class="muted">${esc(t.record || "")}</span>${res ? " · " + res : ""}</div><div class="l2">${nx}</div></div></div>`;
+      }).join("");
+    } else
     $("teams").innerHTML = teams.length ? teams.map((t) => `<div class="team">
       <div class="team-top">${t.logo ? `<img src="${esc(t.logo)}" alt="">` : ""}<div><div class="n">${esc(t.short)}</div>
       <div class="r">${esc(t.record || "")}${t.standing ? " · " + esc(t.standing) : ""}</div></div></div>
@@ -493,7 +503,7 @@
       // round-robin so every topic shows up near the top
       items = []; const max = Math.max(...groups.map((g) => g.items.length));
       for (let i = 0; i < max; i++) groups.forEach((g) => g.items[i] && items.push({ ...g.items[i], topic: g.label }));
-      items = items.slice(0, compact ? 8 : 12);
+      items = items.slice(0, compact ? 8 : isPhone() ? groups.length : 12);
     } else items = (groups.find((g) => g.label === active)?.items || []).map((i) => ({ ...i, topic: active }));
     listEl.innerHTML = items.length ? items.map((i) => `<li><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a>
       <div class="src">${esc(i.topic)} · ${esc(i.source || "")}${i.published ? " · " + fmt.ago(i.published) : ""}</div></li>`).join("")
@@ -815,6 +825,7 @@
   const dlg = $("settings"), form = $("settings-form");
   function openSettings(sectionId) {
     const s = settings();
+    form.theme.value = store.get("theme", "auto"); form.vol.value = store.get("musicVol", 40);
     form.name.value = s.name; form.tank.value = s.tank; form.leave.value = s.leave; form.home_time.value = s.homeTime; form.home.value = s.home; form.work.value = s.work;
     form.bills.value = s.bills;
     form.countdowns.value = s.countdowns ?? (CFG.countdowns || []).map((c) => `${c.label} | ${c.date}`).join("\n");
@@ -826,6 +837,8 @@
   document.querySelectorAll("[data-open]").forEach((b) => b.addEventListener("click", () => openSettings(b.dataset.open)));
   $("save-settings").addEventListener("click", () => {
     store.set("name", form.name.value.trim());
+    store.set("theme", form.theme.value);
+    store.set("musicVol", +form.vol.value); $("music-vol").value = form.vol.value; window.DDMusic && DDMusic.setVolume(form.vol.value / 100);
     store.set("tank", parseFloat(form.tank.value) || 15);
     store.set("leave", form.leave.value || "05:30");
     store.set("homeTime", form.home_time.value || "17:00");
@@ -838,6 +851,44 @@
     renderAll();
   });
 
+  // ---------------------------------------------------------------- phone & collapsible cards
+  const isPhone = () => window.matchMedia("(max-width: 600px)").matches;
+  function setupCollapse() {
+    const saved = store.get("collapsed", {});
+    document.querySelectorAll(".card.collapsible").forEach((card) => {
+      const head = card.querySelector(".card-head");
+      const sum = document.createElement("span"); sum.className = "collapse-sum"; sum.id = card.id + "-sum";
+      head.querySelector("h2").after(sum);
+      const def = window.matchMedia("(max-width: 760px)").matches; // phones start collapsed
+      card.classList.toggle("collapsed", card.id in saved ? saved[card.id] : def);
+      head.addEventListener("click", (e) => {
+        if (e.target.closest("a, button:not(.card-head)")) return;
+        card.classList.toggle("collapsed");
+        const st = store.get("collapsed", {}); st[card.id] = card.classList.contains("collapsed"); store.set("collapsed", st);
+      });
+    });
+  }
+  function renderSummaries() {
+    const set = (id, txt) => { const el = $(id + "-sum"); if (el) el.textContent = txt || ""; };
+    const n = (FEED?.news || []).reduce((a, g) => a + g.items.length, 0);
+    const top = (FEED?.news || []).find((g) => g.items[0])?.items[0];
+    set("card-news", top ? `${n} headlines · ${top.title}` : "");
+    const mk = FEED?.markets || [];
+    const pick = (sym) => { const q = mk.find((m) => m.symbol === sym); return q && q.change_pct != null ? `${q.label} ${q.change_pct >= 0 ? "▲" : "▼"}${Math.abs(q.change_pct).toFixed(1)}%` : ""; };
+    set("card-markets", [pick("^GSPC"), pick("BTC-USD")].filter(Boolean).join(" · "));
+    const sell = store.get("watch", []).filter((w) => w.kind === "sell");
+    const sales = store.get("sales", []).filter((x) => x.date.slice(0, 7) === todayYmd().slice(0, 7));
+    set("card-collect", [sell.length ? `${sell.length} for sale` : "", sales.length ? `${sales.length} sold this month` : "", !sell.length && !sales.length ? "NECA news & your figures" : ""].filter(Boolean).join(" · "));
+    set("card-commute", settings().home ? "Routes & traffic cameras" : "Traffic cameras & road conditions");
+    set("card-heb", weekdayOf(todayYmd()) === 3 ? "🆕 New ad out today" : "Weekly ad, coupons & news");
+    set("card-links", `${parseLines(settings().links).length} shortcuts`);
+    const cd = countdownList()[0];
+    const g = FEED?.golf;
+    set("card-golf", g?.event && g.state === "in" ? g.event : cd ? `${cd.name} in ${cd.days} day${cd.days === 1 ? "" : "s"}` : "");
+  }
+  let wasPhone = null;
+  window.addEventListener("resize", () => { const p = isPhone(); if (p !== wasPhone) { wasPhone = p; renderSports(); renderNews(); } });
+
   // ---------------------------------------------------------------- music
   function setupMusic() {
     if (!window.DDMusic) return;
@@ -845,7 +896,7 @@
     vol.value = store.get("musicVol", 40);
     DDMusic.setVolume(vol.value / 100);
     const skip = $("music-skip");
-    const show = (on) => { btn.textContent = on ? "♫ Music: On" : "♫ Music: Off"; btn.classList.toggle("on", on); skip.classList.toggle("hidden", !on); };
+    const show = (on) => { btn.innerHTML = `♫<span class="lbl-wide"> Music:</span> ${on ? "On" : "Off"}`; btn.classList.toggle("on", on); skip.classList.toggle("hidden", !on); };
     skip.addEventListener("click", () => DDMusic.skip());
     DDMusic.onChange((label) => { np.textContent = label; np.classList.toggle("hidden", !label); });
     btn.addEventListener("click", () => {
@@ -856,7 +907,7 @@
     // Browsers only allow sound after you interact with the page, so if music was
     // on last time, it resumes on your first click or key press.
     if (store.get("music", false)) {
-      btn.textContent = "♫ Music: tap anywhere";
+      btn.innerHTML = `♫<span class="lbl-wide"> Music:</span> tap`;
       const resume = (e) => {
         if (e.target.closest?.("#music-btn, #music-skip")) { window.removeEventListener("pointerdown", resume); window.removeEventListener("keydown", resume); return; }
         window.removeEventListener("pointerdown", resume); window.removeEventListener("keydown", resume);
@@ -913,7 +964,7 @@
   function renderAll() {
     tickClock(); applyTheme(); renderTransfer(); renderReminders(); renderBills(); renderCountdowns();
     renderGas(); renderSports(); renderGolf(); renderNews(); renderHebWeek(); renderMarkets();
-    renderWatch(); renderCommuteLinks(); renderLinks(); renderWeather(); renderCommute(); renderAlerts(); renderOneLiner();
+    renderWatch(); renderCommuteLinks(); renderLinks(); renderWeather(); renderCommute(); renderAlerts(); renderOneLiner(); renderSummaries();
     $("feed-updated").textContent = FEED?.generated ? `Data updated ${fmt.ago(FEED.generated)}` : "Waiting for the first data update";
   }
   async function loadFeed() {
@@ -926,6 +977,8 @@
       if (window.DD_CONFIG) CFG = window.DD_CONFIG; else CFG = { location: { name: "San Antonio, TX", latitude: 29.4241, longitude: -98.4936, timezone: "America/Chicago" } }; }
     TZ = CFG.location.timezone || TZ;
     importFromLink();
+    setupCollapse();
+    wasPhone = isPhone();
     renderAll();
     setupMusic();
     setupApp();
