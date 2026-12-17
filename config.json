@@ -106,7 +106,7 @@
       "symbol": "^GSPC"
     },
     {
-      "label": "Dow",
+      "label": "Dow Jones",
       "symbol": "^DJI"
     },
     {
@@ -114,12 +114,20 @@
       "symbol": "^IXIC"
     },
     {
-      "label": "Crude Oil",
-      "symbol": "CL=F"
-    },
-    {
       "label": "Bitcoin",
       "symbol": "BTC-USD"
+    },
+    {
+      "label": "Ethereum",
+      "symbol": "ETH-USD"
+    },
+    {
+      "label": "XRP",
+      "symbol": "XRP-USD"
+    },
+    {
+      "label": "Solana",
+      "symbol": "SOL-USD"
     }
   ],
   "work_schedule": {
@@ -129,7 +137,7 @@
     ],
     "transfer_label": "Warehouse transfer day"
   },
-  "headlines_per_topic": 4,
+  "headlines_per_topic": 3,
   "heb_topics": [
     {
       "label": "H-E-B",

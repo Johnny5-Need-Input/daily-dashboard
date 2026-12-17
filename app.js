@@ -232,6 +232,22 @@
     if (hist?.length) return { price: hist[hist.length - 1].value, label: `Regular · ${g.eia.area} avg (weekly)`, weekAgo: hist.length > 1 ? hist[hist.length - 2].value : null, g };
     return null;
   }
+  // Recommendation from the 30-day history when we have a week of it, else from last week's price
+  function gasCall() {
+    const p = gasPick();
+    if (!p) return null;
+    const h = p.g.history;
+    let base = null, label = "";
+    if (h && h.days >= 7 && h.avg_30) { base = h.avg_30; label = `the ${h.days >= 30 ? "30" : h.days}-day average`; }
+    else if (p.weekAgo) { base = p.weekAgo; label = "a week ago"; }
+    if (base == null) return { strong: false, html: "The trend appeareth after a few days of data." };
+    const diff = p.price - base, c = Math.round(Math.abs(diff) * 100);
+    if (diff <= -0.05) return { strong: true, html: `📉 <b>${c}¢ below</b> ${label}. <b>Fill up today.</b>`,
+      olde: `Fuel runneth ${c}¢ cheaper than ${label.replace("a week ago", "a sennight past")} (${fmt.money(p.price)}). Fill thy tank this day!` };
+    if (diff >= 0.05) return { strong: true, html: `📈 <b>${c}¢ above</b> ${label}. Fill up only what you need; prices are high.`,
+      olde: `Fuel is dear, ${c}¢ above ${label.replace("a week ago", "a sennight past")}. Buy only what thou needest.` };
+    return { strong: false, html: `➖ Within ${c}¢ of ${label}. <b>Fill up whenever</b> it's convenient.` };
+  }
   function renderGas() {
     const p = gasPick();
     if (!p) { $("gas-price").textContent = "—"; $("gas-label").textContent = "Gas prices load after the first update runs"; return; }
@@ -251,14 +267,12 @@
 
     const tank = Number(settings().tank) || 15;
     const fill = fmt.money(p.price * tank);
-    let verdict;
-    if (p.weekAgo) {
-      const diff = p.price - p.weekAgo;
-      const cents = Math.abs(diff * 100).toFixed(0);
-      if (diff >= 0.03) verdict = `📈 Up ${cents}¢ from a week ago. <b>Fill up today</b> if you're under half a tank.`;
-      else if (diff <= -0.03) verdict = `📉 Down ${cents}¢ from a week ago. <b>If you can wait, wait</b>; prices are falling.`;
-      else verdict = `➖ About the same as last week (${diff >= 0 ? "+" : "−"}${cents}¢). <b>Fill up whenever</b> it's convenient.`;
-    } else verdict = "Trend shows up after a few days of data.";
+    let verdict = gasCall().html;
+    const hist = g.history;
+    if (hist?.series?.length >= 2) {
+      verdict += `<div class="gas-hist">${spark(hist.series.map((x) => x.v), hist.series[hist.series.length - 1].v <= hist.series[0].v)}
+        <span class="small muted">${hist.days}-day trend · low ${fmt.money(hist.min)} · high ${fmt.money(hist.max)}</span></div>`;
+    } else verdict += `<div class="small muted" style="margin-top:4px">Price history is being saved daily; the 30-day comparison builds from here.</div>`;
     renderStations();
     $("gas-verdict").innerHTML = `${verdict}<div class="small muted" style="margin-top:6px">A ${tank}-gal fill-up ≈ <b>${fill}</b> at this price.</div>`;
   }
@@ -406,7 +420,8 @@
 
   function renderGolf() {
     const g = FEED?.golf;
-    if (!g?.event) { $("golf").innerHTML = `<div class="empty">No PGA Tour event this week. Check out the countdowns below.</div>`; $("golf-status").textContent = ""; return; }
+    const stale = g?.state === "post" && g.end && (Date.now() - new Date(g.end)) > 2 * 86400000;
+    if (!g?.event || stale) { $("golf").innerHTML = `<div class="empty">No PGA Tour event this week. Check out the countdowns below.</div>`; $("golf-status").textContent = ""; return; }
     $("golf-status").textContent = g.detail || "";
     const lb = (g.leaders || []).filter((p) => p.name);
     $("golf").innerHTML = `<div class="golf-ev">${esc(g.event)}</div>
@@ -461,13 +476,21 @@
   function renderMarkets() {
     const m = FEED?.markets || [];
     $("mk-updated").textContent = FEED ? fmt.ago(FEED.generated) : "";
+    let lastGroup = null;
     $("markets").innerHTML = m.length ? m.map((q) => {
+      const grp = q.symbol.endsWith("-USD") ? "Crypto" : "Stock market";
+      const head = grp !== lastGroup ? `<li class="mk-group">${grp}</li>` : ""; lastGroup = grp;
+      return head + mkRow(q);
+    }).join("") : `<li class="empty">Market data loads after the first update runs.</li>`;
+  }
+  function mkRow(q) {
+    return [q].map((q) => {
       if (q.error || q.price == null) return `<li><span class="lbl">${esc(q.label)}</span><span></span><span class="chg muted">n/a</span></li>`;
       const up = (q.change ?? 0) >= 0;
-      const px = q.price >= 1000 ? q.price.toLocaleString("en-US", { maximumFractionDigits: 0 }) : q.price.toFixed(2);
+      const px = q.price >= 1000 ? q.price.toLocaleString("en-US", { maximumFractionDigits: 0 }) : q.price >= 10 ? q.price.toFixed(2) : q.price.toFixed(4);
       return `<li><div><div class="lbl">${esc(q.label)}</div><div class="px">${q.symbol.includes("USD") || q.symbol.endsWith("=F") ? "$" : ""}${px}</div></div>
         ${spark(q.spark, up)}<span class="chg ${up ? "up" : "down"}">${up ? "▲" : "▼"} ${Math.abs(q.change_pct ?? 0).toFixed(2)}%</span></li>`;
-    }).join("") : `<li class="empty">Market data loads after the first update runs.</li>`;
+    }).join("");
   }
 
   // ---------------------------------------------------------------- collectibles
@@ -546,50 +569,82 @@
     const part = h24 < 12 ? "in the morn" : h24 < 17 ? "past noon" : "at eventide";
     return `${min >= 30 ? "half past " : ""}${h12} o'the clock ${part}`;
   }
+  // ---------------------------------------------------------------- Today at a Glance (old English)
+  // Picks up to 5 of the most important things today, in priority order.
+  function glanceItems() {
+    const items = []; // {p: priority (lower = more important), icon, text}
+    const t = todayYmd();
+    const add = (p, icon, text) => items.push({ p, icon, text });
+
+    // 1. official weather alerts
+    ALERTS.slice(0, 2).forEach((a) => {
+      const sev = ["Extreme", "Severe"].includes(a.severity);
+      add(sev ? 0 : 1, "⚠️", `Take heed! A ${a.event} is proclaimed upon the land. Look thou to the warning below.`);
+    });
+    // 2. freeze / heat from the forecast
+    if (WX) {
+      const d = WX.daily;
+      const lo = Math.round(d.temperature_2m_min[0]), hi = Math.round(d.temperature_2m_max[0]);
+      const loTomorrow = Math.round(d.temperature_2m_min[1] ?? 99);
+      const freeze = Math.min(lo, loTomorrow);
+      if (freeze <= 32 && !ALERTS.some((a) => /freeze|frost|cold/i.test(a.event))) add(1, "🥶", `Frost shall bite ere the morrow's dawn (${freeze}°). Guard thy pipes and warm thy wagon.`);
+      if (hi >= 100 && !ALERTS.some((a) => /heat/i.test(a.event))) add(1, "🥵", `The sun is merciless this day (${hi}°). See that thy crew drinketh deep of water.`);
+    }
+    // 3. your teams today (or live)
+    for (const tm of (FEED?.teams || [])) {
+      const verb = VERB[(tm.league || "").toLowerCase()] || "take the field";
+      if (tm.live) add(2, "🔴", `The ${tm.short} do battle with the ${tm.live.opponent} even now: ${tm.live.score} to ${tm.live.opp_score}.`);
+      else if (tm.next && ymd(tm.next.date) === t) add(2, "🏟️", `The ${tm.short} ${verb} against the ${tm.next.opponent} at ${oldHour(tm.next.date)}${tm.next.tv ? `, upon ${tm.next.tv.split(",")[0]}` : ""}.`);
+    }
+    // 4. payday & bills due today / tomorrow
+    nextBillDates().filter((b) => b.days <= 1).forEach((b) => {
+      const when = b.days === 0 ? "this very day" : "on the morrow";
+      add(3, /pay/i.test(b.name) ? "💰" : "🧾", /pay/i.test(b.name) ? `Rejoice! Thy wages arrive ${when}.` : `Mind thou: ${b.name} cometh due ${when}.`);
+    });
+    // 5. transfer day
+    if ((CFG.work_schedule?.transfer_days || []).includes(weekdayOf(t))) add(4, "🚚", "'Tis a day of transfers betwixt thy warehouses.");
+    // 6. strong gas call only
+    const gc = gasCall();
+    if (gc && gc.strong) add(5, "⛽", gc.olde);
+    // 7. rain before evening
+    if (WX) {
+      const h = WX.hourly, now = Date.now();
+      const i = h.time.findIndex((tt, k) => ymd(tt) === t && new Date(tt).getTime() > now - 3600000 &&
+        +new Date(tt).toLocaleString("en-US", { hour: "numeric", hour12: false, timeZone: TZ }) <= 21 && (h.precipitation_probability[k] ?? 0) >= 50);
+      if (i >= 0) add(6, "🌧️", `Rain is like to fall near ${oldHour(h.time[i])}. Keep thy cloak at hand.`);
+    }
+    // 8. birthdays within 14 days
+    countdownList().filter((c) => /birthday/i.test(c.name) && c.days <= 14).forEach((c) => {
+      add(c.days <= 1 ? 2 : 7, "🎂", c.days === 0 ? `Huzzah! 'Tis ${c.name} this very day!` : c.days === 1 ? `${c.name} falleth on the morrow. Hast thou a gift?` : `${c.name} draweth nigh, ${c.days} days hence. Procure a gift this week.`);
+    });
+    // 9. new H-E-B ad (Wednesday)
+    if (weekdayOf(t) === 3) add(8, "🛒", "H-E-B hath posted a fresh bill of wares this day.");
+    // 10. last night's results
+    for (const tm of (FEED?.teams || [])) {
+      if (tm.last?.completed && daysBetween(ymd(tm.last.date), t) === 1 && !tm.live) {
+        add(9, tm.last.result === "W" ? "🏆" : "😞", tm.last.result === "W"
+          ? `Rejoice, for the ${tm.short} did vanquish the ${tm.last.opponent} yester-eve, ${tm.last.score} to ${tm.last.opp_score}.`
+          : `Alas, the ${tm.short} fell to the ${tm.last.opponent} yester-eve, ${tm.last.score} to ${tm.last.opp_score}.`);
+      }
+    }
+    return items.sort((a, b) => a.p - b.p).slice(0, 5);
+  }
   function renderOneLiner() {
     if (!CFG) return;
     const s = settings();
-    const parts = [];
     const nowH = +new Date().toLocaleString("en-US", { hour: "numeric", hour12: false, timeZone: TZ });
     const salute = nowH < 12 ? "Good morrow" : nowH < 17 ? "Good day" : "Good even";
-    let open = `${salute}${s.name ? ", " + s.name : ""}.`;
-
+    const items = glanceItems();
+    let weather = "";
     if (WX) {
-      const d = WX.daily, h = WX.hourly;
-      const hi = Math.round(d.temperature_2m_max[0]), lo = Math.round(d.temperature_2m_min[0]);
-      const cond = wmo(d.weather_code[0]).text.toLowerCase();
-      let wx = `The heavens promise ${hi}° at their warmest and ${lo}° at their coldest, with ${cond.replace("mostly clear", "fair skies").replace("clear", "fair skies").replace("overcast", "a grey and brooding sky")}`;
-      const t = todayYmd();
-      const rainIdx = h.time.findIndex((tt, i) => ymd(tt) === t && new Date(tt).getTime() > Date.now() - 3600000 && (h.precipitation_probability[i] ?? 0) >= 40);
-      if (rainIdx >= 0) wx += `, and rain like to fall near ${oldHour(h.time[rainIdx])}`;
-      if (lo <= 35) wx += "; a bitter chill doth linger, so bundle thyself";
-      else if (hi >= 100) wx += "; the sun is merciless, so drink deep of water";
-      parts.push(wx);
+      const d = WX.daily;
+      const cond = wmo(d.weather_code[0]).text.toLowerCase().replace("mostly clear", "fair skies").replace(/^clear$/, "fair skies").replace("overcast", "a grey and brooding sky").replace("partly cloudy", "skies half veiled in cloud");
+      weather = ` The heavens promise ${Math.round(d.temperature_2m_max[0])}° at their warmest and ${Math.round(d.temperature_2m_min[0])}° at their coldest, with ${cond}.`;
     }
-    const sev = ALERTS.find((a) => a.event);
-    if (sev) parts.push(`take heed, for a ${sev.event.toLowerCase()} is proclaimed upon the land`);
-    const gp = gasPick();
-    if (gp) parts.push(`fuel doth fetch ${fmt.money(gp.price)} the gallon${gp.weekAgo && gp.price - gp.weekAgo >= 0.03 ? " and climbeth still" : gp.weekAgo && gp.price - gp.weekAgo <= -0.03 ? " and falleth" : ""}`);
-    const days = CFG.work_schedule?.transfer_days || [];
-    if (days.includes(weekdayOf(todayYmd()))) parts.push("'tis a day of transfers betwixt thy warehouses");
-
-    for (const t of (FEED?.teams || [])) {
-      const verb = VERB[(t.league || "").toLowerCase()] || "take the field";
-      if (t.live) { parts.push(`the ${t.short} do battle with ${t.live.opponent} even now, ${t.live.score} to ${t.live.opp_score}`); continue; }
-      if (t.next && ymd(t.next.date) === todayYmd()) { parts.push(`the ${t.short} ${verb} against ${t.next.opponent} at ${oldHour(t.next.date)}`); continue; }
-      if (t.last?.completed && daysBetween(ymd(t.last.date), todayYmd()) === 1) {
-        parts.push(t.last.result === "W" ? `rejoice, for the ${t.short} did vanquish ${t.last.opponent} yester-eve, ${t.last.score} to ${t.last.opp_score}`
-          : t.last.result === "L" ? `alas, the ${t.short} fell to ${t.last.opponent} yester-eve, ${t.last.score} to ${t.last.opp_score}` : `the ${t.short} did battle ${t.last.opponent} yester-eve`);
-      }
-    }
-    const due = nextBillDates().filter((b) => b.days <= 1);
-    due.forEach((b) => parts.push(`mind thou: ${b.name} cometh ${b.days === 0 ? "this very day" : "on the morrow"}`));
-    if (weekdayOf(todayYmd()) === 3) parts.push("and H-E-B hath posted a fresh bill of wares");
-
-    if (!parts.length) { $("oneliner").textContent = `${open} Thy dashboard awaketh; tidings shall follow anon.`; return; }
-    const cap = (x) => x.charAt(0).toUpperCase() + x.slice(1);
-    const body = parts.map((p, i) => i === 0 ? cap(p) : p).join("; ");
-    $("oneliner").textContent = `${open} ${body}. Fare thee well this day.`;
+    $("glance-salute").textContent = `${salute}${s.name ? ", " + s.name : ""}.${weather}`;
+    $("glance-list").innerHTML = items.length
+      ? items.map((i) => `<li><span class="gi">${i.icon}</span><span>${esc(i.text)}</span></li>`).join("")
+      : `<li><span class="gi">🕊️</span><span>A quiet day lieth before thee; naught demandeth thine attention. Fare thee well.</span></li>`;
   }
 
   // ---------------------------------------------------------------- settings dialog

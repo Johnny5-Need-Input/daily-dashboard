@@ -230,6 +230,32 @@ def fetch_gas_stations(cfg, old):
     return {"updated": now_iso(), "fuel": want, "stations": out[: cfg.get("show", 6)]}
 
 
+HISTORY_PATH = os.path.join(ROOT, "data", "gas_history.json")
+
+
+def add_gas_history(feed):
+    """Keep one regular-gas price per day (San Antonio avg, else Texas) and attach stats."""
+    g = feed.get("gas") or {}
+    price = (g.get("metro") or {}).get("regular") or (g.get("state") or {}).get("regular")
+    try:
+        hist = json.load(open(HISTORY_PATH))
+    except Exception:
+        hist = {}
+    today = dt.datetime.now(dt.timezone(dt.timedelta(hours=-6))).date().isoformat()  # Central time
+    if price:
+        hist[today] = round(float(price), 3)
+    days = sorted(hist)[-120:]
+    hist = {d: hist[d] for d in days}
+    with open(HISTORY_PATH, "w") as f:
+        json.dump(hist, f, indent=1)
+    last30 = [hist[d] for d in days[-30:]]
+    last7 = [hist[d] for d in days[-7:]]
+    if last30 and g:
+        g["history"] = {"days": len(last30), "avg_30": round(sum(last30) / len(last30), 3),
+                        "avg_7": round(sum(last7) / len(last7), 3), "min": min(last30), "max": max(last30),
+                        "series": [{"d": d, "v": hist[d]} for d in days[-30:]]}
+
+
 # ------------------------------------------------------------------------- sports
 def _score(c):
     s = c.get("score")
@@ -397,6 +423,10 @@ def main():
                 feed[name] = old[name]
 
     section("gas", lambda: fetch_gas(cfg["gas"]))
+    try:
+        add_gas_history(feed)
+    except Exception as e:
+        log(f"gas history failed: {e}")
     section("gas_stations", lambda: fetch_gas_stations(cfg.get("gas_stations"), old))
     section("news", lambda: fetch_topics(cfg["news_topics"], n))
     section("collectibles", lambda: fetch_topics(cfg["collectibles_topics"], n))

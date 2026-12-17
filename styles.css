@@ -315,3 +315,20 @@ code { background: var(--chip); padding: 1px 5px; border-radius: 5px; font-size:
 .watch .links { font-weight: 400; }
 #add-watch .row { display: grid; grid-template-columns: 96px 1fr 1fr auto; gap: 6px; }
 #add-watch .row.no-ask { grid-template-columns: 96px 1fr auto; }
+
+/* Today at a Glance */
+.glance {
+  margin: 12px clamp(16px, 4vw, 40px) 0; padding: 18px 22px 14px; border-radius: var(--radius);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 14%, transparent), transparent 60%), var(--card);
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--card-border));
+  font-family: "IM Fell English", Georgia, serif; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+}
+.glance h2 { margin: 0 0 6px; font-family: "UnifrakturMaguntia", serif; font-weight: 400; font-size: 1.9rem; color: var(--accent); letter-spacing: .01em; }
+.glance-salute { margin: 0 0 10px; font-size: 1.12rem; font-style: italic; }
+.glance-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
+.glance-list li { display: flex; gap: 12px; align-items: baseline; font-size: 1.16rem; line-height: 1.4; }
+.glance-list .gi { width: 1.5em; flex: none; text-align: center; font-family: system-ui, sans-serif; font-size: 1rem; }
+.markets li.mk-group { display: block; border: 0; padding: 10px 0 2px; font-size: .7rem; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); font-weight: 600; }
+.markets li.mk-group:first-child { padding-top: 0; }
+.gas-hist { display: flex; align-items: center; gap: 10px; margin-top: 8px; }
+.gas-hist svg { width: 90px; height: 26px; }
