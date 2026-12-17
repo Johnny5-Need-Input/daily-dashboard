@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-17T22:35:01+00:00",
+ "generated": "2026-12-17T22:57:17+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-17T22:35:01+00:00",
+  "updated": "2026-12-17T22:57:17+00:00",
   "state": {
    "regular": 2.9473,
    "midgrade": 3.4869,
@@ -37,6 +37,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "City Council OKs resolutions targeting ICE without allowing opponents to speak",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQczFOUWd6T1JwQ0JDencxVVl3OWl3YXpsaXU3TFdHSjBPSUdaOENrMnBvdGhrY0R5bkg4M2VzQ1dzWjI1dUpRM1R3enlxSE84QjhIVVRMM1JHUG02cWJGc0p2SEg3a2FndnpfaExQWW9lLVJqZE81Ukw1TTR6WnBzT0h1RnQyNjhEbjVNUVAwdzVsR2Q2dUhHVg?oc=5",
+     "source": "San Antonio Express-News",
+     "published": "2026-12-17T22:52:01+00:00"
+    },
+    {
      "title": "San Antonio City Council rejects mayor\u2019s bid to strengthen veteran housing protections",
      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdTFiaFZtb3hkd0tVdmZicll1bUF0emxCU0REUjZidTRIdFlxQ1RmMnVJS2YxXzdRY2tBdERzRktHd2V2RDhmWnA2TjRZVk90d3o2WXM0N1diY0pNV1l2MzFlU3B3QjNvdWRQQTZYLWVxNGk1Tk1sZl9zclk3LUl2LUs5MHR2Y2RXWWVwLXNqWWxwR0JkeV9yQU5yX0ZuQ2V1LUNrSk5JZUViaWM4WWtwNUxMd0VvdXdyR3dWWERFUkN5R1FaSHlfdWhVc2RvQW8?oc=5",
      "source": "San Antonio Current",
@@ -47,12 +53,6 @@
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWHVSSlN2UHA2TWJmZ2ZuY3BfMFlPY0s1SW5WQi1idDVCRVRpbHpEbVJHWnA0OUVvbTBlRVljd20wNG9VclNVRm9lV2FINXl3YmNOYnllc2FNY2FHNjAtZEVIaWVld1RUWDdoZFpVeXl3eUdoeGFhQ3QwcXBFZndwSnk4dHUwT1JrQTkzS3MxS2JOa1dmWmUtcWozZUZ4WThuNEZOckJJNnJLNXg2UkszcFlnbzk4UFhUeXlScHBEWWQwdDg?oc=5",
      "source": "WOAI",
      "published": "2026-12-17T22:24:12+00:00"
-    },
-    {
-     "title": "The Santa Ana Wildlife Refuge is a construction site now",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONUEzM2ZvX0FWcFdHMGQwcXBkS0g4dVF1RVFoZHBIZnVycDNIeDlVeFVQWEFyWmp5Tm5ud2RCc3pBTmRvRjVOck12LXVvcTl1SDM3dmw4MFMyUEplOUJYV0VsUGprWWhZWmVsalFkRndLdGZQbTNKNGdkc1J3VnBRZ2JRSjFNUE5zVmxWdFVwSzNMY1ZvZU10c3liazZwNG9k?oc=5",
-     "source": "San Antonio Current",
-     "published": "2026-12-17T22:21:40+00:00"
     }
    ]
   },
@@ -60,10 +60,10 @@
    "label": "Bruins",
    "items": [
     {
-     "title": "Bruins Have Potential Trade Option In Canucks Young Forward",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWHdndl85LWpnRXd5YnFORFpGQ3U0V2EyVWs5NXBMS2NkTkdDbjM0cTZTWDRGYXlFRHJncFo0SEZSaDRnUjlDTHgzMnF3b3l3bENwcnBFZEhjX253U0lVQklSMm9YNFZuZWtNQ3dPcThVcjFEX1l6UmlXeUhEX3NmSVhJZUQwLURmVTZTVG9rcC1na3VFVEZaNFRBbHVwZjlZaFpCd1hBSDFxOFdyZV8xdVFMWmp3QQ?oc=5",
-     "source": "The Hockey News",
-     "published": "2026-12-17T22:32:30+00:00"
+     "title": "Bruins Activate David Pastrnak; Place Hampus Lindholm on IR",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOTA0ZlJBeUdDdmtKa3pkNC0xVjhhdnBsRDVSeEptN2lnOThPdV91V2RPNXFjYWFSQUVYR0s0ZUxCUEVRaTBxZE80VDRDcERNTDNkci1vaUFWWUhlYU1XRHJiSzBxRk9ybkUxUmFPaEFfSEtGMVJMa0RYYjBiSzZRSmIxcE8yenQwLXBLMzJJM3JlUHpl?oc=5",
+     "source": "NHL.com",
+     "published": "2026-12-17T22:41:15+00:00"
     },
     {
      "title": "Boston Bruins Activate Forward, Place Defenseman on Injured Reserve",
@@ -72,10 +72,10 @@
      "published": "2026-12-17T22:25:08+00:00"
     },
     {
-     "title": "Bruins activate David Pastrnak, place Hampus Lindholm on IR",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOczR5UG5md3JuQXJrYldoVXRZVlRCWW0tal84aGlXNkZ4cVJQNjZWY3BxcV9ZeW5mdU52X0pfRS1KaWl6YnlpbnFqdVp5LW92TjdHYTBYMHFOUTdtWXFsYVVYaVZwWDFkdkZkbHB4eG1rTFMzVjFzaHdzZmxVNjBWYTdvQ3pzbHY4dm01RGZMb2s5WWEycmpDUWZmRkQ?oc=5",
-     "source": "Sportsnet.ca",
-     "published": "2026-12-17T22:15:00+00:00"
+     "title": "Bruins Have Potential Trade Option In Canucks Young Forward",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORW0wVXFuZlNfWG1hRm5YR0NpVDZkZ2ZHdUJfMi1ONVZEU2RtbmtQQ0hkakt5ZHRiMV9INFhMWE9nUndPWnlaekJxLThhNC10ZmZLTzA4LUVFbHYxMDczUDRzY09mNFVSSnl3eF84RjlmaXBBT0VTc2t0MkZTdGJfVmU2RGd4V0lkRFpjUWRn?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-17T22:08:59+00:00"
     }
    ]
   },
@@ -89,16 +89,16 @@
      "published": "2026-12-17T22:26:26+00:00"
     },
     {
+     "title": "Scottie Barnes Avoids Worst-Case Scenario After Scary Moment Against Spurs",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQXJTYzQtQ1JtNklwS0h5QTlQTDlOWGdoMk4zN01yLW1FRmxfS2VsZDV5cHFsemxXRU5hNzhDbzVpSzdOandxZTU4Y2RyYXJNYUlvdWdpRTdVTmtSWmpza0FGaVZIMHdwVlVkMEZVSlFFMkdtTy1uZzR6bzlIeVBlTDQ5Rk1hRnJXa2dqX0VB?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-17T22:03:02+00:00"
+    },
+    {
      "title": "What we learned from the Spurs win over the Raptors",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaXczZld4MUZyWk5YRlpVWDVkdmp2TGt6TUtkS2RSbEVyNExKQXJXd0hmSjdJQVAwZ3VPMWMzTk5lenprbGRaT3BPOFJuSC10N0o3el9KZWFHbGNmSFJxOUx5eGlWZVhGWWNFckdGeUJhNk56VnozTzJjeDBoZXRoZ1hXbC1xN1dXS2hhZklEU2ttUHFxdHB0N25QaDVmM2FJSlMwTEluLUQ?oc=5",
      "source": "Pounding The Rock",
      "published": "2026-12-17T21:40:16+00:00"
-    },
-    {
-     "title": "With Spurs roster depleted, Victor Wembanyama fighting through injuries",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaTFBNXdwaENrRDF2Yl9ORVhmMjVyakJEeWY2TVR4bmtEU1FWQlB0ckpGUXpHMXRCY3FUd2NMVmRkOFdLYklYN2hQM0ZXc0poeTM2b0FNdjJvT0E2clEwenAwZS1DZm1PR2htRV8wa18yZ3Y3SEpZMWk1OGw5elFvdjZMOUlla0pZVE9BREhFUUVwREowRXh6Z21OWGM2b0pwWmp6U1NHa3lqQQ?oc=5",
-     "source": "San Antonio Express-News",
-     "published": "2026-12-17T19:25:46+00:00"
     }
    ]
   },
@@ -106,22 +106,22 @@
    "label": "Cowboys",
    "items": [
     {
-     "title": "Can Cowboys pull of an upset against Rams?",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWjZBLWpraHNXQS1YdkdPOHlBdU96RTdUU2thWWZyUGZkVjJkank4ZkNDWFV5SWlENVFCT3N6Nk44OTU3ZHhwUXJINDMxZlRlb2RWcmRLVmhfaWZnb01VcEtQMlpZU1FLRUktLUtIalZibVBISkdDbXc4NGJpa2stTFJIeUFYRTRNOExjVTlIbWQ3ZVJ1NHpITF9qdmVvNURWVUxwdkh5S1Y5ZkRTNUFxUGRzUFEwdzhRNXc?oc=5",
-     "source": "NBC Sports",
-     "published": "2026-12-17T22:20:34+00:00"
+     "title": "Cowboys Bringing Back Fan-Favorite Uniform Combination for Week 15 Matchup Against Rams",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDdXOW12RjExbERZdWJ5QWR5VUVuZDBsbWg2MnVqc0lDUnBqZXo2X0t4aEIzZHNMNHBRV1B1LTl3NlVOYlFrdXBzUUlnenE0QklxZEVvZFhVajNMM3NvbGVzRjloRWtqWTR4ZzhZMkZFU0llbU1vbUlsOU9GbjljQVF3cmpVaGZ3TzQ3a0hTUVo?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-17T22:38:27+00:00"
     },
     {
-     "title": "Cowboys Legend Troy Aikman Explains Why Firing Brian Schottenheimer Isn't Enough",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLVRabUxJenktLU93MGVEQVNOYVZxeURfeEZWdWRZUXVLeDBkTWFKbHFfd1VJOXRpb0h4b0lJYUFUUW9XR3oxdlFtSjh1WmJZbnR6TkNtOUx0WGZ1WDNUVng1T0xZVllrLVRDSE9WWHBvWUF4aVhxRGF1ektBdHg4QVFpVDE1a1dWbDc2MW9KVXJwY0R6clJadGVlaGhERll6VWFhbjJfd3ZzcVl2anhWd01SYw?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2026-12-17T22:20:00+00:00"
+     "title": "Dak Prescott keeping focus on beating the Rams with playoff chances on the line",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTXdTQ0dZS2hxZURKcVlrYUlvbU9ibDdZM2hMamxOVndfQXRmMFpoOVlUZXV2ejZFbUtfQVNKWm5Obm1VZ2dmbzBuM1FBYXBwMGlMc2F5ek5EelVDNERxR1BkUW92Zm53cHgyX1NhT2hyZ2VoTWNZZl82RGVqSnhOeHN5enVzaG1lOTVKeFBsVzVaZGFNYkxNNnRldlpEUTN5V0xaZW5pWC1NVXh2RXFLZF9ua3A?oc=5",
+     "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+     "published": "2026-12-17T22:38:10+00:00"
     },
     {
-     "title": "2027 Gold Cup: Dallas Cowboys stadium named host for final",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYjJickZIcFQxN2Z4TUFPVy15VVZEUVo4cDJ3QThUekNfVHA3UWpLN0JxQnphX01laG9qVy1Wa1hPVUZrSVZZWE93Z2dVNG53elg3WUU3TF9vS0ZIVWRmWkRyaTJIS09OelRWT05yMjc0bm1GOTZHMHQzTTllRUpyUk93VHBINzB2bnZMdlBCT29OZw?oc=5",
-     "source": "Soccer America",
-     "published": "2026-12-17T22:12:50+00:00"
+     "title": "Major Cowboys Coaching Shakeup Expected in Offseason: Report",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdDNfeU9MUk9XaXI5d3liUEc5Wll2QTBHc0Q0dEF6Mjg0N2ctbUIwUTBxVjJWQTlsRnFYY3Q2RkJ1Umc3VGk2cDhQS0U5NndZQUJValdVRlJRNjZibU1PTmZRU0JHTk9jSFdlczlRLUNSVHpqb2xkUEVKS1dDdkxIOWgyU1VYd1ZJOWVseA?oc=5",
+     "source": "Heavy.com",
+     "published": "2026-12-17T22:37:35+00:00"
     }
    ]
   },
@@ -129,22 +129,22 @@
    "label": "Notre Dame",
    "items": [
     {
+     "title": "Western Michigan football news: Brian Kelly sends warning shot at Notre Dame about future scheduling",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRndYcHNvSzZzdWxud2Jub3VfOFNWRS00TlZFMy16ZU5BWWstM1JRdi1TT0h1NmF3RnpubHF4a3FZTkhEZ3ZDX2FYbzR5Q0U4YmRVelpZb1lscVk4YUNUQnA5X2RqdWgtckpCQndfLUNOTUJYeThCV3FBc3lsUFFWQ2ZuZ2ZuWDdubVFuakZsOXQ5R1AwY3l2aDdVMHlqOW9faWstM3A3cnZ2Nm90cmxVNmlOaS1oRnQxSWVSSTNlNjdWMVhOVGZycnAwUnNwTEYyc2R3MQ?oc=5",
+     "source": "ClutchPoints",
+     "published": "2026-12-17T22:56:27+00:00"
+    },
+    {
+     "title": "Mentock Ranks Notre Dame\u2019s Class of 2027",
+     "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNSF9IT0ljTkVoZ0pUMUZkbjU0NWljeXpXYVV5RE5NbFZLTFJ4UDhUalFGbk9neFE3SXJmODFCaTRvUXU4OE93cTE2ZHpKQ3VtMTlEMmd0SnZfem1Ya2VwdjdHZXlPZUV3SjJPV1BjWkJSRnp1Wmx0UXlKSV9hek1MRzRVcjZCZE5ZQlhPTk9LZ2JyVlFQUzFKOEVWS1NFNTBqcXktNFZfbFF1NHp1MUloRUlzWHVhcnVZWTRrcGhaWVYtR1JiVFB0a2VQaUwzOHFQSkZPeGxHYkhRejdpN2JhaFZQZjUzbWlNMFZyeWpBVFRPYlNVTDBfMktXM3NaVkRWN2FYZENOVVNuYWo3ZWlrTDZpVmwzaERKT25SYnB3R1RGUlJWTnc?oc=5",
+     "source": "247Sports",
+     "published": "2026-12-17T22:34:26+00:00"
+    },
+    {
      "title": "Former Clemson QB Commit to Enter Portal",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOV8wSVlpZDhXbWM2SHcydVU2ODBHVmJOdnoyaHFXeWZuamtuX1BFdW9XMHEwdGFOSWg4cFJvYUU2aXNyMmljM2JydWtyUGRhN1FjTjBEMTFZV1RQWEhzNWFnMkdxbmd5Yld3dXpnVXRoSGxOZUw3bk5ZUVRNMllNd3FVc3FSX3ZkeWtqMVdkOA?oc=5",
      "source": "The Clemson Insider",
      "published": "2026-12-17T22:25:12+00:00"
-    },
-    {
-     "title": "Notre Dame in the NFL (December update): Rookie pass-catchers showing out for playoff contenders",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSGxZZXRzWFlOYndKbUd2WGE2cnJabzIyQXBsZEw2cDI1SnFhVDdaY09WX0t6TVlLa1RBOVZudXY3cFl0V0FibWRKeXZwUi02Q0kwZEJUWEVlaHRXaEkxOXptVlZCX0Ixa3Y5SUVBY25hb2RyWGxySUFsdGxKZkFjWkV1ejdwaWlyaFJ0ejBfOTZPaTh0UkpDaFEtdDBaaFlGSFQtN0pTdXJCb3lpNkJ4eXR1SkxSNF9xazJ4WEVpZE1rRFVJMWZ3S29PQnIxajBlWnd1dFVueUQ0NnZKTXM0WnZkRWFHdw?oc=5",
-     "source": "On3",
-     "published": "2026-12-17T22:17:20+00:00"
-    },
-    {
-     "title": "Notre Dame Faces Coaching Departure as Bivin Heads to Coastal Carolina",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSVZMMFBYZFVPTzJVUnY0NDJ5SXFFMGtST3laX0JkTUtITU9tZGEwLTUzU1dTSEY0TDJaUjM0NUtPUmUxeFNheEpBbTRvclhmQWM5c3JJd0NXcXhfVHhKZGU5MEZkWFA4YXBnbnpEeWR5ZlBmdHI0bDhkT2F3TEs0ZmxsdkhpWjdVMi1ST01sNA?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2026-12-17T21:57:22+00:00"
     }
    ]
   },
@@ -153,7 +153,7 @@
    "items": [
     {
      "title": "LIV Golf rebel Patrick Reed finally set for PGA Tour return five years after he quit for Saudi millions",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbHNraEtQd1JwcWlXSXdzUE9Ecy1qTFdnYWxkVmUwOUxmOXJBR2FoVFFoQUtqZGFmclFGZTR6czRnSEZIdUJyRUpfcTJZMDY5Xy1naEdrSEI5d28zTkw3clliS0ZyS3RmR1lrWTBPcTBYQTFyZG1mY3lPc0tDNUJLcFdGdFN0UQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNzJ6RDhUbzZ4OF9MeF9tMXEzeDdDc1dYWUVWUWEzQ1RkQ0FCeWpuTUI0Tmp4OXJSc3I5R1NvNDMtSlI5d0xUMThScTBTd0xmRjFWUl9ZbFpTV2lGYXRkbl95VUhWVjAxSktqMVFKYjlTNTFYUGMwUTR0OE4temZHX0t2bkE?oc=5",
      "source": "The Sun",
      "published": "2026-12-17T21:51:38+00:00"
     },
@@ -229,16 +229,16 @@
    "label": "H-E-B",
    "items": [
     {
+     "title": "H-E-B Feast of Sharing, Snow Day of Play & Christmas: This Week in San Antonio",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWjE0Si1VTDYtLTZhNm8xbEJUZ2lBWGkxMERBdS1TYWFfQVBNamdyNTdvY0pQcFdqMWhTbGNwZVdSUmoxajVSUzdkMnRhdXN0dWZzWDFSUUY4WFBTNEhYbFlqRnFxbVExX2Z3el84dHRKamZfWmQ1eUlqOEwwTWlVLTIwYlNJYUVZWlNJWnlfYzJubVJXdHlDVkZMdGs4djVaVWxNaEdQSW8zRWdMSUpXWF9HVnFFZ1FqSGRCMnVDTGR6QURYVXdYOGtOdHhwUjlqMk1KY1pOTW14MVFhTkdzVlNsaw?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2026-12-17T15:37:30+00:00"
+    },
+    {
      "title": "H-E-B Expands North Texas Footprint",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93cWNFOUFuZXhSQmFKcEU4bHJIeERTZW9lU0tvXzJXeFZWOTk0ZE5oZ2xKazEzdUZiNWFwUjhlcUNNWUM1c29qTjIxcmxQbWp4U2xrcW80eG5OMlJHZTZyOGdUUUI4blhKLUVfQWN4R3ZYbEU?oc=5",
      "source": "Realty News Report",
      "published": "2026-12-17T15:20:04+00:00"
-    },
-    {
-     "title": "H-E-B Feast of Sharing, Snow Day of Play & Christmas: This Week in San Antonio",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNEFtc0pZQ25CbGRsNm5yd0NlbURWTXNWaWM4UmRMcC1OOVJ1LUdlUC1LTV9xbFNmM1hSZ1AtN2RQYWxOZjdQU3hVUTB5ampzV0FoZW1pREVBZVZOVFpOUVUwdmV1WGVBeTNtSUh6dl94dnBjaWV2bW5IQ2RicC1DS2JMWWduQnBaaDhiSVF1UDhnSXl1Rk1YQXFCQVVvVkk?oc=5",
-     "source": "saobserver.com",
-     "published": "2026-12-17T15:02:02+00:00"
     },
     {
      "title": "H-E-B plans $6.6 million makeover for seven San Antonio-area stores",
@@ -433,6 +433,191 @@
    }
   ]
  },
+ "golf_tours": [
+  {
+   "tour": "PGA Tour",
+   "event": "PGA Tour Q-School presented by Korn Ferry",
+   "date": "2026-12-10T05:00Z",
+   "end": "2026-12-13T05:00Z",
+   "state": "post",
+   "detail": "Complete",
+   "leaders": [
+    {
+     "pos": 1,
+     "name": "Rico Hoey",
+     "score": "-14"
+    },
+    {
+     "pos": 2,
+     "name": "Adrien Dumont de Chassart",
+     "score": "-13"
+    },
+    {
+     "pos": 3,
+     "name": "Matthew Watkins",
+     "score": "-11"
+    },
+    {
+     "pos": 4,
+     "name": "Thomas Ponder",
+     "score": "-11"
+    },
+    {
+     "pos": 5,
+     "name": "Greyson Sigg",
+     "score": "-11"
+    }
+   ]
+  },
+  {
+   "tour": "DP World Tour",
+   "event": "Hero Dubai Desert Classic",
+   "date": "2027-01-21T05:00Z",
+   "end": "2027-01-24T05:00Z",
+   "state": "pre",
+   "detail": "1/21 - 12:00 AM EST",
+   "leaders": []
+  },
+  {
+   "tour": "LPGA",
+   "event": "CME Group Tour Championship",
+   "date": "2026-11-19T05:00Z",
+   "end": "2026-11-22T05:00Z",
+   "state": "post",
+   "detail": "Complete",
+   "leaders": [
+    {
+     "pos": 1,
+     "name": "Jeeno Thitikul",
+     "score": "-24"
+    },
+    {
+     "pos": 2,
+     "name": "Aki Iwai",
+     "score": "-22"
+    },
+    {
+     "pos": 3,
+     "name": "Nelly Korda",
+     "score": "-20"
+    },
+    {
+     "pos": 4,
+     "name": "Pajaree Anannarukarn",
+     "score": "-19"
+    },
+    {
+     "pos": 5,
+     "name": "Yan Liu",
+     "score": "-19"
+    }
+   ]
+  },
+  {
+   "tour": "Champions Tour",
+   "event": "Skechers World Champions Cup",
+   "date": "2026-12-03T05:00Z",
+   "end": "2026-12-06T05:00Z",
+   "state": "post",
+   "detail": "Complete",
+   "leaders": []
+  },
+  {
+   "tour": "Korn Ferry Tour",
+   "event": "Korn Ferry Tour Championship",
+   "date": "2026-10-08T04:00Z",
+   "end": "2026-10-11T04:00Z",
+   "state": "post",
+   "detail": "Complete",
+   "leaders": [
+    {
+     "pos": 1,
+     "name": "Austin Hitt",
+     "score": "-20"
+    },
+    {
+     "pos": 2,
+     "name": "Blades Brown",
+     "score": "-18"
+    },
+    {
+     "pos": 3,
+     "name": "Alistair Docherty",
+     "score": "-17"
+    },
+    {
+     "pos": 4,
+     "name": "Nick Gabrelcik",
+     "score": "-16"
+    },
+    {
+     "pos": 5,
+     "name": "Kyle Westmoreland",
+     "score": "-16"
+    }
+   ]
+  }
+ ],
+ "golf_news": [
+  {
+   "label": "Golf",
+   "items": [
+    {
+     "title": "LIV Golf rebel Patrick Reed finally set for PGA Tour return five years after he quit for Saudi millions",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbHNraEtQd1JwcWlXSXdzUE9Ecy1qTFdnYWxkVmUwOUxmOXJBR2FoVFFoQUtqZGFmclFGZTR6czRnSEZIdUJyRUpfcTJZMDY5Xy1naEdrSEI5d28zTkw3clliS0ZyS3RmR1lrWTBPcTBYQTFyZG1mY3lPc0tDNUJLcFdGdFN0UQ?oc=5",
+     "source": "The Sun",
+     "published": "2026-12-17T21:51:38+00:00"
+    },
+    {
+     "title": "PGA Tour Pro Slammed for Winning Minor League Golf Tour Event After Multimillion-Dollar Season",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHSkJLMFMwR09EYTV0RnJtd3k0Ny1TekFEcUthUUZXVHhwcm9jaWNSQ0dPLVpBQmt0LTlienAtMkowQjNNYjJ1TFk0X2VKV3BkcUVCd1hUUWItZEhGZ3JVQnNLSnM5Z0NvcVlESGxhcHhrYk9ITGc?oc=5",
+     "source": "ziregolf.com",
+     "published": "2026-12-17T21:22:25+00:00"
+    },
+    {
+     "title": "Tour Edge Returns as Sponsor of the Tour Edge ING Fantasy Golf Game",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hT2VHTnZwbTdna19MZlZLcVkwbnlwX1hRRkJmY1Jrc2lmMmo2RmxxX282WlVXejNabEhvMFZEeVFZX2diX1ZQLTlFWnpKcjIyazFxallpVzZHcmdnaldFMmxmT1Q3REU?oc=5",
+     "source": "The Golf Wire",
+     "published": "2026-12-17T21:20:43+00:00"
+    },
+    {
+     "title": "Lexi Thompson calls for a change to the PGA Tour inspired by the Grant Thornton Invitational",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWW9tRFVnbGhPYUZPazMtNWExSGpSLV9zUkp1MS16emhvRmdHa1JEejBuS0JpUmpUNUdrQ3VfM2xwSDdhd2NvVkZVTGdqY3FfQmhKSGV0LWtRamxoTm45RVlseFc4aE4xTkk0eVlXNkdXclMyZ1h5UTY4UHlUVFh0MHRPdmlrRHMtRnp0MGN3U0t4RC1vOTYweFEwRmsteWt1dlVSVXRGTV9fTlREM25BbHpnd1A?oc=5",
+     "source": "HITC",
+     "published": "2026-12-17T21:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "label": "Optum Golf Games",
+   "items": [
+    {
+     "title": "Donald Trump struggles with another ceremonial coin toss as Scottie Scheffler and Rory McIlroy watch during golf tournament in Florida",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcndlcHljRjQ5S05xUDFqSzZzaVNEZ3kzVDlQTzRnYUxxM1pmb1EwRExEd0lVNGc0bDdNeERMaDh2VGxEY09scE5SODVrQ2dOX3ZpZzNINHhQRjlMaDlaU2pZMlRUR1ltMGtNZFRZT1ZpdHNaSUYyZUZ1WF9JdEszQjdCc05lXzIwMGFONnp3?oc=5",
+     "source": "AOL.com",
+     "published": "2026-12-17T19:11:31+00:00"
+    },
+    {
+     "title": "Rory McIlroy hits ridiculous shot with putter from 150 yards at Golf Channel Games",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOazJiQVRudnVGUW1Od0NPQnNxQVJmVVQ0YlNpZk1QQUZzOHhRQVFpT0RkaElzU0poU3N4Q0hTb01OeThsdW54aWFtV1ZjcHhuQ1FPTE1wNF9QYlFsTjFTNEI1OVZad1lSano4M0s1ejItVVUzRW5zWUgtT0pHYUFGaG5Law?oc=5",
+     "source": "AOL.com",
+     "published": "2026-12-17T13:48:28+00:00"
+    },
+    {
+     "title": "Rory McIlroy nearly aces Par 3 using his putter with mind-boggling shot during Golf Channel Games",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WTGhsZmJLeFI2MExmS1VnZWZTcmw1MFFyaWJLOUFMUG4xTUI3N1ZCWGxOaXplWVU0eXlZdDVkNHRoenB2YXFMUHVqcWVrTjU3eW9xSW1lMVFQMG9XUUhFZzdkWGxqMC1IYXFQVmUxTTU1MElaQ0NZd05uR2Y?oc=5",
+     "source": "AOL.com",
+     "published": "2026-12-17T12:56:40+00:00"
+    },
+    {
+     "title": "Rory McIlroy almost made incredible hole-in-one with putter",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmg4WWNNSUs0VDNiZHE2TXFKZVBad2hMMGVfY25lUXBRaG1nODhwOGM3S0FqQWRHVWtDWUQ0eUJPX3d6LVlzVTFPektUcHo1MFpyS2EwVXNlbnVhNTJwdV93ZjM4aU8yNHQ3cXQ5Q3hMYzN5a1NTNzdHekN0MDR5VGxpaS1DVHYxY1lGV1NObUdWYTg?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-17T12:51:53+00:00"
+    }
+   ]
+  }
+ ],
  "markets": [
   {
    "label": "S&P 500",
@@ -530,9 +715,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 45622.92,
-   "change": 1634.3809374999983,
-   "change_pct": 3.715469920876048,
+   "price": 45700.01,
+   "change": 1711.470937500002,
+   "change_pct": 3.890720114774219,
    "currency": "USD",
    "spark": [
     60494.7109,
@@ -556,15 +741,15 @@
     45696.6406,
     44234.3945,
     43988.5391,
-    45622.9219
+    45700.0117
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1473.16,
-   "change": 114.32064453125008,
-   "change_pct": 8.413109619702883,
+   "price": 1473.62,
+   "change": 114.78064453124989,
+   "change_pct": 8.446962039280557,
    "currency": "USD",
    "spark": [
     1687.7418,
@@ -588,15 +773,15 @@
     1383.4368,
     1379.5851,
     1358.8394,
-    1473.16
+    1473.62
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7717,
-   "change": 0.03861198348999029,
-   "change_pct": 5.267032419082391,
+   "price": 0.775,
+   "change": 0.04191198348999026,
+   "change_pct": 5.717183004780161,
    "currency": "USD",
    "spark": [
     0.9429,
@@ -620,15 +805,15 @@
     0.745,
     0.7413,
     0.7331,
-    0.7717
+    0.775
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 57.21,
-   "change": 3.0559281921386727,
-   "change_pct": 5.643025704477232,
+   "price": 57.36,
+   "change": 3.2059281921386713,
+   "change_pct": 5.920013186659917,
    "currency": "USD",
    "spark": [
     70.9328,
@@ -652,7 +837,7 @@
     55.7936,
     54.8685,
     54.1541,
-    57.21
+    57.36
    ]
   }
  ]
