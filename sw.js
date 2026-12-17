@@ -2,7 +2,7 @@
  * Network first for everything (so new uploads and fresh data always win),
  * falling back to the last saved copy when offline. Music is never cached
  * here (too big); it streams as normal. */
-const CACHE = "daily-driver-v1";
+const CACHE = "daily-driver-v2";
 const CORE = ["./", "index.html", "styles.css", "app.js", "music.js", "config.json", "data/config.js", "data/feed.js",
   "data/feed.json", "manifest.webmanifest", "assets/icons/icon-192.png", "assets/icons/apple-touch-icon.png"];
 
@@ -21,7 +21,8 @@ self.addEventListener("fetch", (e) => {
   const sameOrigin = url.origin === self.location.origin;
   e.respondWith((async () => {
     try {
-      const res = await fetch(req);
+      // same-site files: always ask the server for the newest copy (skip the browser's 10-minute cache)
+      const res = await fetch(sameOrigin && req.mode !== "navigate" ? new Request(req, { cache: "no-cache" }) : (sameOrigin ? new Request(req.url, { cache: "no-cache" }) : req));
       if (res.ok && (sameOrigin || url.hostname.endsWith("open-meteo.com") || url.hostname === "api.weather.gov")) {
         const copy = res.clone();
         const key = sameOrigin ? new Request(url.origin + url.pathname) : req; // ignore ?t= cache-busters

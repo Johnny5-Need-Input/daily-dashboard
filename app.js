@@ -1027,7 +1027,13 @@
   // ---------------------------------------------------------------- phone app (PWA)
   function setupApp() {
     if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
-      navigator.serviceWorker.register("sw.js").catch((e) => console.warn("sw", e));
+      navigator.serviceWorker.register("sw.js").then((reg) => {
+        reg.update().catch(() => {});
+        // when an updated version finishes installing, reload once so you see it right away
+        let reloaded = false;
+        navigator.serviceWorker.addEventListener("controllerchange", () => { if (!reloaded && store.get("swSeen", false)) { reloaded = true; location.reload(); } store.set("swSeen", true); });
+        store.set("swSeen", !!navigator.serviceWorker.controller);
+      }).catch((e) => console.warn("sw", e));
     }
     // Android / desktop Chrome & Edge offer a real install prompt
     let deferred = null;
@@ -1040,7 +1046,10 @@
     window.addEventListener("appinstalled", () => btn.classList.add("hidden"));
     // When opened from the home screen, refresh data each time the app comes back to the front
     document.addEventListener("visibilitychange", () => {
-      if (document.visibilityState === "visible") { loadFeed(); loadWeather(); }
+      if (document.visibilityState === "visible") {
+        loadFeed(); loadWeather(); loadDrives();
+        navigator.serviceWorker?.getRegistration().then((r) => r && r.update()).catch(() => {});
+      }
     });
   }
 
