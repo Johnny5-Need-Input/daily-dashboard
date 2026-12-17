@@ -66,16 +66,32 @@
     <!-- Weather -->
     <article class="card span-2" id="card-weather">
       <div class="card-head"><h2>Weather</h2><span class="meta" id="wx-place"></span></div>
-      <div class="wx-now">
-        <div class="wx-temp"><span id="wx-icon">⛅</span><span id="wx-temp">--°</span></div>
-        <div class="wx-desc">
-          <div id="wx-cond">—</div>
-          <div class="muted" id="wx-feels">Feels like --°</div>
-          <div class="chips" id="wx-chips"></div>
+      <div class="wx-layout">
+        <div class="wx-left">
+          <div class="wx-now">
+            <div class="wx-temp"><span id="wx-icon">⛅</span><span id="wx-temp">--°</span></div>
+            <div class="wx-desc">
+              <div id="wx-cond">—</div>
+              <div class="muted" id="wx-feels">Feels like --°</div>
+              <div class="chips" id="wx-chips"></div>
+            </div>
+          </div>
+          <div class="wx-commute" id="wx-commute"></div>
+          <div class="wx-hourly" id="wx-hourly"></div>
+          <div class="wx-daily" id="wx-daily"></div>
+        </div>
+        <div class="wx-right">
+          <div class="wx-maptabs" id="wx-maptabs">
+            <button class="tab" data-ov="radar">Radar</button>
+            <button class="tab" data-ov="rain">Rain</button>
+            <button class="tab" data-ov="wind">Wind</button>
+            <button class="tab" data-ov="gust">Gusts</button>
+            <button class="tab" data-ov="temp">Temp</button>
+          </div>
+          <div class="wx-map" id="wx-map"><button class="btn ghost" id="wx-map-load">🗺️ Show live map</button></div>
+          <div class="fine">Map by <a href="https://www.windy.com/" target="_blank" rel="noopener">Windy.com</a> · tap ▶ on the map to play the loop</div>
         </div>
       </div>
-      <div class="wx-hourly" id="wx-hourly"></div>
-      <div class="wx-daily" id="wx-daily"></div>
     </article>
 
     <!-- Gas -->
@@ -227,6 +243,8 @@
         <legend>You</legend>
         <label>Your first name <input name="name" maxlength="40"></label>
         <label>Vehicle tank size (gallons) <input name="tank" type="number" min="1" max="60" step="0.5"></label>
+        <label>Usually leave for work at <input name="leave" type="time"></label>
+        <label>Usually head home at <input name="home_time" type="time"></label>
       </fieldset>
 
       <fieldset>

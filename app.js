@@ -56,6 +56,8 @@
   const settings = () => ({
     name: store.get("name", ""),
     tank: store.get("tank", 15),
+    leave: store.get("leave", "05:30"),
+    homeTime: store.get("homeTime", "17:00"),
     home: store.get("home", ""),
     work: store.get("work", ""),
     bills: store.get("bills", null) ?? ((CFG && CFG.default_bills) || []).join("\n"),
@@ -117,7 +119,7 @@
     const base = `latitude=${L.latitude}&longitude=${L.longitude}&timezone=${encodeURIComponent(TZ)}`;
     const url = `https://api.open-meteo.com/v1/forecast?${base}` +
       "&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m,wind_gusts_10m,is_day" +
-      "&hourly=temperature_2m,precipitation_probability,weather_code,is_day" +
+      "&hourly=temperature_2m,precipitation_probability,weather_code,is_day,wind_speed_10m,wind_gusts_10m" +
       "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset,uv_index_max" +
       "&temperature_unit=fahrenheit&wind_speed_unit=mph&forecast_days=7";
     const [wx, aq, al] = await Promise.allSettled([
@@ -129,7 +131,7 @@
     else { try { WX = await nwsWeather(L); } catch (e) { console.warn("weather", e); } }
     if (aq.status === "fulfilled") AQI = aq.value?.current?.us_aqi ?? null;
     if (al.status === "fulfilled") ALERTS = (al.value.features || []).map((f) => f.properties);
-    renderWeather(); renderAlerts(); renderOneLiner();
+    renderWeather(); renderCommute(); renderAlerts(); renderOneLiner();
   }
 
   // Backup source: National Weather Service, reshaped to look like Open-Meteo's data
@@ -169,7 +171,8 @@
       current: { temperature_2m: h0.temperature, apparent_temperature: h0.temperature, relative_humidity_2m: h0.relativeHumidity?.value ?? "--",
         weather_code: nwsCode(h0.shortForecast), wind_speed_10m: parseInt(h0.windSpeed) || 0, wind_gusts_10m: 0, is_day: h0.isDaytime ? 1 : 0 },
       hourly: { time: hp.map((h) => h.startTime), temperature_2m: hp.map((h) => h.temperature), precipitation_probability: hp.map(pop),
-        weather_code: hp.map((h) => nwsCode(h.shortForecast)), is_day: hp.map((h) => (h.isDaytime ? 1 : 0)) },
+        weather_code: hp.map((h) => nwsCode(h.shortForecast)), is_day: hp.map((h) => (h.isDaytime ? 1 : 0)),
+        wind_speed_10m: hp.map((h) => parseInt(h.windSpeed) || 0) },
       daily: { time: D.map((d) => d.time), weather_code: D.map((d) => d.code), temperature_2m_max: D.map((d) => d.max), temperature_2m_min: D.map((d) => d.min),
         precipitation_probability_max: D.map((d) => d.pop), sunrise: [], sunset: [], uv_index_max: [] },
     };
@@ -208,6 +211,55 @@
     $("wx-daily").innerHTML = d.time.map((t, i) => `<div class="day"><div class="d">${i === 0 ? "Today" : prettyYmd(t).slice(0, 3)}</div>
       <div class="i">${wmo(d.weather_code[i]).icon}</div><div><span class="hi">${Math.round(d.temperature_2m_max[i])}°</span>
       <span class="lo">${Math.round(d.temperature_2m_min[i])}°</span></div><div class="p">${d.precipitation_probability_max[i] ?? 0}%</div></div>`).join("");
+  }
+
+  // Conditions at your usual drive times (next upcoming of each)
+  function renderCommute() {
+    const box = $("wx-commute");
+    if (!WX?.hourly) { box.innerHTML = ""; return; }
+    const s = settings(), h = WX.hourly, now = Date.now();
+    const slot = (hhmm, label) => {
+      const [hh] = hhmm.split(":").map(Number);
+      // find the next hour slot matching that hour (today, or tomorrow if passed)
+      const i = h.time.findIndex((t) => new Date(t).getTime() > now - 30 * 60000 &&
+        +new Date(t).toLocaleString("en-US", { hour: "numeric", hour12: false, timeZone: TZ }) % 24 === hh);
+      if (i < 0) return "";
+      const day = ymd(h.time[i]) === todayYmd() ? "Today" : "Tomorrow";
+      const [H, M] = hhmm.split(":").map(Number);
+      const clock = `${H % 12 || 12}:${String(M || 0).padStart(2, "0")} ${H < 12 ? "AM" : "PM"}`;
+      const p = h.precipitation_probability[i] ?? 0, w = wmo(h.weather_code[i], h.is_day[i]);
+      const gust = h.wind_gusts_10m?.[i], wind = h.wind_speed_10m?.[i];
+      const warn = p >= 50 ? "bad" : p >= 25 ? "warn" : "";
+      const tip = h.temperature_2m[i] <= 34 ? "Icy? Leave a few minutes early." : p >= 50 ? "Rain likely. Allow extra time." : (gust ?? 0) >= 30 ? "Gusty. Careful with high-profile vehicles." : "Clear drive.";
+      return `<div class="cm"><div class="cm-h">${label} · ${day} ${clock}</div>
+        <div class="cm-v">${w.icon} <b>${Math.round(h.temperature_2m[i])}°</b> <span class="${warn}">💧${p}%</span>${wind != null ? ` <span class="muted">💨${Math.round(wind)} mph</span>` : ""}</div>
+        <div class="fine">${tip}</div></div>`;
+    };
+    box.innerHTML = slot(s.leave, "🚗 Drive to work") + slot(s.homeTime, "🏠 Drive home");
+  }
+
+  // Live weather map (Windy.com embed). Loads on demand to keep phones fast.
+  function windyUrl(ov) {
+    const L = CFG.location;
+    const q = new URLSearchParams({ lat: L.latitude, lon: L.longitude, detailLat: L.latitude, detailLon: L.longitude,
+      zoom: ov === "radar" || ov === "rain" ? 8 : 7, level: "surface", overlay: ov, product: ov === "radar" ? "radar" : "ecmwf",
+      menu: "", message: "true", marker: "true", calendar: "now", pressure: "", type: "map", location: "coordinates",
+      detail: "", metricWind: "mph", metricTemp: "°F", radarRange: "-1" });
+    return "https://embed.windy.com/embed2.html?" + q.toString();
+  }
+  function showMap(ov) {
+    ov = ov || store.get("mapOverlay", "radar");
+    store.set("mapOverlay", ov);
+    document.querySelectorAll("#wx-maptabs .tab").forEach((b) => b.classList.toggle("active", b.dataset.ov === ov));
+    $("wx-map").innerHTML = `<iframe title="Live weather map" loading="lazy" src="${windyUrl(ov)}" allowfullscreen></iframe>`;
+  }
+  function setupMap() {
+    $("wx-maptabs").addEventListener("click", (e) => { const ov = e.target.dataset.ov; if (ov) showMap(ov); });
+    $("wx-map-load").addEventListener("click", () => showMap());
+    const ov = store.get("mapOverlay", "radar");
+    document.querySelectorAll("#wx-maptabs .tab").forEach((b) => b.classList.toggle("active", b.dataset.ov === ov));
+    // On bigger screens, load the map right away; on phones wait for a tap (saves data & battery)
+    if (window.matchMedia("(min-width: 760px)").matches) showMap(ov);
   }
 
   function renderAlerts() {
@@ -654,7 +706,7 @@
   renderFeeSettings();
 
   // ---------------------------------------------------------------- commute + links
-  function renderCommute() {
+  function renderCommuteLinks() {
     const s = settings();
     const dir = (from, to) => `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(from)}&destination=${encodeURIComponent(to)}&travelmode=driving`;
     const ok = s.home && s.work;
@@ -763,7 +815,7 @@
   const dlg = $("settings"), form = $("settings-form");
   function openSettings(sectionId) {
     const s = settings();
-    form.name.value = s.name; form.tank.value = s.tank; form.home.value = s.home; form.work.value = s.work;
+    form.name.value = s.name; form.tank.value = s.tank; form.leave.value = s.leave; form.home_time.value = s.homeTime; form.home.value = s.home; form.work.value = s.work;
     form.bills.value = s.bills;
     form.countdowns.value = s.countdowns ?? (CFG.countdowns || []).map((c) => `${c.label} | ${c.date}`).join("\n");
     form.links.value = s.links; form.bg.value = s.bg;
@@ -775,6 +827,8 @@
   $("save-settings").addEventListener("click", () => {
     store.set("name", form.name.value.trim());
     store.set("tank", parseFloat(form.tank.value) || 15);
+    store.set("leave", form.leave.value || "05:30");
+    store.set("homeTime", form.home_time.value || "17:00");
     store.set("home", form.home.value.trim());
     store.set("work", form.work.value.trim());
     store.set("bills", form.bills.value);
@@ -859,7 +913,7 @@
   function renderAll() {
     tickClock(); applyTheme(); renderTransfer(); renderReminders(); renderBills(); renderCountdowns();
     renderGas(); renderSports(); renderGolf(); renderNews(); renderHebWeek(); renderMarkets();
-    renderWatch(); renderCommute(); renderLinks(); renderWeather(); renderAlerts(); renderOneLiner();
+    renderWatch(); renderCommuteLinks(); renderLinks(); renderWeather(); renderCommute(); renderAlerts(); renderOneLiner();
     $("feed-updated").textContent = FEED?.generated ? `Data updated ${fmt.ago(FEED.generated)}` : "Waiting for the first data update";
   }
   async function loadFeed() {
@@ -875,6 +929,7 @@
     renderAll();
     setupMusic();
     setupApp();
+    setupMap();
     await Promise.allSettled([loadFeed(), loadWeather()]);
     setInterval(tickClock, 15000);
     setInterval(loadFeed, 10 * 60 * 1000);
