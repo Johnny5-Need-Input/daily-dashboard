@@ -57,6 +57,7 @@
     name: store.get("name", ""),
     tank: store.get("tank", 15),
     leave: store.get("leave", "05:30"),
+    tomtom: store.get("tomtom", ""),
     homeTime: store.get("homeTime", "17:00"),
     home: store.get("home", ""),
     work: store.get("work", ""),
@@ -213,30 +214,113 @@
       <span class="lo">${Math.round(d.temperature_2m_min[i])}°</span></div><div class="p">${d.precipitation_probability_max[i] ?? 0}%</div></div>`).join("");
   }
 
-  // Conditions at your usual drive times (next upcoming of each)
-  function renderCommute() {
-    const box = $("wx-commute");
-    if (!WX?.hourly) { box.innerHTML = ""; return; }
-    const s = settings(), h = WX.hourly, now = Date.now();
-    const slot = (hhmm, label) => {
-      const [hh] = hhmm.split(":").map(Number);
-      // find the next hour slot matching that hour (today, or tomorrow if passed)
-      const i = h.time.findIndex((t) => new Date(t).getTime() > now - 30 * 60000 &&
-        +new Date(t).toLocaleString("en-US", { hour: "numeric", hour12: false, timeZone: TZ }) % 24 === hh);
-      if (i < 0) return "";
-      const day = ymd(h.time[i]) === todayYmd() ? "Today" : "Tomorrow";
-      const [H, M] = hhmm.split(":").map(Number);
-      const clock = `${H % 12 || 12}:${String(M || 0).padStart(2, "0")} ${H < 12 ? "AM" : "PM"}`;
-      const p = h.precipitation_probability[i] ?? 0, w = wmo(h.weather_code[i], h.is_day[i]);
-      const gust = h.wind_gusts_10m?.[i], wind = h.wind_speed_10m?.[i];
-      const warn = p >= 50 ? "bad" : p >= 25 ? "warn" : "";
-      const tip = h.temperature_2m[i] <= 34 ? "Icy? Leave a few minutes early." : p >= 50 ? "Rain likely. Allow extra time." : (gust ?? 0) >= 30 ? "Gusty. Careful with high-profile vehicles." : "Clear drive.";
-      return `<div class="cm"><div class="cm-h">${label} · ${day} ${clock}</div>
-        <div class="cm-v">${w.icon} <b>${Math.round(h.temperature_2m[i])}°</b> <span class="${warn}">💧${p}%</span>${wind != null ? ` <span class="muted">💨${Math.round(wind)} mph</span>` : ""}</div>
-        <div class="fine">${tip}</div></div>`;
-    };
-    box.innerHTML = slot(s.leave, "🚗 Drive to work") + slot(s.homeTime, "🏠 Drive home");
+  // ---------------------------------------------------------------- commute: predicted drive times
+  // Uses TomTom routing (free key, saved only in this browser) with historic + live traffic
+  // for your next drive to work and drive home. Addresses and key never leave this browser
+  // except in the request to TomTom itself.
+  let DRIVE = store.get("driveCache", null);
+  const hhmmTo12 = (hhmm) => { const [H, M] = hhmm.split(":").map(Number); return `${H % 12 || 12}:${String(M || 0).padStart(2, "0")} ${H < 12 ? "AM" : "PM"}`; };
+  // A clock time in the dashboard's time zone -> real instant (handles daylight saving)
+  function zonedInstant(ymdStr, hh, mm) {
+    const [y, m, d] = ymdStr.split("-").map(Number);
+    let t = Date.UTC(y, m - 1, d, hh + 6, mm);
+    for (let k = 0; k < 2; k++) {
+      const parts = new Intl.DateTimeFormat("en-US", { timeZone: TZ, hour: "numeric", minute: "numeric", hour12: false, year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date(t));
+      const g = Object.fromEntries(parts.map((p) => [p.type, p.value]));
+      const got = Date.UTC(+g.year, +g.month - 1, +g.day, +g.hour % 24, +g.minute);
+      t += Date.UTC(y, m - 1, d, hh, mm) - got;
+    }
+    return new Date(t);
   }
+  // Next upcoming drive at hh:mm (today, or tomorrow once it's 20+ minutes past)
+  function nextDrive(hhmm) {
+    const [hh, mm] = hhmm.split(":").map(Number);
+    let day = todayYmd(), at = zonedInstant(day, hh, mm);
+    if (Date.now() - at.getTime() > 20 * 60000) { day = addDays(day, 1); at = zonedInstant(day, hh, mm); }
+    return { at, day, label: day === todayYmd() ? "Today" : "Tomorrow" };
+  }
+  async function geocode(addr, key) {
+    const cache = store.get("geo", {});
+    if (cache[addr]) return cache[addr];
+    const L = CFG.location;
+    const r = await fetchJSON(`https://api.tomtom.com/search/2/geocode/${encodeURIComponent(addr)}.json?key=${encodeURIComponent(key)}&countrySet=US&limit=1&lat=${L.latitude}&lon=${L.longitude}`);
+    const pos = r.results?.[0]?.position;
+    if (!pos) throw new Error("Address not found: " + addr);
+    cache[addr] = [pos.lat, pos.lon]; store.set("geo", cache);
+    return cache[addr];
+  }
+  async function route(from, to, at, key) {
+    const live = Math.abs(at.getTime() - Date.now()) < 10 * 60000;
+    const url = `https://api.tomtom.com/routing/1/calculateRoute/${from.join(",")}:${to.join(",")}/json?key=${encodeURIComponent(key)}` +
+      `&traffic=true&travelMode=car&routeType=fastest&computeTravelTimeFor=all&departAt=${live ? "now" : at.toISOString().replace(/\.\d+Z$/, "Z")}`;
+    const sum = (await fetchJSON(url)).routes[0].summary;
+    return { min: Math.round(sum.travelTimeInSeconds / 60), free: Math.round((sum.noTrafficTravelTimeInSeconds ?? sum.travelTimeInSeconds) / 60),
+      typical: sum.historicTrafficTravelTimeInSeconds ? Math.round(sum.historicTrafficTravelTimeInSeconds / 60) : null,
+      miles: sum.lengthInMeters / 1609.34, arrive: sum.arrivalTime, live };
+  }
+  async function loadDrives(force) {
+    const s = settings();
+    if (!s.tomtom || !s.home || !s.work) { DRIVE = null; renderCommute(); return; }
+    const sig = [s.home, s.work, s.leave, s.homeTime].join("|");
+    if (!force && DRIVE && DRIVE.sig === sig && Date.now() - DRIVE.fetched < 10 * 60000) { renderCommute(); return; }
+    try {
+      const [h, w] = await Promise.all([geocode(s.home, s.tomtom), geocode(s.work, s.tomtom)]);
+      const tw = nextDrive(s.leave), th = nextDrive(s.homeTime);
+      const [rw, rh] = await Promise.all([route(h, w, tw.at, s.tomtom), route(w, h, th.at, s.tomtom)]);
+      DRIVE = { sig, fetched: Date.now(), work: { ...rw, ...tw, at: tw.at.toISOString() }, home: { ...rh, ...th, at: th.at.toISOString() } };
+      store.set("driveCache", DRIVE);
+    } catch (e) {
+      console.warn("drive times", e);
+      DRIVE = { sig, fetched: Date.now(), error: String(e.message || e) };
+    }
+    renderCommute(); renderOneLiner();
+  }
+
+  // weather at the hour of a drive
+  function wxAt(iso) {
+    if (!WX?.hourly) return null;
+    const h = WX.hourly, t = new Date(iso).getTime();
+    const i = h.time.findIndex((x) => Math.abs(new Date(x).getTime() - t) < 31 * 60000);
+    if (i < 0) return null;
+    return { i, temp: h.temperature_2m[i], p: h.precipitation_probability[i] ?? 0, w: wmo(h.weather_code[i], h.is_day[i]),
+      wind: h.wind_speed_10m?.[i], gust: h.wind_gusts_10m?.[i] };
+  }
+
+  function renderCommute() {
+    const s = settings(), box = $("commute-tiles");
+    const dir = (from, to) => `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(from)}&destination=${encodeURIComponent(to)}&travelmode=driving`;
+    const haveAddr = s.home && s.work;
+    const tile = (which, label, hhmm, from, to) => {
+      const d = DRIVE && !DRIVE.error ? DRIVE[which] : null;
+      const nd = nextDrive(hhmm);
+      const when = `${nd.label} ${hhmmTo12(hhmm)}`;
+      const wx = wxAt(nd.at.toISOString());
+      let main = `<div class="dt-min muted">—</div>`, sub = "";
+      if (d) {
+        const extra = d.min - d.free;
+        const cls = extra >= 10 ? "bad" : extra >= 5 ? "warn" : "good";
+        const arrive = new Date(d.arrive).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", timeZone: TZ });
+        main = `<div class="dt-min"><b>${d.min}</b> min</div>`;
+        sub = `<div class="dt-sub"><span class="${cls}">${extra <= 1 ? "Light traffic" : `+${extra} min traffic`}</span> · arrive ${arrive}${d.live ? " · live" : ""}</div>`;
+      }
+      const tip = wx ? (wx.temp <= 34 ? "Icy? Leave a few minutes early." : wx.p >= 50 ? "Rain likely. Allow extra time." : (wx.gust ?? 0) >= 30 ? "Gusty winds." : "") : "";
+      const wxLine = wx ? `<div class="dt-wx">${wx.w.icon} ${Math.round(wx.temp)}° · <span class="${wx.p >= 50 ? "bad" : wx.p >= 25 ? "warn" : ""}">💧${wx.p}%</span>${wx.wind != null ? ` · 💨${Math.round(wx.wind)} mph` : ""}${tip ? ` · ${tip}` : ""}</div>` : "";
+      const link = haveAddr ? `<a class="dt-link" href="${dir(from, to)}" target="_blank" rel="noopener">Map ↗</a>` : "";
+      return `<div class="dt"><div class="dt-h"><span>${label}</span><span class="muted">${when}</span>${link}</div>${main}${sub}${wxLine}</div>`;
+    };
+    box.innerHTML = tile("work", "🚗 To work", s.leave, s.home, s.work) + tile("home", "🏠 Home", s.homeTime, s.work, s.home);
+    let note = "";
+    if (!haveAddr || !s.tomtom) note = `To show drive times, add ${[!haveAddr ? "your home & work addresses" : "", !s.tomtom ? "a free TomTom key" : ""].filter(Boolean).join(" and ")} in <a href="#" data-open-settings="settings-commute">⚙ Settings</a>. They stay in this browser only.`;
+    else if (DRIVE?.error) note = `Couldn't get drive times: ${esc(DRIVE.error)}. Check the addresses and key in ⚙ Settings.`;
+    else if (DRIVE) note = `Predicted from TomTom traffic patterns · updated ${fmt.ago(new Date(DRIVE.fetched).toISOString())}`;
+    $("commute-note").innerHTML = note;
+    const sum = $("card-commute-sum");
+    if (sum) sum.textContent = DRIVE?.work ? `To work ${DRIVE.work.min} min · Home ${DRIVE.home.min} min` : "Drive times";
+  }
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest("[data-open-settings]"); if (!a) return;
+    e.preventDefault(); openSettings(a.dataset.openSettings);
+  });
 
   // Live weather map (Windy.com embed). Loads on demand to keep phones fast.
   function windyUrl(ov) {
@@ -716,16 +800,6 @@
   renderFeeSettings();
 
   // ---------------------------------------------------------------- commute + links
-  function renderCommuteLinks() {
-    const s = settings();
-    const dir = (from, to) => `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(from)}&destination=${encodeURIComponent(to)}&travelmode=driving`;
-    const ok = s.home && s.work;
-    $("route-work").href = ok ? dir(s.home, s.work) : "#";
-    $("route-home").href = ok ? dir(s.work, s.home) : "#";
-    $("route-work").classList.toggle("hidden", !ok);
-    $("route-home").classList.toggle("hidden", !ok);
-    $("commute-note").textContent = ok ? "Routes open in Google Maps with live traffic." : "Add your home and work addresses in Settings for one-tap routes. They stay in this browser only.";
-  }
   function renderLinks() {
     const links = parseLines(settings().links).filter(([, u]) => /^https?:\/\//i.test(u || ""));
     $("quick-links").innerHTML = links.map(([n, u]) => {
@@ -775,6 +849,12 @@
       const when = b.days === 0 ? "this very day" : "on the morrow";
       add(3, /pay/i.test(b.name) ? "💰" : "🧾", /pay/i.test(b.name) ? `Rejoice! Thy wages arrive ${when}.` : `Mind thou: ${b.name} cometh due ${when}.`);
     });
+    // 4b. heavy traffic on an upcoming drive (within 3 hours)
+    if (DRIVE && !DRIVE.error) for (const [k, lbl] of [["work", "the road to thy labors"], ["home", "the road homeward"]]) {
+      const d = DRIVE[k]; if (!d) continue;
+      const soon = new Date(d.at).getTime() - Date.now();
+      if (soon > -20 * 60000 && soon < 3 * 3600000 && d.min - d.free >= 10) add(2, "🚦", `Beware, ${lbl} is choked: ${d.min} minutes, ${d.min - d.free} more than is usual. Depart early.`);
+    }
     // 5. transfer day
     if ((CFG.work_schedule?.transfer_days || []).includes(weekdayOf(t))) add(4, "🚚", "'Tis a day of transfers betwixt thy warehouses.");
     // 6. strong gas call only
@@ -826,7 +906,7 @@
   function openSettings(sectionId) {
     const s = settings();
     form.theme.value = store.get("theme", "auto"); form.vol.value = store.get("musicVol", 40);
-    form.name.value = s.name; form.tank.value = s.tank; form.leave.value = s.leave; form.home_time.value = s.homeTime; form.home.value = s.home; form.work.value = s.work;
+    form.name.value = s.name; form.tank.value = s.tank; form.leave.value = s.leave; form.tomtom.value = s.tomtom; form.home_time.value = s.homeTime; form.home.value = s.home; form.work.value = s.work;
     form.bills.value = s.bills;
     form.countdowns.value = s.countdowns ?? (CFG.countdowns || []).map((c) => `${c.label} | ${c.date}`).join("\n");
     form.links.value = s.links; form.bg.value = s.bg;
@@ -838,11 +918,13 @@
   // Save whenever the settings window closes (Save, Close, or Esc) so nothing is lost
   dlg.addEventListener("close", () => saveSettings());
   function saveSettings() {
+    setTimeout(() => loadDrives(true), 50);
     store.set("name", form.name.value.trim());
     store.set("theme", form.theme.value);
     store.set("musicVol", +form.vol.value); $("music-vol").value = form.vol.value; window.DDMusic && DDMusic.setVolume(form.vol.value / 100);
     store.set("tank", parseFloat(form.tank.value) || 15);
     store.set("leave", form.leave.value || "05:30");
+    store.set("tomtom", form.tomtom.value.trim());
     store.set("homeTime", form.home_time.value || "17:00");
     store.set("home", form.home.value.trim());
     store.set("work", form.work.value.trim());
@@ -966,7 +1048,7 @@
   function renderAll() {
     tickClock(); applyTheme(); renderTransfer(); renderReminders(); renderBills(); renderCountdowns();
     renderGas(); renderSports(); renderGolf(); renderNews(); renderHebWeek(); renderMarkets();
-    renderWatch(); renderCommuteLinks(); renderLinks(); renderWeather(); renderCommute(); renderAlerts(); renderOneLiner(); renderSummaries();
+    renderWatch(); renderLinks(); renderWeather(); renderCommute(); renderAlerts(); renderOneLiner(); renderSummaries();
     $("feed-updated").textContent = FEED?.generated ? `Data updated ${fmt.ago(FEED.generated)}` : "Waiting for the first data update";
   }
   async function loadFeed() {
@@ -985,7 +1067,8 @@
     setupMusic();
     setupApp();
     setupMap();
-    await Promise.allSettled([loadFeed(), loadWeather()]);
+    await Promise.allSettled([loadFeed(), loadWeather(), loadDrives()]);
+    setInterval(() => loadDrives(), 15 * 60 * 1000);
     setInterval(tickClock, 15000);
     setInterval(loadFeed, 10 * 60 * 1000);
     setInterval(loadWeather, 15 * 60 * 1000);

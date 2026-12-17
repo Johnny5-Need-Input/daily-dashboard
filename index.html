@@ -76,7 +76,6 @@
               <div class="chips" id="wx-chips"></div>
             </div>
           </div>
-          <div class="wx-commute" id="wx-commute"></div>
           <div class="wx-hourly" id="wx-hourly"></div>
           <div class="wx-daily" id="wx-daily"></div>
         </div>
@@ -92,6 +91,14 @@
           <div class="fine">Map by <a href="https://www.windy.com/" target="_blank" rel="noopener">Windy.com</a> · tap ▶ on the map to play the loop</div>
         </div>
       </div>
+    </article>
+
+    <!-- Commute -->
+    <article class="card" id="card-commute">
+      <div class="card-head"><h2>Commute</h2><span class="meta">Drive times with traffic</span></div>
+      <div class="drive-tiles" id="commute-tiles"></div>
+      <p class="fine" id="commute-note"></p>
+      <div class="mini-links"><a target="_blank" rel="noopener" href="https://its.txdot.gov/its/District/SAT/cameras">Traffic cameras ↗</a> · <a target="_blank" rel="noopener" href="https://drivetexas.org/">Road conditions ↗</a></div>
     </article>
 
     <!-- Gas -->
@@ -194,17 +201,6 @@
     </article>
 
     <!-- Commute -->
-    <article class="card collapsible" id="card-commute">
-      <div class="card-head"><h2>Commute &amp; traffic</h2></div>
-      <div class="link-row col">
-        <a class="btn" id="route-work" target="_blank" rel="noopener" href="#">Route to work</a>
-        <a class="btn ghost" id="route-home" target="_blank" rel="noopener" href="#">Route home</a>
-        <a class="btn ghost" target="_blank" rel="noopener" href="https://its.txdot.gov/its/District/SAT/cameras">TransGuide traffic cameras</a>
-        <a class="btn ghost" target="_blank" rel="noopener" href="https://drivetexas.org/">DriveTexas road conditions</a>
-      </div>
-      <p class="muted small" id="commute-note"></p>
-    </article>
-
     <!-- H-E-B -->
     <article class="card collapsible" id="card-heb">
       <div class="card-head"><h2>H-E-B deals</h2><span class="meta">New ad every Wednesday</span></div>
@@ -256,10 +252,11 @@
         <label>Usually head home at <input name="home_time" type="time"></label>
       </fieldset>
 
-      <fieldset>
+      <fieldset id="settings-commute">
         <legend>Commute</legend>
         <label>Home address <input name="home" maxlength="200" placeholder="Only stored in this browser"></label>
         <label>Work address <input name="work" maxlength="200"></label>
+        <label>TomTom key (free, for drive times) <input name="tomtom" maxlength="80" autocomplete="off" spellcheck="false" placeholder="Paste your TomTom API key"></label>
       </fieldset>
 
       <fieldset id="settings-bills">
