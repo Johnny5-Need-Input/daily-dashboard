@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-18T07:53:00+00:00",
+ "generated": "2026-12-18T08:40:48+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-18T07:53:00+00:00",
+  "updated": "2026-12-18T08:40:48+00:00",
   "state": {
    "regular": 2.9473,
    "midgrade": 3.4869,
@@ -39,57 +39,237 @@
  "news": [
   {
    "label": "San Antonio",
-   "items": [],
-   "error": true
+   "items": [
+    {
+     "title": "AMBER Alert Issued for Two Missing 14-Year-Old Girls in San Antonio",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdUtneURDcEt6N1laRjhudUpvNGNYZXRsM1dsczhYczJkWGRHWkJGUHY3dzdlMHY2cmF5ellnaEZHanRqd1lSOG9HVzFZZUtTWjhUSTF2V0ZNa0p4eE5keGJHOEdwZTFwTHhLZk1KMzRvSG1XRFNsY1Q0cU9ZU09sclV2cFk1SVBZMFNoUS1POUl1emdCZFJHWnY0YWpiNlJzejZ3OHlGUGxPWWlncUZaTnRJVFlHQWwwcWtWSGI2T0IzeEwyLUxEWmlrTlRmUUc1SGgwbldWN00tY3JK?oc=5",
+     "source": "News Radio 1200 WOAI",
+     "published": "2026-12-18T07:27:26+00:00"
+    },
+    {
+     "title": "USAA Ascent Scholars Program prepares students for technology careers",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM3Mwc2k4TDd0TC1ZdEk1QzJtNzl2NVRNV1dPNmFpdVBIdXVsMm54c1NVd3kxQ3hwbjNZbEZSdEUyclBJN0lyWGZLcU5tMHVoWDFkYnoyLU5aeGNEOEs2Vm42R1Vha2ZOdjlCaG1TNm9VWl9tVzZXeTBFVkRCZ00zaU8tRmFGa19lM1Z2cW4tZi1rY2V4cG1Wd0dPTFpudnJRbEE?oc=5",
+     "source": "UT San Antonio Today",
+     "published": "2026-12-18T07:19:16+00:00"
+    },
+    {
+     "title": "Pitt finds Final Four breakthrough in San Antonio, beating Wisconsin",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS1pUUndBdks0VTY2S1RLZGxkV2hsT1BRdmlOTDBYR3ZnQ3VZX2tteGlWdlhCNFdrUzREcFROOFd4VmkyTU9rTF96Z1U3TUxzREFoWVlnbkVacXN1ZFE5OWtYQnJjSXQwS3FkcGZscy01QVJRXzVqSTBPMHY3OGZ6eUpSYmlWTWt6SlRMS01XZGJqM2ROcDY3Z3ZrZUJwbG1jdzFJRw?oc=5",
+     "source": "San Antonio Express-News",
+     "published": "2026-12-18T05:57:32+00:00"
+    }
+   ]
   },
   {
    "label": "Bruins",
-   "items": [],
-   "error": true
+   "items": [
+    {
+     "title": "1 extremely early Bruins trade target before 2027 NHL trade deadline",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLWtaNHpEd0pKSU5ZcDVzMndyQ2JNM2FhNjVBN1Z1SEtWWFo1WjJsc29TREZRVVF3b2swSTA3b0lVbU5oWml0dlVuMklxR1N4MWZrcWVOamx4NFI0T3o4enFQU0dQMWtHeU9XQldFR1dvR29ZM1NuLTV6VV9uY3VPc2d0b2xTY1hKanBr?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-18T06:55:00+00:00"
+    },
+    {
+     "title": "Blues open with three quick goals, defeat Bruins to end four-game skid",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZTRTUVdVTE1YMnhvcUpQSUktUUE0cHoycVktVGV4bTRfeW1pcWRDSVRsYllwRENsbERhd2RVSllqWGs0Q0QxUmhkcC1MRDVpOEhHZjZyU3ZidUc1NFZ6ZkQ1S1RfMnRDRTg3cGRmVzJfNzJfMkhFTXZPTF85dWhqRGU0MkE0ZlIz?oc=5",
+     "source": "NHL.com",
+     "published": "2026-12-18T06:38:11+00:00"
+    },
+    {
+     "title": "Bruins coach benches center who has \u2018to be better,\u2019 pulls Jeremy Swayman",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdGNJblhOMGV3TGJPVXZ4dkRWdW4zTE5wTURQekhUZDJKT1RtSWhzYXdtRkdxa0E2RHJuSWJEVFZkUWlxeFdBUnRVQVNYanVDUTZBU0EwUml3S2NiZnNCOG1EcmhyeFczMnR5ck9wSWtaWFV3cVdtZklMM0F3RndNaFA5R2J2dTVaRjFOY0xMbThVdVA0d2pRakIwRDlpZ1FBV1d1TGF3V0hwc19ZczlDcEhsbEw?oc=5",
+     "source": "MassLive.com",
+     "published": "2026-12-18T06:34:00+00:00"
+    }
+   ]
   },
   {
    "label": "Spurs",
-   "items": [],
-   "error": true
+   "items": [
+    {
+     "title": "Game Preview: San Antonio Spurs vs. Chicago Bulls",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdHhvRDdCR3R4RnhBamo5SVhjRmlaQVlSS1BaUHEtVXpuNWlDS1BYU28yLVpIYXZVcEJyN0FGNVQ4UHhiQVJCMEprZmpmbTV3U0w3eWs5R1d5WkVMTFZGZTFsa18wOG9NWHZ2ZzQ1T214U0tWZzZLcDdvM09Wbi15VEJsREtvTkk5TWxoS0pZYUd2UXEzSXNoTU1OQWFiSHAtSUM5QklSaWNrdw?oc=5",
+     "source": "Pounding The Rock",
+     "published": "2026-12-18T08:00:00+00:00"
+    },
+    {
+     "title": "Where to watch Spurs vs. Bulls today: Channel, live stream, time, TV schedule for Friday NBA game",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdXZpY1NtWkRadjRzdHAzRHVqNEdscVd0WUhlM0dYNE44TzREeWtEdmdHQ2U0UmhMdWxDM0pQcHhocEt0RGRwSUVveHYxYVRMc3BuOEozN1BpdEhWaDM4SkpKSzRjQ0NTZEpnX3VZMENQX1dXZTlOQ3R2dW9HZDByVVh2V1FVZw?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-18T07:30:00+00:00"
+    },
+    {
+     "title": "Bulls vs Spurs Game Overview, Stats, Injuries, Records - NBA Game on December 18, 2026",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wSW5Kenc5ZVdlcG1kcy00MnFqajZMOUNCRllYQmVaRk4yV0JlNEZET0YwVVdrS2JDTHpFRnNGUEJkMGlyY1otTkxUVVplMkQ5V3lGc2xRWWpwQUpQVnBYNjFGWllZYlloWlE?oc=5",
+     "source": "Covers.com",
+     "published": "2026-12-18T06:48:30+00:00"
+    }
+   ]
   },
   {
    "label": "Cowboys",
-   "items": [],
-   "error": true
+   "items": [
+    {
+     "title": "Cowboys Legend Troy Aikman Shares Rough Reality for Jerry Jones",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeVZhMkhKOVZqSnhWc1QzN1ZqN3BZUWphbjk0a19ncDN0b1hvd1BCNVlqaFRhdnJxMmVnR3VPZEhLa1NCci1JeWozQzVCdXlVNlhyN1NIallpRnhtUTgtMndwRzRsQ2lzLVZBdjg0ODh1djNSTGEwdzQ5TjdBUkFqQ1c3aHlGcC1tdE1oSnVtSQ?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-18T08:01:51+00:00"
+    },
+    {
+     "title": "Cowboys\u2019 Sorensen Explains How Snap Counts Shape His Units",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUTgwb2pUeDFZaEZ2Z1VFVk9sOU85UFdkd3QwSnIwQnNMMF9zbzQ2SW1mTE45YlBvdGR5bzd4NEppNE9KQU1rUUI1ckxrNnVmMnI2RDRXeDA5dHVBNDVRNHJmSk9ySW9ZN0JMbWZESmx3VFN2bVpIbXRZTVd2dDNmZHozNXlrTGpUQ2llMlJndUV3dUg1Qnd2aUpRWQ?oc=5",
+     "source": "Dallas Hoops Journal",
+     "published": "2026-12-18T07:04:06+00:00"
+    },
+    {
+     "title": "Cowboys\u2019 Sorensen Takes Blame For Kicking To Rashid Shaheed",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUGVsQmVyLUgwaFhNcmtEd0I1bGRKWUFBamdPXzFnblh3VFdhREVnUy1lNThGU09oQXRCU3hVbUNBSnVpTlZnWUJWQXF0Qm1YaUpKTDVUUGFJdXAyUG9tVW5Da25KQkhwOE5vZ0Foa0hCSmk4MGkzdWRFUXdfUlZiM2thTVlXQTJwMFZYUFJsb19ER1E?oc=5",
+     "source": "Dallas Hoops Journal",
+     "published": "2026-12-18T07:03:49+00:00"
+    }
+   ]
   },
   {
    "label": "Notre Dame",
-   "items": [],
-   "error": true
+   "items": [
+    {
+     "title": "How I'd Solve Some Of College Football's Most Pressing Issues",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWHZXUThuODY3UnZJU2lSay1iaXdJLVVUYkJocXlBWS1NZlZlQW13TWZiaWs3MnpYcXg5Z28xUjRaRmZkZUJqYTIzdzlqRG9fSWFCa05Zcl9NOVhDcU1PNGVOQ2JQclpDQnVfZXE3bjYwa05HcEVNcl81RkVWUG1qVUhLUi1UbW5mSk5uNTdwbmptOXZmZjNJYTFKT3Q?oc=5",
+     "source": "Sports Illustrated",
+     "published": "2026-12-18T06:55:41+00:00"
+    },
+    {
+     "title": "Local calendar",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMzFWaWdRT0FKU0dqUHNoeFZldGtfVmozdWEzSmZCdENEc3NNck1FSmdJU3pOVHNTcDgtVzRFNWRVb2N0Y1ZuUmFqRFU5a0F2WERtbFlMbDZEcGhoT0pZbHlkUzdPcTdVeGJkSDhPcDZXMTRVaDZKMC15R21KbFN3Uk9RYmNOb21URndVTDZBblZVdlhOYzdhcjExTXRjdmhXTXFXOFkycGF5d2lPbXQ1TmY1bm5UOWRXSjVFM0x3?oc=5",
+     "source": "Daily Gate City",
+     "published": "2026-12-18T06:00:00+00:00"
+    },
+    {
+     "title": "NOTRE DAME WBB: Notre Dame will face two of the best teams in the country in Las Vegas",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUVJ4UzJXczhsUnZQR3Q3eEhPUG5tdUl1a0JERHh3Z3ZWTUphanVzMU41dmJyWmFtWkZKZDZ0bm5tanIyaW1XZU15OXFHNGI5d3ROWTk3YmZEZU9vVWZ0a2ZnUVdSN1pZZXM1MU5LRHptZkFhcW0wUzhhcGdBYmtoelFKX1ZxTHo3SmtIckJ6blpISlp3ZWNsVmFvYTJyMDVuWkhTa2dZUTNvSDFaTVM2VUs1bE4yNzhMd3kzQVJabXVCTXRaLUJoSmpDSXl3S05Kb2E2WlI3MEZ4Vi12YUxBOFZ4cWdnSGE4VEd0dQ?oc=5",
+     "source": "Goshen News",
+     "published": "2026-12-18T05:15:00+00:00"
+    }
+   ]
   },
   {
    "label": "Golf",
-   "items": [],
-   "error": true
+   "items": [
+    {
+     "title": "Golf's 2026 awards: Have you say as Ryan Fox joins Sky Sports Golf podcast team to debate biggest moments of the year",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMk0wWTN3SU5EQnhfdGxtSmF6QUlzcnZMdk1pamtsWjF5bHFmX1FNNFp6a2VlUW9SbXNDX1BYblFIU0o2eUZYZDJ6aWNfOW9zWmk5WW5GamNOYXNnUGwyanFQN2NYM3JoVDNvS3hpNTFJalJkR3VleUhpMU5wSFpxT2QxNXNOZ2dPMGt6UHo2SEFpMHpONTRtMmhBclZ1THp0U3M3MVA4S0IzdGw3WGR3Rm0wSE11SnczXzE2UEJjMTEzcHdRX2ZXQ29EWWtqdUgwS0plTW1WU0ZJU3NxNzdVZndEd2FPX2dvd1d6MFNBbm5NQQ?oc=5",
+     "source": "Sky Sports",
+     "published": "2026-12-18T06:01:40+00:00"
+    },
+    {
+     "title": "Scottie Scheffler Refused to Vote for PGA Tour Player of the Year, Then Won It Again",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TTjJpRzJRelNRQjFQNC0yWk5wRlBOMHpyNmIxdDhOUmdQTE9XNnE1VDgtU3Z4YmFRaEU5TWVkbzBVUUlvSDhhdXpoZ0hFd21nLVExaDlLZXd3LXBYMXk5dGdHUlNYQ091MnpPczFiN1g?oc=5",
+     "source": "ziregolf.com",
+     "published": "2026-12-18T05:52:43+00:00"
+    },
+    {
+     "title": "Professional Golf: Jones regroups by winning Asher Tour's Napa Open",
+     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQQ0g5a3c5dXQza181TkdfOHJGUW1xYXFkOFdOZ0pqVV9PNGhyQUtaZkdhRTd5Y3lJbDY1UEsxZV9ocFQ4T2xObjNCRmQ1NjlKWlJKeDFibk9MTldDdmJsc1JiZVdhenF4VFhLQkw4M0FERlpuUDZBVHFjdTNwZU1VWVViU2d4Y0FjY21tQlFLT2tNb216U0wtQlBEbk9zX0xXeWRUY0c3NGxFVzg4UDh6ZmtjMDdJWFc1bDlWaFZOTFhreTAyVDFaQzY5MnFGbU94aGpHS0NwdjhfN1hkdlBtamlWYy1BR2VDSGdOZ0lIUEtvR19weVVTMzlzVWdTTDNYbWRwV29vOFY0NXpTRUZLZFMybjI?oc=5",
+     "source": "The Napa Valley Register",
+     "published": "2026-12-18T03:49:00+00:00"
+    }
+   ]
   }
  ],
  "collectibles": [
   {
    "label": "NECA",
-   "items": [],
-   "error": true
+   "items": [
+    {
+     "title": "Shin Godzilla Joins Bandai's Monstrous Godziburst Action Figure Line",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS24zcnhpZVdraVRnQjRKQXFzSV9HQ0xJamZ3WDFPYmYwWGlKMDFEUExHZlRKT2FZX1VUdDFTZTBXSHU2ZFFUdXRwMzROVmFxWWRscEFwajRDNzJ2dDdJZ1lKUEt3bFlYMEM3T0JrWm5pWmFEZkFTclVfcUJjVVZ5T0l5ck1SOXZpeUUtc2Z1MWFxbFFaUEdpRzloVjZrWkJqdksyb2NQa3Z2dw?oc=5",
+     "source": "Bleeding Cool News",
+     "published": "2026-12-17T20:22:09+00:00"
+    },
+    {
+     "title": "How Movie Posters and Collectibles Are Giving Fans Access to Exclusive Video Content",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRFB3NkczMlRIbVctVXY5WFF6bFdCcHppS2FRMU1HeVoxYzgyMjRqY3R1T2s3MTZ6QzFtalZXTWtIdFIzRWVRWnRVeTRueWZYM05ncVhlYTkycVd2NXRTdjJyeWVROV9PUjlITV92RHVCZmVMSUdlejhreVBhNGNJRVVtVXpfUHJzM1NiSzdQOEUyQTBMZ2ZQSFZBb21zazZScE5ySHpsN3l2U0dUbkU3UU1kNEhiMmc?oc=5",
+     "source": "Nerdbot",
+     "published": "2026-12-17T19:07:17+00:00"
+    },
+    {
+     "title": "NECA Brings Horror to Playtime with New \u2018Buddy\u2019 Collectibles",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFUzlla1NIck4tWU93VjFzNFlxb3kwQi10b1c3V2FZcW12NHlka0lsUlY2aklHQmwyWXFXVVpmNzRrMC1vZlRFMG1WeDhWd1E?oc=5",
+     "source": "The Toy Book",
+     "published": "2026-12-17T15:51:07+00:00"
+    }
+   ]
   },
   {
    "label": "NECA reveals",
-   "items": [],
-   "error": true
+   "items": [
+    {
+     "title": "NECA Reveals Ultimate Buddy the Unicorn 7-Inch Action Figure From the Horror Movie \"Buddy\"",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05T3lYVUpvbkR0QXFUYk9BV2xHTW1ZSnd6ZUhNQ3p6a0JIM1FVby1JalRwQU9XMG1mMWtMMDViX1dJSTF6X1V1WUpvZGtvLUVr?oc=5",
+     "source": "\u73a9\u5177\u4eba TOY PEOPLE",
+     "published": "2026-12-17T02:47:11+00:00"
+    }
+   ]
   },
   {
    "label": "Collectibles",
-   "items": [],
-   "error": true
+   "items": [
+    {
+     "title": "Toys of the Week Featuring Final Fantasy VII, Hatsune Miku, Chainsaw Man The Movie Reze Arc & More!",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUTVjejc4Y3NwT0dTM0RUTlNSVjJVQWE2Z0VMSTlvVDJTTXNCcWRWdDk2OEVpcUNHaFZDbDd2X3F0X1pYMEthRFl4NUZJYmhXT3R5dkhqTXFISExlajlNdU5sRUU5WEpWVFFZNTdOeFdZQk9KenFBUVpqekdWVVZCdGlNQ0h0Yld5VWxHWDRoNURGYVl2SVpaRDdjNWtKdzZpMGlRbGdVOW5KbHZLMlNyalluaUxITG8?oc=5",
+     "source": "Playasia Blog",
+     "published": "2026-12-18T06:31:30+00:00"
+    },
+    {
+     "title": "Card Shows Draw 750 Vendors to Arizona and Los Angeles Stadiums",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEbi1zY2RCM01uOGFQTlN5OFlxclJZdDJOMllJREhxR1lvVWJ5cy1xVmVkRG5MQlNtcnZ2X2d5RFhvRE1SV2h1UUwwMDd6WWk1bmJ5NVN5bWFzMThSWUdj?oc=5",
+     "source": "cwibc.co.id",
+     "published": "2026-12-18T01:47:01+00:00"
+    },
+    {
+     "title": "Card Shows Expand Into Major Stadium Events in Arizona and Los Angeles",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwZVdzanpQb2V2dUVMR2NZRVZNdkdfMnBOQV90amtnUGVKNzl3RUZ6b21tY1MwNVdUVHlLYXQ1aU4xZHNFVXZJdHYxUEphR2Z4VEhQaEJ5SURudUFZVHh2WQ?oc=5",
+     "source": "Peradaban.id",
+     "published": "2026-12-18T01:38:42+00:00"
+    }
+   ]
   }
  ],
  "heb": [
   {
    "label": "H-E-B",
-   "items": [],
-   "error": true
+   "items": [
+    {
+     "title": "H-E-B plans $6.6 million makeover for seven San Antonio-area stores",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdU9pbGVCcUdjZEhfVVdnTlE2ZFFzY3NIckhVQ0s3WEhPa19nejF1ZTB0OEJTX3R4d2FHdy1ESE96ZkExRUlwSzRaSDBQY092bGtBWjFUTWtlNEtXQWtGT24yTHhKeUs4RjZpSnpGWWE3WElvT1I4MFhSQ3JXS3ZwbENRMGwyQW9kNFFyQUluVlpmcW52N3Jra2tiQm15RzFnX2tDSXRFLUJkNW85UGdBLWtYaWxLUnhtWm14XzNpTUJpNTJVcnJIdlA1NFVfc1BuWFhtQXhLV1p6d2FqN0FiMklab3Q5RlFUOEE?oc=5",
+     "source": "WOAI",
+     "published": "2026-12-18T00:38:48+00:00"
+    },
+    {
+     "title": "Holiday playoff surprise: H-E-B and Hook \u2019Em pick up the tab for shoppers",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQS1TTjNwQ3MyRGJNTnNEWlBnem9yeFBSVnZMRkVpMzY0dUVpMG84VUIyLUNkcjh3M2htbVFEZjFIaHRxUW51UjREMWlsTjBOWFJHOFBsbWdVNVNRbzNuZ2FxT1JSckFFZ3Zwa29UcFFfeFZqOF9hTlNxTzZJYmlERG1yMXVDSWZoczlXSmZnU3pDeDZSXzlUSEVPTzNkUkd4Y1NSeUVQaw?oc=5",
+     "source": "KEYE",
+     "published": "2026-12-17T23:30:22+00:00"
+    },
+    {
+     "title": "H-E-B Feast of Sharing, Snow Day of Play & Christmas: This Week in San Antonio",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWjE0Si1VTDYtLTZhNm8xbEJUZ2lBWGkxMERBdS1TYWFfQVBNamdyNTdvY0pQcFdqMWhTbGNwZVdSUmoxajVSUzdkMnRhdXN0dWZzWDFSUUY4WFBTNEhYbFlqRnFxbVExX2Z3el84dHRKamZfWmQ1eUlqOEwwTWlVLTIwYlNJYUVZWlNJWnlfYzJubVJXdHlDVkZMdGs4djVaVWxNaEdQSW8zRWdMSUpXWF9HVnFFZ1FqSGRCMnVDTGR6QURYVXdYOGtOdHhwUjlqMk1KY1pOTW14MVFhTkdzVlNsaw?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2026-12-17T15:37:30+00:00"
+    },
+    {
+     "title": "H-E-B Expands North Texas Footprint",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93cWNFOUFuZXhSQmFKcEU4bHJIeERTZW9lU0tvXzJXeFZWOTk0ZE5oZ2xKazEzdUZiNWFwUjhlcUNNWUM1c29qTjIxcmxQbWp4U2xrcW80eG5OMlJHZTZyOGdUUUI4blhKLUVfQWN4R3ZYbEU?oc=5",
+     "source": "Realty News Report",
+     "published": "2026-12-17T15:20:04+00:00"
+    },
+    {
+     "title": "5-year-old boy hit by vehicle after riding scooter into street",
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTmY1b2VYNlFFc1M0bjl6LUt6OGs3bTU5TnpoTzZVbkdJaTRfY2JLVHFkMWdUUG5idmJWTFZLMklvQkQtMnhxbkZROFZhdWtNN0hZWTRiT21UX3ZUZUUzeEhLOUVTZmtRZDNIX3BMamhGTkV1RWtHc3RuZnFlZEhubC1BX1NCam9vbHdUZVpyYXdwUVVINnJCUGRMUDhEYnRZeTZCR19RUlMtMjVWODI0bzV3bXdlNXM3X19yQ2cySm5vUHRSN2RMNS1td3BhSXpMbS1mZTFJcWd3ekREa2VmZXc5TG1SVnR0WHAzbjRlY1RKaURfYjM2OFV2SGpOLW9uR0g3Szh3?oc=5",
+     "source": "KABB",
+     "published": "2026-12-17T11:59:46+00:00"
+    }
+   ]
   }
  ],
  "teams": [
@@ -392,13 +572,61 @@
  "golf_news": [
   {
    "label": "Golf",
-   "items": [],
-   "error": true
+   "items": [
+    {
+     "title": "Golf's 2026 awards: Have you say as Ryan Fox joins Sky Sports Golf podcast team to debate biggest moments of the year",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMk0wWTN3SU5EQnhfdGxtSmF6QUlzcnZMdk1pamtsWjF5bHFmX1FNNFp6a2VlUW9SbXNDX1BYblFIU0o2eUZYZDJ6aWNfOW9zWmk5WW5GamNOYXNnUGwyanFQN2NYM3JoVDNvS3hpNTFJalJkR3VleUhpMU5wSFpxT2QxNXNOZ2dPMGt6UHo2SEFpMHpONTRtMmhBclZ1THp0U3M3MVA4S0IzdGw3WGR3Rm0wSE11SnczXzE2UEJjMTEzcHdRX2ZXQ29EWWtqdUgwS0plTW1WU0ZJU3NxNzdVZndEd2FPX2dvd1d6MFNBbm5NQQ?oc=5",
+     "source": "Sky Sports",
+     "published": "2026-12-18T06:01:40+00:00"
+    },
+    {
+     "title": "Valpo Men\u2019s Golf Alums Caleb VanArragon, Anthony Delisanti to Compete on 2027 Korn Ferry Tour",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOekRJaERCQ1cwWWhVVldzUTJxQ21xQ3FkZ2ZBaVZOYld0Q3FTUmdiY01ROHBaTFFKOWxzdFh3WjB1M2gxVEdCVDItT3lRYmxsZDk0N0l5X2JGdTVOU3dMQ01YajN4T3QzOUNvc2Nvd0R3cm9wdGRhc0hpNk5lVE1IN0hmY1o0Mk9McnFZcWMyVjZNT3RMZkZwbjRSVXRmOEhBS0lLQ3c4dk9aSUJ0YTlWaS1ZcGcwMnZ2TEsyd1VKdWpCR2NPSFFsc0dDc3VDdl9nakJ1TTU0TnJOd2VackU3T2stNA?oc=5",
+     "source": "Valpo Athletics",
+     "published": "2026-12-18T03:20:57+00:00"
+    },
+    {
+     "title": "Vijay Singh Went From a 1985 Disqualification to Replacing Tiger Woods at No. 1",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZHlDb0RxRTBGd2RqLXFBMEdYQ0VXQ1V0dXhBa2R0dWFTdGY0OTBWZTNmM2M4VGtmekNWQTY1Z3VBVm92ZXg4cjFLSnFnd1ZjQ3R5YVFDdkNQNFdRLWhDOUctNDMwM1hfUE4yeXJvUjd6N0VqcVdwcTNNaG1HY2VHZllsT0N3LXVzbVgwRFFxLS1ydzVLMGk4?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-18T02:17:00+00:00"
+    },
+    {
+     "title": "Patrick Reed to make PGA Tour return at The American Express and The Sentry",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR1prVVJzdG1VdjVReWdJN1pBU1FYWldNc3JxOGlwWWZJM2N6SFB3UHdkSHlCbFZ6WlAwWXFDMlZLaDlUeVNWNUkya2tmOTgwNmtHLUFEaDM3emhvSlJhNmdCdHZlSVAzbmYwWFhBTGtibjNvZXVfNkg0SF9NSjBtUXlNd2xrODZmcE5wRDBpYzh1bF9YRXExRUNNLVpKZXhFbExGYnZQVC0xcmpLRG9vUzBqWGVacDdPTXlSOUo4WjZDalVKbkloQ0tVTkFEN1Y1YkE?oc=5",
+     "source": "The Straits Times",
+     "published": "2026-12-18T01:59:00+00:00"
+    }
+   ]
   },
   {
    "label": "Optum Golf Games",
-   "items": [],
-   "error": true
+   "items": [
+    {
+     "title": "Donald Trump struggles with another ceremonial coin toss as Scottie Scheffler and Rory McIlroy watch during golf tournament in Florida",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcndlcHljRjQ5S05xUDFqSzZzaVNEZ3kzVDlQTzRnYUxxM1pmb1EwRExEd0lVNGc0bDdNeERMaDh2VGxEY09scE5SODVrQ2dOX3ZpZzNINHhQRjlMaDlaU2pZMlRUR1ltMGtNZFRZT1ZpdHNaSUYyZUZ1WF9JdEszQjdCc05lXzIwMGFONnp3?oc=5",
+     "source": "AOL.com",
+     "published": "2026-12-17T19:11:31+00:00"
+    },
+    {
+     "title": "Rory McIlroy hits ridiculous shot with putter from 150 yards at Golf Channel Games",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOazJiQVRudnVGUW1Od0NPQnNxQVJmVVQ0YlNpZk1QQUZzOHhRQVFpT0RkaElzU0poU3N4Q0hTb01OeThsdW54aWFtV1ZjcHhuQ1FPTE1wNF9QYlFsTjFTNEI1OVZad1lSano4M0s1ejItVVUzRW5zWUgtT0pHYUFGaG5Law?oc=5",
+     "source": "AOL.com",
+     "published": "2026-12-17T13:48:28+00:00"
+    },
+    {
+     "title": "Rory McIlroy nearly aces Par 3 using his putter with mind-boggling shot during Golf Channel Games",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WTGhsZmJLeFI2MExmS1VnZWZTcmw1MFFyaWJLOUFMUG4xTUI3N1ZCWGxOaXplWVU0eXlZdDVkNHRoenB2YXFMUHVqcWVrTjU3eW9xSW1lMVFQMG9XUUhFZzdkWGxqMC1IYXFQVmUxTTU1MElaQ0NZd05uR2Y?oc=5",
+     "source": "AOL.com",
+     "published": "2026-12-17T12:56:40+00:00"
+    },
+    {
+     "title": "Haotong Li becomes internet's favorite golfer with Optum Golf Games antics",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX1hINmlId2taNDZpMnRfemhxUFNKQnBlMHhDZEQ2YzRIQUgyeWcyb3hQZG1ZdGZUZW10bmhuYzNyNGNLNmNFOEJxU0RzZnU0dnZsS2FENWdWSWx2WTgxRk5qZWY1eDVyMVZHLXBfOXlHN1UyRzdDeG5kd1Q3a253U0lNTWRiMU5o?oc=5",
+     "source": "AOL.com",
+     "published": "2026-12-17T10:21:01+00:00"
+    }
+   ]
   }
  ],
  "markets": [
@@ -498,9 +726,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 44738.47,
-   "change": -34.065156249998836,
-   "change_pct": -0.07608493941903473,
+   "price": 44581.28,
+   "change": -191.25515625000116,
+   "change_pct": -0.4271707098616304,
    "currency": "USD",
    "spark": [
     59866.3711,
@@ -524,15 +752,15 @@
     44234.3945,
     43988.5391,
     44772.5352,
-    44738.4688
+    44581.2812
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1428.68,
-   "change": -6.558891601562436,
-   "change_pct": -0.45698953950749366,
+   "price": 1429.35,
+   "change": -5.888891601562591,
+   "change_pct": -0.41030741544296234,
    "currency": "USD",
    "spark": [
     1661.0833,
@@ -556,15 +784,15 @@
     1379.5851,
     1358.8394,
     1435.2389,
-    1428.6801
+    1429.35
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7594,
-   "change": -0.0016499858856201532,
-   "change_pct": -0.21680387835499326,
+   "price": 0.7567,
+   "change": -0.004349985885620078,
+   "change_pct": -0.5715768959062627,
    "currency": "USD",
    "spark": [
     0.948,
@@ -588,15 +816,15 @@
     0.7413,
     0.7331,
     0.761,
-    0.7594
+    0.7567
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 55.58,
-   "change": -0.40769378662109546,
-   "change_pct": -0.7281846403155805,
+   "price": 55.32,
+   "change": -0.6676937866210935,
+   "change_pct": -1.192572405582183,
    "currency": "USD",
    "spark": [
     71.5803,
@@ -620,7 +848,7 @@
     54.8685,
     54.1541,
     55.9877,
-    55.58
+    55.32
    ]
   }
  ]
