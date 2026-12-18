@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-18T05:31:58+00:00",
+ "generated": "2026-12-18T06:39:08+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-18T05:31:58+00:00",
+  "updated": "2026-12-18T06:39:09+00:00",
   "state": {
    "regular": 2.9473,
    "midgrade": 3.4869,
@@ -19,7 +19,7 @@
    "week_ago_regular": 2.9309
   },
   "history": {
-   "days": 1,
+   "days": 2,
    "avg_30": 2.958,
    "avg_7": 2.958,
    "min": 2.958,
@@ -27,6 +27,10 @@
    "series": [
     {
      "d": "2026-12-17",
+     "v": 2.958
+    },
+    {
+     "d": "2026-12-18",
      "v": 2.958
     }
    ]
@@ -37,22 +41,22 @@
    "label": "San Antonio",
    "items": [
     {
-     "title": "Badgers take over San Antonio",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORE9fM0NyVHRjNThmX2ZMQ1ZBenVLMThtYW1QNU9DS0VZeExBYll6TGpQR2h1Qjg3elNfU0Y4SUlYaElkazRKZWdnZUVSWnlpSVFaNVFBRm1TZmpCajQ1Q3ZBVGNMc0o3LXg3VjRzcnd4b2xCQnlVNTI5aXYtRGFncHk4WkhDTmhFa2hMY2E5TEtQNWhpQUtmTzlBbUEyaTRZU3hvZUhLUml4QWpDRmVyMQ?oc=5",
-     "source": "Channel 3000",
-     "published": "2026-12-18T04:34:00+00:00"
+     "title": "Pitt finds Final Four breakthrough in San Antonio, beating Wisconsin",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS1pUUndBdks0VTY2S1RLZGxkV2hsT1BRdmlOTDBYR3ZnQ3VZX2tteGlWdlhCNFdrUzREcFROOFd4VmkyTU9rTF96Z1U3TUxzREFoWVlnbkVacXN1ZFE5OWtYQnJjSXQwS3FkcGZscy01QVJRXzVqSTBPMHY3OGZ6eUpSYmlWTWt6SlRMS01XZGJqM2ROcDY3Z3ZrZUJwbG1jdzFJRw?oc=5",
+     "source": "San Antonio Express-News",
+     "published": "2026-12-18T05:57:32+00:00"
     },
     {
-     "title": "AMBER Alert issued for 2 San Antonio teens last seen on Far West Side",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcXFiaEl2RURGTnpkUnA5RlN1MDdxS2dadkpNSUtGc0ExdExmMDI2UERFc1h5b2NIVkF1UGR5dlpsVldYYXhOZXZpU2NpZXVmUll6OGZfa3JDUExManpGOUdpR0JvYnhMOUtreUN5LUtwWmZaR1dHdnBjWjVUN0pWemVmenVzVFN0ZXowX1RHWURqTWQ3U3hudHVxTnZFRGdMZUw4RXlKazZoRWVhTndINUZOVQ?oc=5",
-     "source": "KSAT",
-     "published": "2026-12-18T04:33:34+00:00"
-    },
-    {
-     "title": "San Antonio officials project $25M boost as NCAA Women\u2019s Volleyball Final Four returns",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVmJNU1ZfcmtFWjNzbnExTG54SUpfM1NhdFFVM21UV1pfdWpwTkpoZG1iZl93djVuUDR3RjdEOEZKOFAyS1RWMUV6V0p1bkM3Y0dWWUxrb2NYVmE0cjhlVWVtM0VqamdnaThGRjZWYzdhZnVnUkh6VTZaUUJybnZhNnktWDV6WGlXNUJOelpKTFg5U3prZUgwQXdjQnRjbVJoNHVVTzRNT1BsNEpvMXpLeWs2UzJodDlKZXZoUWxR?oc=5",
+     "title": "Man linked to $20 million skimming fraud operation arrested in Bexar County",
+     "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNQnA5c1hpRkNySkdNSEdsWkFPYUd5R2xxMndzN1Rxck9pb1NNOXJqYnh4dFZNUXMzcFFCRDROakpEeGhWbGlSVkpUZ1YtQWU4dTZlSV9yWXQ2ZUtnSVd0WnczRzVYeTAtQmo0QlJkLUNzNC00d19GVmtuTHlYSTd3S3hZaXN1ckpxM0VuZnpuMHBFRWVoTHlvT0VVdU1JOHlfWS03S1AwcXJER09XX2tDMFFuY2Q5djloQkhqaHVFV3ppQ2RTcHFmZzV4aUV4b2ZfY1VTeHBNN3IyMGEyaENDaGtzYjctTFd5d0NBdmRKLXNGQXprdVN1bHR2YV9Jck9XSVZpN1RmZUIyYmhDbVVDZFZYeWZ3ZHI3X2VnUThxQWZ5V05iQktrdGtnVlI?oc=5",
      "source": "KABB",
-     "published": "2026-12-18T04:30:15+00:00"
+     "published": "2026-12-18T05:37:53+00:00"
+    },
+    {
+     "title": "San Antonio City Council to consider resolution calling for abolition of ICE",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSUR4cndNdWk5aHk4QVU0MjNKT3N4SFl6VXBKQkpuZjJRY0QzdWVSeG92Wmx0WnBDUVE4RVFrTXlZTnhTVjhGV0hYa2NJTnFoaTBfYVlMZ2VRR0pZS2N2c1A4eUFfRS1FN1hvQUYyeEthbEdnNkVfRGpLODQ4WEdMODdBWnZtcTFKS25YZW03YkpqZU9yX0V5NGJoczZzcHF5dnNuS0FPUFprVnhmd3d0N2lacUNrRDVnbDdkemt2WQ?oc=5",
+     "source": "KABB",
+     "published": "2026-12-18T05:36:07+00:00"
     }
    ]
   },
@@ -60,22 +64,22 @@
    "label": "Bruins",
    "items": [
     {
-     "title": "Blues open with three quick goals, defeat Bruins to end four-game skid",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa3RQcDBzbGJTTVZhX2hldnplTjhZdmR2ZmFIcElTSlBrRmFoeE1Rc3I4R18zSi1FMTlhRi11emtNNTVJcFN4MTBCYlR4akdjd2c1eEJyZjFoT2JibUFfSTJnZkpGNDdJa3dQUk5NcUV4ckRxbUI3RTRlMjFGdTVsZE1rN2h5SUpsZ3dESkdCYklYUWRlQXh0REN3?oc=5",
-     "source": "NHL.com",
-     "published": "2026-12-18T04:52:30+00:00"
+     "title": "1 extremely early Bruins trade target before 2027 NHL trade deadline",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTjFlWHZhUHh6ZnM1OUZmZkY4QkFEYlY0LW5KTnNPV2FyMmdnOXFSTGlhaXFGWGlseEpxb3FBc3JmT2tReHR5akZqajdSTlFoOGZSSVk1LWdtek5IdTVURTJ2TWhqTjZLTXA2ZXNlaktVcm84czN6a0pBNURBdmZTWFFMQ0NiVGJvRWRhVTJQTzJhR3Jyb3lj?oc=5",
+     "source": "ClutchPoints",
+     "published": "2026-12-18T05:56:40+00:00"
     },
     {
-     "title": "St. Louis Blues at Boston Bruins - NHL Game Summary - Dec 17, 2026",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQY3VJc3ZnTHByM1NMU3hZSFBsOU4wMFpOZ1hSZUdDMUFMT3J5dllzOXhpLUVIY01FUHJwMWZ0U2ZVZGFrMjRNWTdNNGtScXBwVVE3djl4TXNITVM5bUdiMC1JYXR1Yks2NGlVZXF5R1QyMW5FOE9qY0FhampZU3RFOWRNa3FlZGpTaDNaYjZiNVBKOVNNb2pTcXFxYVZQZWhWdm10aFNjTXFUd2RtT1ZNeW1oTXlGWDRoNnVxS3hnTGdlTmhUUDlWNXdCWFNIX3dEOWt3T1ZBbDh0dWx6YlBGNnNhYkN2SDRjZHc3S1Z3?oc=5",
-     "source": "USA Today",
-     "published": "2026-12-18T04:18:45+00:00"
+     "title": "Bruins Postgame: No Fight, Sturm Sends a Message",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdXRRMEFoNUZKbnFUNDBpTDBrc2hZQmV3dm1zYmUzY0U3TXgwdEgxMW4yUE5EbjMtMnRIcjIwN1A0dkk3X3lPRkFWQm5tSUJFMFNIR3ViUVg3Y3JDb0Iwdks5YzlIdHRsM1BPNUNjVlJ0cklyOElwdEVIc3BaZG1ST2dFVEVJeFB5OGZFZw?oc=5",
+     "source": "Boston Hockey Now",
+     "published": "2026-12-18T05:45:18+00:00"
     },
     {
-     "title": "Bruins again slow out of the gate, as Blues send Swayman & Co. to another defeat",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qeHFadm5zVFlXNGtsbmJIU1dPNFZFWnJjSjlUU3RFYzBjTnZSNXczemkyRXFpMnZiOFBmNjFvQWkyX2dVTU1qcXE1Y3FKaFVhNlNGaEtRZkFGN1N2NUtLamRFbEl3UldwVXpBZ1JSU2sxdHJQU1lRblROZk5zZG8?oc=5",
-     "source": "The Boston Globe",
-     "published": "2026-12-18T04:18:16+00:00"
+     "title": "Cam Fowler Archives",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FNG5xWDlQU3dnTERpWlZUM21ySGFKR0ZwU2NIaVhmdUZpMzdvLXRxUG9ZU1hBY213TEgzS2lZemM4amx3S1dzRFdGOGxzdk5SanFGVnZR?oc=5",
+     "source": "Boston Hockey Now",
+     "published": "2026-12-18T05:42:30+00:00"
     }
    ]
   },
@@ -95,10 +99,10 @@
      "published": "2026-12-18T03:33:25+00:00"
     },
     {
-     "title": "Bulls vs. Spurs Injury Report: 4 Players Ruled Out",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRmF5LW0xSmdzZnVFNHFJRWRLRlByUUR2Njh6OWV4ei1FUkJnTGlRNXRuQ2dnazJXT1ZHUnphdzVuaTRqa2JkSmlWTDQ0TFB1eE9fRU44cmllM3RtZkFwYzNkRkU4NzJqakVuNlUxRXNVTjRrbEY4MHZuYzdXSWhVV3NsUHNUX0dF?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-18T02:27:19+00:00"
+     "title": "Atlanta Hawks vs Denver Nuggets Dec 17, 2026 Play-by-Play",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaMmo3M0QzRl8wOWhfMTdkR2xkekRWcEx3TXEtc0FKMl9DVFd3WmUya3cwNnFRTlEyV29LRmgxdnVUblc1NG1zcE5jVWtxMklNOWZnQ3doWXk2VjlTTHBKbURlUjhndEhZdFVF?oc=5",
+     "source": "NBA.com",
+     "published": "2026-12-18T02:18:12+00:00"
     }
    ]
   },
@@ -106,22 +110,22 @@
    "label": "Cowboys",
    "items": [
     {
-     "title": "Dak Prescott Quitting Dallas Cowboys Rumors Gain Steam",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRDRucmNQOUtid0h0YUlnRHdkWGpiR1lBT0pzdjZTWWIydjF4SFdrcThwaWQ0QzJjeEpiOWc2TUxVZUYzeEZfVDB1QmFyNU5LVmE5ak1kelE0a2ZrelRCd1pXWWdHNkUzRzdyUjVGQkRJMUlycW13ZzZPdk8xY1pfSU5uaVZDUkUyLS1sV0E5a0FmbWZvQXJFUE1SYjRydm5Ub01DZS1tQTVGXy1QRUctNTdn?oc=5",
-     "source": "Yardbarker",
-     "published": "2026-12-18T04:24:49+00:00"
+     "title": "QUARLES: Cowboys' season can't end quickly enough",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSWlDaDFKWExXeE5QLThlVWZ2OTZNdTQ1b1pSN2dUaDdiVUxZZlpMSkNaYzFhaElzbmw4dllhcnlLQ01qX2J6bWdGQjdySkk5bjVnTTNMZ0doalQ4VEcwN1lWZmNhSVVQUlZsT0dyd01udU1MQ3RyMmh4NGh4WU1jOGk3eDFtY1BaRlg1THVDWE1CdGJETkpkX2ZtWlR0Xy03NG44RnBvN0RBZDJva3VuRWYyUmd6b19fM0xmSTZmM3dTMUhHekprUDg4QQ?oc=5",
+     "source": "The Lufkin Daily News",
+     "published": "2026-12-18T06:30:00+00:00"
     },
     {
-     "title": "[TV-\ud835\ude4e\ud835\ude4f\ud835\ude4d\ud835\ude40\ud835\ude3c\ud835\ude48\ud835\ude68]**Dallas Cowboys vs. Philadelphia Eagles Live Free Score Updates, Stats and NFL Play-by-Play",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tNWlFSGVObmpXbVczMFk3TXJ5aDNmdFZlTEFfWVdHcDNRa3AwZmVTM0xBbEJmYVFnZ1BwXzl3S1ZkVGVsQ1dWU1VHU3F2ZG1oRGhJaUFR?oc=5",
-     "source": "tallahatchienews.ms",
-     "published": "2026-12-18T04:12:29+00:00"
+     "title": "Dak Prescott Admits He\u2019ll Check Giants, Commanders Scores",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcVo4YTVscXR3Z29OME0wT2x1YzBGV3JRTUpQNlJWcURNX05FdzgzQm1MaG1uZl92bTlFcFlMXzNqMVRkZVJTSHU1bTRJdWtNcW55bk9uSlZ4TE9kbnRoT3EtUE9LZVYxZzlFYTl4bmZ1Qm1IOVRyR0FLVktPTDE5WHV1VUJmVFFnWjg1Mw?oc=5",
+     "source": "Dallas Hoops Journal",
+     "published": "2026-12-18T05:50:58+00:00"
     },
     {
-     "title": "Aaron Donald & Rams Coordinators on keys to beating the Cowboys, shifting personnel groupings & more",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeDZMQXNpZ29Id3pWdHpuSGR4Tkw2a3poV1E0MGd5U05NbER3WXB2SlI0QzhoemxQVU9ZWjBha1NJbHk3X2dlVkxtc3gzNlFNcWdjdkpOd0NOU29Vc0MxUVlxeFlOZ0RBVm1VUmxtcDhUNVZkWDE2ZVZEMnVkakdRX05NNXlWcnJHVVp1MVQ3djI3MEpxd3VTc3hqOGJveWUwQ3BKbkQ4NzFScWk0dnl6bDR5ajNNeFpPdk1nTEl3M2xxVXBHZUVtNzJn?oc=5",
-     "source": "Rams",
-     "published": "2026-12-18T03:54:46+00:00"
+     "title": "Dak Prescott Encouraged to Quit Cowboys Without New Head Coach in 2027",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdXNjNUZfeUdBcUt1MzZ4YWR1WG81ME03T2FFbmp4UmF3RkxKMG96amhlM2hkRkVfMUc1WUZTb3NKT1pzTk92Q3RXa1Q2ZWprOXZteGpIMFFhUHBmVGhJSG1oemhkbUZrR3JzMUhpcThkLVRJbXBlaV9scGRHLTNzZkQ0QjJoa0wtcm83Y1VfVGtjZEU?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-18T05:19:00+00:00"
     }
    ]
   },
@@ -129,22 +133,22 @@
    "label": "Notre Dame",
    "items": [
     {
+     "title": "Local calendar",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMzFWaWdRT0FKU0dqUHNoeFZldGtfVmozdWEzSmZCdENEc3NNck1FSmdJU3pOVHNTcDgtVzRFNWRVb2N0Y1ZuUmFqRFU5a0F2WERtbFlMbDZEcGhoT0pZbHlkUzdPcTdVeGJkSDhPcDZXMTRVaDZKMC15R21KbFN3Uk9RYmNOb21URndVTDZBblZVdlhOYzdhcjExTXRjdmhXTXFXOFkycGF5d2lPbXQ1TmY1bm5UOWRXSjVFM0x3?oc=5",
+     "source": "Daily Gate City",
+     "published": "2026-12-18T06:00:00+00:00"
+    },
+    {
+     "title": "2026 Postseason Notre Dame Fighting Irish Passes Defended Stats & Leaders - NCAA College Football Defense Stats",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTjZrLUVmZ1FtSzlwUFVVYmNEQzhQckhzNU1YYVRjalNpano4SWRKREVsN0Nqd19lamo5Rnl4ZThZUExjeEtIUnYxVGJtN3VJa1o5VUV1ZVlnYjZmcTRyZjAtbzBSdHhDdEViNjIzek1QeWI2OWdEaHVzbU82TmJLampoOGJuSnJuZ0dhczlJbVl1elRoaVpfOEFTU1FiaGd1ODJ5N1lLbWlFMmNyNlpRSHdKeXZHd1g1VGhEcnl4NXNDUjVOZlF3Zl9rQ0lrSURkeFVtbkxBeFgzY0ZCeFplS2hRY3J5M1p3ZVJpT3RhUXg?oc=5",
+     "source": "FOX Sports",
+     "published": "2026-12-18T05:22:48+00:00"
+    },
+    {
      "title": "NOTRE DAME WBB: Notre Dame will face two of the best teams in the country in Las Vegas",
      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUVJ4UzJXczhsUnZQR3Q3eEhPUG5tdUl1a0JERHh3Z3ZWTUphanVzMU41dmJyWmFtWkZKZDZ0bm5tanIyaW1XZU15OXFHNGI5d3ROWTk3YmZEZU9vVWZ0a2ZnUVdSN1pZZXM1MU5LRHptZkFhcW0wUzhhcGdBYmtoelFKX1ZxTHo3SmtIckJ6blpISlp3ZWNsVmFvYTJyMDVuWkhTa2dZUTNvSDFaTVM2VUs1bE4yNzhMd3kzQVJabXVCTXRaLUJoSmpDSXl3S05Kb2E2WlI3MEZ4Vi12YUxBOFZ4cWdnSGE4VEd0dQ?oc=5",
      "source": "Goshen News",
      "published": "2026-12-18T05:15:00+00:00"
-    },
-    {
-     "title": "Engle And Joseph Named IWSOC/United Soccer Coaches Scholar All-Americans",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONnJUbjl2QXpXSDFEMC12UWNTRktkR1VZMkZueUdJTEU4aVUyNVFZUjJzeWxCbmNJQmhWMUlVR3dTbzNxWHBReDNySWdQUkI3Z21seURodkVJcVVFNnVFQ1pHOHBvQXgta0pPdVZwLUttd21mcjQ0YXpXNTQ3aXdzTDFsR3FHUmpFSGxySlRsVlAzaE1Fa0xMeGdvcXJJdFdBMDM2VktPazdDTmNRd3d5Rm5QQQ?oc=5",
-     "source": "Notre Dame Fighting Irish",
-     "published": "2026-12-18T04:22:08+00:00"
-    },
-    {
-     "title": "Spicer And Kelly Named To United Soccer Coaches Scholar All-North Region Team",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSlBnclpVRFB6bHhXZHdYTXJuQnM4ZENZbHJDUkhXM1hZaVUyZzJvOUR3YXhrbWUwbDdnS3FvTnBQb0tnU0ZSTGxPZTZIcFJtajJKRk5FSWxDV2dvWkR5Z0NPaE5sWWdPWFI5YmhuN1Qxa1lWRllTS1VMOTJTUWltcWRLS1NMNnBKM0lYcWFkbnJNRUZBYTJSOHhpakZQYnp0bml6YlEzLUNieEVGeExFcFlWN1Z5eFhrQXB3?oc=5",
-     "source": "Notre Dame Fighting Irish",
-     "published": "2026-12-18T04:07:08+00:00"
     }
    ]
   },
@@ -152,22 +156,22 @@
    "label": "Golf",
    "items": [
     {
+     "title": "Golf's 2026 awards: Have you say as Ryan Fox joins Sky Sports Golf podcast team to debate biggest moments of the year",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMk0wWTN3SU5EQnhfdGxtSmF6QUlzcnZMdk1pamtsWjF5bHFmX1FNNFp6a2VlUW9SbXNDX1BYblFIU0o2eUZYZDJ6aWNfOW9zWmk5WW5GamNOYXNnUGwyanFQN2NYM3JoVDNvS3hpNTFJalJkR3VleUhpMU5wSFpxT2QxNXNOZ2dPMGt6UHo2SEFpMHpONTRtMmhBclZ1THp0U3M3MVA4S0IzdGw3WGR3Rm0wSE11SnczXzE2UEJjMTEzcHdRX2ZXQ29EWWtqdUgwS0plTW1WU0ZJU3NxNzdVZndEd2FPX2dvd1d6MFNBbm5NQQ?oc=5",
+     "source": "Sky Sports",
+     "published": "2026-12-18T06:01:40+00:00"
+    },
+    {
+     "title": "Scottie Scheffler Refused to Vote for PGA Tour Player of the Year, Then Won It Again",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TTjJpRzJRelNRQjFQNC0yWk5wRlBOMHpyNmIxdDhOUmdQTE9XNnE1VDgtU3Z4YmFRaEU5TWVkbzBVUUlvSDhhdXpoZ0hFd21nLVExaDlLZXd3LXBYMXk5dGdHUlNYQ091MnpPczFiN1g?oc=5",
+     "source": "ziregolf.com",
+     "published": "2026-12-18T05:52:43+00:00"
+    },
+    {
      "title": "Professional Golf: Jones regroups by winning Asher Tour's Napa Open",
      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQQ0g5a3c5dXQza181TkdfOHJGUW1xYXFkOFdOZ0pqVV9PNGhyQUtaZkdhRTd5Y3lJbDY1UEsxZV9ocFQ4T2xObjNCRmQ1NjlKWlJKeDFibk9MTldDdmJsc1JiZVdhenF4VFhLQkw4M0FERlpuUDZBVHFjdTNwZU1VWVViU2d4Y0FjY21tQlFLT2tNb216U0wtQlBEbk9zX0xXeWRUY0c3NGxFVzg4UDh6ZmtjMDdJWFc1bDlWaFZOTFhreTAyVDFaQzY5MnFGbU94aGpHS0NwdjhfN1hkdlBtamlWYy1BR2VDSGdOZ0lIUEtvR19weVVTMzlzVWdTTDNYbWRwV29vOFY0NXpTRUZLZFMybjI?oc=5",
      "source": "The Napa Valley Register",
      "published": "2026-12-18T03:49:00+00:00"
-    },
-    {
-     "title": "Player-of-the-year Scheffler matches mighty Tiger",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObzNpcVQ5VW1wejdpZkpzNWtWdzY1MndobnlPRjNxQ0I2TXhPa2l4TVluenNuWjZITjRWaUpUNjl4T3FlQlJ3YTZwNE9QNDNyTTFPNGhzdlYzaEp1RGVITk16RHdjaHc3VDUtRzNDWVJ3Z2stZmU3NVdNZUNSWnlFS2d6Ri1iZHFSbGI1a2NtOF9mRUpTdlB5Qmtn?oc=5",
-     "source": "Golf Australia Magazine",
-     "published": "2026-12-18T02:36:20+00:00"
-    },
-    {
-     "title": "Patrick Reed to make PGA Tour return at The American Express and The Sentry",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR1prVVJzdG1VdjVReWdJN1pBU1FYWldNc3JxOGlwWWZJM2N6SFB3UHdkSHlCbFZ6WlAwWXFDMlZLaDlUeVNWNUkya2tmOTgwNmtHLUFEaDM3emhvSlJhNmdCdHZlSVAzbmYwWFhBTGtibjNvZXVfNkg0SF9NSjBtUXlNd2xrODZmcE5wRDBpYzh1bF9YRXExRUNNLVpKZXhFbExGYnZQVC0xcmpLRG9vUzBqWGVacDdPTXlSOUo4WjZDalVKbkloQ0tVTkFEN1Y1YkE?oc=5",
-     "source": "The Straits Times",
-     "published": "2026-12-18T01:59:00+00:00"
     }
    ]
   }
@@ -211,6 +215,12 @@
    "label": "Collectibles",
    "items": [
     {
+     "title": "Toys of the Week Featuring Final Fantasy VII, Hatsune Miku, Chainsaw Man The Movie Reze Arc & More!",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUTVjejc4Y3NwT0dTM0RUTlNSVjJVQWE2Z0VMSTlvVDJTTXNCcWRWdDk2OEVpcUNHaFZDbDd2X3F0X1pYMEthRFl4NUZJYmhXT3R5dkhqTXFISExlajlNdU5sRUU5WEpWVFFZNTdOeFdZQk9KenFBUVpqekdWVVZCdGlNQ0h0Yld5VWxHWDRoNURGYVl2SVpaRDdjNWtKdzZpMGlRbGdVOW5KbHZLMlNyalluaUxITG8?oc=5",
+     "source": "Playasia Blog",
+     "published": "2026-12-18T06:31:30+00:00"
+    },
+    {
      "title": "Card Shows Draw 750 Vendors to Arizona and Los Angeles Stadiums",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEbi1zY2RCM01uOGFQTlN5OFlxclJZdDJOMllJREhxR1lvVWJ5cy1xVmVkRG5MQlNtcnZ2X2d5RFhvRE1SV2h1UUwwMDd6WWk1bmJ5NVN5bWFzMThSWUdj?oc=5",
      "source": "cwibc.co.id",
@@ -221,12 +231,6 @@
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwZVdzanpQb2V2dUVMR2NZRVZNdkdfMnBOQV90amtnUGVKNzl3RUZ6b21tY1MwNVdUVHlLYXQ1aU4xZHNFVXZJdHYxUEphR2Z4VEhQaEJ5SURudUFZVHh2WQ?oc=5",
      "source": "Peradaban.id",
      "published": "2026-12-18T01:38:42+00:00"
-    },
-    {
-     "title": "Card Shows Expand Into Major Stadiums in Arizona and Los Angeles",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xclR4czRRa1k5cjJYb3gwaUZyZlQ0S2NYSG92a2s0TG4xVWozVmJ1R3FuZ1ZTWW85N3ExamVXV3VkZ3BiTE1VYnd2Tl9NUzhpMW5ieDZPYzk3SHdqRDZ0OENpWXdxbGsyY2dmY0UzNUg3Zw?oc=5",
-     "source": "Demokratis.co.id",
-     "published": "2026-12-18T01:37:49+00:00"
     }
    ]
   }
@@ -240,6 +244,12 @@
      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdU9pbGVCcUdjZEhfVVdnTlE2ZFFzY3NIckhVQ0s3WEhPa19nejF1ZTB0OEJTX3R4d2FHdy1ESE96ZkExRUlwSzRaSDBQY092bGtBWjFUTWtlNEtXQWtGT24yTHhKeUs4RjZpSnpGWWE3WElvT1I4MFhSQ3JXS3ZwbENRMGwyQW9kNFFyQUluVlpmcW52N3Jra2tiQm15RzFnX2tDSXRFLUJkNW85UGdBLWtYaWxLUnhtWm14XzNpTUJpNTJVcnJIdlA1NFVfc1BuWFhtQXhLV1p6d2FqN0FiMklab3Q5RlFUOEE?oc=5",
      "source": "WOAI",
      "published": "2026-12-18T00:38:48+00:00"
+    },
+    {
+     "title": "Holiday playoff surprise: H-E-B and Hook \u2019Em pick up the tab for shoppers",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQS1TTjNwQ3MyRGJNTnNEWlBnem9yeFBSVnZMRkVpMzY0dUVpMG84VUIyLUNkcjh3M2htbVFEZjFIaHRxUW51UjREMWlsTjBOWFJHOFBsbWdVNVNRbzNuZ2FxT1JSckFFZ3Zwa29UcFFfeFZqOF9hTlNxTzZJYmlERG1yMXVDSWZoczlXSmZnU3pDeDZSXzlUSEVPTzNkUkd4Y1NSeUVQaw?oc=5",
+     "source": "KEYE",
+     "published": "2026-12-17T23:30:22+00:00"
     },
     {
      "title": "H-E-B Feast of Sharing, Snow Day of Play & Christmas: This Week in San Antonio",
@@ -258,12 +268,6 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc0dSWnBic3VrVVJ6WExpcVpWb1RXdkR1RWhSV2xYazdZcGFDVm9wWWFkcTQ2eUxlT2t3UWM1dWZUaVR2Yk82RTJwUkdHemRZa0JQdGNlRGw4SDRGcm5VSG5QUVN0WGRLQklmRGNLNnlBb1NCNnc0andkQ2FfckFIUUtLWnVOOTZa?oc=5",
      "source": "MySA",
      "published": "2026-12-17T11:17:32+00:00"
-    },
-    {
-     "title": "This rare H-E-B perk can help if your registration sticker expired",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeFRpRDZwcTA4RWY2LUVFWVVHVUNYdzJkeEJjVS13T2VsanV0ODVHVWVDVmhzRElLdUtrUHI4UDgtbGMtTndVQnlSYXBJdzVrRG1yMDVpVm5VZUdQZDAyZHR4MzBBeFBqbkN3RUF0WktPZWMzaWU5RFNjZUdyS0FIZERkNV82YlkzSkJPTzFYWTNQTFh1ZG5kdHZjcw?oc=5",
-     "source": "MySA",
-     "published": "2026-12-17T10:40:32+00:00"
     }
    ]
   }
@@ -570,6 +574,12 @@
    "label": "Golf",
    "items": [
     {
+     "title": "Golf's 2026 awards: Have you say as Ryan Fox joins Sky Sports Golf podcast team to debate biggest moments of the year",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMk0wWTN3SU5EQnhfdGxtSmF6QUlzcnZMdk1pamtsWjF5bHFmX1FNNFp6a2VlUW9SbXNDX1BYblFIU0o2eUZYZDJ6aWNfOW9zWmk5WW5GamNOYXNnUGwyanFQN2NYM3JoVDNvS3hpNTFJalJkR3VleUhpMU5wSFpxT2QxNXNOZ2dPMGt6UHo2SEFpMHpONTRtMmhBclZ1THp0U3M3MVA4S0IzdGw3WGR3Rm0wSE11SnczXzE2UEJjMTEzcHdRX2ZXQ29EWWtqdUgwS0plTW1WU0ZJU3NxNzdVZndEd2FPX2dvd1d6MFNBbm5NQQ?oc=5",
+     "source": "Sky Sports",
+     "published": "2026-12-18T06:01:40+00:00"
+    },
+    {
      "title": "Valpo Men\u2019s Golf Alums Caleb VanArragon, Anthony Delisanti to Compete on 2027 Korn Ferry Tour",
      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOekRJaERCQ1cwWWhVVldzUTJxQ21xQ3FkZ2ZBaVZOYld0Q3FTUmdiY01ROHBaTFFKOWxzdFh3WjB1M2gxVEdCVDItT3lRYmxsZDk0N0l5X2JGdTVOU3dMQ01YajN4T3QzOUNvc2Nvd0R3cm9wdGRhc0hpNk5lVE1IN0hmY1o0Mk9McnFZcWMyVjZNT3RMZkZwbjRSVXRmOEhBS0lLQ3c4dk9aSUJ0YTlWaS1ZcGcwMnZ2TEsyd1VKdWpCR2NPSFFsc0dDc3VDdl9nakJ1TTU0TnJOd2VackU3T2stNA?oc=5",
      "source": "Valpo Athletics",
@@ -583,15 +593,9 @@
     },
     {
      "title": "Patrick Reed to make PGA Tour return at The American Express and The Sentry",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR1prVVJzdG1VdjVReWdJN1pBU1FYWldNc3JxOGlwWWZJM2N6SFB3UHdkSHlCbFZ6WlAwWXFDMlZLaDlUeVNWNUkya2tmOTgwNmtHLUFEaDM3emhvSlJhNmdCdHZlSVAzbmYwWFhBTGtibjNvZXVfNkg0SF9NSjBtUXlNd2xrODZmcE5wRDBpYzh1bF9YRXExRUNNLVpKZXhFbExGYnZQVC0xcmpLRG9vUzBqWGVacDdPTXlSOUo4WjZDalVKbkloQ0tVTkFEN1Y1YkE?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTHU3dGRzRjJEMUhtb2dRX3FjWGl1bWxqSy0wZW80QWRCdnlhM3dYMHZZQm56NDk1Szc3LTB5N3VWSDhfdm9OLWJhZ1pFY2pPNzB6VW4tZm9QLU5XaC01TGhXTHpLbUJUOHN5SDhucFhONWZJNjBfaW9jOGVpV2hIRTJxc2J1UF9GWlF3LUtGazBvWGxzN1ZtdXRtd2w1QU1WRjU1cWJWNl8zVnNjNFlSV0xyRkgwdw?oc=5",
      "source": "The Straits Times",
      "published": "2026-12-18T01:59:00+00:00"
-    },
-    {
-     "title": "Patrick Reed to make PGA Tour return at The American Express",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYnhwVHQ1SWhsY0tweFVXQlRwNjJDRURxdlg0bDAzQTY4NUc3clJwVU1pcFpGcnZ4VG5hX3lLNFh0czd3WVp4MVBwdXhvYWRraENJX0dLeUFFLTZYbjJ3eVJmbE1OSXVpYUxqaUszY1VQOGJ2T3dfMWNFZlNtUl9SNmJJRTR3TEtRY1VwR21mS1ljSV9zZXM2bXhoRnY?oc=5",
-     "source": "ESPN",
-     "published": "2026-12-18T01:42:00+00:00"
     }
    ]
   },
@@ -722,9 +726,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 44671.68,
-   "change": 683.1409375000003,
-   "change_pct": 1.5529975581352606,
+   "price": 44759.07,
+   "change": 770.5309374999997,
+   "change_pct": 1.7516629420340837,
    "currency": "USD",
    "spark": [
     60494.7109,
@@ -748,15 +752,15 @@
     45696.6406,
     44234.3945,
     43988.5391,
-    44671.6797
+    44759.0703
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1425.65,
-   "change": 66.81064453125009,
-   "change_pct": 4.916743415059748,
+   "price": 1427.95,
+   "change": 69.11064453125005,
+   "change_pct": 5.086005512948173,
    "currency": "USD",
    "spark": [
     1687.7418,
@@ -780,15 +784,15 @@
     1383.4368,
     1379.5851,
     1358.8394,
-    1425.65
+    1427.95
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7592,
-   "change": 0.02611198348999022,
-   "change_pct": 3.561916564166573,
+   "price": 0.7614,
+   "change": 0.0283119834899902,
+   "change_pct": 3.862016954631753,
    "currency": "USD",
    "spark": [
     0.9429,
@@ -812,15 +816,15 @@
     0.745,
     0.7413,
     0.7331,
-    0.7592
+    0.7614
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 55.43,
-   "change": 1.2759281921386716,
-   "change_pct": 2.356107582575998,
+   "price": 55.62,
+   "change": 1.4659281921386693,
+   "change_pct": 2.706958393340732,
    "currency": "USD",
    "spark": [
     70.9328,
@@ -844,7 +848,7 @@
     55.7936,
     54.8685,
     54.1541,
-    55.43
+    55.62
    ]
   }
  ]
