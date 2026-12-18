@@ -2,12 +2,18 @@ name: Update dashboard data
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # every 30 minutes (GitHub may run it a few minutes late)
+    - cron: "7,22,37,52 * * * *"   # every 15 min, avoiding :00/:30 when GitHub is busiest
   workflow_dispatch:          # lets you run it by hand from the Actions tab
+    inputs:
+      test_alert:
+        description: "Send a test alert to my phone"
+        type: boolean
+        default: false
   push:
     paths:
       - config.json
       - scripts/update.py
+      - scripts/alerts.py
 
 permissions:
   contents: write
@@ -33,6 +39,18 @@ jobs:
           EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
           GOOGLE_MAPS_API_KEY: ${{ secrets.GOOGLE_MAPS_API_KEY }}
         run: python scripts/update.py
+
+      - name: Send phone alerts
+        continue-on-error: true   # never let an alert problem stop the data update
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+          PERSONAL_DATES: ${{ secrets.PERSONAL_DATES }}
+          DASHBOARD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+          TEST_ALERT: ${{ github.event.inputs.test_alert }}
+        run: python scripts/alerts.py
 
       - name: Save if anything changed
         run: |
