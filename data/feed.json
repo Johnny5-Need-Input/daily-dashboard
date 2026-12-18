@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-18T16:25:02+00:00",
+ "generated": "2026-12-18T16:37:59+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-18T16:25:03+00:00",
+  "updated": "2026-12-18T16:38:00+00:00",
   "state": {
    "regular": 2.9417,
    "midgrade": 3.478,
@@ -41,28 +41,34 @@
    "label": "San Antonio",
    "items": [
     {
-     "title": "A castle for sale in Boerne comes with 10 acres of forest and rolling horse pastures",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLTlsb3I3LWJ2UXcydHp0VHlTUUlaR0NiSEJCQS05QWdpQ2FHUmIxYkVaejdwZzBuUlNCQTEtNTZrTkRza01tY2VHOGlGa09LT19HOEhKTjV4T21KcXg0T0FQbllrNm43TWgweTFERGxFN3BQVVhBbXM3WDlYdmNLd0RVclZaN19IRkNuSXV2d0paMDNjYlRqWmdIUUhuU1RuenhjZGFWWUJSRlRRVjgwME1VekJZV3Y0ZlVRbHN4UHZ1WEZuelpwZ1piRVNZUQ?oc=5",
+     "title": "San Antonio bone broth brand rebuilds after devastating blaze",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORU5ZajJfZy1PZVVQcHlkMXFnMHJDTDlIYWphVlo5aDNWNXFabWkyMjZGYng1MGRpTDZLMGcxaFZUeXVtdlpZeVZ1azBCSlhHMDQxX1ptVmxIZXo4ZXBzLVd1cE1YYjd3WjlQb0RHMklYZERYMHNwSk9STnYyNnBZTjljLTJ6V1UzbV9Oei1nU1M0YjY3YmpBNzVR?oc=5",
+     "source": "CultureMap San Antonio",
+     "published": "2026-12-18T16:31:24+00:00"
+    },
+    {
+     "title": "The Grinch Comes To Animal Care Services This Saturday",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdmV2cjBnMVQtTjIzT3ZsSlhfdG5GZFlkdzVQVF9hdW9GOXJIekk0dV9WVXpRY2VqeU1EQ2JzU0V5OEp2NFF5ZDhVLUdWVlNfcm5UbEJuTVhLd0FiVmRUT2JuQ1ZqbmpmNTZWbGtNdzRyeGlpYk4zc09OZE52anVCWVVSNzdJZUpYektzRWo5Rkk3QmUzM09mbVB3QmlOUQ?oc=5",
+     "source": "City of San Antonio (.gov)",
+     "published": "2026-12-18T16:28:24+00:00"
+    },
+    {
+     "title": "San Antonio\u2019s Gunter Hotel celebrates Christmas with a black-tie jazz extravaganza",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWFU1TXBnVUpCRGJRMmwxM2dWU1NFS28zdFZhelJhSlljSW5iVTBNQjlacUJ3eE0tZzhoRHFCbTNkSlFMV3BvMWNqRlNCY3FfbHllek9JbUFTbHJfUmVheTZpbnNZSzVjdzhqdW1mcVI1UFVPZUtjeWlEbFdxaEJIRndJZnJONFRHbWVfT1o3bDNhaEZaRjdtQXBFUms2eVRDVWpTNVNoX2x4aEhRaHJ0SHRTNllUSEtIVG1yTWJyZ0ZqSUJw?oc=5",
      "source": "San Antonio Current",
-     "published": "2026-12-18T16:02:55+00:00"
-    },
-    {
-     "title": "One dead after East Side crash on I-10, officials say",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbm1PTDExRTVVZ0xFYVBoQzk2NHlDdnRQTC1VQmtORmctY0JUMjFBWlBzaFdTMm5LVEdqVFkxeUd1Q2l6VlpBcE9KcjdGMngxTHp2WktvSUU5T2hqOWZqTFZJWXlyTENKam5meHdiU1pvTlF1eGFkTnBOY0ZhTWR1OW9xYjJfTEhWeV9UVXA4bFJkNi02NFpRUXMybDg?oc=5",
-     "source": "KSAT",
-     "published": "2026-12-18T15:54:02+00:00"
-    },
-    {
-     "title": "Mary Ullmann Japhet shares her best day ever in San Antonio",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPanBPRkt2c2U1U0NZWXdMZUFRSGYya2dpajRlcDZlRzFNUTRKXzNkYVRoYVlaU1VOcHZLQ0hveG9xUlF4a3BQMmdHZU5acXc4S1VqQWxxSHo1RWJ0RFdIeTBLS2lNM1B2M290N2daTlBGZUVKampPLTViZXUyVGJXeEdVckhndlNqbDRNcQ?oc=5",
-     "source": "San Antonio Express-News",
-     "published": "2026-12-18T15:45:42+00:00"
+     "published": "2026-12-18T16:26:54+00:00"
     }
    ]
   },
   {
    "label": "Bruins",
    "items": [
+    {
+     "title": "Concern with Jeremy Swayman? NHL HoF Ray Bourque joins!",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYnhnY1oyVUF5SHg5Y21qQ2pycFpOeVFzMHdYUDl3T3ZXam01MU9Jc2l4MHlLVGQzNmVXMlRVeHVVSVVBYXE5RllZQXJVVko3dHFnSUZfZ2R4SGF5RjRXaThxaTA2TWpTMHVTRm1xWnFqemhDOGpEZy03bmQ5OTJYWVRTdFVnbjhTVlVXRTByeTdGVmpLUWszNHd6TQ?oc=5",
+     "source": "Audacy",
+     "published": "2026-12-18T16:35:49+00:00"
+    },
     {
      "title": "In the System: Lundgren Continues Strong Stretch for Mariners",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUk5mb1JvMy1iWi1ia3JoQm5VQWJrc3BOMHpxMWZkV2lTcVBJWjd5QlQtdmhEbGV5SEJrdER5d3RrQ0NUZG1jYlRDejBMSXhpZjNPVGRtanl5UGExaVJZRWtuRTFPOHEySktWN1hmWjRhSTBBLVc5cTBXTTBXME5mX0dEU2FjZmxWOG5IXy1nVTB3eWlhUDc0?oc=5",
@@ -71,15 +77,9 @@
     },
     {
      "title": "Bruins\u2019 Season UNRAVELING - Swayman Pulled, Mittelstadt Benched",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQWnFwTnlnVzVNMjJtVDU3aER0WTVMb25HMkNYMUV2S3RYb19ZS182T3lIREhhcGd6dWM0R0lBaEVBQmExMlVaWDJxZUV5V0JHWndhZUlTOXdMNzdhWEZxMGNoVEllTGtZSlZ5ck1sNWp3TzBZLUUwWmM5QU1WT0tHaEtKd2ZEcExqMUVIeThmSGpNTVZLV05fal93ZlExNThtSnlLZlJrMHJOaFpmaVpLREM1d1J1X0JZNlNzaUFObkxKVm1GTnpQNnIyR2hDTVlqTUhYdjNiNUwwQmZzbDRhdnpIeTY2ZVJrUzFJc3B1UlhXb0tNTlZPR0dYR2JPSEh6?oc=5",
-     "source": "KTVB",
-     "published": "2026-12-18T15:32:00+00:00"
-    },
-    {
-     "title": "Former Bruins Forward Injured During Rough Season With Oilers",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZzRmT2VCdjVXRDdDUTZvemNaeW5EUWlJa01lMVZtbWNOVDRmdU1lT1gxQVlBanlBRVZlZF83Q3VTbncycHlNNTZicDBBR19pbGVZbFhGRGhveDRIQTY4aGoyRlUwdlpBeWlna1JpelpiTlJTUWc4eTZCOFBudndUUkg3cm50cHRwNXY4ZF9FeEItb0U?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-18T15:28:27+00:00"
+     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQYTRINGdJbWhxc0lDMUJ4T2lBcmpVUzkwUW94Y21RcFNHOWVRaXZ6WjlQRzRxRjg2SWhWMDU0Z2Z0eWZsazBJOXQycjBBcGozeWR6TzBsa0VHZWxZelhtclVUbG5iSlNrTC1QNDhUY1NISnB0bi1zNzRuQ3gtc0l4TVNvamhqd0U4bVZ1cy1lYmhhNGZDS09MV2FlWVA0OHJQaE1wX1VtSHdhS0gxeF9La2lrTWd1Y2M0YUNJbGlPSFZRcnlLWW1IR0gtbkUwUUM0VERfYXpqMmZWcmJJZTBRUk1pZ0hoaWNkSzJIaDRqZ2ctMUsweDdKanBoTHBoVzVtOXhfMGY3RQ?oc=5",
+     "source": "12newsnow.com",
+     "published": "2026-12-18T15:41:48+00:00"
     }
    ]
   },
@@ -133,22 +133,22 @@
    "label": "Notre Dame",
    "items": [
     {
-     "title": "9 Patriots Players Have Ties to 2026 College Football Playoff",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS3dGbVI0UnZEOWtLNkIwemJkUGRxWE05TUtWNUNHVEdDWXdrajkyWV9ReDZrYXpYOFBvaVc2MkdJaTUweVB6ZXA4Qm1EQzdBUXpRdWNRcDBNSTVHb2otT1lUeFVzelVzUmhlXzRDR0xISlhoYjdRLUNfTEppSlV1WE9IUlRDN21JZjRqWG9aMG01OHF4T19seEFpYmx4Yk0?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2026-12-18T16:18:35+00:00"
+     "title": "Notre Dame football finally has the wide receiver depth to break a familiar transfer portal trend under Marcus Freeman",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOM0F5NFdXRWo5VFFTRXo5cG1qaTdBWl96OHhIeFZDSEFDZ3dQWW9XaUZwU21VTzZ6Nm9OM01uUURKQjJtaHp1dnpqNWs5RkRPODYwZ1pFMExSdW5RUmF3M1VlM0lFX0c1V2ozeUJGSkkxaUZiYXhXRGk4M0RaSHh6UVNBamVTdy01T2w3cWlwZld4QmhWNU9HZ3h1NlJ5QklFcml4TmN3Z3F6VGxKMHZlWjJDM0FWYUNOV0kzbHFIYVlSWEpHYl9MLVFpcDRCZXc4UVR6dzRSSHFMVUNGLWYtWm4zd0x6TVRRTUFXdHJ2cExXY2tjLVBOUmRhUTUtUQ?oc=5",
+     "source": "A to Z Sports",
+     "published": "2026-12-18T16:34:07+00:00"
     },
     {
-     "title": "How much buzz is there for Notre Dame freshman QBs Teddy Jarrard & Noah Grubbs?",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY2VtLUZKamNIUko5UkRJREI1SlB5S2VMWlpLNkxHZEZSUGNmdjQ2OERWYm9CRkhRLWdXaTQ1NTE5eTdEMXV5YUs3RXNWcW94eWd6NGtxTnd0a1FYSHZVeHh1bjRGUFR6dTJwdm1McTdPcVAtWE8tQmpUQkFKZjBwcGxoYU5uSTB3ZnMyc1lBVlFVWHVCdmQ0UGVVUU90T2pNOTRpMjEybkFrU3p1VkRN?oc=5",
-     "source": "BVM Sports",
-     "published": "2026-12-18T15:52:18+00:00"
+     "title": "What the experts are saying about four-star Notre Dame QB commit Logan Lucero",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZEttQVFfRGE3RkIzalZSaVY1aGdseEpWeDFNdGRkU3MyYmxpODRPR0RWaUJGNmVtZjdXbFpHZXpZaDA1cUYwcmhpTW5mc09TN0txN2UtOXJ4WTRxekhGT1pQYTZTSDVfODZmZGtERDZCbnRPTkw3VXJGUW91cWNtZm9wWXJheDRuQ0pwcTlvdG4zb0lpdEFxM2czeDFkMDM5YXQ1eUhiaEJSSnN3X1hyVXZxV2dESWxZbTMwWThNQ21FM2hJTUVLc1RJWHhUendnd3l5YWpjRWFnUXQ0ZWhMdWlkSjJVUEJmRl9ZQ0pPLVg?oc=5",
+     "source": "On3",
+     "published": "2026-12-18T16:28:01+00:00"
     },
     {
-     "title": "Marcus Freeman is shopping down a different aisle at Notre Dame",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXBRV3NEZXhUY3p1MkoyRUlqaXBxTzJDZkN2MS1YalU2QTNoN254T1VZeWlWM0tlM2JIbjJuUVh4a0ctMzdDLTNhU0pOM2FMYjhERlhLa3FveGpNM2hyanNIMVo1NkM1VTFfZlZIOHJDSWRjdEdHcEprNGhXTnJjNVZVM0MyLUNCYTFxS3lUWnZKdUpDT2tuM1N0bml5UU1VR3IybGVUSQ?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-18T15:41:02+00:00"
+     "title": "Ohio State hires LSU's Blake Baker as defensive coordinator",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM2tpWkZ0WTRrNURpSVRBQUlUY2FvYlpEMEVYOFlZbURTVzBJLUxRODd5RnVYTm1idDhYbzJncXlxUG53eTV2QldWWlJkUldJZDI2MFlKUEhqTmJUa0RUV3ZzeVRyNmw3R3lUME81TG4yaXNpTy1ybm1nQUpLeXR0R0xUR1d0eG9UUnRuSHJMZkpsMzc4YXppaVZFZ042dw?oc=5",
+     "source": "FOX Sports",
+     "published": "2026-12-18T16:25:38+00:00"
     }
    ]
   },
@@ -156,10 +156,10 @@
    "label": "Golf",
    "items": [
     {
-     "title": "Patrick Reed Returns To PGA Tour Without Paying Brooks Koepka\u2019s Price",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTnBEMlN4ZDdhZkxMVVlwcmJ5dmNqUFpTRzNsZHdwZ1cxdDRNQnliV1ZTNjdxdHBjd1BQM2hqRkttaWVTdWt1OUxtWFFzWEIzanZWU3dhZzktMGFSV3ZzbWM1SlBfanJETi1PeXZjLUVJckVKbk1vRmM2NEVWcFBVMnAyN01VVXlqc3ow?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-18T16:08:39+00:00"
+     "title": "Tommy Fleetwood Has Personal News Emerge Ahead of 2027 PGA Tour Season",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdS1ya0ZNZ2hDcERnNXBqbkRkRVhScTZhZnk5S3UxbVZOMmJMWEg5aTdIaklrZGVIMXRZUmNnRC11NkhBcDVFX3VDLVhmeDhjRUJmb3cxTzExczAtMWpqVjVBU0lmWUdid3RLT0NRdTdmZmZxeTlSYTZNN2tXaVB1Sg?oc=5",
+     "source": "Heavy.com",
+     "published": "2026-12-18T16:29:00+00:00"
     },
     {
      "title": "Matt Kuchar defending PNC Championship with different son",
@@ -261,7 +261,7 @@
      "title": "H-E-B Feast of Sharing, Snow Day of Play & Christmas: This Week in San Antonio",
      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWjE0Si1VTDYtLTZhNm8xbEJUZ2lBWGkxMERBdS1TYWFfQVBNamdyNTdvY0pQcFdqMWhTbGNwZVdSUmoxajVSUzdkMnRhdXN0dWZzWDFSUUY4WFBTNEhYbFlqRnFxbVExX2Z3el84dHRKamZfWmQ1eUlqOEwwTWlVLTIwYlNJYUVZWlNJWnlfYzJubVJXdHlDVkZMdGs4djVaVWxNaEdQSW8zRWdMSUpXWF9HVnFFZ1FqSGRCMnVDTGR6QURYVXdYOGtOdHhwUjlqMk1KY1pOTW14MVFhTkdzVlNsaw?oc=5",
      "source": "NewsBreak: Local News & Alerts",
-     "published": "2026-12-17T15:37:30+00:00"
+     "published": "2026-12-17T15:25:07+00:00"
     },
     {
      "title": "H-E-B Expands North Texas Footprint",
@@ -574,22 +574,22 @@
    "label": "Golf",
    "items": [
     {
-     "title": "Patrick Reed Returns To PGA Tour Without Paying Brooks Koepka\u2019s Price",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTnBEMlN4ZDdhZkxMVVlwcmJ5dmNqUFpTRzNsZHdwZ1cxdDRNQnliV1ZTNjdxdHBjd1BQM2hqRkttaWVTdWt1OUxtWFFzWEIzanZWU3dhZzktMGFSV3ZzbWM1SlBfanJETi1PeXZjLUVJckVKbk1vRmM2NEVWcFBVMnAyN01VVXlqc3ow?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-18T16:08:39+00:00"
+     "title": "Tommy Fleetwood Has Personal News Emerge Ahead of 2027 PGA Tour Season",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdS1ya0ZNZ2hDcERnNXBqbkRkRVhScTZhZnk5S3UxbVZOMmJMWEg5aTdIaklrZGVIMXRZUmNnRC11NkhBcDVFX3VDLVhmeDhjRUJmb3cxTzExczAtMWpqVjVBU0lmWUdid3RLT0NRdTdmZmZxeTlSYTZNN2tXaVB1Sg?oc=5",
+     "source": "Heavy.com",
+     "published": "2026-12-18T16:29:00+00:00"
+    },
+    {
+     "title": "PNC Championship 2026: Teams, format and how to watch",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaThMUERKaUJXNjhkLWxrY2lWc1I2UUJRRzlkZUZiZDVkX0h0THNJR2lGUUtCQklTb3RQZVJtMUhDS1JHaFRZa0NTdF9nOXM2UUVDcTVfWXBoanNiazZ5cUlYOUpCcndvOVlwWWhPYjVPSmwyX29oUkMyTUJDOWtOdnRuNWR4N0pTbkpQQ0VBUnpLVVl2VktqNTNydEVUTDNDVFpFWHFB?oc=5",
+     "source": "Golf Channel",
+     "published": "2026-12-18T15:06:23+00:00"
     },
     {
      "title": "PGA players leap to Eric Cole\u2019s defence after \u201cdisgusting behaviour\u201d criticism",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOemwxZGpJMFpibXBZSXo2R1UwQXlQUlpLRDZYNjhFVW1KRUZnUDZFa0xlYUpoNWlwQi1hYVo1ZUdmZlZITUp6U3Ztdnp3bjBnMFpqb21XblVwS2NZNl9XLVFWT3ZHNjUxRGxPdTFCNmdQSnQ5amNubzRDdk0zdkxIa2lyUHNoVFJWd1RJb0FXNmJsbXZHSDBaSjNRWW1XRDFicjVGbGkwQ3dTUDBhY1A3ZWJn?oc=5",
      "source": "Golfmagic",
      "published": "2026-12-18T14:49:49+00:00"
-    },
-    {
-     "title": "PNC Championship 2026: Teams, format and how to watch",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaThMUERKaUJXNjhkLWxrY2lWc1I2UUJRRzlkZUZiZDVkX0h0THNJR2lGUUtCQklTb3RQZVJtMUhDS1JHaFRZa0NTdF9nOXM2UUVDcTVfWXBoanNiazZ5cUlYOUpCcndvOVlwWWhPYjVPSmwyX29oUkMyTUJDOWtOdnRuNWR4N0pTbkpQQ0VBUnpLVVl2VktqNTNydEVUTDNDVFpFWHFB?oc=5",
-     "source": "Golf Channel",
-     "published": "2026-12-18T13:50:42+00:00"
     },
     {
      "title": "What\u2019s in My Bag: Sepp Straka",
@@ -633,9 +633,9 @@
   {
    "label": "S&P 500",
    "symbol": "^GSPC",
-   "price": 7289.89,
-   "change": 93.28990234375033,
-   "change_pct": 1.296305214654521,
+   "price": 7302.53,
+   "change": 105.92990234374975,
+   "change_pct": 1.471943708227562,
    "currency": "USD",
    "spark": [
     7323.6299,
@@ -659,15 +659,15 @@
     6893.46,
     6974.0801,
     7196.6001,
-    7289.8901
+    7302.5298
    ]
   },
   {
    "label": "Dow Jones",
    "symbol": "^DJI",
-   "price": 49715.51,
-   "change": 741.720937500002,
-   "change_pct": 1.5145263450075777,
+   "price": 49788.98,
+   "change": 815.1909375000032,
+   "change_pct": 1.664545368257421,
    "currency": "USD",
    "spark": [
     50198.1719,
@@ -691,15 +691,15 @@
     47713.5117,
     47916.4219,
     48973.7891,
-    49715.5117
+    49788.9805
    ]
   },
   {
    "label": "Nasdaq",
    "symbol": "^IXIC",
-   "price": 24718.885,
-   "change": 298.7053124999984,
-   "change_pct": 1.2231904773939777,
+   "price": 24757.424,
+   "change": 337.24431249999907,
+   "change_pct": 1.3810066789665143,
    "currency": "USD",
    "spark": [
     24429.8809,
@@ -723,15 +723,15 @@
     23106.4297,
     23448.5,
     24420.1797,
-    24718.8848
+    24757.4238
    ]
   },
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 45345.82,
-   "change": 573.2848437499997,
-   "change_pct": 1.280438647821291,
+   "price": 45522.82,
+   "change": 750.2848437499997,
+   "change_pct": 1.675770293398863,
    "currency": "USD",
    "spark": [
     59866.3711,
@@ -755,15 +755,15 @@
     44234.3945,
     43988.5391,
     44772.5352,
-    45345.8203
+    45522.8203
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1489.18,
-   "change": 53.941108398437564,
-   "change_pct": 3.7583365887086195,
+   "price": 1493.65,
+   "change": 58.41110839843759,
+   "change_pct": 4.069782998512357,
    "currency": "USD",
    "spark": [
     1661.0833,
@@ -787,15 +787,15 @@
     1379.5851,
     1358.8394,
     1435.2389,
-    1489.1801
+    1493.65
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7651,
-   "change": 0.004050014114379885,
-   "change_pct": 0.5321613809199348,
+   "price": 0.7674,
+   "change": 0.006350014114379854,
+   "change_pct": 0.8343754329080575,
    "currency": "USD",
    "spark": [
     0.948,
@@ -819,15 +819,15 @@
     0.7413,
     0.7331,
     0.761,
-    0.7651
+    0.7674
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 56.4,
-   "change": 0.41230621337890483,
-   "change_pct": 0.7364229270637151,
+   "price": 56.75,
+   "change": 0.7623062133789062,
+   "change_pct": 1.3615603033841486,
    "currency": "USD",
    "spark": [
     71.5803,
@@ -851,7 +851,7 @@
     54.8685,
     54.1541,
     55.9877,
-    56.4
+    56.75
    ]
   }
  ]
