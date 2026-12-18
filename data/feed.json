@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-18T04:38:18+00:00",
+ "generated": "2026-12-18T05:31:58+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-18T04:38:18+00:00",
+  "updated": "2026-12-18T05:31:58+00:00",
   "state": {
    "regular": 2.9473,
    "midgrade": 3.4869,
@@ -37,6 +37,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Badgers take over San Antonio",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORE9fM0NyVHRjNThmX2ZMQ1ZBenVLMThtYW1QNU9DS0VZeExBYll6TGpQR2h1Qjg3elNfU0Y4SUlYaElkazRKZWdnZUVSWnlpSVFaNVFBRm1TZmpCajQ1Q3ZBVGNMc0o3LXg3VjRzcnd4b2xCQnlVNTI5aXYtRGFncHk4WkhDTmhFa2hMY2E5TEtQNWhpQUtmTzlBbUEyaTRZU3hvZUhLUml4QWpDRmVyMQ?oc=5",
+     "source": "Channel 3000",
+     "published": "2026-12-18T04:34:00+00:00"
+    },
+    {
      "title": "AMBER Alert issued for 2 San Antonio teens last seen on Far West Side",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcXFiaEl2RURGTnpkUnA5RlN1MDdxS2dadkpNSUtGc0ExdExmMDI2UERFc1h5b2NIVkF1UGR5dlpsVldYYXhOZXZpU2NpZXVmUll6OGZfa3JDUExManpGOUdpR0JvYnhMOUtreUN5LUtwWmZaR1dHdnBjWjVUN0pWemVmenVzVFN0ZXowX1RHWURqTWQ3U3hudHVxTnZFRGdMZUw4RXlKazZoRWVhTndINUZOVQ?oc=5",
      "source": "KSAT",
@@ -47,18 +53,18 @@
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVmJNU1ZfcmtFWjNzbnExTG54SUpfM1NhdFFVM21UV1pfdWpwTkpoZG1iZl93djVuUDR3RjdEOEZKOFAyS1RWMUV6V0p1bkM3Y0dWWUxrb2NYVmE0cjhlVWVtM0VqamdnaThGRjZWYzdhZnVnUkh6VTZaUUJybnZhNnktWDV6WGlXNUJOelpKTFg5U3prZUgwQXdjQnRjbVJoNHVVTzRNT1BsNEpvMXpLeWs2UzJodDlKZXZoUWxR?oc=5",
      "source": "KABB",
      "published": "2026-12-18T04:30:15+00:00"
-    },
-    {
-     "title": "Westbound lanes of Highway 90 reopens after crash involving two 18-wheelers",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM1pYLUlSeG9YRHhfb2M5M0VIUVpsN0QzRXlkblpEejhDZ09nUGtva2gzNUZQX3YxRVp3ajhCOHBLUnpRTXlzNG5HSGktd1gzQVV2aFM1MkdWVHdhOWtBVExoUnk0NTJzbVgyemV3cGg4XzNnWDhYRFpoTmt5dlUxeVVDbUZNbUlzX2pJZ2ZRZDEtTmgyOEtsQzBhZUxfTjdtTGlHdGw3OA?oc=5",
-     "source": "WOAI",
-     "published": "2026-12-18T04:18:45+00:00"
     }
    ]
   },
   {
    "label": "Bruins",
    "items": [
+    {
+     "title": "Blues open with three quick goals, defeat Bruins to end four-game skid",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa3RQcDBzbGJTTVZhX2hldnplTjhZdmR2ZmFIcElTSlBrRmFoeE1Rc3I4R18zSi1FMTlhRi11emtNNTVJcFN4MTBCYlR4akdjd2c1eEJyZjFoT2JibUFfSTJnZkpGNDdJa3dQUk5NcUV4ckRxbUI3RTRlMjFGdTVsZE1rN2h5SUpsZ3dESkdCYklYUWRlQXh0REN3?oc=5",
+     "source": "NHL.com",
+     "published": "2026-12-18T04:52:30+00:00"
+    },
     {
      "title": "St. Louis Blues at Boston Bruins - NHL Game Summary - Dec 17, 2026",
      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQY3VJc3ZnTHByM1NMU3hZSFBsOU4wMFpOZ1hSZUdDMUFMT3J5dllzOXhpLUVIY01FUHJwMWZ0U2ZVZGFrMjRNWTdNNGtScXBwVVE3djl4TXNITVM5bUdiMC1JYXR1Yks2NGlVZXF5R1QyMW5FOE9qY0FhampZU3RFOWRNa3FlZGpTaDNaYjZiNVBKOVNNb2pTcXFxYVZQZWhWdm10aFNjTXFUd2RtT1ZNeW1oTXlGWDRoNnVxS3hnTGdlTmhUUDlWNXdCWFNIX3dEOWt3T1ZBbDh0dWx6YlBGNnNhYkN2SDRjZHc3S1Z3?oc=5",
@@ -70,12 +76,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qeHFadm5zVFlXNGtsbmJIU1dPNFZFWnJjSjlUU3RFYzBjTnZSNXczemkyRXFpMnZiOFBmNjFvQWkyX2dVTU1qcXE1Y3FKaFVhNlNGaEtRZkFGN1N2NUtLamRFbEl3UldwVXpBZ1JSU2sxdHJQU1lRblROZk5zZG8?oc=5",
      "source": "The Boston Globe",
      "published": "2026-12-18T04:18:16+00:00"
-    },
-    {
-     "title": "Bruins are in danger of picking Don Sweeney's track for him",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcTIxRk42UHBKTEZ0bEFxQVpFRjRETlBvTGRLQ0xKc1lTX1Q3dG50QVRxUFItMGhvS2FlekpCSElrVUlGTWJ3Qkx1cVl6ZkJiY3NRQVYwSzIzWmFvWjRiMlowdWJURVREMEZHZWFOV2lhOWd1XzBWRjdTb1p1dl9LTUxBNlcwNFg2dzhCaXlUQzIxMTVKZ1hzOGIzenhhSWZ1YTNN?oc=5",
-     "source": "Audacy",
-     "published": "2026-12-18T04:18:00+00:00"
     }
    ]
   },
@@ -106,22 +106,22 @@
    "label": "Cowboys",
    "items": [
     {
+     "title": "Dak Prescott Quitting Dallas Cowboys Rumors Gain Steam",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRDRucmNQOUtid0h0YUlnRHdkWGpiR1lBT0pzdjZTWWIydjF4SFdrcThwaWQ0QzJjeEpiOWc2TUxVZUYzeEZfVDB1QmFyNU5LVmE5ak1kelE0a2ZrelRCd1pXWWdHNkUzRzdyUjVGQkRJMUlycW13ZzZPdk8xY1pfSU5uaVZDUkUyLS1sV0E5a0FmbWZvQXJFUE1SYjRydm5Ub01DZS1tQTVGXy1QRUctNTdn?oc=5",
+     "source": "Yardbarker",
+     "published": "2026-12-18T04:24:49+00:00"
+    },
+    {
+     "title": "[TV-\ud835\ude4e\ud835\ude4f\ud835\ude4d\ud835\ude40\ud835\ude3c\ud835\ude48\ud835\ude68]**Dallas Cowboys vs. Philadelphia Eagles Live Free Score Updates, Stats and NFL Play-by-Play",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tNWlFSGVObmpXbVczMFk3TXJ5aDNmdFZlTEFfWVdHcDNRa3AwZmVTM0xBbEJmYVFnZ1BwXzl3S1ZkVGVsQ1dWU1VHU3F2ZG1oRGhJaUFR?oc=5",
+     "source": "tallahatchienews.ms",
+     "published": "2026-12-18T04:12:29+00:00"
+    },
+    {
      "title": "Aaron Donald & Rams Coordinators on keys to beating the Cowboys, shifting personnel groupings & more",
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeDZMQXNpZ29Id3pWdHpuSGR4Tkw2a3poV1E0MGd5U05NbER3WXB2SlI0QzhoemxQVU9ZWjBha1NJbHk3X2dlVkxtc3gzNlFNcWdjdkpOd0NOU29Vc0MxUVlxeFlOZ0RBVm1VUmxtcDhUNVZkWDE2ZVZEMnVkakdRX05NNXlWcnJHVVp1MVQ3djI3MEpxd3VTc3hqOGJveWUwQ3BKbkQ4NzFScWk0dnl6bDR5ajNNeFpPdk1nTEl3M2xxVXBHZUVtNzJn?oc=5",
      "source": "Rams",
      "published": "2026-12-18T03:54:46+00:00"
-    },
-    {
-     "title": "Zero to 100: Dak among Top 5 in every category",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ3ZLbnNWcFhnZWNta1BubWJqa2wtTWpBaDItNm9UVjUzNlYtXzVqNGgyaWZrbWNsazVlekVqV3Zhb1BGcG9iWlVlTGJTVTYzclZQckhBNWdwZWIzOGZoQkc3WXF6UEstTVFTM0MwVTJmeGxDbXlkaUNYTEc0X2hKQ0ZubWxaUFU?oc=5",
-     "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-     "published": "2026-12-18T03:03:20+00:00"
-    },
-    {
-     "title": "\u2018Save Yourself,\u2019 \u2018Rotting in This Franchise Isn\u2019t Worth It\u2019 \u2014 Cowboys Fans React to Dak Prescott Being Asked About Following Matthew Stafford\u2019s Path",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWlZCM0RLaWRLaGE0UU9nQzlzUVF0Q3YwOE0zZWFDcDBfbktTc2RTamRKRnBRTHV6LVFlSlVSbHJveW5oSmxsMjBRM3RkZ0xtdS02aFA3MU5CVF8zV2hMeXNGcTJOQno2d09vMHQwYzlLNkRtQXZfTHk1bVNYZ2laX1hXNUNhdDJhUzhzcU1teFJyUQ?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-18T02:42:00+00:00"
     }
    ]
   },
@@ -129,22 +129,22 @@
    "label": "Notre Dame",
    "items": [
     {
+     "title": "NOTRE DAME WBB: Notre Dame will face two of the best teams in the country in Las Vegas",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUVJ4UzJXczhsUnZQR3Q3eEhPUG5tdUl1a0JERHh3Z3ZWTUphanVzMU41dmJyWmFtWkZKZDZ0bm5tanIyaW1XZU15OXFHNGI5d3ROWTk3YmZEZU9vVWZ0a2ZnUVdSN1pZZXM1MU5LRHptZkFhcW0wUzhhcGdBYmtoelFKX1ZxTHo3SmtIckJ6blpISlp3ZWNsVmFvYTJyMDVuWkhTa2dZUTNvSDFaTVM2VUs1bE4yNzhMd3kzQVJabXVCTXRaLUJoSmpDSXl3S05Kb2E2WlI3MEZ4Vi12YUxBOFZ4cWdnSGE4VEd0dQ?oc=5",
+     "source": "Goshen News",
+     "published": "2026-12-18T05:15:00+00:00"
+    },
+    {
      "title": "Engle And Joseph Named IWSOC/United Soccer Coaches Scholar All-Americans",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONnJUbjl2QXpXSDFEMC12UWNTRktkR1VZMkZueUdJTEU4aVUyNVFZUjJzeWxCbmNJQmhWMUlVR3dTbzNxWHBReDNySWdQUkI3Z21seURodkVJcVVFNnVFQ1pHOHBvQXgta0pPdVZwLUttd21mcjQ0YXpXNTQ3aXdzTDFsR3FHUmpFSGxySlRsVlAzaE1Fa0xMeGdvcXJJdFdBMDM2VktPazdDTmNRd3d5Rm5QQQ?oc=5",
      "source": "Notre Dame Fighting Irish",
-     "published": "2026-12-18T04:20:14+00:00"
+     "published": "2026-12-18T04:22:08+00:00"
     },
     {
      "title": "Spicer And Kelly Named To United Soccer Coaches Scholar All-North Region Team",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSlBnclpVRFB6bHhXZHdYTXJuQnM4ZENZbHJDUkhXM1hZaVUyZzJvOUR3YXhrbWUwbDdnS3FvTnBQb0tnU0ZSTGxPZTZIcFJtajJKRk5FSWxDV2dvWkR5Z0NPaE5sWWdPWFI5YmhuN1Qxa1lWRllTS1VMOTJTUWltcWRLS1NMNnBKM0lYcWFkbnJNRUZBYTJSOHhpakZQYnp0bml6YlEzLUNieEVGeExFcFlWN1Z5eFhrQXB3?oc=5",
      "source": "Notre Dame Fighting Irish",
      "published": "2026-12-18T04:07:08+00:00"
-    },
-    {
-     "title": "Lucky Charms: Singer\u2019s thoughts on latest Notre Dame recruiting developments",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUlhYazl2MG9IWGdUVnpNUUtHczV3V1ZSUi1Ccl92dlY4dDZDUDlkSzExc3M5TmhTYXZxaVlLbVRETE1zTmM1Z05vRXMtZjVpaFZ6aXBsdHZ0Uks0QjZOMkFjZFg0NmlFQzhaaGtDTmhHV3NhcTl0M3JBSnVyMXEzaERFUkExVFBLMG10VVdsTUdCNWZvU2NsYmRNdmNvNWVGbjJDN2o4VmtWUzdYTG1tVmgzYTRJZmVsWU9kb0NCRGxyTnZMb1E?oc=5",
-     "source": "On3",
-     "published": "2026-12-18T03:13:03+00:00"
     }
    ]
   },
@@ -165,7 +165,7 @@
     },
     {
      "title": "Patrick Reed to make PGA Tour return at The American Express and The Sentry",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTHU3dGRzRjJEMUhtb2dRX3FjWGl1bWxqSy0wZW80QWRCdnlhM3dYMHZZQm56NDk1Szc3LTB5N3VWSDhfdm9OLWJhZ1pFY2pPNzB6VW4tZm9QLU5XaC01TGhXTHpLbUJUOHN5SDhucFhONWZJNjBfaW9jOGVpV2hIRTJxc2J1UF9GWlF3LUtGazBvWGxzN1ZtdXRtd2w1QU1WRjU1cWJWNl8zVnNjNFlSV0xyRkgwdw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR1prVVJzdG1VdjVReWdJN1pBU1FYWldNc3JxOGlwWWZJM2N6SFB3UHdkSHlCbFZ6WlAwWXFDMlZLaDlUeVNWNUkya2tmOTgwNmtHLUFEaDM3emhvSlJhNmdCdHZlSVAzbmYwWFhBTGtibjNvZXVfNkg0SF9NSjBtUXlNd2xrODZmcE5wRDBpYzh1bF9YRXExRUNNLVpKZXhFbExGYnZQVC0xcmpLRG9vUzBqWGVacDdPTXlSOUo4WjZDalVKbkloQ0tVTkFEN1Y1YkE?oc=5",
      "source": "The Straits Times",
      "published": "2026-12-18T01:59:00+00:00"
     }
@@ -576,6 +576,12 @@
      "published": "2026-12-18T03:20:57+00:00"
     },
     {
+     "title": "Vijay Singh Went From a 1985 Disqualification to Replacing Tiger Woods at No. 1",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZHlDb0RxRTBGd2RqLXFBMEdYQ0VXQ1V0dXhBa2R0dWFTdGY0OTBWZTNmM2M4VGtmekNWQTY1Z3VBVm92ZXg4cjFLSnFnd1ZjQ3R5YVFDdkNQNFdRLWhDOUctNDMwM1hfUE4yeXJvUjd6N0VqcVdwcTNNaG1HY2VHZllsT0N3LXVzbVgwRFFxLS1ydzVLMGk4?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-18T02:17:00+00:00"
+    },
+    {
      "title": "Patrick Reed to make PGA Tour return at The American Express and The Sentry",
      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR1prVVJzdG1VdjVReWdJN1pBU1FYWldNc3JxOGlwWWZJM2N6SFB3UHdkSHlCbFZ6WlAwWXFDMlZLaDlUeVNWNUkya2tmOTgwNmtHLUFEaDM3emhvSlJhNmdCdHZlSVAzbmYwWFhBTGtibjNvZXVfNkg0SF9NSjBtUXlNd2xrODZmcE5wRDBpYzh1bF9YRXExRUNNLVpKZXhFbExGYnZQVC0xcmpLRG9vUzBqWGVacDdPTXlSOUo4WjZDalVKbkloQ0tVTkFEN1Y1YkE?oc=5",
      "source": "The Straits Times",
@@ -586,12 +592,6 @@
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYnhwVHQ1SWhsY0tweFVXQlRwNjJDRURxdlg0bDAzQTY4NUc3clJwVU1pcFpGcnZ4VG5hX3lLNFh0czd3WVp4MVBwdXhvYWRraENJX0dLeUFFLTZYbjJ3eVJmbE1OSXVpYUxqaUszY1VQOGJ2T3dfMWNFZlNtUl9SNmJJRTR3TEtRY1VwR21mS1ljSV9zZXM2bXhoRnY?oc=5",
      "source": "ESPN",
      "published": "2026-12-18T01:42:00+00:00"
-    },
-    {
-     "title": "Alex Fitzpatrick Admits He Nearly Joined LIV Golf Before Turning Down Life-Changing Offer",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfUE9CQ0p3aEZsdFBORGpaV3FhdlU0QnJMQVhILTQwc28xZkhZdUljZ1NjZWQxTUZ0eVExejVoSmxjeXB5cDc2SEo3aW10NVlJZ1ROTVhQU0gyQ2NzbzNSSjIxRQ?oc=5",
-     "source": "ziregolf.com",
-     "published": "2026-12-18T00:47:33+00:00"
     }
    ]
   },
@@ -716,15 +716,15 @@
     23308.75,
     23106.4297,
     23448.5,
-    24420.1758
+    24420.1797
    ]
   },
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 44675.95,
-   "change": 687.4109374999971,
-   "change_pct": 1.5627046320481495,
+   "price": 44671.68,
+   "change": 683.1409375000003,
+   "change_pct": 1.5529975581352606,
    "currency": "USD",
    "spark": [
     60494.7109,
@@ -748,15 +748,15 @@
     45696.6406,
     44234.3945,
     43988.5391,
-    44675.9492
+    44671.6797
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1426.94,
-   "change": 68.10064453125005,
-   "change_pct": 5.011677374310212,
+   "price": 1425.65,
+   "change": 66.81064453125009,
+   "change_pct": 4.916743415059748,
    "currency": "USD",
    "spark": [
     1687.7418,
@@ -780,15 +780,15 @@
     1383.4368,
     1379.5851,
     1358.8394,
-    1426.9399
+    1425.65
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7634,
-   "change": 0.030311983489990202,
-   "change_pct": 4.134835491418283,
+   "price": 0.7592,
+   "change": 0.02611198348999022,
+   "change_pct": 3.561916564166573,
    "currency": "USD",
    "spark": [
     0.9429,
@@ -812,15 +812,15 @@
     0.745,
     0.7413,
     0.7331,
-    0.7634
+    0.7592
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 55.57,
-   "change": 1.4159281921386722,
-   "change_pct": 2.6146292326131744,
+   "price": 55.43,
+   "change": 1.2759281921386716,
+   "change_pct": 2.356107582575998,
    "currency": "USD",
    "spark": [
     70.9328,
@@ -844,7 +844,7 @@
     55.7936,
     54.8685,
     54.1541,
-    55.57
+    55.43
    ]
   }
  ]
