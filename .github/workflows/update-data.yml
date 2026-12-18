@@ -38,16 +38,26 @@ jobs:
         env:
           EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
           GOOGLE_MAPS_API_KEY: ${{ secrets.GOOGLE_MAPS_API_KEY }}
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+          EBAY_ITEMS: ${{ secrets.EBAY_ITEMS }}
         run: python scripts/update.py
+
+      - name: Install notification sender
+        continue-on-error: true
+        run: pip install --quiet pywebpush
 
       - name: Send phone alerts
         continue-on-error: true   # never let an alert problem stop the data update
         env:
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          PUSH_SUBSCRIPTIONS: ${{ secrets.PUSH_SUBSCRIPTIONS }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
           PERSONAL_DATES: ${{ secrets.PERSONAL_DATES }}
+          EBAY_ITEMS: ${{ secrets.EBAY_ITEMS }}
           DASHBOARD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
           TEST_ALERT: ${{ github.event.inputs.test_alert }}
         run: python scripts/alerts.py
