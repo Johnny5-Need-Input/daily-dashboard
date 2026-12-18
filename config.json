@@ -178,7 +178,13 @@
     "radius_miles": 8,
     "fuel": "REGULAR_UNLEADED",
     "show": 6,
-    "refresh_minutes": 120
+    "refresh_minutes": 120,
+    "club": {
+      "label": "Sam's Club",
+      "query": "Sam's Club gas station San Antonio",
+      "match": "sam",
+      "radius_miles": 25
+    }
   },
   "alerts": {
     "enabled": true,

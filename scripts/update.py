@@ -186,48 +186,66 @@ def fetch_gas_stations(cfg, old):
         if age < cfg.get("refresh_minutes", 120):
             return prev
     lat, lon = cfg["latitude"], cfg["longitude"]
-    radius_m = min(50000, cfg.get("radius_miles", 8) * 1609)
-    body = json.dumps({
-        "textQuery": "gas station",
-        "includedType": "gas_station",
-        "pageSize": 20,
-        "locationBias": {"circle": {"center": {"latitude": lat, "longitude": lon}, "radius": radius_m}},
-    }).encode()
-    req = urllib.request.Request(
-        "https://places.googleapis.com/v1/places:searchText", data=body, method="POST",
-        headers={"Content-Type": "application/json", "X-Goog-Api-Key": key,
-                 "X-Goog-FieldMask": "places.displayName,places.shortFormattedAddress,places.location,places.googleMapsUri,places.fuelOptions"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        places = json.loads(r.read().decode()).get("places", [])
     want = cfg.get("fuel", "REGULAR_UNLEADED")
     now = dt.datetime.now(dt.timezone.utc)
-    out = []
-    for p in places:
-        for fp in (p.get("fuelOptions") or {}).get("fuelPrices", []):
-            if fp.get("type") != want or "price" not in fp:
-                continue
-            price = int(fp["price"].get("units", 0)) + fp["price"].get("nanos", 0) / 1e9
-            upd = fp.get("updateTime")
-            if upd:
-                try:
-                    if (now - dt.datetime.fromisoformat(upd.replace("Z", "+00:00"))).days > 3:
-                        continue  # stale price
-                except ValueError:
-                    pass
-            loc = p.get("location", {})
-            miles = None
-            if loc:
-                dlat, dlon = math.radians(loc["latitude"] - lat), math.radians(loc["longitude"] - lon)
-                a = math.sin(dlat / 2) ** 2 + math.cos(math.radians(lat)) * math.cos(math.radians(loc["latitude"])) * math.sin(dlon / 2) ** 2
-                miles = 3958.8 * 2 * math.asin(math.sqrt(a))
-            if miles is not None and miles > cfg.get("radius_miles", 8) * 1.5:
-                continue
-            out.append({"name": p.get("displayName", {}).get("text", "Gas station"),
-                        "address": p.get("shortFormattedAddress"), "maps": p.get("googleMapsUri"),
-                        "price": round(price, 3), "price_updated": upd,
-                        "miles": round(miles, 2) if miles is not None else None})
+
+    def search(query, radius_miles, max_miles):
+        body = json.dumps({
+            "textQuery": query,
+            "includedType": "gas_station",
+            "pageSize": 20,
+            "locationBias": {"circle": {"center": {"latitude": lat, "longitude": lon}, "radius": min(50000, radius_miles * 1609)}},
+        }).encode()
+        req = urllib.request.Request(
+            "https://places.googleapis.com/v1/places:searchText", data=body, method="POST",
+            headers={"Content-Type": "application/json", "X-Goog-Api-Key": key,
+                     "X-Goog-FieldMask": "places.displayName,places.shortFormattedAddress,places.location,places.googleMapsUri,places.fuelOptions"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            places = json.loads(r.read().decode()).get("places", [])
+        found = []
+        for p in places:
+            for fp in (p.get("fuelOptions") or {}).get("fuelPrices", []):
+                if fp.get("type") != want or "price" not in fp:
+                    continue
+                price = int(fp["price"].get("units", 0)) + fp["price"].get("nanos", 0) / 1e9
+                upd = fp.get("updateTime")
+                if upd:
+                    try:
+                        if (now - dt.datetime.fromisoformat(upd.replace("Z", "+00:00"))).days > 3:
+                            continue  # stale price
+                    except ValueError:
+                        pass
+                loc = p.get("location", {})
+                miles = None
+                if loc:
+                    dlat, dlon = math.radians(loc["latitude"] - lat), math.radians(loc["longitude"] - lon)
+                    a = math.sin(dlat / 2) ** 2 + math.cos(math.radians(lat)) * math.cos(math.radians(loc["latitude"])) * math.sin(dlon / 2) ** 2
+                    miles = 3958.8 * 2 * math.asin(math.sqrt(a))
+                if miles is not None and miles > max_miles:
+                    continue
+                found.append({"name": p.get("displayName", {}).get("text", "Gas station"),
+                              "address": p.get("shortFormattedAddress"), "maps": p.get("googleMapsUri"),
+                              "price": round(price, 3), "price_updated": upd,
+                              "miles": round(miles, 2) if miles is not None else None})
+        return found
+
+    r = cfg.get("radius_miles", 8)
+    out = search("gas station", r, r * 1.5)
     out.sort(key=lambda x: (x["price"], x["miles"] or 99))
-    return {"updated": now_iso(), "fuel": want, "stations": out[: cfg.get("show", 6)]}
+    result = {"updated": now_iso(), "fuel": want, "stations": out[: cfg.get("show", 6)]}
+    # Your warehouse club's gas, always shown (nearest location + the cheapest one in town)
+    club = cfg.get("club")
+    if club:
+        try:
+            cl = [x for x in search(club.get("query", "Sam's Club gas"), club.get("radius_miles", 25), club.get("radius_miles", 25))
+                  if club.get("match", "sam").lower() in x["name"].lower()]
+            if cl:
+                nearest = min(cl, key=lambda x: x["miles"] if x["miles"] is not None else 99)
+                cheapest = min(cl, key=lambda x: x["price"])
+                result["club"] = {"name": club.get("label", "Sam's Club"), "nearest": nearest, "cheapest": cheapest, "count": len(cl)}
+        except Exception as e:
+            log(f"club gas failed: {e}")
+    return result
 
 
 HISTORY_PATH = os.path.join(ROOT, "data", "gas_history.json")

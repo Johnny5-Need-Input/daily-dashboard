@@ -413,7 +413,23 @@
     $("gas-verdict").innerHTML = `${verdict}<div class="small muted" style="margin-top:6px">A ${tank}-gal fill-up ≈ <b>${fill}</b> at this price.</div>`;
   }
 
+  // Sam's Club price, always shown under the average
+  function renderClub() {
+    const c = FEED?.gas_stations?.club, box = $("club-gas"), p = gasPick();
+    if (!c) {
+      box.innerHTML = `<span class="club-name">Sam's Club</span> <span class="muted">price appears once the Google Maps key is added</span>`;
+      return;
+    }
+    const n = c.nearest, ch = c.cheapest;
+    const vs = p ? Math.round((n.price - p.price) * 100) : null;
+    box.innerHTML = `<span class="club-name">${esc(c.name)}</span> <b class="club-price">${fmt.money(n.price)}</b>` +
+      (vs != null ? ` <span class="${vs < 0 ? "up" : "down"}">${vs < 0 ? Math.abs(vs) + "¢ below" : vs + "¢ above"} avg</span>` : "") +
+      `<div class="fine"><a href="${esc(n.maps)}" target="_blank" rel="noopener">${esc(n.address || n.name)}</a>${n.miles != null ? ` · ${n.miles.toFixed(1)} mi` : ""}` +
+      (ch && ch !== n && ch.price < n.price - 0.004 ? ` · cheapest Sam's: ${fmt.money(ch.price)} (${esc(ch.address || "")})` : "") + `</div>`;
+  }
+
   function renderStations() {
+    renderClub();
     const st = FEED?.gas_stations;
     const box = $("gas-stations");
     if (!st?.stations?.length) {

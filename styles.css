@@ -476,3 +476,7 @@ code { background: var(--chip); padding: 1px 5px; border-radius: 5px; font-size:
 .golf-ev-row:last-child { border-bottom: 0; }
 .golf-tour { font-size: .74rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 600; }
 .golf-tour .live { color: var(--bad); }
+
+.club-gas { margin-top: 8px; padding: 8px 10px; border-radius: 10px; background: var(--chip); font-size: .9rem; }
+.club-gas .club-name { font-weight: 600; }
+.club-gas .club-price { font-size: 1.15rem; }
