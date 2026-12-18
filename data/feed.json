@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-18T16:21:40+00:00",
+ "generated": "2026-12-18T16:25:02+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-18T16:21:40+00:00",
+  "updated": "2026-12-18T16:25:03+00:00",
   "state": {
    "regular": 2.9417,
    "midgrade": 3.478,
@@ -41,12 +41,6 @@
    "label": "San Antonio",
    "items": [
     {
-     "title": "POLL: How comfortable are you using AI to help buy a home?",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSEtoM2tzRDB5RWtGbUg4cWM5TVZUUGNQM0psd05IYVI0RDVHSE8ydEtXVEV6TFhCTjlsM1duTGFtZVBFcGJuRngyYm1GWDNsbVlhWEd1Vk5kdTF6eHd3dGNsZWlMNTRLUlNhcmgzekQtZmxVMUlhaDFkYmU4MGlpdWtGcGYyWVpwV1hSdWFpZnhwMUpoME1pSDNOaDR5WWdF?oc=5",
-     "source": "WOAI",
-     "published": "2026-12-18T16:18:34+00:00"
-    },
-    {
      "title": "A castle for sale in Boerne comes with 10 acres of forest and rolling horse pastures",
      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLTlsb3I3LWJ2UXcydHp0VHlTUUlaR0NiSEJCQS05QWdpQ2FHUmIxYkVaejdwZzBuUlNCQTEtNTZrTkRza01tY2VHOGlGa09LT19HOEhKTjV4T21KcXg0T0FQbllrNm43TWgweTFERGxFN3BQVVhBbXM3WDlYdmNLd0RVclZaN19IRkNuSXV2d0paMDNjYlRqWmdIUUhuU1RuenhjZGFWWUJSRlRRVjgwME1VekJZV3Y0ZlVRbHN4UHZ1WEZuelpwZ1piRVNZUQ?oc=5",
      "source": "San Antonio Current",
@@ -57,6 +51,12 @@
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbm1PTDExRTVVZ0xFYVBoQzk2NHlDdnRQTC1VQmtORmctY0JUMjFBWlBzaFdTMm5LVEdqVFkxeUd1Q2l6VlpBcE9KcjdGMngxTHp2WktvSUU5T2hqOWZqTFZJWXlyTENKam5meHdiU1pvTlF1eGFkTnBOY0ZhTWR1OW9xYjJfTEhWeV9UVXA4bFJkNi02NFpRUXMybDg?oc=5",
      "source": "KSAT",
      "published": "2026-12-18T15:54:02+00:00"
+    },
+    {
+     "title": "Mary Ullmann Japhet shares her best day ever in San Antonio",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPanBPRkt2c2U1U0NZWXdMZUFRSGYya2dpajRlcDZlRzFNUTRKXzNkYVRoYVlaU1VOcHZLQ0hveG9xUlF4a3BQMmdHZU5acXc4S1VqQWxxSHo1RWJ0RFdIeTBLS2lNM1B2M290N2daTlBGZUVKampPLTViZXUyVGJXeEdVckhndlNqbDRNcQ?oc=5",
+     "source": "San Antonio Express-News",
+     "published": "2026-12-18T15:45:42+00:00"
     }
    ]
   },
@@ -110,6 +110,12 @@
    "label": "Cowboys",
    "items": [
     {
+     "title": "Feng Cha Joined the Dallas Cowboys Community for the 9th Annual A Very Jerry Christmas Celebration",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOXzNJejdhVVZqSkFVV194cm5pdkxuQnc0eDdMNlQ1NXJ6c05tUHRIME5Ra3U2Z1BpUDVlM1AtUWxoMkdNZjZ6b2F6dlp2MDRUT3pyNWctaWZkNnNjVXN1Y0NaWVhhdVViS1RZM09UNEljSzkzSEtfelBIelpyTFQ0TlROa2lUVDhqdlZZSHFRTmZJODJXcHJHVDNUX2R1SUlZbTZVSEExQ0p5SEtxMkpYcmVlODFIUkloWFRRTlhYcEU1dE9YZjBTc2xZZ20yWWk5N3RGbThmcw?oc=5",
+     "source": "EIN News",
+     "published": "2026-12-18T16:19:00+00:00"
+    },
+    {
      "title": "Why Kliff Kingsbury Could Be the Cowboys\u2019 Next Head Coach",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTUZRU0NuRkV1Y1hMblJkR01ORVVlTUo3aE1FbWJNS2o2UTR1eml0LXR6MEJZOXI4bVY3cmdWeVl1cTg5VkxtdXJRUVd3ZGlxMEstek90dFlNeGNlUGhNell6S3d2allrSmpvNWIwbW5jZVN4THFMVnBHeEtFUHllRTR3eUxzdVBjbnc?oc=5",
      "source": "Inside The Star",
@@ -120,12 +126,6 @@
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT0ctQ0Y2T0dYUXFNWTlPc2EzLV9NTGljTWhFSkREdkFRM05iTktMa3QtN2VINGdMbUxCeEJ5Y01ZOTh4MHRSbmxtbEFXQ2VmM3dsY2NtcDU3NDNLYldOemhvUEF0X1BpdWZzMlhmNlk1LUtuUjdoSzh6TmJ3T19yRDBPVG5OQ0NEVXhBZ1ZkMHFuWVppckZJcENzdjdVNFEySVB3?oc=5",
      "source": "Sports Illustrated",
      "published": "2026-12-18T16:11:00+00:00"
-    },
-    {
-     "title": "Cowboys OLB Malachi Lawrence must show signs of growth in last games",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd0hqVDF4M1Nzd254WkNHd3dDcFY2YVA3c2dzbEFabFFqZkpTb18tTGN2VzVUYU5vc3dFWjhaV2NsTE9FelVoUDh0VEZzSGFTb0hhRkdzZFpRMW9adUdmb2Y4bk5qbFRPNERWWWN5V2tQbENzazM0WVpZaEN5NWVMR1RnaWVmOGcxbDk0ZW1rNUVHWWpDb3N0VXhZNjJaeVE1S1NEcHlfQUR0bzNlRXRlRmJTTkxMcW1uOG9Pem80U0NEWm8?oc=5",
-     "source": "Blogging The Boys",
-     "published": "2026-12-18T16:00:00+00:00"
     }
    ]
   },
@@ -156,6 +156,12 @@
    "label": "Golf",
    "items": [
     {
+     "title": "Patrick Reed Returns To PGA Tour Without Paying Brooks Koepka\u2019s Price",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTnBEMlN4ZDdhZkxMVVlwcmJ5dmNqUFpTRzNsZHdwZ1cxdDRNQnliV1ZTNjdxdHBjd1BQM2hqRkttaWVTdWt1OUxtWFFzWEIzanZWU3dhZzktMGFSV3ZzbWM1SlBfanJETi1PeXZjLUVJckVKbk1vRmM2NEVWcFBVMnAyN01VVXlqc3ow?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-18T16:08:39+00:00"
+    },
+    {
      "title": "Matt Kuchar defending PNC Championship with different son",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU1dHMzNVYVpZVlhic0d1cXpESjVmR0NNWE5SSUE1aUI2M3BMUGdPRFd6bW5RNmlOTElfb2RwUjNMQkFhMmpNc3EtYmN6Nnl4X2ljU1Q4Z1ZCX0g0bDNBV29wdE9uSldwendXbGxabWlXT3l0RC1MVXN5Vndmd09aV1lBeW1OUjVWdGZIcDlPYTJxTGVWd0RHNWY4SXh3MVg5RXc?oc=5",
      "source": "Golf Channel",
@@ -166,12 +172,6 @@
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd0pBOTF1TXpjWU12QkVvcVM2UTducjFFVUZRdWhabEQwOGJxUG1CR01qdWtYTzdCejN0WHlsdmVob0lOZk95bHd5UlpQOVpWRjJwbkxsWVpyT1FWZnE3cGt5LVR1Vy02UUN4TWMwS2FLNXJOMTJoWEgzdDVXNVJsY0tZSENmUnpfbFFfanNGZUFqa0dLRGtpSUJKeUQ0WVZjeHNOejZyZ0I?oc=5",
      "source": "Golf Channel",
      "published": "2026-12-18T15:45:34+00:00"
-    },
-    {
-     "title": "Six-time winner Langer with daughter Christina at PNC Championship",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZGNWT0ZtaFRtb2U2VlctY0dTdzhBNXppY0t0dTQzQXhPYVN2ZFc1S1YyUTNiVXhwdlBLczdvTEkxSE5RdGQzZ1JEVHpWTkk2X2JWcHdQaFA1SWZZUGEybjFsN0F6Zk9MVXd0dVpPNE55dzBKSmRCQmtxdm5CaUt1YlpqblIybVpSNHNJVUZzeWhnOFg3Qms1d19pZHl4MXhBUGxzbENPaFNwLTlEVWc0?oc=5",
-     "source": "Golf Channel",
-     "published": "2026-12-18T15:39:31+00:00"
     }
    ]
   }
@@ -574,6 +574,12 @@
    "label": "Golf",
    "items": [
     {
+     "title": "Patrick Reed Returns To PGA Tour Without Paying Brooks Koepka\u2019s Price",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTnBEMlN4ZDdhZkxMVVlwcmJ5dmNqUFpTRzNsZHdwZ1cxdDRNQnliV1ZTNjdxdHBjd1BQM2hqRkttaWVTdWt1OUxtWFFzWEIzanZWU3dhZzktMGFSV3ZzbWM1SlBfanJETi1PeXZjLUVJckVKbk1vRmM2NEVWcFBVMnAyN01VVXlqc3ow?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-18T16:08:39+00:00"
+    },
+    {
      "title": "PGA players leap to Eric Cole\u2019s defence after \u201cdisgusting behaviour\u201d criticism",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOemwxZGpJMFpibXBZSXo2R1UwQXlQUlpLRDZYNjhFVW1KRUZnUDZFa0xlYUpoNWlwQi1hYVo1ZUdmZlZITUp6U3Ztdnp3bjBnMFpqb21XblVwS2NZNl9XLVFWT3ZHNjUxRGxPdTFCNmdQSnQ5amNubzRDdk0zdkxIa2lyUHNoVFJWd1RJb0FXNmJsbXZHSDBaSjNRWW1XRDFicjVGbGkwQ3dTUDBhY1A3ZWJn?oc=5",
      "source": "Golfmagic",
@@ -590,12 +596,6 @@
      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xRU1QZ2hCZWd2dDgteS1qZmJ1SlBWclhqRTQ5ZHlaYS04UlUyaGtJN1g3UlpjbllJa2JsNVNBUWFqU2gzMUpkUk1EU2dFeXkzamlHWGNWcndZeWtEX0ZJSlBmeDJCbmt4R1BuRUZOTl9ZRk15OHJ1aQ?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-18T13:40:34+00:00"
-    },
-    {
-     "title": "Nelly Korda says she 'honestly' wouldn't even be playing golf if it wasn\u2019t for John Daly",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaXhUNzUxcDlNaXp0R0MzZ25tY1I3WW5QWVhrX2ZraFYwanVsVEk0S1JtQW9pOUg2VlBlR0o3bFVGZm1DcVdPRGlLWkxjeVZleklTMnpmYjlRS0NWY3djM0dmSGhzUWFFbmNWRXBPMUpTcGozTHF5VXhzWTQ0UGpjeDhlT3lDb2puV09odi1iWWxaLWZQc1ZyNmYwVXd2MjlFcDFxT29fVXpwS19EZDhka3ItYWs3NVQ1MjF2NUxCMUpwZnM2YWpwNUVsODE?oc=5",
-     "source": "The Golfing Gazette",
-     "published": "2026-12-18T13:30:00+00:00"
     }
    ]
   },
@@ -633,9 +633,9 @@
   {
    "label": "S&P 500",
    "symbol": "^GSPC",
-   "price": 7286.11,
-   "change": 89.50990234374967,
-   "change_pct": 1.2437804119878884,
+   "price": 7289.89,
+   "change": 93.28990234375033,
+   "change_pct": 1.296305214654521,
    "currency": "USD",
    "spark": [
     7323.6299,
@@ -659,15 +659,15 @@
     6893.46,
     6974.0801,
     7196.6001,
-    7286.1099
+    7289.8901
    ]
   },
   {
    "label": "Dow Jones",
    "symbol": "^DJI",
-   "price": 49695.65,
-   "change": 721.8609375000015,
-   "change_pct": 1.47397404064196,
+   "price": 49715.51,
+   "change": 741.720937500002,
+   "change_pct": 1.5145263450075777,
    "currency": "USD",
    "spark": [
     50198.1719,
@@ -691,15 +691,15 @@
     47713.5117,
     47916.4219,
     48973.7891,
-    49695.6484
+    49715.5117
    ]
   },
   {
    "label": "Nasdaq",
    "symbol": "^IXIC",
-   "price": 24701.408,
-   "change": 281.22831249999945,
-   "change_pct": 1.1516226174369728,
+   "price": 24718.885,
+   "change": 298.7053124999984,
+   "change_pct": 1.2231904773939777,
    "currency": "USD",
    "spark": [
     24429.8809,
@@ -723,15 +723,15 @@
     23106.4297,
     23448.5,
     24420.1797,
-    24701.4082
+    24718.8848
    ]
   },
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 45211.96,
-   "change": 439.4248437499991,
-   "change_pct": 0.981460715182794,
+   "price": 45345.82,
+   "change": 573.2848437499997,
+   "change_pct": 1.280438647821291,
    "currency": "USD",
    "spark": [
     59866.3711,
@@ -755,15 +755,15 @@
     44234.3945,
     43988.5391,
     44772.5352,
-    45211.9609
+    45345.8203
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1486.32,
-   "change": 51.081108398437436,
-   "change_pct": 3.559066626283849,
+   "price": 1489.18,
+   "change": 53.941108398437564,
+   "change_pct": 3.7583365887086195,
    "currency": "USD",
    "spark": [
     1661.0833,
@@ -787,15 +787,15 @@
     1379.5851,
     1358.8394,
     1435.2389,
-    1486.3199
+    1489.1801
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7633,
-   "change": 0.0022500141143798613,
-   "change_pct": 0.29564603588574545,
+   "price": 0.7651,
+   "change": 0.004050014114379885,
+   "change_pct": 0.5321613809199348,
    "currency": "USD",
    "spark": [
     0.948,
@@ -819,15 +819,15 @@
     0.7413,
     0.7331,
     0.761,
-    0.7633
+    0.7651
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 56.19,
-   "change": 0.20230621337890398,
-   "change_pct": 0.36134050127145506,
+   "price": 56.4,
+   "change": 0.41230621337890483,
+   "change_pct": 0.7364229270637151,
    "currency": "USD",
    "spark": [
     71.5803,
@@ -851,7 +851,7 @@
     54.8685,
     54.1541,
     55.9877,
-    56.19
+    56.4
    ]
   }
  ]
