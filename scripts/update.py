@@ -274,6 +274,83 @@ def add_gas_history(feed):
                         "series": [{"d": d, "v": hist[d]} for d in days[-30:]]}
 
 
+# ------------------------------------------------------------------------- eBay prices
+def figure_key(name):
+    """Scrambled, one-way label for a figure name (so public data doesn't reveal your list)."""
+    import hashlib
+    norm = " ".join(name.lower().split())
+    return hashlib.sha256(norm.encode()).hexdigest()[:16]
+
+
+def ebay_items():
+    """EBAY_ITEMS secret: one figure per line -> Name | sell/own/want | paid-or-target | ask"""
+    out = []
+    for line in os.environ.get("EBAY_ITEMS", "").splitlines():
+        parts = [p.strip() for p in line.split("|")]
+        if parts and parts[0]:
+            num = lambda i: float(parts[i]) if len(parts) > i and parts[i].replace(".", "", 1).isdigit() else None
+            out.append({"name": parts[0], "kind": (parts[1] if len(parts) > 1 else "own").lower(), "price": num(2), "ask": num(3)})
+    return out
+
+
+def fetch_ebay(old):
+    cid, sec = os.environ.get("EBAY_CLIENT_ID", "").strip(), os.environ.get("EBAY_CLIENT_SECRET", "").strip()
+    items = ebay_items()
+    if not cid or not sec or not items:
+        return None
+    prev = (old or {}).get("ebay") or {}
+    fresh_for = 3 * 3600  # re-check each figure every 3 hours
+    now = dt.datetime.now(dt.timezone.utc)
+    todo = [it for it in items if not (prev.get(figure_key(it["name"])) and
+            (now - dt.datetime.fromisoformat(prev[figure_key(it["name"])]["updated"])).total_seconds() < fresh_for)]
+    result = {figure_key(it["name"]): prev[figure_key(it["name"])] for it in items if figure_key(it["name"]) in prev}
+    if not todo:
+        return result
+    import base64
+    tok_req = urllib.request.Request("https://api.ebay.com/identity/v1/oauth2/token", method="POST",
+        data=urllib.parse.urlencode({"grant_type": "client_credentials", "scope": "https://api.ebay.com/oauth/api_scope"}).encode(),
+        headers={"Content-Type": "application/x-www-form-urlencoded",
+                 "Authorization": "Basic " + base64.b64encode(f"{cid}:{sec}".encode()).decode()})
+    with urllib.request.urlopen(tok_req, timeout=20) as r:
+        token = json.loads(r.read().decode())["access_token"]
+    skip = ("lot of", " lot ", "custom", "for parts", "broken", "read description", "empty box", "box only")
+    for it in todo:
+        try:
+            q = urllib.parse.urlencode({"q": it["name"], "limit": "50",
+                                        "filter": "buyingOptions:{FIXED_PRICE},deliveryCountry:US,priceCurrency:USD"})
+            req = urllib.request.Request("https://api.ebay.com/buy/browse/v1/item_summary/search?" + q,
+                                         headers={"Authorization": "Bearer " + token, "X-EBAY-C-MARKETPLACE-ID": "EBAY_US"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                found = json.loads(r.read().decode()).get("itemSummaries", [])
+            words = [w for w in it["name"].lower().replace("neca", "").split() if len(w) > 2]
+            prices, best = [], None
+            for x in found:
+                title = " " + x.get("title", "").lower() + " "
+                if any(k in title for k in skip):
+                    continue
+                if words and sum(w in title for w in words) < max(1, (len(words) + 1) // 2):
+                    continue  # not really the same figure
+                try:
+                    pr = float(x["price"]["value"])
+                    ship = x.get("shippingOptions") or []
+                    if ship and ship[0].get("shippingCost"):
+                        pr += float(ship[0]["shippingCost"]["value"])
+                except (KeyError, ValueError):
+                    continue
+                prices.append(pr)
+                if best is None or pr < best[0]:
+                    best = (pr, x.get("itemWebUrl"), x.get("condition"))
+            prices.sort()
+            entry = {"updated": now_iso(), "count": len(prices)}
+            if prices:
+                entry.update({"low": round(prices[0], 2), "median": round(prices[len(prices) // 2], 2),
+                              "high": round(prices[-1], 2), "low_url": best[1], "low_condition": best[2]})
+            result[figure_key(it["name"])] = entry
+        except Exception as e:
+            log(f"eBay lookup failed for one figure: {e}")
+    return result
+
+
 # ------------------------------------------------------------------------- sports
 def _score(c):
     s = c.get("score")
@@ -473,6 +550,7 @@ def main():
     section("golf_tours", all_tours)
     section("golf_news", lambda: fetch_topics(cfg.get("golf_topics", []), 4))
     section("markets", lambda: fetch_markets(cfg["markets"]))
+    section("ebay", lambda: fetch_ebay(old))
 
     os.makedirs(os.path.dirname(FEED_PATH), exist_ok=True)
     with open(FEED_PATH, "w") as f:

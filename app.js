@@ -705,6 +705,40 @@
   const signed = (n) => `<b class="${n >= 0 ? "up" : "down"}">${n >= 0 ? "+" : "−"}${fmt.money(Math.abs(n))}</b>`;
   let openPanel = null; // "edit:3" or "sold:3"
 
+  // eBay market data: published under scrambled labels, matched here by name
+  const KEYS = {};
+  const normName = (n) => n.toLowerCase().split(/\s+/).filter(Boolean).join(" ");
+  async function ensureKeys(names) {
+    const todo = names.filter((n) => !(n in KEYS));
+    if (!todo.length || !crypto?.subtle) return false;
+    for (const n of todo) {
+      const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(normName(n)));
+      KEYS[n] = [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 16);
+    }
+    return true;
+  }
+  const market = (name) => (FEED?.ebay && KEYS[name]) ? FEED.ebay[KEYS[name]] : null;
+  function marketLine(w) {
+    const mk = market(w.name);
+    if (!mk) return "";
+    if (!mk.count) return `<span class="mk muted">eBay: no current listings found</span>`;
+    const base = `eBay now: ${mk.count} listed · low ${fmt.money(mk.low)} · typical ${fmt.money(mk.median)}`;
+    if (w.kind === "sell" && w.ask) {
+      const pct = Math.round((w.ask / mk.median - 1) * 100);
+      const v = pct > 15 ? `<span class="warn">⬆ ${pct}% above typical, may sit a while</span>`
+        : pct < -10 ? `<span class="up">⬇ ${-pct}% below typical, you could ask more</span>` : `<span class="up">✓ priced right</span>`;
+      return `<span class="mk">${base} · ${v}</span>`;
+    }
+    if (w.kind === "want" && w.price && mk.low <= w.price)
+      return `<span class="mk hot">🔥 <a href="${esc(mk.low_url || ebayNew(w.name))}" target="_blank" rel="noopener">${fmt.money(mk.low)} listed</a>, under your ${fmt.money(w.price)} target!</span>`;
+    if (w.kind === "own") return `<span class="mk">${base} · worth about <b>${fmt.money(mk.median)}</b></span>`;
+    return `<span class="mk">${base}</span>`;
+  }
+  function wantDeals() {
+    return store.get("watch", []).filter((w) => w.kind === "want" && w.price).map((w) => ({ w, mk: market(w.name) }))
+      .filter((x) => x.mk && x.mk.count && x.mk.low <= x.w.price);
+  }
+
   function renderWatch() {
     const list = store.get("watch", []);
     const order = { sell: 0, own: 1, want: 2 };
@@ -735,10 +769,11 @@
         ? `<a href="${ebayNew(w.name)}" target="_blank" rel="noopener">cheapest listings</a>`
         : `<a href="${ebaySold(w.name)}" target="_blank" rel="noopener">what it sold for</a> · <a href="${ebayNew(w.name)}" target="_blank" rel="noopener">current listings</a>`;
       return `<li><span class="tag ${w.kind}">${KIND[w.kind] || w.kind}</span>
-        <span class="name">${esc(w.name)}<span class="links">${links}</span></span>${money}${actions}
+        <span class="name">${esc(w.name)}<span class="links">${links}</span></span>${money}${marketLine(w)}${actions}
         <button class="del" data-del="${w.i}" title="Remove">×</button>${panel}</li>`;
     }).join("") : `<li class="empty">Add figures you're selling (paid + asking price), own, or want (target price).</li>`;
 
+    if (FEED?.ebay) ensureKeys(list.map((w) => w.name)).then((changed) => { if (changed) { renderWatch(); renderOneLiner(); } });
     const sell = list.filter((w) => w.kind === "sell" && w.ask);
     const keep = sell.reduce((a, w) => a + payout(w.ask, w.ship).net, 0);
     const cost = sell.reduce((a, w) => a + (w.price || 0), 0);
@@ -826,6 +861,15 @@
     store.set("watch", list); $("watch-name").value = ""; $("watch-price").value = ""; $("watch-ask").value = ""; syncWatchForm(); renderWatch();
   });
 
+  // copy figure list for the EBAY_ITEMS GitHub secret
+  $("ebay-copy").addEventListener("click", async () => {
+    const lines = store.get("watch", []).map((w) => [w.name, w.kind, w.price ?? "", w.kind === "sell" ? (w.ask ?? "") : ""].join(" | ").replace(/( \| )+$/, ""));
+    const box = $("ebay-list");
+    box.value = lines.join("\n"); box.classList.remove("hidden"); box.select();
+    try { await navigator.clipboard.writeText(box.value); $("ebay-copy").textContent = "Copied ✓"; } catch { document.execCommand("copy"); $("ebay-copy").textContent = "Copied ✓"; }
+    setTimeout(() => ($("ebay-copy").textContent = "Copy my list for GitHub"), 2500);
+  });
+
   // fee settings (inline)
   function renderFeeSettings() {
     const c = sellCfg(), f = $("fee-form");
@@ -911,6 +955,8 @@
     countdownList().filter((c) => /birthday/i.test(c.name) && c.days <= 14).forEach((c) => {
       add(c.days <= 1 ? 2 : 7, "🎂", c.days === 0 ? `Huzzah! 'Tis ${c.name} this very day!` : c.days === 1 ? `${c.name} falleth on the morrow. Hast thou a gift?` : `${c.name} draweth nigh, ${c.days} days hence. Procure a gift this week.`);
     });
+    // 8b. a figure on your want list listed under your target
+    wantDeals().slice(0, 2).forEach(({ w, mk }) => add(3, "🔥", `Huzzah! ${w.name} is offered for ${fmt.money(mk.low)}, beneath thy mark of ${fmt.money(w.price)}. Make haste to eBay.`));
     // 9. new H-E-B ad (Wednesday)
     if (weekdayOf(t) === 3) add(8, "🛒", "H-E-B hath posted a fresh bill of wares this day.");
     // 10. last night's results
@@ -1094,6 +1140,55 @@
     });
   }
 
+  // ---------------------------------------------------------------- push notifications
+  const b64ToBytes = (b64) => { const pad = "=".repeat((4 - (b64.length % 4)) % 4); const raw = atob((b64 + pad).replace(/-/g, "+").replace(/_/g, "/")); return Uint8Array.from(raw, (c) => c.charCodeAt(0)); };
+  const isiOS = () => /iPhone|iPad|iPod/.test(navigator.userAgent);
+  const standalone = () => window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+  async function notifyState() {
+    const st = $("notify-status"), en = $("notify-enable"), tst = $("notify-local-test");
+    if (!("serviceWorker" in navigator) || !("PushManager" in window) || !("Notification" in window)) {
+      if (isiOS() && !standalone()) { st.innerHTML = "On iPhone, first add the dashboard to your Home Screen (Share → <b>Add to Home Screen</b>), open it from there, then come back here."; }
+      else st.textContent = "This browser can't receive notifications. Try Chrome, Edge, or Safari (iPhone: from the Home Screen app).";
+      en.classList.add("hidden"); return;
+    }
+    const reg = await navigator.serviceWorker.getRegistration();
+    const sub = reg && await reg.pushManager.getSubscription();
+    if (Notification.permission === "denied") { st.textContent = "Notifications are blocked for this site. Allow them in your browser/phone settings, then try again."; return; }
+    if (sub) {
+      st.innerHTML = "✅ Notifications are on for this device.";
+      en.textContent = "Show my device code again"; tst.classList.remove("hidden");
+    }
+  }
+  async function enableNotifications() {
+    const key = CFG.push_public_key;
+    if (!key) { alertBox("Notifications aren't set up on the site yet."); return; }
+    const perm = await Notification.requestPermission();
+    if (perm !== "granted") { $("notify-status").textContent = "Notifications weren't allowed. You can turn them on in your browser or phone settings."; return; }
+    const reg = await navigator.serviceWorker.ready;
+    let sub = await reg.pushManager.getSubscription();
+    if (!sub) sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64ToBytes(key) });
+    const code = JSON.stringify(sub.toJSON());
+    $("notify-code").value = code;
+    $("notify-code-box").classList.remove("hidden");
+    $("notify-local-test").classList.remove("hidden");
+    $("notify-status").innerHTML = "✅ This device is ready. One last step below.";
+  }
+  const alertBox = (msg) => { $("notify-status").textContent = msg; };
+  function setupNotify() {
+    $("notify-enable").addEventListener("click", () => enableNotifications().catch((e) =>
+      alertBox(`Couldn't turn on notifications (${e.message}). Open the dashboard in Chrome, Edge or Safari, not inside another app, and make sure notifications are allowed for this site.`)));
+    $("notify-copy").addEventListener("click", async () => {
+      const t = $("notify-code"); t.select();
+      try { await navigator.clipboard.writeText(t.value); $("notify-copy").textContent = "Copied ✓"; } catch { document.execCommand("copy"); $("notify-copy").textContent = "Copied ✓"; }
+      setTimeout(() => ($("notify-copy").textContent = "Copy code"), 2000);
+    });
+    $("notify-local-test").addEventListener("click", async () => {
+      const reg = await navigator.serviceWorker.ready;
+      reg.showNotification("Daily Driver", { body: "This is how your alerts will look on this device. 🌅", icon: "assets/icons/icon-192.png" });
+    });
+    notifyState().catch(() => {});
+  }
+
   // ---------------------------------------------------------------- boot
   function renderAll() {
     tickClock(); applyTheme(); renderTransfer(); renderReminders(); renderBills(); renderCountdowns();
@@ -1116,6 +1211,7 @@
     renderAll();
     setupMusic();
     setupApp();
+    setupNotify();
     setupMap();
     await Promise.allSettled([loadFeed(), loadWeather(), loadDrives()]);
     setInterval(() => loadDrives(), 15 * 60 * 1000);

@@ -198,6 +198,13 @@
               <p class="fine">eBay takes 13.6% of the buyer's total (price + shipping + sales tax) plus $0.40 per order ($0.30 if $10 or less) in most categories, action figures included. Change these if eBay's fees change or you have a Store.</p>
             </form>
           </details>
+          <details class="fee-settings"><summary>Automatic eBay price checks</summary>
+            <div class="panel">
+              <p class="fine" style="margin:0">Checks current eBay prices for every figure here about every 3 hours. When you add or change figures, tap the button and paste the list into the GitHub secret <code>EBAY_ITEMS</code> (replace the old list).</p>
+              <button type="button" class="btn" id="ebay-copy">Copy my list for GitHub</button>
+              <textarea id="ebay-list" class="hidden" rows="4" readonly></textarea>
+            </div>
+          </details>
           <div class="sub-h">Sales log</div>
           <div id="sales-log"></div>
           <div class="link-row" id="col-links"></div>
@@ -247,6 +254,18 @@
           <option value="golf">Golf course</option><option value="bruins">Bruins</option><option value="spurs">Spurs</option>
           <option value="cowboys">Cowboys</option><option value="irish">Notre Dame</option></select></label>
         <label>Music volume <input name="vol" type="range" min="0" max="100"></label>
+      </fieldset>
+
+      <fieldset id="settings-notify">
+        <legend>🔔 Phone notifications</legend>
+        <p class="muted small" id="notify-status">Get your morning briefing, weather warnings, game times and gas drops as notifications from this app.</p>
+        <div class="row-btns"><button type="button" class="btn" id="notify-enable">🔔 Enable notifications on this device</button>
+          <button type="button" class="btn ghost hidden" id="notify-local-test">Show a test here</button></div>
+        <div class="hidden" id="notify-code-box">
+          <p class="small">Last step: copy this code and add it to GitHub (<b>Settings → Secrets and variables → Actions</b>) as a secret named <code>PUSH_SUBSCRIPTIONS</code>. Adding a second device? Edit that secret and put each device's code on its own line.</p>
+          <textarea id="notify-code" rows="4" readonly></textarea>
+          <button type="button" class="btn" id="notify-copy">Copy code</button>
+        </div>
       </fieldset>
 
       <fieldset>

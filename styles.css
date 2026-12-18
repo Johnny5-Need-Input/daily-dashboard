@@ -480,3 +480,13 @@ code { background: var(--chip); padding: 1px 5px; border-radius: 5px; font-size:
 .club-gas { margin-top: 8px; padding: 8px 10px; border-radius: 10px; background: var(--chip); font-size: .9rem; }
 .club-gas .club-name { font-weight: 600; }
 .club-gas .club-price { font-size: 1.15rem; }
+
+.row-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+#notify-code { font-size: .72rem; word-break: break-all; }
+
+.watch li .mk { grid-column: 2; display: block; font-size: .76rem; color: var(--muted); margin-top: 2px; }
+.watch li .mk .warn { color: var(--warn); }
+.watch li .mk.hot { color: var(--good); font-weight: 700; font-size: .84rem; }
+#ebay-list { width: 100%; font-size: .74rem; }
+.watch li .mk { grid-row: 3; }
+.watch li .acts { grid-row: 4; }

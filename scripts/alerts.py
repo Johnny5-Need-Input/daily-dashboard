@@ -10,6 +10,7 @@ update.py (every ~30 minutes) and sends a push only when something is worth it:
   - Paydays, bills and birthdays (inside the morning briefing)
 
 Where alerts go (set as GitHub repository secrets; none are stored in this repo):
+  VAPID_PRIVATE_KEY + PUSH_SUBSCRIPTIONS             -> notifications from the Daily Driver app (recommended)
   TELEGRAM_BOT_TOKEN  (+ optional TELEGRAM_CHAT_ID)  -> Telegram (recommended)
   NTFY_TOPIC          (+ optional NTFY_TOKEN)        -> ntfy app
 Private dates come from the PERSONAL_DATES secret, one per line, same format as
@@ -121,10 +122,46 @@ def telegram_chat_id(token):
     return None
 
 
-def send(title, lines, priority=3, tags=None):
+def send_webpush(title, body, priority, url=None):
+    """Push to every device listed in PUSH_SUBSCRIPTIONS (one JSON per line). Returns True if any worked."""
+    key = os.environ.get("VAPID_PRIVATE_KEY", "").strip()
+    subs = [l.strip() for l in os.environ.get("PUSH_SUBSCRIPTIONS", "").splitlines() if l.strip().startswith("{")]
+    if not key or not subs:
+        return None
+    try:
+        from pywebpush import webpush, WebPushException
+    except ImportError:
+        log("pywebpush not installed")
+        return False
+    payload = json.dumps({"title": title, "body": body, "url": url or DASH or "./", "urgent": priority >= 5,
+                          "tag": None if priority >= 4 else title.split("·")[0].strip()[:40]})
+    ok = False
+    for i, raw in enumerate(subs, 1):
+        try:
+            sub = json.loads(raw)
+            webpush(subscription_info=sub, data=payload, vapid_private_key=key,
+                    vapid_claims={"sub": "mailto:dashboard-bot@users.noreply.github.com"},
+                    ttl=6 * 3600 if priority >= 4 else 12 * 3600,
+                    headers={"Urgency": "high" if priority >= 4 else "normal"}, timeout=20)
+            ok = True
+        except WebPushException as e:
+            code = getattr(getattr(e, "response", None), "status_code", None)
+            if code in (404, 410):
+                log(f"device {i}: its notification code has expired. Re-enable notifications on that device and update PUSH_SUBSCRIPTIONS.")
+            else:
+                log(f"device {i}: push failed ({code}): {e}")
+        except Exception as e:
+            log(f"device {i}: push failed: {e}")
+    return ok
+
+
+def send(title, lines, priority=3, tags=None, url=None):
     """Send to every configured channel. Returns True if at least one worked."""
     body = "\n".join(l for l in lines if l)
     ok = False
+    wp = send_webpush(title, body, priority, url)
+    if wp:
+        ok = True
     tg = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     if tg:
         cid = telegram_chat_id(tg)
@@ -156,7 +193,7 @@ def send(title, lines, priority=3, tags=None):
             ok = True
         except Exception as e:
             log(f"ntfy send failed: {e}")
-    if not tg and not topic:
+    if not tg and not topic and wp is None:
         log(f"(no alert channel set) {title}: {body}")
         if os.environ.get("ALERTS_DRYRUN"):
             return True
@@ -399,6 +436,32 @@ def gas_alert():
             mark(f"gas:{TODAY}")
 
 
+def deal_alerts():
+    """A figure on your want list is listed at or under your target price."""
+    if quiet():
+        return
+    import hashlib
+    eb = FEED.get("ebay") or {}
+    for line in os.environ.get("EBAY_ITEMS", "").splitlines():
+        parts = [p.strip() for p in line.split("|")]
+        if len(parts) < 3 or parts[1].lower() != "want":
+            continue
+        try:
+            target = float(parts[2])
+        except ValueError:
+            continue
+        k = hashlib.sha256(" ".join(parts[0].lower().split()).encode()).hexdigest()[:16]
+        mk = eb.get(k)
+        if not mk or not mk.get("count") or mk.get("low") is None or mk["low"] > target:
+            continue
+        key = f"deal:{parts[0]}:{mk['low']}"
+        if already(key):
+            continue
+        if send(f"🔥 {parts[0]}: ${mk['low']:.2f}", [f"Listed on eBay under your ${target:.2f} target ({mk.get('low_condition') or 'condition not listed'}). Tap to view."],
+                priority=4, tags=["fire"], url=mk.get("low_url")):
+            mark(key)
+
+
 def test_alert():
     lines = ["Your Daily Driver phone alerts are working. 🎉",
              f"Morning briefing: every day at {clock(dt.datetime.combine(TODAY, dt.time(*map(int, A['brief_time'].split(':')))))}.",
@@ -413,7 +476,7 @@ def main():
         return
     if os.environ.get("TEST_ALERT", "").lower() in ("1", "true", "yes"):
         test_alert()
-    for job in (weather_alerts, morning_brief, game_alerts, gas_alert):
+    for job in (weather_alerts, morning_brief, game_alerts, gas_alert, deal_alerts):
         try:
             job()
         except Exception as e:

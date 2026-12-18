@@ -2,7 +2,7 @@
  * Network first for everything (so new uploads and fresh data always win),
  * falling back to the last saved copy when offline. Music is never cached
  * here (too big); it streams as normal. */
-const CACHE = "daily-driver-v2";
+const CACHE = "daily-driver-v3";
 const CORE = ["./", "index.html", "styles.css", "app.js", "music.js", "config.json", "data/config.js", "data/feed.js",
   "data/feed.json", "manifest.webmanifest", "assets/icons/icon-192.png", "assets/icons/apple-touch-icon.png"];
 
@@ -35,5 +35,30 @@ self.addEventListener("fetch", (e) => {
       if (req.mode === "navigate") return caches.match("index.html");
       throw err;
     }
+  })());
+});
+
+/* ---- Push notifications from the Daily Driver updater ---- */
+self.addEventListener("push", (e) => {
+  let d = {};
+  try { d = e.data ? e.data.json() : {}; } catch { d = { title: "Daily Driver", body: e.data ? e.data.text() : "" }; }
+  const title = d.title || "Daily Driver";
+  e.waitUntil(self.registration.showNotification(title, {
+    body: d.body || "",
+    icon: "assets/icons/icon-192.png",
+    badge: "assets/icons/icon-192.png",
+    tag: d.tag || undefined,
+    renotify: !!d.tag,
+    requireInteraction: !!d.urgent,
+    data: { url: d.url || "./" },
+  }));
+});
+self.addEventListener("notificationclick", (e) => {
+  e.notification.close();
+  const url = new URL((e.notification.data && e.notification.data.url) || "./", self.registration.scope).href;
+  e.waitUntil((async () => {
+    const wins = await clients.matchAll({ type: "window", includeUncontrolled: true });
+    for (const w of wins) { if (w.url.startsWith(self.registration.scope)) { await w.focus(); return; } }
+    await clients.openWindow(url);
   })());
 });
