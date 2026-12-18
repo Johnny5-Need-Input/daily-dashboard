@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-18T13:26:21+00:00",
+ "generated": "2026-12-18T14:17:17+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-18T13:26:21+00:00",
+  "updated": "2026-12-18T14:17:17+00:00",
   "state": {
    "regular": 2.9473,
    "midgrade": 3.4869,
@@ -41,28 +41,34 @@
    "label": "San Antonio",
    "items": [
     {
-     "title": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNEtfUkphdlhZYkotVjA2ZXlXTEl0X0lFckRydWlaMTd6dklaRzNieE9MUHhmNDg5bkYyRXJVaWNQaEtnZTFiQmkybnNHU2kwTDJRcnFhRmh4R1JvNG9YYjFGTmtTNUtTcWF1bkNUZmN2YkN2anFXbGxfTXJGS0dDRkttVDFYNnNfWHFJQVF5cWdzaW55ZjRpZjZsTDdIUFp1d0NZUA?oc=5",
-     "source": "MySA",
-     "published": "2026-12-18T13:11:34+00:00"
-    },
-    {
-     "title": "KSAT Rewind 2026: Viewers show how they celebrated San Antonio this year on KSAT Connect",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcXZ3U0F4cklfdVNIX0hLeWxhVlYzX2FyRE9ORUNEckF2T0pnNEtOZWM2R2ZKZFpZd2VFdy1SWjBvZWFZOHpmdzZWM3JSLTgySzh5TEE0VDR6OEFLX3ZISTd0MGVSN0hxbTBUUUVnRG9TbXpucmRTVlotdkpQUEltZVB5elRlZmpPT3JvVE42bm9fdHdQLUstSWh0YWNYWWtJdUh6U1kzc2xhZVJKM2JZOVdwZ01vWWJwR2JHWUlvVWVRdGNwaDFmcDUxWQ?oc=5",
-     "source": "KSAT",
-     "published": "2026-12-18T13:01:22+00:00"
-    },
-    {
-     "title": "Man sentenced to 8 years for fight at San Antonio gathering that left bystander shot in the face",
-     "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQQlZrU2J3MkZhaWFYR2ZKc2NsbXVkN0tDM21aT2h6Z1ZoSG14bTQ5dlQ1akZfNFhDdE9iMWcySU5DVTNXdkVBeVIyUEhWZDVoTXBRbm9WekMyV2I1QmFWRE9YNFJoOXhidDJNbTExLXNXcF9YRmhGOUxfX0xqTlM3ZTAzOTFZQWotbzRIODQyTlFPU0ZhdzFTMjc4RkhnQ2dHVW9jUDNidE91NWxNSmlOU1NMZEJDVjEwdFpseUFhRXRSNkg1dzA5RUd6a25pZkRsTG9xRWJSTGtPYkhRRmpHNnpDX1NERGhEdFZVUl9yYVF5NnhKem8tWlpnVUJoRDFDamIyN2VTeEZ5NGdQMHJiRy1HZGU0LXdFS3RHWTRtejdsZ054azUxa1pDTlRUazFMOXMwRkRfOU1iLVg1eWhVOXVMa3hUZw?oc=5",
+     "title": "KENS 5 News at 8 AM",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMk9MWjY5ckRXZ0xmdjZ6M0ZRYUFFcHB3Z25WSWVYQ3RocEc4dTEyUWJ4RWduYVVYZDhoMVVNQTJUQmdwSmx3NXN0V20xSU5GQjUtTjhLcnBHV0JkVmxrQmtTV0xab19yU1JGU3RoeE5QaDdQa21ZMFl6cjdfWW9PSWhNa2ZiLW9DeXRyemFZSHN1Mm1rLXRLakViQ0VQV0RtdWFWVXpITGQ?oc=5",
      "source": "kens5.com",
-     "published": "2026-12-18T12:54:04+00:00"
+     "published": "2026-12-18T14:05:09+00:00"
+    },
+    {
+     "title": "How to watch ABC programming preempted by Christmas Day specials",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbmk4Y0JWMVNhVDVINHR4azNFeVhoYWExZHl5eEZFODlFOW1TLWI4N1NmYU41eG95MlhCODJfbm1RVm5YLUhkR0Y1UjlQZVhydzlSUEFJdGRfaHU0X1NCaWlWRE5tUlhicnN3cDg3S2loWXBuVWQ5TkJwWWk2MDR2MElkT0pSdGxJRmllaHNUVkF5UlI0SjNsc2xIV3pQYlEteEQxTlQ2MGkySnQ0?oc=5",
+     "source": "KSAT",
+     "published": "2026-12-18T13:49:19+00:00"
+    },
+    {
+     "title": "Firefighter cut hand responding to fire at Jiffy Lube shop on North Side, SAFD says",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWGRISjVLU3IzRVhVdDA4ekpVWXNfdGIySHRSeFV1RlVIWHoxZkJMUzI0djBscEhxWFNFMGY2Z0V4WU91bkVkeEJ3T211VjJ6TDhjWjRmeVQ1OWgyQlRrV3dIUlh5NHA2bU9vSGY0Q3lydHp2WGVRUWdoTjZHVGZDdXJSV2pEU3J4dHdaSkVqWWhsNnB3ZzRCMTRVUWk5WUpfX2QxYmpjYXBCZ213QXpJeVhjWEJQSnYwYlFqQlR4a1ctdFp1?oc=5",
+     "source": "KSAT",
+     "published": "2026-12-18T13:42:42+00:00"
     }
    ]
   },
   {
    "label": "Bruins",
    "items": [
+    {
+     "title": "Daily Bean: Bruins Lose; Bruin Tops Trade Board; All-Star Fan Vote",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZHpjcHo1LUlNU1FrcEhMR2ktWTcxYmh0T2ZaRktiVFJ0TWpTaTg3dmVkRGo2TTduR29XTEZyS2dqZEotWDNRaEdhZWlXQjJfTll2U2RBWkxadGFydjNlWnY2V29aSjhLZjlacmF2VExKY3prWENqd213bU5Jem5CMWlMZmZLWENHclBnMXJvaXROWGxlY2F5bUk4MTVfUEdXbmxXSExn?oc=5",
+     "source": "Boston Hockey Now",
+     "published": "2026-12-18T14:00:18+00:00"
+    },
     {
      "title": "Mason McTavish scores twice and Blues stop 4-game slide with 5-3 win over Bruins",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYnl5ZFhlVWJHMzUtV3dxc3lqdVNVejVsQVFHbE1VUEFSV0lnVDd0bnczMXBNWUlDVXl0WmlockVfWXU1VHBTVGh6UVJRTzhKUU9OdHdiSHZUZTJnRDBlUl9wNmJ6SlBEanRBRWFxRHpqYVBuekNYN2lVbXRMUWZTNzFjSUY2NUprMWpab1l3QU9Wd1lqRFNSX0FIRDBIMmpsaDlVVzgyX1pWZ0t4N3lIV1FxcGRHY2syZjBvYVRsaTdQUQ?oc=5",
@@ -74,18 +80,18 @@
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1NUX1VTR3pob0hwSzg4X01ENWtOVUVvSUFWcTRRS1RqSHJSaGt6dmthTGdoOWRlT1hrNFFCZWhNRW9UaDNoaDg1N2piMERCUVJLbzAzZWV0X0FxYUlFMVlleXdvV0dDa2RUeTduaW92WHVEWE5zWHlfYl9NZktSVEQwdGdzQVpzbzhuQjd0WU9IR0d4Ym8wLXhR?oc=5",
      "source": "Causeway Crowd",
      "published": "2026-12-18T13:03:09+00:00"
-    },
-    {
-     "title": "Marco Sturm sends the wrong message following Bruins' disappointing loss to Blues",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOblI3YTBYQ3FKa0hDNTN6OExyanpuS2pIUXBleExVUU80VUE1LU9iMlBFSS1yYkUxblJRcm8wUi1mQ3FodnNjMXR0OUxqelNXdTMzZ25XNlJUcm82c0VuSW5pcTYtU1JuUEgza3dseXA0WTA0c2NBb3NCSThwQndYVE1ZWmF3bVVLZmJ2UXRma05jWFBqVHhyUmFpVF9DX2U0cUJ4T3hWYnh3UQ?oc=5",
-     "source": "Causeway Crowd",
-     "published": "2026-12-18T12:30:00+00:00"
     }
    ]
   },
   {
    "label": "Spurs",
    "items": [
+    {
+     "title": "Preview, How to Watch Spurs vs. Bulls",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZTZwOE5XOTZpY0EyZ2NRelNPZGJWZWhDR2tIYXg3NFdQRU1qUEZHSU4zdW9YQlNrcW5vN0RzWXRFcW1kUHZManJpODlLWThfZFR3aGJmeGFYd09LMUs5a0tzVDI1S0ttX2dhNko1ME9BbG1pcUNvVzhTSTRpVkE5dHNUM3hjdXhtVmRITVpNUjJrMWs3MDc0WFVVcGVZdWI4bE01b3daQ0tOOVVMOVpvTk1jdw?oc=5",
+     "source": "Sports Illustrated",
+     "published": "2026-12-18T14:00:03+00:00"
+    },
     {
      "title": "Bulls vs Spurs Game Overview, Stats, Injuries, Records - NBA Game on December 18, 2026",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wSW5Kenc5ZVdlcG1kcy00MnFqajZMOUNCRllYQmVaRk4yV0JlNEZET0YwVVdrS2JDTHpFRnNGUEJkMGlyY1otTkxUVVplMkQ5V3lGc2xRWWpwQUpQVnBYNjFGWllZYlloWlE?oc=5",
@@ -97,12 +103,6 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUmZrSTNDR25VS05vZUhXRno5UkVYQVg5WGFXR3FQd0s1VXlNdWJ4Y2doZVl4VXpJQTh3Zk1PYmZFc1VmV3JNWFFzVXpsa0EyQVBQUjZidXlCTlJXVU82dDlCVnU3YzNqQlpoMmhkTVNvN3ZaQklwYjdPZkF6ZkJIVjZKTFFERUU?oc=5",
      "source": "Axios",
      "published": "2026-12-18T12:18:06+00:00"
-    },
-    {
-     "title": "Spurs Proposed to Trade De\u2019Aaron Fox for Two NBA Champions in Mega Move",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Pb3F1QkhQbmNlZm90WXUyejN4QXVpQnZrLXNxTUhiZVJmUlJQaHZvWTN4bkpEaUFpdlhGeTJ2b3A5aXpNXzVBdTVTVHZoRndYVWFGM0h3SHljTC1ONFFza1NfRS16ZkwwMnZDTk9IbFYzNTJLUnlBVE5WTQ?oc=5",
-     "source": "Heavy.com",
-     "published": "2026-12-18T12:14:35+00:00"
     }
    ]
   },
@@ -110,22 +110,22 @@
    "label": "Cowboys",
    "items": [
     {
-     "title": "Cowboys' Broderick Jones trade is the latest in a string of Jerry Jones mishaps",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbDdFb1pNblFqMDFsSUZjUENHVjlvMEsyS0ZLUWVpWkJZY0lPRTAyX0g3R1JtaE5IS191NURRS3dpTHNwd2p2ZUZjNjR5Ymp5YnZfbEV1bVM0bmxpZFhSZUF3azVBZC1tUGlJTmpJU05DZzR0cWhhMVdBT1ZOUld6ak5CNzVHTWUzOF9PSk05Q2VHd2tCNkJ3Zlcwb3RQc1dzOWc?oc=5",
+     "title": "Dak Prescott Addresses Matthew Stafford Parallels, Possibly Leaving Cowboys",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLVA2dXhRYWtiQTAxRzhsZEx3MVRGR2tyXzB0WktyOUpuVEstOEhMM2Nvbk9semZSVDdpdDMwTTFCdUMxeVotLV9oNk9HSC1oYW43YlBVQUtYZTZWVGQwR1VXLXkxMEpMd0hINzQ3anJlcmF1SVBzb3JfLWtmN0NmTGZ3RVdkeWVySzJoakpLdzd4d0UzN3g1VERPRGRGbkhRSUJzOWt4M3pYcDVj?oc=5",
+     "source": "Sports Illustrated",
+     "published": "2026-12-18T14:08:36+00:00"
+    },
+    {
+     "title": "How many kickers will Rams use against Cowboys?",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQkktMGtaUWdwRXJaQ1VEX3hvY0xxSlhLSUlnYWxWYTlxZGZyd29zWGJoVDk2UEptSmxlUFBKaGY2ZlRvbjNCVFM5U2s3V3dKdjBUZi1xdnhYSWZHc1pYUzlSOUJ3SEI2ZFFTTW4wMi1jUm4wOTVKUmRZU0pIQk9uVHF1cHNSMGQ1Z1c1Rkd6aDhoZUhtZEU5Zjl3VHQ0cU9TNXBaZw?oc=5",
+     "source": "Turf Show Times",
+     "published": "2026-12-18T14:01:00+00:00"
+    },
+    {
+     "title": "Georgia's Ellis Robinson IV could be home-run pick for Cowboys in 2027 NFL Draft",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0M5UHZjUjc4YlU2MFMxOHRJOVd4dm9RelppM1g1elc5RmlLN3UyVUdDWFhHOWZlZmd2TEhrNDg1UTkxWWdOcVd2S2lOQ3Z1NWRFcnFIcVFNX3l2ZGhuMnlaOEl2Z2UxajBKWGV2SVBUTE55bEJYNGNneGY3QXFlMWZDRFlPVEV0SXI2QUhPQ1VOeWpLQWpwRWVTSWpKajJWZi1ja2FB?oc=5",
      "source": "The Landry Hat",
-     "published": "2026-12-18T13:00:00+00:00"
-    },
-    {
-     "title": "Cowboys\u2019 Dak Prescott Makes Promise Amid Frustrating Season",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY212OWVUUWZsczZsQ0RpM0JPempMNnBDMzVsTE9fUk9FQWxZMFkwbExTUHh5TTMyZ2ViOGdqMEFCd1gtMV9KY3RvdVQ4cGRvUFlTQWYybllCdkJJZGF5Vk5ocUF4d3hlbTdjSkxsNlROQVFfUEgxeEpxTVlMWlVybDVhamJWSzNZZzJIOTlpdE1QVVhxRm03TmhoSQ?oc=5",
-     "source": "Heavy.com",
-     "published": "2026-12-18T12:59:35+00:00"
-    },
-    {
-     "title": "Matt\u2019s Thoughts on the Cowboys\u2019 Game at the Rams and Brian Schottenheimer\u2019s Future",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd0pYcDF6MVlONlVVNFZNTTVBSzZGVVMyUGhzTmhpQ1NhZGFfc3V0MXVHZ0wyUGdVT0otUW40MkZIcFRMOFRNX0NMWU5xU0o3OWFqb19zWGpFbG16b3RBME1BcV9LclFUUEFsNnFzWVFqYVRTVFN2czBrN3FZay1CTlpBaG44eGdOTjdrcWdBVEZlYnR1QURTVjJ5dFZidzd4Y3hueWhpOTc5MEVjZ2JQYkE3UEcySXZiYjVIcXNtN2I?oc=5",
-     "source": "98.1 The Sports Animal",
-     "published": "2026-12-18T12:15:00+00:00"
+     "published": "2026-12-18T14:00:02+00:00"
     }
    ]
   },
@@ -133,22 +133,22 @@
    "label": "Notre Dame",
    "items": [
     {
+     "title": "Film Study of Notre Dame LB signee AJ Randle | Senior highlights",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRHRUM2ZjVkRIRWZ6WkpoSjJjdFJXYldnemhWSWVwR1J6NXFMOWlJMHNJZTBBeFB2VWhxdmVVeGVrNUY4cW9uSU5kQVhjbnRBT2x1Yy1zTnByQ09PT0N2T29aUFQ2d2NFZ0w1OXM3T1Z5NlFtMTZBQjU5UVdmRTNaLXdUM3l6OFVHelpvSVkyVklxUWdPb0FDcnNGM2pFanJGcWtHRjQ1dEhoeE5Eek1uUE1oRWxuQ1hKa01sRA?oc=5",
+     "source": "On3",
+     "published": "2026-12-18T14:00:23+00:00"
+    },
+    {
      "title": "CFB Hall of Famer Warns Texas' O-Line Struggles Could Doom Longhorns",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRDhlcTViQU51V3JxajRoZGc0aXkycTRpUHFnbXI4RTMzQzlRMmVJbkphNlVuTl9KUkM2SUt5QnUtLVlvSDBPQjFxclRmUlJ3TGlublppTnpVdF9meUI4MWEtMVhFQzJzYWQ5dzI1bjJaM2dmZDlZNklPTHRLekQybDkwYkRPZS1UaDZOYVE4dEhycWJSUUlYN2RsdktRaEJGMTBEYVZ5TUJhQjJEanc?oc=5",
      "source": "Sports Illustrated",
      "published": "2026-12-18T13:00:01+00:00"
     },
     {
-     "title": "Notre Dame\u2019s Freeman Named NFL Head Coaching Candidate Ahead of CFP",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeWJxVERLaGp2OHNRUWVzM25ScmRNV1h0T295MHJfVFRhRTMxVUFLdE4xZFZEOWlBaUd0RXc5LU1LTmlWR3dlVVFSSmdvTEtZaXFROVdHU1dhUFFTUGVKYUpLdjkzRm55dzhTTnhQTEs4RGtNTDlNMXdNVk8zY2lsREZ2MzBVQ0RsZXlSUnJxbDh5Zko0dld1ZHhmSlpLMnJfN2E4S1pPSzRFaE5WQjlPUUxzQXZ1ZnlSQ0w5dUd5ZWhINVFwZHc?oc=5",
-     "source": "Heavy.com",
-     "published": "2026-12-18T12:30:23+00:00"
-    },
-    {
-     "title": "Elite in-state 2028 tight end has Notre Dame in his final four",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaFlBb2RtWXpRa3A1aDliN2Nqa2dMQnVMaXBJajNsVUFLTGdfdnREWnVNVjlQZjFQeVU5V3dxYno0R1Zacjk2WndCbldBN3NIWVRjU0gzMVdjWXk1QU1aV0JmVGZCWm1UU3IxX0JHWG5BUnhqWUVrcVhGYTU2V1BncWNuSzl1T2xrSHJYeWExeml3S25FaWgw?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-18T12:05:01+00:00"
+     "title": "ISD INTEL | Behind The Scenes Of Notre Dame Recruiting",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX3pnNmFHT3Y3U012N0M0N3JEM3pUREZhUTFzbTMtZE9YRTEtNWdfQWw0U25VVDllUlNzUVh2NDdsQXkzbGdRSkRQdmU2dmJIMHN6OXdBckRLaW54TG52ZHd0ZkxyR2t5RS1BeTg3WmF1Q1YzcEltS1Q4b0FZX1VabnlsQ2VFUVJBWTIxNlhNTVd2cnc?oc=5",
+     "source": "Irish Sports Daily",
+     "published": "2026-12-18T12:50:33+00:00"
     }
    ]
   },
@@ -156,22 +156,22 @@
    "label": "Golf",
    "items": [
     {
+     "title": "What\u2019s in My Bag: Sepp Straka",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xRU1QZ2hCZWd2dDgteS1qZmJ1SlBWclhqRTQ5ZHlaYS04UlUyaGtJN1g3UlpjbllJa2JsNVNBUWFqU2gzMUpkUk1EU2dFeXkzamlHWGNWcndZeWtEX0ZJSlBmeDJCbmt4R1BuRUZOTl9ZRk15OHJ1aQ?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-18T13:40:34+00:00"
+    },
+    {
+     "title": "Nelly Korda says she 'honestly' wouldn't even be playing golf if it wasn\u2019t for John Daly",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaXhUNzUxcDlNaXp0R0MzZ25tY1I3WW5QWVhrX2ZraFYwanVsVEk0S1JtQW9pOUg2VlBlR0o3bFVGZm1DcVdPRGlLWkxjeVZleklTMnpmYjlRS0NWY3djM0dmSGhzUWFFbmNWRXBPMUpTcGozTHF5VXhzWTQ0UGpjeDhlT3lDb2puV09odi1iWWxaLWZQc1ZyNmYwVXd2MjlFcDFxT29fVXpwS19EZDhka3ItYWs3NVQ1MjF2NUxCMUpwZnM2YWpwNUVsODE?oc=5",
+     "source": "The Golfing Gazette",
+     "published": "2026-12-18T13:30:00+00:00"
+    },
+    {
      "title": "Patrick Reed Returns to PGA Tour as DeChambeau Faces Uncertainty",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85b3R6OTc3eXotdGkwN19sZnNra1VtZVBNa2xWclg0eGw4V1NQZjU4bDFCSi1WUEFiT1VyWHE0RGVoNUF6bWN5enNWQXZVd2FSZllobG1lMkhPOTBW?oc=5",
      "source": "cwibc.co.id",
      "published": "2026-12-18T13:20:01+00:00"
-    },
-    {
-     "title": "Tiger Woods Has Personal News Emerge Ahead of 2027 PGA Tour Season",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iTm9hVXFDWXJNSHl4OHppRFEyQlVxVjRYWFpTSEM4UWxBREh3bmZnakNaWGwtbGRQYVBWQ2ZzdzFEMnYyeEp4N3FTTzhVa0toY1Q3NUVZTzJkcGwtb0V5d2FaQlR1a0VEcF9WYS1fcjR6V2VEcE4w?oc=5",
-     "source": "Heavy.com",
-     "published": "2026-12-18T13:08:11+00:00"
-    },
-    {
-     "title": "Keegan Bradley Is First to Wear TGL Team Logo Full-Time on PGA Tour",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaGJoUjE2bVJvTVlkek13WjJPNFowSVN3MmZsNHJ3NWtqWHVVUDlhNmJCeVl1Q3ZpVWdWYXFyX0NmUmNCd3lQYTI4dEUtM3V1MVF1S0U2OWRMTU9Xdm9kVERNY1pUbWY1YnRKNG8zZFQ1QVdsQVdEOWlpQzhaYlhtU3l2U1cwdG85UlJjek8zZVRBYmRPZHF3WW5DMExvYWJmRnR1dG5ULXBpQQ?oc=5",
-     "source": "Front Office Sports",
-     "published": "2026-12-18T13:03:45+00:00"
     }
    ]
   }
@@ -574,28 +574,28 @@
    "label": "Golf",
    "items": [
     {
+     "title": "Nelly Korda says she 'honestly' wouldn't even be playing golf if it wasn\u2019t for John Daly",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaXhUNzUxcDlNaXp0R0MzZ25tY1I3WW5QWVhrX2ZraFYwanVsVEk0S1JtQW9pOUg2VlBlR0o3bFVGZm1DcVdPRGlLWkxjeVZleklTMnpmYjlRS0NWY3djM0dmSGhzUWFFbmNWRXBPMUpTcGozTHF5VXhzWTQ0UGpjeDhlT3lDb2puV09odi1iWWxaLWZQc1ZyNmYwVXd2MjlFcDFxT29fVXpwS19EZDhka3ItYWs3NVQ1MjF2NUxCMUpwZnM2YWpwNUVsODE?oc=5",
+     "source": "The Golfing Gazette",
+     "published": "2026-12-18T13:30:00+00:00"
+    },
+    {
      "title": "Patrick Reed Returns to PGA Tour as DeChambeau Faces Uncertainty",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85b3R6OTc3eXotdGkwN19sZnNra1VtZVBNa2xWclg0eGw4V1NQZjU4bDFCSi1WUEFiT1VyWHE0RGVoNUF6bWN5enNWQXZVd2FSZllobG1lMkhPOTBW?oc=5",
      "source": "cwibc.co.id",
      "published": "2026-12-18T13:20:01+00:00"
     },
     {
+     "title": "Did you know, only five golfers on the PGA Tour in 2026 gained more than 0.25 in four or more strokes gained categories?",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IS1BJSVEtcmhZUUJPNDBVMG9CQVgtVnBhbDZRWjFxYldmVGJSMVNSX3VqQWFDVWRhcmdPTXpGX2Zka2hWOV9KT2V3eGNWWmpneGV6M1BOaHJzVHVaY1hGODBFd2pCYXFW?oc=5",
+     "source": "Golf Digest",
+     "published": "2026-12-18T13:18:19+00:00"
+    },
+    {
      "title": "Tiger Woods Has Personal News Emerge Ahead of 2027 PGA Tour Season",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iTm9hVXFDWXJNSHl4OHppRFEyQlVxVjRYWFpTSEM4UWxBREh3bmZnakNaWGwtbGRQYVBWQ2ZzdzFEMnYyeEp4N3FTTzhVa0toY1Q3NUVZTzJkcGwtb0V5d2FaQlR1a0VEcF9WYS1fcjR6V2VEcE4w?oc=5",
      "source": "Heavy.com",
      "published": "2026-12-18T13:08:11+00:00"
-    },
-    {
-     "title": "Keegan Bradley Is First to Wear TGL Team Logo Full-Time on PGA Tour",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaGJoUjE2bVJvTVlkek13WjJPNFowSVN3MmZsNHJ3NWtqWHVVUDlhNmJCeVl1Q3ZpVWdWYXFyX0NmUmNCd3lQYTI4dEUtM3V1MVF1S0U2OWRMTU9Xdm9kVERNY1pUbWY1YnRKNG8zZFQ1QVdsQVdEOWlpQzhaYlhtU3l2U1cwdG85UlJjek8zZVRBYmRPZHF3WW5DMExvYWJmRnR1dG5ULXBpQQ?oc=5",
-     "source": "Front Office Sports",
-     "published": "2026-12-18T13:03:45+00:00"
-    },
-    {
-     "title": "Jackson Koivun says how much 'vibes' played a part in Presidnets Cup pairings",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZjJwcnNlV1hTZXVScWNyOWVVOFo3TUplZnVhajFBeFZFZUh1ZHdZSXNneDdrQlFTVjVyd3EwcVhwbTFTQVlRTUZheHlxb2pHUzg3UnBWdDNHOXI3bHdkVW5FcmZlRlFoZkxjQmI5clVpMGQ2anNxai1lVnJfOXQ3SGx2X3NMZjBPZWJYc3hzZHNYQ0pyaWdfOE94Q1NzZnU1ZWhoc1NUdjg0MlNHLVRKRkdQM1U0VWdfTkU3SGJIaW14bFdBS3YwbA?oc=5",
-     "source": "The Golfing Gazette",
-     "published": "2026-12-18T12:00:00+00:00"
     }
    ]
   },
@@ -726,9 +726,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 43915.76,
-   "change": -856.775156249998,
-   "change_pct": -1.9136176972332934,
+   "price": 44066.08,
+   "change": -706.4551562499983,
+   "change_pct": -1.5778761550682057,
    "currency": "USD",
    "spark": [
     59866.3711,
@@ -752,15 +752,15 @@
     44234.3945,
     43988.5391,
     44772.5352,
-    43915.7617
+    44066.0781
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1426.14,
-   "change": -9.0988916015624,
-   "change_pct": -0.6339635620805312,
+   "price": 1428.18,
+   "change": -7.058891601562436,
+   "change_pct": -0.4918269455258086,
    "currency": "USD",
    "spark": [
     1661.0833,
@@ -784,15 +784,15 @@
     1379.5851,
     1358.8394,
     1435.2389,
-    1426.14
+    1428.1801
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7512,
-   "change": -0.009849985885620138,
-   "change_pct": -1.2942626723996173,
+   "price": 0.7487,
+   "change": -0.012349985885620085,
+   "change_pct": -1.6227562071693136,
    "currency": "USD",
    "spark": [
     0.948,
@@ -816,15 +816,15 @@
     0.7413,
     0.7331,
     0.761,
-    0.7512
+    0.7487
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 54.79,
-   "change": -1.1976937866210946,
-   "change_pct": -2.139209004010266,
+   "price": 54.84,
+   "change": -1.1476937866210903,
+   "change_pct": -2.0499036645359108,
    "currency": "USD",
    "spark": [
     71.5803,
@@ -848,7 +848,7 @@
     54.8685,
     54.1541,
     55.9877,
-    54.79
+    54.84
    ]
   }
  ]
