@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-19T19:33:34+00:00",
+ "generated": "2026-12-19T20:00:00+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-19T19:33:34+00:00",
+  "updated": "2026-12-19T20:00:00+00:00",
   "state": {
    "regular": 2.931,
    "midgrade": 3.4637,
@@ -45,22 +45,22 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "H-E-B serves over 10,000 community members with Feast of Sharing dinner!",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTjVsVFlRZzlyRFMyV0ZPenhkU0lrRlZGWVFmaUh0YnRreHRGdnhxR3RBZmM3QjFnQm12dkxqUUprMk9zYU5iY0hYdzFuSzNUME02MTF4UHN4Q3hUMS1tSEh6bU9fTnZzQnNUSnVjVjRqMEZvUFBMbDNNcHBzVzlTSmdVWGJvTzZHSFNrd2VQSFpwRjJUcC1kZHNIaTNmbXVyVzRlYmVrcXF4QVA2MEE?oc=5",
+     "source": "WOAI",
+     "published": "2026-12-19T19:52:13+00:00"
+    },
+    {
+     "title": "Win streak snapped, Victor Wembanyama and the Spurs are in search of a second wind",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeDlEZXRTMDl2NV9BNTljd1VXY3gzcXFYY2NSMXBEUE4tQmhCOWlvZDdrOHJvYXV1R2Y5TXVBTjhkQm5GT2Z2Q3hLSWNPRVpPS1pRYi1rS3A3OVBDQTc4T2pVVmozdWRLd3Q5RmYwaUNnbDBlYjhUaldielo5cGZaOFBjNEVSZ0E1eUx3Qjk0MEgzM2NDeGpKUkRlTFkycWVxVDlRUnM1WQ?oc=5",
+     "source": "San Antonio Express-News",
+     "published": "2026-12-19T19:35:24+00:00"
+    },
+    {
      "title": "Boise State visits Texas Longhorns in first roundoff college football playoffs",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObllDVTY0eUVVRXZRbzBfREExNEV4bHdwSEZOZjl1R1VqZkRnR1Bod25rbXJYN19WVXBlTzJmWjl3MWVMZGpPTmtCdnF2SnJmeFlqTzdWd0RVMVE1OWFiTGRaSUU3SzJ2MC16bzVBc3h1QlhJMm5KRldCZjgxa0g2ZnRlWTZTU3pvelBPV2VkUDN1MFBOVjVvVXlOR3hMM3FRNUhMR1RSaWZzY2V6M2NQQjJJek0wOXNN?oc=5",
      "source": "WOAI",
      "published": "2026-12-19T19:29:33+00:00"
-    },
-    {
-     "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOblJrNzZ0Ymktc2tJeEFKVHdPczdtM3pjanBjdC13ZHd4VXlaeXJZSksxQzEtLWJSaXhuZ2JlNks5dTZXa0NxTjVMUHZOZXZKQXBPM0VqbXh1ZDhCelp6SnJqNEVOR0tMSEdjazJEQ3lXaU1pMHd5NkhUVFZfVXpZWlNVTHctWmtybDByaVQ4ZE0zMmRWYi1iZm5IVVM?oc=5",
-     "source": "MySA",
-     "published": "2026-12-19T19:26:32+00:00"
-    },
-    {
-     "title": "6-year-old injured in alleged drunk-driving crash, mother faces assault charges",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQREkzYTI1dkx1YV8tOGpRQkJnOWxzN1BFN1hUVjJhSXNIZlBEWndHTXZBMnNrSFd5cXRueUYya0puTmF0VWJUZWRWQ3RKVTdPeVNGWUxWYVpncFJGMFFPalNJYnlrbENKREdxTUdHQUxtbXBqUndTajF5SnB6d21fdDFONV9uT0gwYXZMM3doZV9XV0pXMXp0U1VwWjEzdDZ3R043M2U0NWZjdWEtUlpSdktCMFZvUi1BTEczX25CTm0zLVNxLW9CLTRUOHE0VmRrVUNUSlJPTURtUDJWNmx0VU4xWFRKems?oc=5",
-     "source": "WOAI",
-     "published": "2026-12-19T19:08:36+00:00"
     }
    ]
   },
@@ -68,22 +68,22 @@
    "label": "Bruins",
    "items": [
     {
-     "title": "BOS@NJD: Hughes scores goal against Michael DiPietro",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWlNFSnR6M19fb1VwUktERnFzRksxSGl5SkVPSXZrRlQ1QW95czNDcXlWMWJKRVk1Tjg5VFQ5MVRqTXROYzFnaUgyZG5mZkgzbE9mbERkdldFZXNrSTZEWk5FYW53a2ozMDhubXFjdEM3eVpCR1JCVGtyVWhMeHFvampodkVoVGRpYXh6UTJMcXp1bk5lN1RDRy10NGNmS0pqcnhQRnZ3dWpvZ2pUN1VrVDZlNVQwRXZwN1ozQQ?oc=5",
-     "source": "NHL.com",
-     "published": "2026-12-19T18:50:06+00:00"
+     "title": "Devil of a time: Bruins score first, but fall behind soon thereafter on way to fourth loss in five games",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZSFJRajdoaVFOUmN3NzMtdHI4TWZFM3BxZExqeXdGLV84NEdwY0Y0YTVKelFoZWk1RWRpeFhQaVNDamp2U1JZNURDb0VXQUs2TVVWWlh2akQ3R2ViSkRQNGotLU1OSWY0V1pqV1lfeEZXZ1JhbUNJV2ZkMA?oc=5",
+     "source": "The Boston Globe",
+     "published": "2026-12-19T19:52:30+00:00"
     },
     {
-     "title": "Dallas Stars place veteran forward Tyler Seguin on IR before weekend meetings with Jets",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTTdZMVZuRVBqaVZSWXlVZlhSWWdYSDBZSkVRUlE2bldxV2R0UjQ4dDJael9MSENVRFBQSUM1U1ExTnY4cGhPYmgxeEZlcmx0WHhETlJkOFgxTERtc0NHRjF6aWgxVzZQOGdLZHUwWWF2ZkJVSkwzckNEbE9LckhBTDFqMTJIdmpyYldfQnBTUWM?oc=5",
+     "title": "Bruins\u2019 Struggles Continue in 5-2 Defeat to Devils",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN2lnNDhZdldJZDRUQXVhdWM0VHBoT0w3dmY0blY4dzV1MW5KUlJrRVdaMDJkZXk2bHJVbTlON0xySDFQMEVwdXFZYmlrOUhSQnNkR0lEUUV6VDZSMExMNXhjNmlmRlFxVlR5ejQzdXVqZFVjOHQ0c1NuWFI4Y0NsSkZINm5XNEwtYzZDcHVzSHgxRG5QRFkzOTRzZE1tXzlsM05EcVhmb0tnbFE?oc=5",
+     "source": "Sports Illustrated",
+     "published": "2026-12-19T19:49:41+00:00"
+    },
+    {
+     "title": "Connor Clifton with a Hit vs. New Jersey Devils",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRFc3c09HaGdMcW40WGVCX1lJb0dEaEJVTC1fUnZBXzNMLVhXMmdMTUFPMG5IUTB5M21Rd3NIck91Z0FqRGNoejRaTEJmcnhTTVJHUjlYYnNsTW11dV95WnU2VWxMNUpIdnpQQ2k1U2VkdUFzWURIODU5S3UyQWgyaUIwNkdiU3JuNmpV?oc=5",
      "source": "Yahoo Sports",
-     "published": "2026-12-19T18:26:42+00:00"
-    },
-    {
-     "title": "Bruins Devils Hockey",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdEpZQlo5ZGVyNHVZRmIyWEs2S09aYlRGTG5PMUppRU5xdVFRLUFtV1g3bXVtcjFUWTd4LXlQRTBVS0k5T2hXV19ISHMteUdvVEk5RXhCOThFQlllUUp0QjM4VWVYdjhad2lHcjRxTEhxa0RiYU94RTgyOEFPYzZfa2tzZVh2NG8wNlpTZjB3eEl1eVBXVEVJbWt2TU0yUGVOb3ZGTXdRb2k3V1hHQkd2ZmpYcTg3TXVvdG9xOA?oc=5",
-     "source": "Athens Daily Review",
-     "published": "2026-12-19T18:08:11+00:00"
+     "published": "2026-12-19T19:49:37+00:00"
     }
    ]
   },
@@ -97,16 +97,16 @@
      "published": "2026-12-19T19:25:23+00:00"
     },
     {
+     "title": "Eagle Pass High School Mighty Eagle Band Performs Before San Antonio Spurs Game",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObTJmdU00RmtfR0VNcjhVYmZ6WlhlR0ZYV3J0WHVXa3I2Ym4xdUdzWGI4Ymw1S2tHZXlHNEpJWHBiX1d5X2JZZHF4dVdJbENuR0ZoYkxUMWtfOGN0TDJ6emZmQWtHaFJnU0ZfWTBGRFBQOUM2RG0yNlI4TmJaSXhXNE1kZ09CSHZXQWV6bzdKV2V2YjZKRms0VUozX2s5NTJsbFlhb0JZNFVPS1g0Y2ZaT0k5RDRjQUtocHRYbzRIYw?oc=5",
+     "source": "www.epbusinessjournal.com",
+     "published": "2026-12-19T19:02:22+00:00"
+    },
+    {
      "title": "Bulls Reach New Peak as Victor Wembanyama Admits Spurs \"Underestimated\" Them",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbHhtdWNDcklIdjZuLUQwX2JQMlV0aXR6Yl9BTW5KLU5KaXhqNUQ2Q3JWRkZTRE4zZklBUkdYWWZLMEhsd3BFT1Q3UTJaTFFGeUFNQmVxYl95c3ZXU2FHQl9SQ0hfeEp5bDZTaWVLQU9YOWM3Z3BMd2lUOFpoalhKVS1LdVA5d1lhT3RHY3VYQ1dsWWhzaC1Vd1U0VnEzMG1MWDBOWkFEQUNpc29memNmTw?oc=5",
      "source": "Sports Illustrated",
      "published": "2026-12-19T19:00:00+00:00"
-    },
-    {
-     "title": "Highlights: Victor Wembanyama and Dylan Harper combine for 53 points in slugfest versus Bulls",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUzl3NU5keFVzRDZmaW1oWXA5NmZ2d2dOT2lQRzluNXZrSEd2LXgwVHl5T2dRemNKaDFfTnNJUnpLN29hQU5jRklMc285SVczQk5ORzRVTDFTcEdkSXJnY2Z0Q0V6cGMtN0p0NTZ5bzJ2eklDaUVONjBsVTRBWWpmRXJNYTlPZE5WWndDMWFGNVpUZ2p5N1MzR0RXZHVscV9abW5BM201YlJacFNzTkdMMjdUMzBnZFQybHdreGZJbld0T3lIMkVSSWk0SS1ZaXhfaGxHOEVVNjdjb2xSUlRDd01B?oc=5",
-     "source": "Pounding The Rock",
-     "published": "2026-12-19T18:45:00+00:00"
     }
    ]
   },
@@ -160,6 +160,12 @@
    "label": "Golf",
    "items": [
     {
+     "title": "\u2018Mentally in Two Places at Once\u2019: Brooks Koepka Drops Blunt Admission on LIV Golf After Struggle-Filled PGA Tour Return",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOaXE2dWlpR09CR0U4ZGd5ZTdZcll4OTlpbS1DQ3A5VXNHNXB4RGhXLXN0b25Vem11SlNkaHIzOFVlNHh6MFE0VVUzVkhHekZORVlxU3p3WWFqVXU3YzV4TWRMVHhGTU5ZZXl6dnh2RGlOR3JCcmlQR2JLT1JSVGYxcV9qVEUwSEpfXzhOem5XVUVjMW5NcUJOTUI5blgwYjVHMkdYb2lyNWo4Z1dVeFFDNExBek9Td1Z1OUFlakMyb3pnQzRtRXcta29USm5zVExxVWU3eDZpa1pueUI4NVB3Qm1DTFdrWFlRYU1uN1BrS2NFMXc?oc=5",
+     "source": "EssentiallySports",
+     "published": "2026-12-19T19:36:00+00:00"
+    },
+    {
      "title": "Defend or rotate? How pros decide which kid gets to play the PNC Championship",
      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSUxqSFc0Sm5BMDdER0V4eks3YVVTdUVLcHMxYzdXVTdYVmt2aU9ydUd5dFNyNDY1ekFkN3EwLTEwdVdlem8wLWUzT0ZJRTFhelBaeXhDNnBiVlJsbFJKY01WcnVIcTI4LTdVM0YwOW1GN3N1RHY1LXY0QXg2WnlGQ3VZSFJselF3UFBveVgyTE11bjJka2dHNG93THozRGpYYmRrSDd2VEJNWk9Nb1NfOTRzNDRFZG04U1lPdjBpOUpZVzdNUWJ5cGpkVjF3Z3ZucHpUclFn?oc=5",
      "source": "Golfweek",
@@ -170,12 +176,6 @@
      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRWxPTFNuaVpjMFRwTzFMRkxjWlY0ZmNIY3FUV1RvMzVoTW5EWVFhNGtnMnctWURFdTFRTmhyOGdVZjBmQTZzem13VVU1WXZ2enJKWFM0RFdwcDNfck1sTy1RS1JxZGpmZFlNWlh4VnpLaHdTVmozNXhBUy1QVmVwS1BxbFFFTEFxZHM3UVFzOU5KODc5aDI5Q2pINFItY1U2MGdGRmZTaHM4U3dRbVpQeF92VmRsTDlPRm5SOGM4eVRtQU9TME5Md29EZHhRNmNLQ21KRDVLUTFmd0ZBdVpiOVNtdlVGNXQxZHc?oc=5",
      "source": "EssentiallySports",
      "published": "2026-12-19T18:38:00+00:00"
-    },
-    {
-     "title": "Brooks Koepka lifts lid on LIV Golf exit as he makes admission about PGA Tour return",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYmpaVlNkUGlPX3lGUHYwcjEwbGpSRWEzZGdwcnJmb0lUMGdrTzJ5MXBONkZwQkl3bTlzd3dxZkpacFNUbTFqbVRHT2Q5dy1NMXZ6ZTVERlFOSW01QWpHc2Yyb1RzTHZqUnpmNjZaM1FqSkIwMEg5N0g2Y3QzS1BORGFtT2FHRXIwYk1IQ2pxWXhEWGpjMGtoX1lIVjZpRFJuRjVQRE5CTGVocVpZTWw5aXlhNVRJcHNsOXc?oc=5",
-     "source": "Golfmagic",
-     "published": "2026-12-19T18:22:07+00:00"
     }
    ]
   }
@@ -250,10 +250,16 @@
    "label": "H-E-B",
    "items": [
     {
-     "title": "Uvalde H-E-B shooting suspect confessed, police say; vehicle search turns up rifle, knives",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZEVnVUxMakJpQXZfaks4cGVDMXowN1Z3ZFpJMTg4R3oyYjlfY05nVzdsdUU4eFRmRlZjT0xDS0tzRlYwZkV2TS1TZWhkaEFOejgzWjF3NHM2T21lR09DNjRpQkN5Q1Fra0hkLXdRSnhlSmNidVYxWldibXQ4TS1ZYTNmTnlWbTZ3aFA2ZnBXVVF6akR3YUJvVjI4cldDWnNiVDJNN0xFX0tqRm83bHJqWmViZndIb2hPcXRZelg1UUg2Rl8tUjFQVw?oc=5",
-     "source": "KABB",
-     "published": "2026-12-19T09:10:30+00:00"
+     "title": "H-E-B serves over 10,000 community members with Feast of Sharing dinner!",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTjVsVFlRZzlyRFMyV0ZPenhkU0lrRlZGWVFmaUh0YnRreHRGdnhxR3RBZmM3QjFnQm12dkxqUUprMk9zYU5iY0hYdzFuSzNUME02MTF4UHN4Q3hUMS1tSEh6bU9fTnZzQnNUSnVjVjRqMEZvUFBMbDNNcHBzVzlTSmdVWGJvTzZHSFNrd2VQSFpwRjJUcC1kZHNIaTNmbXVyVzRlYmVrcXF4QVA2MEE?oc=5",
+     "source": "WOAI",
+     "published": "2026-12-19T19:52:13+00:00"
+    },
+    {
+     "title": "SCAM ALERT: Fake social media posts promise $8,000 H-E-B shopping spree",
+     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQaE1HQkNTNGVqd1pDZTNKNjFVOXpMUzcyZjhNWFowUnVaRURueDh3YnVkQUt1enlOQ3M0cUpQQkpjYkFJQnRTVlJEUXRhdklOYkJ3cHltSV9aY0JwYTJrTk44d0pvNm9VOXBNekp2Z1RlQW83anhKOUJGMDFIOThFS0lWaW1EbWRVNzFwa0ZQa0lYNHYzcDItbUowZ29qc3g0eXRvVkljTGNuZjBuV3FESFhILTgzdEtaTVlia3Vac3c1N3JyYzBRY0t4NlBfOUxicktXd2xpRzVUV2hlNXRIOWU1Wml5d29rTEF3YVdlWVUxT1dPRzlRaVBDOGtDM1ExWERTYnRvUzhWdHlmZ1pOOUJHbE14UlBua2Mw?oc=5",
+     "source": "WOAI",
+     "published": "2026-12-19T14:10:40+00:00"
     },
     {
      "title": "H-E-B and Dallas Cowboys team up for Texas-sized partnership",
@@ -272,12 +278,6 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWV91a09mNXp3UzBna3BYbVJ3djl6RTFZRG9zR21sTnJkY1A4bnZRUEJYWXNnbnhpekw0Z2JxckpWeEQ0aDVBRi12Y1IyZDNyQnFDbmJkdmx6UVNQS1pvOWhLMDhnN1gzTjFtMnFQZWQ4TUhfclVZeElWOG52MUNmU3RsdTh2VGY0?oc=5",
      "source": "MySA",
      "published": "2026-12-18T11:13:24+00:00"
-    },
-    {
-     "title": "H-E-B plans $6.6 million makeover for seven San Antonio-area stores",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdU9pbGVCcUdjZEhfVVdnTlE2ZFFzY3NIckhVQ0s3WEhPa19nejF1ZTB0OEJTX3R4d2FHdy1ESE96ZkExRUlwSzRaSDBQY092bGtBWjFUTWtlNEtXQWtGT24yTHhKeUs4RjZpSnpGWWE3WElvT1I4MFhSQ3JXS3ZwbENRMGwyQW9kNFFyQUluVlpmcW52N3Jra2tiQm15RzFnX2tDSXRFLUJkNW85UGdBLWtYaWxLUnhtWm14XzNpTUJpNTJVcnJIdlA1NFVfc1BuWFhtQXhLV1p6d2FqN0FiMklab3Q5RlFUOEE?oc=5",
-     "source": "WOAI",
-     "published": "2026-12-18T00:38:48+00:00"
     }
    ]
   }
@@ -288,34 +288,22 @@
    "short": "Bruins",
    "league": "NHL",
    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png",
-   "record": "19-14",
+   "record": "19-15",
    "standing": null,
-   "live": {
+   "live": null,
+   "last": {
     "date": "2026-12-19T17:00Z",
     "name": "BOS @ NJ",
     "home": false,
     "opponent": "Devils",
     "opponent_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
-    "state": "in",
-    "completed": false,
-    "detail": "4:08 - 3rd",
-    "score": null,
-    "opp_score": null,
-    "tv": "ESPN+, MSGSN, NESN"
-   },
-   "last": {
-    "date": "2026-12-18T00:00Z",
-    "name": "STL @ BOS",
-    "home": true,
-    "opponent": "Blues",
-    "opponent_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png",
     "state": "post",
     "completed": true,
     "detail": "Final",
-    "score": "3",
+    "score": "2",
     "opp_score": "5",
     "result": "L",
-    "tv": "ESPN+, Blues App, BN+, ABC32, NESN"
+    "tv": "ESPN+, MSGSN, NESN"
    },
    "next": {
     "date": "2026-12-20T18:00Z",
@@ -596,6 +584,12 @@
    "label": "Golf",
    "items": [
     {
+     "title": "\u2018Mentally in Two Places at Once\u2019: Brooks Koepka Drops Blunt Admission on LIV Golf After Struggle-Filled PGA Tour Return",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOaXE2dWlpR09CR0U4ZGd5ZTdZcll4OTlpbS1DQ3A5VXNHNXB4RGhXLXN0b25Vem11SlNkaHIzOFVlNHh6MFE0VVUzVkhHekZORVlxU3p3WWFqVXU3YzV4TWRMVHhGTU5ZZXl6dnh2RGlOR3JCcmlQR2JLT1JSVGYxcV9qVEUwSEpfXzhOem5XVUVjMW5NcUJOTUI5blgwYjVHMkdYb2lyNWo4Z1dVeFFDNExBek9Td1Z1OUFlakMyb3pnQzRtRXcta29USm5zVExxVWU3eDZpa1pueUI4NVB3Qm1DTFdrWFlRYU1uN1BrS2NFMXc?oc=5",
+     "source": "EssentiallySports",
+     "published": "2026-12-19T19:36:00+00:00"
+    },
+    {
      "title": "\u2018We Want to Be Part of the Ecosystem\u2019: BC Partners Eyes PGA Tour & DP World Tour Partnerships After LIV\u2019s Collapse",
      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRWxPTFNuaVpjMFRwTzFMRkxjWlY0ZmNIY3FUV1RvMzVoTW5EWVFhNGtnMnctWURFdTFRTmhyOGdVZjBmQTZzem13VVU1WXZ2enJKWFM0RFdwcDNfck1sTy1RS1JxZGpmZFlNWlh4VnpLaHdTVmozNXhBUy1QVmVwS1BxbFFFTEFxZHM3UVFzOU5KODc5aDI5Q2pINFItY1U2MGdGRmZTaHM4U3dRbVpQeF92VmRsTDlPRm5SOGM4eVRtQU9TME5Md29EZHhRNmNLQ21KRDVLUTFmd0ZBdVpiOVNtdlVGNXQxZHc?oc=5",
      "source": "EssentiallySports",
@@ -612,12 +606,6 @@
      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQa3BNUl9UMHM3Zm1zV2d6Z0kwVWw1NG1GVUtYLUZiN1dYWnB0czIyX3Zocks2Z01PdjlQd0U0cUJROGttazk1Q2ZGc2RXMUw1ak9xbFllR2dZb05IamFoTlYxRmdFQkJqVS05eGJ0Vlh1MU9nZ1NTelNZT0RydHVaSU5hYUJtTHdnaUhJWFRFSHJHeWhVbWNxWUZwTHIzTHdqQkcyNmRGZ3E5QW5SWWNROGxPMTlZVDl3dFdrSld4SWttUlFsVUwtcE5IZmlEcWk3TFNObUFpUFctbVRBeDdydVNFdWEtYktXRG9oLXowZXhBRHRpb01aUFZKNkVxamItSUlOcEE5ZkVzOVhqQ1g2WDVTaE5tNFJWTlBUUE9uVHZHcGlUb0k4UW1tRzRQSWxfdk14NmVULWdjTTVpa09wS0UtcUxjcU1iVnRwOE9jVVVFbENfUTRac01sVdIBgwJBVV95cUxPR2FGVldUSDRRSlROTDM3YlJ1YUlYSkZ2c1lrbEw0ODh5Z1BGLVU1bHFyVnlxdHl1RUwyajA5NmdLLTRKbkwwRTdyWWJ0eVhORmh0OG9LYVdTUjBqNTJTRVUzLU12WE5XSks5SEE0c0ZJeTZ0Wi10eE9EY2dsUUpkQTI1YW9yU25WVmx4VndBQVA1MDIwVUhZNVVPakpkME41dHZlalZjR0tlLVRsT3NQTk9iWnBHRjlYem1pWE9GbTR6UzBpd1J4TVduRFpVMFU2dGF2eGt1ZDkySmFfdl82bmFzWjJsVUxBa241NlFhRG1wMjBVbWt0ZU00R2stOFZqWUZr?oc=5",
      "source": "The Economic Times",
      "published": "2026-12-19T18:07:58+00:00"
-    },
-    {
-     "title": "Cam Young claims Jack Nicklaus gives him a hard time when he plays poorly at one PGA Tour event",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM0o0VDQtaldXR0dOVU1aNWJ3WjNmSFR3bldmQmEzS3JkdXJjVWRGOEN6a2lPdHc0Y09qVldfT29JbTQ1TENYRFRrU2h3aFM5UTE1blh4bTJyaFFjSWdpaGpGZncybExEQTl2czREdHZ5NTc3cjVIWllJb3FyYWlRdXJwZm15ZnpNcXBDdEdiNGZSOHExUkN1Ui1EQURIN2ROejF1NGxLUGZSOXZiOGE4M0RwYWRkcDlf?oc=5",
-     "source": "HITC",
-     "published": "2026-12-19T18:00:00+00:00"
     }
    ]
   },
@@ -748,9 +736,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 46993.35,
-   "change": 1290.5218749999985,
-   "change_pct": 2.8237243250468946,
+   "price": 46902.78,
+   "change": 1199.9518749999988,
+   "change_pct": 2.625552781368492,
    "currency": "USD",
    "spark": [
     59321.4219,
@@ -774,15 +762,15 @@
     43988.5391,
     44772.5352,
     45702.8281,
-    46993.3516
+    46902.7812
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1547.83,
-   "change": 33.03690917968743,
-   "change_pct": 2.1809519319761885,
+   "price": 1543.44,
+   "change": 28.646909179687555,
+   "change_pct": 1.8911433748469417,
    "currency": "USD",
    "spark": [
     1645.991,
@@ -806,15 +794,15 @@
     1358.8394,
     1435.2389,
     1514.7931,
-    1547.83
+    1543.4399
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7916,
-   "change": 0.02160699281692502,
-   "change_pct": 2.8061284473181844,
+   "price": 0.7903,
+   "change": 0.02030699281692505,
+   "change_pct": 2.6372957452192582,
    "currency": "USD",
    "spark": [
     0.939,
@@ -838,15 +826,15 @@
     0.7331,
     0.761,
     0.77,
-    0.7916
+    0.7903
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 59.96,
-   "change": 2.2663774108886727,
-   "change_pct": 3.9282979802284284,
+   "price": 59.85,
+   "change": 2.1563774108886733,
+   "change_pct": 3.737635659050559,
    "currency": "USD",
    "spark": [
     70.4583,
@@ -870,7 +858,7 @@
     54.1541,
     55.9877,
     57.6936,
-    59.96
+    59.85
    ]
   }
  ]
