@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-19T16:01:20+00:00",
+ "generated": "2026-12-19T16:35:19+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-19T16:01:20+00:00",
+  "updated": "2026-12-19T16:35:19+00:00",
   "state": {
    "regular": 2.931,
    "midgrade": 3.4637,
@@ -45,6 +45,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Schaeffer Oil office warehouse application filed for 3100 W. San Antonio St.",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLTdoeWV1ZEN6VE5nOGFzeUxYTElxdENEN0pWZklKRHlXcGNRMnZTVEI1b21JVUFOcC1sWGhaUk9jMjJTN01ZbGswLUtjTFN0VHV5b2JCQ3BST25nUFQ1NGJXb0xBenNZbXdldXFyYTRRWjE2REdzWEFjWnRWN2hYNml5SDVmUQ?oc=5",
+     "source": "comal.news",
+     "published": "2026-12-19T16:16:48+00:00"
+    },
+    {
      "title": "Fire contained at a major aviation and defense company in eastern France",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdk9aRDRhWVR0SEI4R0NRSjFDc0EzRllpWlJPSUVlMzR2RW1NVkY3X0xsVzFNRENBdGNFMHhnYU4wWUpmN3VEcTM3Wk5JUnQtQWd2cm9CbjBFOUF5NFdYQ0pLYzRtaFh3T0dLTnY5ZnJIT0VwZlhjTTMzUTd4eEFfZ2xUNUs2UVZSNW9uSURtN1NYV0RLYlpPdGtmZVNXVWh4ZGEzRjhORmdWbXc?oc=5",
      "source": "MySA",
@@ -54,13 +60,7 @@
      "title": "Person found dead after being struck by unknown vehicle on I-35 off-ramp near I-37",
      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOV1NoYnlXdFIzQmxlTndDWEFaRVd6WThlTldQM2FRSG5LcW81TmRpVnVsS2lKUTFNM2R1cHVrR3dOaFF4ZXc2dW1hSGZiUElhVmlDbU45dUl4VEZheGg5TkZUekJZSDRBTll4QjdibDN0c3Ata3dIdmMxdEtWaUJnSW0wNnVXRlRBYWs4eFJYalBOUkxWcWFQVkdIa0FqOEhSeXRVdHBXdUpNZWJFOHU3dlF2NVVYX0xCc1c4MGpNalUteGRoc0E3NnZuSTRsVmJzR0dlOGViN1A0SXRjaGhmVVUxdzdfRF9WOGxKWHZmR3cwYk9SLVE?oc=5",
      "source": "WOAI",
-     "published": "2026-12-19T15:27:46+00:00"
-    },
-    {
-     "title": "Police search for suspects after they demand money from safe at southside business",
-     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM0NMU2UwZ180MTE4eDdJVDBVNF9tbTB2T0NxeXI2OTZFTE13RXlKTm5RTVUxLXFEQlpRQUU4TGhtMFhkenpHVElPT2xuamt4ektEY2p3UWlBT2NUZXpHV285NFBLSEZJbFluR2dyOGg2c1dibkhwZjN0Qnh1WEs5bFk4VVdHTkhXS3NhZUJUcndpWXFQMVdRZTFnRFJzWHRzNHZ5NjZvYlloc3drLURFZGpKeTFSNXg0cE9iX1FQeTVzMzQ3SFI1NVd2em96amNyTWlkVFlGTk1KdUJ0a3FGZDB1QVNqQVVoX2FrNUNBck0zYUhGbm13?oc=5",
-     "source": "kens5.com",
-     "published": "2026-12-19T14:48:50+00:00"
+     "published": "2026-12-19T15:29:48+00:00"
     }
    ]
   },
@@ -68,22 +68,22 @@
    "label": "Bruins",
    "items": [
     {
+     "title": "This 2014 NHL Draft Pick Just Secured a $90 Million Payday From the Bruins",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeWtmYnFWcUFYT0c1TURNMlJiSDdfNXhvQWhtakxyZ2hGNXAycldTOXdISkhjdUJ2QWVVQ2RSTUN6VzllcXMyY1MxUUYxc0s3MEdnZXhOUE0zNlVGVExTX2NEendPNlJtaGY2SDBDTlpDZENLTWtILVlDbVdacUY4dmJNRQ?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-19T16:07:55+00:00"
+    },
+    {
+     "title": "Keefe | PRE-RAW 12.19.26",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10cEw0VzJ0WUxJNzZqR0d0dDhxeXlsaGM1M0VFNGk2VlNhcmdmOEp3SUlLT2x4R3lXSkIyNnkxT1JDZzBsS2lTRTlrTU1rSXBvaU5DaDFSX3BuTDlibUxBZGpETzhxUHdiZHJXTWd3aWJlZ3BReWx0YQ?oc=5",
+     "source": "NHL.com",
+     "published": "2026-12-19T16:01:48+00:00"
+    },
+    {
      "title": "Need to Know: Bruins at Devils",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11QmRkVXV1ekQxYVRjQmZvR3FEa3pPN2pJcmFPdkxHTmVPN0F3a0oxWEh4NUVFMl9NeGZnc3lCd3ZPdFl6eWxPUGx6aWZ1Qml0ems3dU84dFljUlAtVGVPUHY0OGdjRnJXdy1aWmNjUU9fM0hRWFE?oc=5",
      "source": "NHL.com",
      "published": "2026-12-19T15:56:15+00:00"
-    },
-    {
-     "title": "Bruins at Devils preview: Boston looks for better start against familiar opponent",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaEJpMEdUVHRXMnRGZkhQZ2dwclJGc2gteFNDNWZvRnNKVVlpeGpCTkFUTnlxM0ZFMFkwaGhiMU1pLWNBNGt3cWluX1dhaDk4MkRpRHp3aFN0enRkQTJMSnFwcnY3WFZBS3RzbHBhajNydGt6Q0hDMF83WmJVU0pyd3hxSm90bVk?oc=5",
-     "source": "The Boston Globe",
-     "published": "2026-12-19T15:20:24+00:00"
-    },
-    {
-     "title": "Bruins prospect Vashek Blanar finds new path to North America after injury setback",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON0lnRzVYbTBmV25FQkN4NWVjaktiQW04cHI5MlFMaUZKaFI3Y0MzNDk5bTFZRDhrSThJZDloYXpvdkNRSWxuZi1MZDVLLTdjTW5YMzR6Y2dRR0lIUG14UVk2THhFQ29mdEdrU2xUanAtQUstMUdfcmZWTXExcEVpdHFSRmxTNGJkb0cwX0ZBRnRVQ1VPbmFNRERfMTBWQ2dCamwyME9vTWl6WkRX?oc=5",
-     "source": "Causeway Crowd",
-     "published": "2026-12-19T15:15:00+00:00"
     }
    ]
   },
@@ -103,10 +103,10 @@
      "published": "2026-12-19T15:31:01+00:00"
     },
     {
-     "title": "PHOTOS: San Antonio Spurs fall to the Chicago Bulls in sixth loss of the season",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMFh4ckJ3V0VOWnNIS2hHOE00dHhFb3BIUXExSzZ6NDk4Qy0zNWM3dEhWeXFXcVF4UDlBOFBFSGdvVjV6dUEwY1FmNnd0VFpaNDdqZnNncU5ITXJ3X0drMGI4OTN6NjR6YWFsbWdIOF9HcUJnS0JuWWd5WnZSQmxhamJDMFA2Y0FTWno0OVRCQkVfSnREQ1BfMVFuQ0JTcmxxY2ViU3huY0JFdjRaR0Y5cHVzMTc?oc=5",
-     "source": "WOAI",
-     "published": "2026-12-19T14:48:26+00:00"
+     "title": "PHOTOS: Spurs fall 111-107 to the Bulls in just sixth loss of the season",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbmlyQlBCeXdubW5kakZybUcyTUxwZEs1MnhxdUVZNmFfV29mSTBrOEdPYW1JanhKUU1HMzRyZHo2Vi1LZE8xdTJFQ0NSaXF5QWVqWXJsb0tYWlV4WGVYYWJCZFcxMVVJem5ETUp5NUo1dExoRVBrV1ZYeUNSWmNUNUhiSEpVaWJUdDhTem1Pa3cwLUV3SnpraTBsdFFOc3ZMVzlXZHhTb2cwREVYek9pcFRlNnZlY3hWb1BuZG5jRGJXMFo4MzRZTGtINnY?oc=5",
+     "source": "KABB",
+     "published": "2026-12-19T15:16:38+00:00"
     }
    ]
   },
@@ -114,28 +114,34 @@
    "label": "Cowboys",
    "items": [
     {
-     "title": "George Pickens Tipped to Join NFL Team That is \u2018Best Fit For Him\u2019 if He Leaves Dallas Cowboys",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQXBrN0tBNlAybllqbWNHMjN5aU1IMU1zWllWa0VOZm5rRFJRTFBabFRHdXZqS2pab0NmZFlheEpsWVZSaWd2WHRfUFVIY1l5b3h0X2dJZlByY2lma0NBLWZqcDlWSnROaEh0V1FxYlloby14azlieHZ2U1M5dTVjTXRESW52M09na3NJNGxTUEdXWWhBMC1BbFpXR0hqb0hR?oc=5",
-     "source": "GiveMeSport",
-     "published": "2026-12-19T15:52:54+00:00"
+     "title": "Gerald Sensabaugh\u2019s Son Jaren Plans To Enter Transfer Portal",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObEZ4WmRzeVhNWWkyaDBfemUzREtaNTVyMjFwRFJmZ2pOR1RXS01XWU9DeTR6cDk1LXAtSnJmXy1KdmxfTGlBdHNhQjNXcldCRVRuMXBEdkdfNWlUTDRGU3NJSm9TMTRvUjhhVmNLaXp6cDFFTlBtblROQ1Nsb1hlU3NVX29yb29LcXl3OFpxeGw1RlB3OVp0S0xGNnA?oc=5",
+     "source": "Dallas Hoops Journal",
+     "published": "2026-12-19T16:19:29+00:00"
     },
     {
-     "title": "Cowboys CB Joey Porter Jr. Named Among Free Agents With Most to Gain",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQazlYd0ZqbzJsaF9FaVlkN2tBcXBOeWFUZkRjdHV3X3Vtemsyb0dPMUx1ZVBGLUtFVlBNb0tOR2tnWGFKTEROaDdvMjNKeVBLR2ViX3NXMzdYb3hPU2NqTUk0cTVsZ3pfQndnY00tYTNIWlc3QmZrZVBZRjNnOXNQNlVaZ3lHNElTRGJKVEl2dkRYRzliRHhSODVwTQ?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2026-12-19T15:18:10+00:00"
+     "title": "Cowboys' next solution at TE may still be playing meaningful football",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aSW5KWWFjRXluYUo0UVFKYTZaVVdPZ2g0WVRNOTM5NHVJZ2YtaFNwSmNoQ0tXMXZReHp2ZHdmQWJEUkxhak95QTlXVVVUak1FUklvSkFkMzF4eWlsRjU2Qk5iNVVhWDNVeUE?oc=5",
+     "source": "Fort Worth Star-Telegram",
+     "published": "2026-12-19T16:15:08+00:00"
     },
     {
-     "title": "One high-priced Dallas Cowboys defender has been identified by ESPN as a potential surprise casualty of the 2027 NFL offseason",
-     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbUcxc3BQS3FWeDhnLTV0ZlFaS3hQMGVNMVNILW1EYmR1X2txdnNRSUJXVXZNWWsybXUwcDRqVFZ3WnFOejlGNmR6R1JhNHdqSktZdzN4QUswWFRiMEhLMk5uQlpfdVEwV3R5TFdwNURyRExWYUdkTmxIdWdySEl5emc0enFoVGhObHFPNGRiWVczVGJ4N1duMUx2ZmVJSTBuaUh5VGZLeXVZMjltVlNQbkx2ZDVpYWdoMVFQQndDNU1YTGdvdjVRSkhlS2w2RHBQc2N2TnF4eFpXVTRxblBkTkFHWGhwZDY1a1l3X3lSRGx6azdFb2w4ZkktMHJOWVYyQWszbQ?oc=5",
-     "source": "A to Z Sports",
-     "published": "2026-12-19T15:15:23+00:00"
+     "title": "Cowboys have \u2018no interest\u2019 in trading Dak Prescott amid 2026 NFL season",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT09kcXczR2REVGtJWU1hdmJhalRjSlV4R3NkUmwyeEZzNW9XbTdyTG42YTZTRmh4UnpQZkJGZjJROGJLTVFZaS1lelk1X1BySVZLT3Q5UDBlU3ZONmk4VENFblZCRnFRNXdUSWRlOHZueGYwWmRiMjlUeFBqNmMyNVAwbGVyckxsR2JZWjdTbGpIMlE?oc=5",
+     "source": "The Big Lead",
+     "published": "2026-12-19T16:07:30+00:00"
     }
    ]
   },
   {
    "label": "Notre Dame",
    "items": [
+    {
+     "title": "Elijah Burress, Notre Dame Fighting Irish",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWa1Y3ZzN6dktiT05NdkhYSGtxQ2I0a21oRmthVlBlRklCS1I1LU5pTExFOWV0UXlQbmFhSnVZZmFuVXh1a0RrQ0NjaTlQbmJMVkNSN0hBLU8wX2k2dW9CNWNEaXNzVkFN?oc=5",
+     "source": "Pro Football Network",
+     "published": "2026-12-19T16:12:04+00:00"
+    },
     {
      "title": "Texas QB Arch Manning Gets Clear Advice From Daniel Jeremiah",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYjBfczY2VVVwZlc3MzU3QmpHUXpwSjNKb2h6SWtlcFF0Qjk4V1dCc29IanQ4QTZLSkFCYURIa0dYVGlmRGJ4MGtDV2ZjSmxJb2dqaExVQWNXNVgzTDljV01VczFvQlVVQjhGU0ZRTEVaeThIdjNUV29VaEZqSTJpcm5fbEFyeGRILWJEMjlCVVp3aldIVU4xSm1rWUYzb1prSE1LOUNtMEI?oc=5",
@@ -147,12 +153,6 @@
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUlhYazl2MG9IWGdUVnpNUUtHczV3V1ZSUi1Ccl92dlY4dDZDUDlkSzExc3M5TmhTYXZxaVlLbVRETE1zTmM1Z05vRXMtZjVpaFZ6aXBsdHZ0Uks0QjZOMkFjZFg0NmlFQzhaaGtDTmhHV3NhcTl0M3JBSnVyMXEzaERFUkExVFBLMG10VVdsTUdCNWZvU2NsYmRNdmNvNWVGbjJDN2o4VmtWUzdYTG1tVmgzYTRJZmVsWU9kb0NCRGxyTnZMb1E?oc=5",
      "source": "On3",
      "published": "2026-12-19T15:10:32+00:00"
-    },
-    {
-     "title": "Notre Dame\u2019s Leonard Moore shares rare feat with HOF cornerback",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdlFmQkpPbERuREsxYi1JNFR5UGdwTE5iLTBaR2xKNndaN0M2RmY5ZnBacDZoczBocTd4WUpWR0plLUxKVW43a0x1UC1PUzNNVHhVQU8zZnpQTHFtZUhsVHpfYXVBa1Ywd3FneThEMkV0RV9ZTV83bTNXRTY2R0V1SFNER1pSaUpVTFdHdVRQUFhzcnBJdWZfTUVCbDEtdw?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-19T14:46:41+00:00"
     }
    ]
   },
@@ -160,22 +160,22 @@
    "label": "Golf",
    "items": [
     {
-     "title": "2026 PNC Championship purse, winner\u2019s share, PGA Tour Champions prize money payout",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQejRZMEhBVHhKX2JLWHBpSUU5R1RtTEx0WjJuLUJtcmtmemRYRnlFSk9MZ1NveU8zSmhRUEZOU2FMcFVXMGZrT29ybFNOM242X3pkaHdTblNpVHlZM2wwRTRUeDdXUF9ldDRKZ3Q0LUF1VVJjb1g2aFZyWFQ4T0lWM3M2dnB4T0I5dUpxR2pnV1VscEFfNGJxODY4WTU5MDFTQ2VHQ0JIZFdrZDdPVXBHdktMd1J5TF8wX0p3WjRibURZVlBzV1ppTmxhWGpIQjRiRGxtZVN6UnE?oc=5",
-     "source": "Golf News Net",
-     "published": "2026-12-19T15:29:51+00:00"
+     "title": "PGA Tour winner not enthused about Rory McIlroy designing 2031 Ryder Cup course",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ0xZV3hmdjBKMUZQSDUyWENRZUw2M0FTRmZQOW95MzRfeTl0WV9rZEZiOWxxTU1ENDYwY0JuRDFOMmZYQjZZWllYaGNZYThmQVhIaG5VZHp0UFBKczl2WlRRR0lYR3lKdW9ZVDJYdmdqd3Y5OVRjRUxTVDBXTlJ3Zi1EWGVGaUlocy01WTBFdVo3QTY0SkRYWGpIQ2xPVjNIZzBuVzZVMVVFbG9zSFFuLVIxczhRVkR1a1ZGNw?oc=5",
+     "source": "Golfmagic",
+     "published": "2026-12-19T16:12:19+00:00"
     },
     {
-     "title": "Brooks Koepka reveals real reason why he fell out of love with golf at the end of his time with LIV",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcUlsODh6ejZfano2TloyUzFKRGNHR0dTSVdxdjU2a2owWWJ4RGVCcHRZcXNCelVfbTk0dm1YaUl5cnJqSFVIWWcxcS1oZ0kweW8yblh0RVNkeW1VOERkWEQ1R2F3SnZKRUQ1UzhWRGppbk83X1RCQlNobVB1WnF5RmNFTnFjaHZtaGptTFlhSW0?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-19T14:30:00+00:00"
+     "title": "Tiger Woods Announces Rare Personal News With Girlfriend Vanessa Trump Before PGA Tour Season",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOHYzTWlPLUktUndkcEk3eWJQQ3JOZ2haQ0gyelMzWWtXYkJDQVprdF91S1lUOFRERWJPcE1MRXV5RlZ3UjdoZlZOMTMzandwdjBRUEZ1Ykl5aEhkUGU2bXQ4WXR5aDBvMUN0SnhiblBIajQ4UTJweVNuVWN5NEdvQkJrTHZDb1RTYU51OWdjd0Q?oc=5",
+     "source": "Heavy.com",
+     "published": "2026-12-19T16:05:20+00:00"
     },
     {
-     "title": "Alex Fitzpatrick Rejects LIV Golf Offer to Pursue Major Titles",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OMnFsMVVVM3hKdWJySmVGRFZkMmdGUHpqQUJsS3ZqU0JPdVc3TDI1bk5USC1XU0pXZGM2Z2dWTGNXeFkzRmNEZm1jV3lObHhJZUwxejRsNTJSamJqS2NCQnlzVVBvZEN0?oc=5",
-     "source": "cwibc.co.id",
-     "published": "2026-12-19T13:37:05+00:00"
+     "title": "Brooks Koepka Admits He Mentally Checked Out of LIV Golf Long Before He Left",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JLW5xMy1jQTVRX2w4ZnhwazNSQThMaDNlUHhVQmt3MEd2VUtTQXVOZzROWnMyeXpLM19uZ2pVdDI4UUlqSjdRM21PYU5hcFQzck1OenpUb0g4RVpHT0tiaVdvb19TejdxZldMSWVTczBETnM?oc=5",
+     "source": "ziregolf.com",
+     "published": "2026-12-19T16:02:36+00:00"
     }
    ]
   }
@@ -219,6 +219,12 @@
    "label": "Collectibles",
    "items": [
     {
+     "title": "Marvel Legends Storm Brings the Thunder in Retro X-Men Figure Wave",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTlNRM2YySG5oUGZEQUJPQzdERWxoaG1taUZLbW9yS1FrYzJINUctSkFqOXYxc3BRT2NRUjBXVlQ5V1NqNUJpVFZIbXhWZUQxNm1pMHd4dGMteGlRaUlHSHNqWWZkTjJ0QTBPQ1NpendvWkVqRHh1d1hMWkJOTjJLajgtcUtmZ0xkRDRpTFhDZ3VXWC1uYS1oSW0xOVlPR1BFaTgwLXJzSGc?oc=5",
+     "source": "Bleeding Cool News",
+     "published": "2026-12-19T16:22:10+00:00"
+    },
+    {
      "title": "Hot Toys Unleashes a Badass SPIDER-MAN 3 Venomized Spider-Man Figure",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTjhzU3lHS0xrZ2xUNF9aSDlmcUJicGw4UlJKZExBaEFOSEFSeFZjVmJFbDZuUW1KVTVVTjdYYzQ5NnQydTZiaDM1Mk1OWHRycURnOU1Va2ltOWowUHNmOHg4aDVnS0g5NjJoY3U3R3RDb3hYQzR2MVdCd3V0Zm5VaDBxbEFwMUZTaTZxZDUyTmgzWVdJWWZRT2Nwd2Y?oc=5",
      "source": "GeekTyrant",
@@ -229,12 +235,6 @@
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYWdMUUJ2ZlZvU2Z3TjRLa0swTkEwVklFbmdUem93QmxKUmQ5RjhDX1J1Y2o3TjNVZFpTRDhRdVJvRXBSLTViT19wdEdmQ29vX0dldk9fUF9tTkxuNmJvWHpaY3pmWkEzSFduVlB1aWFDem1KN0V5UUZMN3d2ZFFXcDlmYndhU3ZUNU8xMXhRNFA5YU13SzdYMnhyVld6MWVx?oc=5",
      "source": "Bleeding Cool News",
      "published": "2026-12-19T14:21:10+00:00"
-    },
-    {
-     "title": "George Lucas Gets Two New \u2018Star Wars\u2019 Action Figures for 50th Anniversary",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdGt2aXc4UHhjVnNLTVAzbXU3eThocW5qeU5ONVBsX0RJVV9yM09DeVhsVGVYVDFzeW0yYlN6Rzg4Z1BCa1FjY2E1TU9YM0VmcUt1Qko0STBFRGNwbjVUTjZfRVJUQlFWZzFEdVFDbmFSaDlEMUt2dDhhR3Y5Tk1CMUkzS1Q2X0thSlV0TTc0VGhadmdSRmUyLVJ3THhVaDNKTVh4RVBKVmFNZHBxZWI1WDNKbUVpbGRpUS1SeElEQnJDV29VWktnV3MzWQ?oc=5",
-     "source": "Inside the Magic",
-     "published": "2026-12-19T12:57:58+00:00"
     }
    ]
   }
@@ -578,6 +578,18 @@
    "label": "Golf",
    "items": [
     {
+     "title": "PGA Tour winner not enthused about Rory McIlroy designing 2031 Ryder Cup course",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ0xZV3hmdjBKMUZQSDUyWENRZUw2M0FTRmZQOW95MzRfeTl0WV9rZEZiOWxxTU1ENDYwY0JuRDFOMmZYQjZZWllYaGNZYThmQVhIaG5VZHp0UFBKczl2WlRRR0lYR3lKdW9ZVDJYdmdqd3Y5OVRjRUxTVDBXTlJ3Zi1EWGVGaUlocy01WTBFdVo3QTY0SkRYWGpIQ2xPVjNIZzBuVzZVMVVFbG9zSFFuLVIxczhRVkR1a1ZGNw?oc=5",
+     "source": "Golfmagic",
+     "published": "2026-12-19T16:12:19+00:00"
+    },
+    {
+     "title": "Tiger Woods Announces Rare Personal News With Girlfriend Vanessa Trump Before PGA Tour Season",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOHYzTWlPLUktUndkcEk3eWJQQ3JOZ2haQ0gyelMzWWtXYkJDQVprdF91S1lUOFRERWJPcE1MRXV5RlZ3UjdoZlZOMTMzandwdjBRUEZ1Ykl5aEhkUGU2bXQ4WXR5aDBvMUN0SnhiblBIajQ4UTJweVNuVWN5NEdvQkJrTHZDb1RTYU51OWdjd0Q?oc=5",
+     "source": "Heavy.com",
+     "published": "2026-12-19T16:05:20+00:00"
+    },
+    {
      "title": "2026 PNC Championship purse, winner\u2019s share, PGA Tour Champions prize money payout",
      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQejRZMEhBVHhKX2JLWHBpSUU5R1RtTEx0WjJuLUJtcmtmemRYRnlFSk9MZ1NveU8zSmhRUEZOU2FMcFVXMGZrT29ybFNOM242X3pkaHdTblNpVHlZM2wwRTRUeDdXUF9ldDRKZ3Q0LUF1VVJjb1g2aFZyWFQ4T0lWM3M2dnB4T0I5dUpxR2pnV1VscEFfNGJxODY4WTU5MDFTQ2VHQ0JIZFdrZDdPVXBHdktMd1J5TF8wX0p3WjRibURZVlBzV1ppTmxhWGpIQjRiRGxtZVN6UnE?oc=5",
      "source": "Golf News Net",
@@ -588,18 +600,6 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVG0tNVlEVjllQTNXSzVnY3pQbmtIWm5zcFFXNkFnNmR6RXhLTjZFMV9ZNTJ1VW1jMlNyQ1QzdG5OdXVNY3Z6MkgyNDhoZzh5eERYVWpKZWZOa1JDTHU4RHFsYk9NN0hEWkdxcUZJQjMwOE5oSHZFUHRFN1A4SlJLQzRKTUF1ZTRlTnQxRDRR?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-19T15:25:52+00:00"
-    },
-    {
-     "title": "Brooks Koepka reveals real reason why he fell out of love with golf at the end of his time with LIV",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcUlsODh6ejZfano2TloyUzFKRGNHR0dTSVdxdjU2a2owWWJ4RGVCcHRZcXNCelVfbTk0dm1YaUl5cnJqSFVIWWcxcS1oZ0kweW8yblh0RVNkeW1VOERkWEQ1R2F3SnZKRUQ1UzhWRGppbk83X1RCQlNobVB1WnF5RmNFTnFjaHZtaGptTFlhSW0?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-19T14:30:00+00:00"
-    },
-    {
-     "title": "Scottie Scheffler's team were \"not happy\" with Smylie Kaufman after something he said to Rory McIlroy",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONk1rZFV1Y0FCajQtcUlFVmVxdzZyTTF2RC1EeFFnZkhuVllhVHVQYW4zcmNjekpHMGhYWThzTG9XUmhnUlRsMmtIeDFaNnA2aE5MZVcwWS15UXVEdnhkRF9EdXJTZFRNQnI0QVNsa25qbzJ5bFRtYmJJSmdWa2Z6bmoxWHVHVm52TjJ4Z1JBcENiazNhMW85SFFkNS1KYkZLcWpjVWhzTHhCNkdoSHpDTnNiSnJRR0ppRjZEd0dKdEJaZF9fUlR1YXhoQnpsblFETVJR?oc=5",
-     "source": "The Golfing Gazette",
-     "published": "2026-12-19T14:00:00+00:00"
     }
    ]
   },
@@ -626,9 +626,9 @@
     },
     {
      "title": "Haotong Li becomes internet's favorite golfer with Optum Golf Games antics",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYWppcGlTSUo5RG5ubEpiRlZ6V3RPZ2g4WjFvTWlkUmtMYnV5czY0Q2tBTzJnT25PMjEwcjJpeFJxenU2c1BMTjRNQjVFM3JjVElGNUlmTE9YZmhFaXpFVnFRNmhzT3BMLXlUdzJ4SXBhZjEwQ0xqaEZZMGhoMWItejFmeVhhMlN4OWtmUzlTQWxMbERKQy1rUTdjcGtLX1VoR1BfaXpUb2d0MjdCZjBEd0pJOGFpVGdDdFNUSEM2cnNGNXNqTl9wNnh1cm9HWWUtNlE?oc=5",
-     "source": "NewsBreak: Local News & Alerts",
-     "published": "2026-12-17T10:29:52+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX1hINmlId2taNDZpMnRfemhxUFNKQnBlMHhDZEQ2YzRIQUgyeWcyb3hQZG1ZdGZUZW10bmhuYzNyNGNLNmNFOEJxU0RzZnU0dnZsS2FENWdWSWx2WTgxRk5qZWY1eDVyMVZHLXBfOXlHN1UyRzdDeG5kd1Q3a253U0lNTWRiMU5o?oc=5",
+     "source": "AOL.com",
+     "published": "2026-12-17T10:21:01+00:00"
     }
    ]
   }
@@ -730,9 +730,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 47167.07,
-   "change": 1464.2418749999997,
-   "change_pct": 3.2038320932682973,
+   "price": 47159.99,
+   "change": 1457.161874999998,
+   "change_pct": 3.1883407105892267,
    "currency": "USD",
    "spark": [
     59321.4219,
@@ -756,15 +756,15 @@
     43988.5391,
     44772.5352,
     45702.8281,
-    47167.0703
+    47159.9883
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1561.24,
-   "change": 46.44690917968751,
-   "change_pct": 3.066221351361915,
+   "price": 1561.14,
+   "change": 46.3469091796876,
+   "change_pct": 3.059619789696107,
    "currency": "USD",
    "spark": [
     1645.991,
@@ -788,15 +788,15 @@
     1358.8394,
     1435.2389,
     1514.7931,
-    1561.24
+    1561.14
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7966,
-   "change": 0.026606992816925024,
-   "change_pct": 3.4554849938525347,
+   "price": 0.796,
+   "change": 0.02600699281692509,
+   "change_pct": 3.3775622082684214,
    "currency": "USD",
    "spark": [
     0.939,
@@ -820,15 +820,15 @@
     0.7331,
     0.761,
     0.77,
-    0.7966
+    0.796
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 60.22,
-   "change": 2.5263774108886707,
-   "change_pct": 4.378954375739756,
+   "price": 60.17,
+   "change": 2.4763774108886736,
+   "change_pct": 4.292289684295274,
    "currency": "USD",
    "spark": [
     70.4583,
@@ -852,7 +852,7 @@
     54.1541,
     55.9877,
     57.6936,
-    60.22
+    60.17
    ]
   }
  ]
