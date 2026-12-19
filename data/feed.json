@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-19T07:10:20+00:00",
+ "generated": "2026-12-19T07:57:36+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-19T07:10:20+00:00",
+  "updated": "2026-12-19T07:57:36+00:00",
   "state": {
    "regular": 2.9417,
    "midgrade": 3.478,
@@ -45,6 +45,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Chicago Bulls stun NBA-best San Antonio Spurs for 8th win in 11 games. Takeaways from the 111-107 road upset.",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWnk5Vm5Td0FrV053UEhvUzZ4R1dOeVc1UXNTeVlkYTJUUDhUSW9TX0hUb2VUeTZKYWFNS3hwUDI3cnR0cE14SldxMHlZWXZBR25JakF4NktaOVY0ZVZ2bmpvNGZESV9wZGxkTWE5SDZjTml2bHN6anNiWG05d1JXN29oUHpFQjA?oc=5",
+     "source": "Chicago Tribune",
+     "published": "2026-12-19T06:01:21+00:00"
+    },
+    {
      "title": "3 Takeaways as \"drowsy\" Spurs lose to Bulls",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS29seVhHY0k5N2xQaGthNlI5NTRtTUo0UFZ5cFJJMFVyX0FGZzJJZGFLUjM5Q3RlNmtaZm54bTJSd2lNTTFhVEU0dXdDN0RLY1F2bXJvdmhPc1dhZ2E1OGJBWXFnRFU2OXdYMjVUU1l3N3BCYTJQYUFqc3NNWVh3dGNpYUlfdkxhTllHM21UTDZJUFFZdkgzRlgxVEc5Zw?oc=5",
      "source": "San Antonio Express-News",
@@ -55,12 +61,6 @@
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcXVjTmdyZXpSdjFQWjhXNExZOXo1Yl85dkJrX3FKbTdrWDJHY0RwRzlRZ0dqNmlVQ2hMbWRSYU1QbmlCNm85OXdfMF9jU2pKcGhxa2VBMDhIVTNTSmhqMUZCdzZ4TlZrdVdETTlQUHRNYUpQTHFtYnl4X3ZPUU9SSGpaT1ZOTUhORmVDTFp3TkNhMEJnZVI4anZ3TDc2Wl9LTHlpQmdRS3NjNjRld1d2c1FDTDNKUFk?oc=5",
      "source": "NBC Sports",
      "published": "2026-12-19T05:40:30+00:00"
-    },
-    {
-     "title": "MISSING TEEN: 15-year-old Christi Cano last seen on Tuesday",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZE9VNlc3S1lSUFg0LTlNcGNJRXVudEdwajVYcXQ1QmFDa3NIeDR4b3MwdlZhNHpmQ09aNFVkUV8tYzRUeGpRZEpMNzJ4QUV6NGNHY05zLUhpM0h2b0lZTHVITFpjNXl6SjFMNFRGMm9xY2Q2bjhRQ0wyNE01dVlyVVBIUzltdXVSdjBkeEVaNVRaVFUta19BanFOZ3BFdw?oc=5",
-     "source": "WOAI",
-     "published": "2026-12-19T04:48:49+00:00"
     }
    ]
   },
@@ -81,9 +81,9 @@
     },
     {
      "title": "Marco Sturm Shakes Up Bruins' Forward Lines Ahead Of Devils Rematch",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQlBidUJpcEFJTFNkRk9UdFBib1VwanRuZXBiZnVrVHdLck81SDhQTDBZeXgwZkpqYXpSME02ekJhbjZ6WjJzemRUVjN2ZzZlYXNvdmx2NkFGRm92bDk5Q3ZWQXNSVVlFTmJuV2F5eGk4T2R4Z3ZGdUFhazlFZ3BUdWdyUGJFWlAyWmIzRWd6ek5Sc0JUaFpnV1VMd3Nwd095YmVzNHlNTlRDbEZzV0ljTkZTZmJGOGZ4OHF1Z3NR?oc=5",
-     "source": "NESN",
-     "published": "2026-12-19T04:13:09+00:00"
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeTNGdTViWEtVZFgwRnZESVFVNUNEU1lPdUFsMzNFbWE3ampGT0t5My1uRTBxV0M0c1BSY3BLMG9td054Q2tqaV91VkJpUWRWM0dVQnNOdUhzUjliTy1pNnBzZDVzcWJWNGtyM25OZTRGOXhEVkQ5Y3o1X2JkQy13Y3QtY0FJVDRVcUkwc3B5aw?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-19T04:13:00+00:00"
     }
    ]
   },
@@ -91,22 +91,22 @@
    "label": "Spurs",
    "items": [
     {
-     "title": "Spurs\u2019 Victor Wembanyama Fumes in Ugly Loss to Bulls",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeWtzcE51RlVoZmkwYnRTMzhzY2Z3YmphTHphcHVTelBsblJmd1d0cGE3UnUwdzhuQTJDekl4QzlTbFBtNTNhQUc4aEhYa3FsSi12bEdSSUlZYUhJZUNrMnBJMVM3bldlR0U0LVBSX2JVdTNrT3ZqTWtES2lTWDFWTFNOcHRyZXhBQjUwVkJkbW4?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-19T06:47:00+00:00"
+     "title": "Spurs Can\u2019t Respond to Bulls in Final Minute, Despite Harper\u2019s Heroics",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRGd3Rm1lNEpPN3psVnJqd1p3YXhxUGlQSEVkWW5SMjY4UEhWM0ZQMGNpVGNPVjFLSVhLa1NXd081QVdRQ1pjOXRicklkR2NhWWFxc1B2elpfbFNBaVFKTDhXZ3BXTHhmOEcycVNud0swTEZ1eW4xRFhiZXV1M0tobU50NFRvSGlJNTVhVVE3eWlieWZDRVI2czBCQnV1al9LeVVCXzZn?oc=5",
+     "source": "Sports Illustrated",
+     "published": "2026-12-19T07:26:54+00:00"
     },
     {
-     "title": "Spurs\u2019 rally falls short in 111-107 home loss to Bulls",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZWc2Vl9wa09HY3J5UVBkTVVQRUhVZkVEMVg2RFJ5SFV2RGV1anR4dDd4OHFveDdYQjNBNHM4RV9ob1NRLURNNlBDclVWR1d2VzhnYTh2N0hKUlRWUS1qN3BFa3ZyaXpMWGYzRkhVem41TFd0N1dZSC1SdUxTcHROemR2UWdkZEJFZ0w2d2lkZjhIbDJtazZIU2NoeEZ3VWo3Q01fSUNPUQ?oc=5",
-     "source": "Pounding The Rock",
-     "published": "2026-12-19T06:34:00+00:00"
+     "title": "Victor Wembanyama records 28/13/3/1/5 line vs. CHI",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZGFxWUJQQThvVVhhdnhEcnY5RFdTMzY1eC1uaXJkMERub3JBYTc4MGxYbUtuRFNNSUx6dTFJeTczaGVxbkVhSmFxMEh0UjZDUjlHTE1BdlpHZGhxQnhSQkFhUU1lRlVTT3RiVnVuU05KdmpqNHByNnlyQzBoVjk0NHd5UDh5X0VWQnpLbUNtRVpqWHoxUWd1bTBqSFh5NFZrVzFSbHZtWlVDSDdNWFBfQnZBMXBfWDZI?oc=5",
+     "source": "NBC Sports",
+     "published": "2026-12-19T07:23:08+00:00"
     },
     {
-     "title": "SPURS POSTCAST: Norman Powell's Heroics STUN Wembanyama & Spurs, Bulls Halt 6-Game Win Streak",
-     "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNSmszLV8zSUlHM1BWRFdITzExLTBzVzZqb1ZnRHVoZHBtOHJ5WjZRU05nUXBvb1hSZUFCa0ZINGtPR3c0ZFlkbmFOWWZQVGhDS0Z3MHdDMnFNNklaQUxqSHpERzJXVTdaa0hUNEs1TU1qTzdTOUx6WVJ2TlNmUDltV2FhR2RRaWVzN2lDbGVuVjcxWUhJZUNMblRlekd0YjJpdkU2bWx0cXdRRlE2SFp5VGFYTnY1WnlhMUNKZ1FDZ3JnQjlPNDI5VnNhWXdMRHRvb09wUzFxdHNHSFFibmxCUFBjemZ1YlhTUlJYNy1DNC00cWRNblhWdm95SzRncTA2Q19nRmVPSnVRUkFOcjZRN2dDQ0hPUF9PTU9XbFduWkxPaWFDa0xRbDNDNkU?oc=5",
-     "source": "kens5.com",
-     "published": "2026-12-19T06:10:11+00:00"
+     "title": "Pelicans face the Spurs on 3-game slide",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTmpBYVRyVl9zcTBZZWZrVVJBZElDazNDN1B0cXhEckFhYXdLZnpPYkZGSzM0bGdHS1llQ3BnM3hYV05ldk8tS1FLNnFLYm1XelFNd2ZwZWNad2V3TkJWMnpvMlEtMzNhQmNlamktRHBTS1pGRjhTQTJEOWV0SEd3VEY0NGwtbml1X0U0ZWJyLW5WZ3kxdXVJYXJpZmN5MlU0MEV5dHlkYjNBLTJaU3Q3a05ZSzNRX1VoWF9VbkxXVGhlSVJfSUlMUWxwbmtwN0RueUg5OA?oc=5",
+     "source": "Oskaloosa Herald",
+     "published": "2026-12-19T07:18:07+00:00"
     }
    ]
   },
@@ -114,22 +114,22 @@
    "label": "Cowboys",
    "items": [
     {
+     "title": "DeMarvion Overshown Climbs To No. 13 On NFLPA Hot List",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMGlkV0NYSzB5a3hlQ3FGTGZPQWFuam9fVjFpbjFBUFpsTlA3YnZ4N0FFN3RObEUzTjVRV1B1eERBdUM3dlh2SFpEajhYSlVrQ24xMHV4UVFtTUVCbHZiNUJlUkRzU3FEOE04azhOSmlYVXhtWWpSQm1Qb080eXNnWjBoM1JhMXpiQXdfeFp6WEpQWnVDVHdxQ3hiUml2QzFNSkQwTU56ZVF4b2NvYThYYjNfWk12WC1U?oc=5",
+     "source": "Dallas Hoops Journal",
+     "published": "2026-12-19T07:40:47+00:00"
+    },
+    {
+     "title": "\u201cAnother 5-10 of Losing Football Games\u201d, \u201cDefinition of Insanity\u201d: Fans Rage as Cowboys EVP Clears Stance on Dak Prescott Trade",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc1hUSlZHaE5tLTd2ZnlqN2p5b096MXAtemtWQ0JDVHc4UU94SmlpZ1dZXzRLYmNBT0hoMm5Hc0hZbVVSRmljREJhSEc4dTlJMVZwSHlkVnZfQ1M2SWljSUNiTlkwWkFPVU53ZjVRUDhJazB0dmpfRE9iRThTNHp4MEYwNEM1MWpO?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-19T07:27:00+00:00"
+    },
+    {
      "title": "Jerry Jones hints continuity could be at root of Cowboys' defensive issues",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcmVfMVhsQjlldm5TVVVRdnFOcDYteUlranlzRTZwRWdaT2M3a0c2Z0YzUFhianNaXzFmT3owS2wtbDIyVmdQUWl3eUptSF9ZcmVXYzJ0ZE40a0pWeXlWSUhRYmRPeUVSdGp4TWloV193d2NKbS1NdzVENkZlQU1kU3JOUEFkTk9FR1p2bWRfdTR6cExMNHVkMTlMVzFnZUZEV3IyRWo5N1NRQVpOb1RN?oc=5",
      "source": "Dallas News",
      "published": "2026-12-19T05:24:24+00:00"
-    },
-    {
-     "title": "Cowboys Legend Dez Bryant Breaks Down Charlie Becker",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc1lQVk0zVWFvSlgwRE13T2hXWXp5VFJpMTR6RU9jaFJqaktjZGJCM1o2eFhnR0hKbDZXazF1VnBpNTNmbnk4ZTNnRUVRVzRSa2hLa0RYSThqWlcwUWJNSFhaS1pZd3oyN1o2bTdLc0VjMlA5dk5FMnZod2xJbXJzdjJ1TnZVZTBjZHc?oc=5",
-     "source": "Dallas Hoops Journal",
-     "published": "2026-12-19T04:02:40+00:00"
-    },
-    {
-     "title": "Stephen Jones Shares Family UIL Memories at AT&T Stadium",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlJubGpBMjhvd0o4WlRHbl90WmFoYnA3OVhPU1N4YmlCQmxqb0VjWE9PVzFmVHNaODdtSkxsdUVLWFUwOW5UWUd3anA0ZEFYWFVabGd1VmVVTkg5aEt6Y0N5SGJvUTVLUDk1cUc5MXhqNUx6WmxfamM3QVNVUHBJWmNEWVBGV2t6RFE?oc=5",
-     "source": "Dallas Hoops Journal",
-     "published": "2026-12-19T02:28:22+00:00"
     }
    ]
   },
@@ -146,7 +146,7 @@
      "title": "Notre Dame Transfer Portal Tracker 2026",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX3ppOEpySGF2djNFd2c1YnhtdjljREFReGxQNG1XU1ZzRENJTUhLQnN5ckZoMXN6ejVhN0JmN2w4SzdvUjEySTNMTW9jekluWjk1alFOWVp2OTMybnc3UW5vZlhNZzFjS2gxMzdkVk52QzhKcmFwUDRLWG9UN0ZiUQ?oc=5",
      "source": "A to Z Sports",
-     "published": "2026-12-19T05:22:38+00:00"
+     "published": "2026-12-19T06:23:54+00:00"
     },
     {
      "title": "Hannah Hidaldgo heats up as No. 5 Notre Dame heads to Nevada to face No. 4 USC, No. 1 South Carolina",
@@ -584,6 +584,12 @@
    "label": "Golf",
    "items": [
     {
+     "title": "'I Knew for a Lot Longer Than Everybody Else Did': Brooks Koepka Explains His Decision to Leave LIV Golf",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbmlKNHhRY2JBdEIwaDFwelJnQTc3SFBHWEZmcmJjQUF4X3I4Q1g2ZklFcjBhTzhSUkQ0M0dlUnIyd1FzSkFPVVpYalhLWFNEd01ac3IxbG9SczFqZm1rWDllWnFDYy1MNy05SUc5TDdDX1k1bkZ5Nk1aUEhtbXZOSWtPMFllTWVJSWxrRGVFQ1FzMFZrV1hVckp2M0RScHJlVDUtVnh0VTZienhxT0pBREhjTElSTWdrendrOHNR?oc=5",
+     "source": "Women's Golf Journal",
+     "published": "2026-12-19T06:03:34+00:00"
+    },
+    {
      "title": "Patrick Reed to Make PGA Tour Return at The American Express",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQODdBUnJ6ZWR0OWZWZG5HNUswT0FoU3pQVTEyVEFCaDJqNzlkYTA0b3ZiRklNLTlkZlNUU21sc0VoYU4tQlVmS2g1REJPM0l4Qk9LTzZzbVdMQVFYOWR3anNLUThlajM3QlBtX3NPcExScXBUTDh3ZDJKa19rTWs5MkVJVng?oc=5",
      "source": "On Tap Sports Net",
@@ -600,12 +606,6 @@
      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNcHgwb01NQmtYelN1c3BhdkhJS19VeHJtcEV6LURwS0ZDV0h6SUMyTmJ6YmxKWEtxUGFpS1kySlV2Q3JtNVpsSUNvaWhIWEJBcWlFZkhRQ0s0ZVBXdEtsTm96OGRMcU1vdjVhVnhOV05ZNEdka3dJLVpwdkR5ejNGMkNNOW11SF9MUVBBVmsyTlhJcV9UMjNiMXA4T0tWMVdlcEtKVDFYeWdsWHl6VHRIRGlvVEd1TFN1Z2g3RHNJQlh5ajZEalUzMVYwZy0xMUhtNURKYWptRWdvVXNkYXVwWWhUX18yZlduU0thUVlCMXhmU1M1bkhkTE9sNlBPQzNxUjNIRVlGUXJZemFjTlJIN19NeGtCWmFhS2NNd2dKMTE0UkdEY1HSAasCQVVfeXFMTXRaNHhJOWpIM3AyMzhEUHZMQ0pnLWs3REk1YnVzYTFxbDU5ZHRFVWNEaklPRlM3Z3VXbWpWOU9PZ2NqLTlzZkt2WFhoOHB3a3N0U0xPaDZfRlR2Q3RxakJYbnBxRm52YnZ4SnhMQmFINmVMSTRVWTg1NTFud1pVQ3FGUU5MVnA1SkJLMzZhYzlPaDN3UUctT2lUdXJIMXBfS1IyZEh6OTRKTHhOenotRGFXVDFGU05lVFl5RDU0ckUwWUUxMDFTdVhURUI1eGt1M0ZnelpfZ0M0X2I5TFJfY2lfS3gwbW9GNXcxYld4OFFrOVVNVkVVNkE2LTZtd0F1OHVRSEtqXzJ3OU1OQ2ZwcGRENE43NkVWWXdNdWd6OS1xTkFWU0NOU01pd1U?oc=5",
      "source": "The Times of India",
      "published": "2026-12-18T22:15:00+00:00"
-    },
-    {
-     "title": "How a humble golf towel turned Jani-King into a PGA Tour icon",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb0hGTTMySEZqTW44OThtMnNfekYzU1BmLVE4ZDBJd29wRHB3clNZSjZlX2tfcXRmRUZmZ2tzMGplblkzMVplT1RmQUJpUkpEU3BrYXBwUHhUVzhsWFBIS2tPaHlXam1QVHdJdzQ2cDhHWXdmcF9VdGIxLTVIV0hJbnVOQVpnamQyZHRfR09SRDl2N1V5VWc1al93bDVGNVBuWU9tNDJEbEx5MVYweEgwZzVwLTBnT3RRd1BFQVF1ZUhCUGVMeWJhU0hnMGROUQ?oc=5",
-     "source": "Golfweek",
-     "published": "2026-12-18T21:26:00+00:00"
     }
    ]
   },
@@ -736,12 +736,11 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 47063.03,
-   "change": 2290.494843749999,
-   "change_pct": 5.115847998681527,
+   "price": 47222.04,
+   "change": 1519.2118750000009,
+   "change_pct": 3.324109113871169,
    "currency": "USD",
    "spark": [
-    59866.3711,
     59321.4219,
     59959.4844,
     59535.6602,
@@ -762,18 +761,18 @@
     44234.3945,
     43988.5391,
     44772.5352,
-    47063.0312
+    45702.8281,
+    47222.0391
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1564.83,
-   "change": 129.59110839843743,
-   "change_pct": 9.029236119279666,
+   "price": 1575.49,
+   "change": 60.69690917968751,
+   "change_pct": 4.006943888740478,
    "currency": "USD",
    "spark": [
-    1661.0833,
     1645.991,
     1654.6525,
     1663.0746,
@@ -794,18 +793,18 @@
     1379.5851,
     1358.8394,
     1435.2389,
-    1564.83
+    1514.7931,
+    1575.49
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7936,
-   "change": 0.032550014114379855,
-   "change_pct": 4.276987677294546,
+   "price": 0.7983,
+   "change": 0.02830699281692506,
+   "change_pct": 3.676266219674218,
    "currency": "USD",
    "spark": [
-    0.948,
     0.939,
     0.939,
     0.9421,
@@ -826,18 +825,18 @@
     0.7413,
     0.7331,
     0.761,
-    0.7936
+    0.77,
+    0.7983
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 60.09,
-   "change": 4.10230621337891,
-   "change_pct": 7.327156980270552,
+   "price": 60.17,
+   "change": 2.4763774108886736,
+   "change_pct": 4.292289684295274,
    "currency": "USD",
    "spark": [
-    71.5803,
     70.4583,
     71.3433,
     72.4694,
@@ -858,7 +857,8 @@
     54.8685,
     54.1541,
     55.9877,
-    60.09
+    57.6936,
+    60.17
    ]
   }
  ]
