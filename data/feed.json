@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-19T02:04:23+00:00",
+ "generated": "2026-12-19T02:43:57+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-19T02:04:23+00:00",
+  "updated": "2026-12-19T02:43:57+00:00",
   "state": {
    "regular": 2.9417,
    "midgrade": 3.478,
@@ -41,6 +41,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "San Antonio Post Office to Dedicate Christmas Cookies Forever Stamps",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWFBTSEdaRTBSMjVLQV9MZmZnbEl2bDQ1amJQUWpkZjJPMkdQQTBtUHRJOWNuWkFDQWFBc0NtSVlGZUg5RDJ2THhmYk5lWG5RQTZRUS1rT3FQVkVDVlNFeG9UM2R2cTFVc0lNQzJ4R2trRm1tX2NkdzdnSGhVaVdYdTVvT0FRZFdLVXR0TWl4VEZ2Y1V4QTdJcHgwUS00ZXNXcjVfU2ttSDJLc2xvN0dOY1hxLXZaeVZLQnczYjhORzUyc0ltNVpDRGhkQl9vaVk?oc=5",
+     "source": "USPS",
+     "published": "2026-12-19T01:46:10+00:00"
+    },
+    {
      "title": "Sober living home regulation to move to San Antonio Community Health Committee next month",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVEtyVmM0TjRRZFBZTkFETVlienFnSnF3WXg0LS1aclJ3MFJuZ0Rfby11ajlQeVdhdW1oMzVsWE94SW53QnZteGM1SnZBT1pGdnNVSElLWktoRVM2eHNKV25MUEdDUmlUWGxIUkwzN2dWNDdmaGRCdk5TdDBGZXZDVnhhY0c3bWtCamR0bUZnSURvZjd5RS1jc1FqRzN5YVpUVW16TGpYRWc2amNsbnBvSWM4QklER1NYUzlaeXVvSjIyeG1lNTJV?oc=5",
      "source": "WOAI",
@@ -51,12 +57,6 @@
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMHNpd2dwRXh6WldMNEEyQ2FEUUlIQjduM3g3bWtUd1dGcTh2aFZqR0w2SFJXYVZzZFZWaTFXRDQ0X1hWMDFEMjYxblZoU3ZWdVo2SEZjbjBIQmhadjdqMHZGUUx3OWNWeC1BdWlsbGh2UzRFVTk2YWVWeDRWNmdwTVIwS3hobUZtaEpZQnJ0azVEY2hydU1XM1EzSC1NbFdEaHRtSUNUaUJranNXM0tFZGdZTWphOXZPU0tIT1R6MUxOUQ?oc=5",
      "source": "WOAI",
      "published": "2026-12-19T00:59:37+00:00"
-    },
-    {
-     "title": "San Antonio leaders reject expanding protections for veterans looking for housing",
-     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNX2Zqck9uekwtTW9DLWphd1ZrTldCTEJaaW56bVlHUEtQTnNDblpLNnM3MXo5MVRTWnVGaHJRT1NCRW1HVjRfY3VEOTZwVHBFbFdFU3d3a3h0N3VwRWhEcGF5UUd6aWN2bFk5WFZuekpqblBMNXpQUHVFVFp4bjVjY3BmQUxOTFZsbnpCdVlSTDMzYWltVmxFUmxzLTl5QjZENkxSV2J3ampLMXlyd05pX0c5ZEVSMXQxR0x5QzZPWDc2RGozTmtlLTlac2NwWE9hUUxsTXM5ZnVNVy04czZSOTZaMVdmR1lpTm9rRnVxeE1STGQzMmZPTUh4VWF0UkNlQjFUTkVTQlRwMC1mbmdPTkpR?oc=5",
-     "source": "kens5.com",
-     "published": "2026-12-19T00:26:05+00:00"
     }
    ]
   },
@@ -64,22 +64,22 @@
    "label": "Bruins",
    "items": [
     {
+     "title": "Around The League: Injuries Keep Testing the Bruins, and Boston Just Made Another Move",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT2hHWE1aUzdQeVJybUxVU3hBaDdEdUp5ZzJ0QXdac3pveGtkUFZhcnVsOTFtVmhiQXdSNkR6TTFyY2NIVFp3OTdxem9ORmdqNzRIRzBwbVBYQkZBVDBJNVpTaFBNbll1N0l1a1VaanV6eTVyeWJNVW9uS0Z5WFFSaTc4Y3NsMUUyUXlUeGcwUHVMM1pzMWsxM2gyNzJRMmd4ZTBoMGZscndlUUZCRnZ0aTlmV2c2WExDdGVqd05McGdnM19nTncyNTVMbkRrQldKWkNMRGI4VlhuNzJNY2c?oc=5",
+     "source": "The Hockey News",
+     "published": "2026-12-19T02:26:05+00:00"
+    },
+    {
+     "title": "Mason McTavish scores twice and Blues stop 4-game slide with 5-3 win over Bruins",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeHV5R2Q0Wm1tNHdjY0MtZlVkVWdxS24tS3cyRHNYbnNKWWYxUzFKaTlLNkdwcEtFSXh3Ql9UUzNVX3N2Y0dsUUtVUkljMGRPU0VaZGdudkhVODVzU2Z3ZFNGbktBczczQm1EUXl2TzNFOWd6SjZBREZPbElMSnNOR0RkUnh4YWFqM09aTDRVaHVfbXZMQXpGUHU0V1NhWFhoQUcwT2JYTnZQbWdnNG5yZTRaTU9NRExoUlhpMWVfN3h0QUJDUWZ1WkItcW0?oc=5",
+     "source": "WJAR",
+     "published": "2026-12-19T01:20:42+00:00"
+    },
+    {
      "title": "Bruins & Devils Found Young Depth Thanks To Their Development Plans",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYWxvNmYzWE5kTjVSQlFzdmZUWHFramdFQXgwQTAtNUFrSGp1Z29HS0RPMjhjalFuMU1IVExFOFBEZ2puWkRMTlFsN094WlpqOHYzX1pJQndJM2pqWFd0R3ZySkp1Z3hlSzFWNWlGUTdIX2RiU1lVMjk4LW1ZbEloSWJrUDhLbWJtZ2N0Yw?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-19T00:10:00+00:00"
-    },
-    {
-     "title": "WA-BOS-Look to add another center between now and the 2027 NHL Trade Deadline",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRjBuanR4UDBNaVFFd0hDaXNFeWpnVkFxdWRDMi1jZmhoX2U5eElZUmlpdDM0cVVIVUs1TmZBaFY0Q1RlelZoSWtydVIzb3g4ZW9DYU5QSXc2VTI2Sjc0QzFZSk5lclprTFBPNlZma29mWV9JYVRNV0pHSlNzQzA4U01aelY?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-19T00:10:00+00:00"
-    },
-    {
-     "title": "Bruins GM Don Sweeney Addresses Dean Letourneau's Injury Status, Progression at Boston College",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQS29YYjlxWDk0LWZMRDJXOEJOR2ZjMDBhOWFnTkpNaDhJOE9mMl9GREtHY2RxaHcwUHBiTS1oa1JYNmRsSDZXUWtVNHNkQzhzMl9ZXzROXzBtMkd0SGxEcTFjMGNHQnhscGVTejlOV1lCVXlaTFJRQmJpeWVHdWZBSVktcEhiNkg1TVNMVm45Z2lGNFJvOXl3YkZYSmZYQXRucVVPMVkyR09IbkUxd3pNaUUzX3Fxa09NQ1IyaXE3Q19UYk9lSDgtZUtLMnVKZw?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2026-12-18T22:51:23+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTXRheEJta1pVaWpGR3dHNlA1OHgzMk1BV0hVWGJQT29KcmFWOHQ5aFo1dkdueEdqeWZUUmlLVFprMUFUaUdMZFk4V3VwclJSVG92bldoT1AyZXBFLVlvQlVud2pqMHRMWUVKWUQzSnRNNF9sU3YxLTBrTGZhYXh0amRna3lSUXV2SWVDdTFGTmI1VHBwMGRoWTNkOUF3aTZnbzFUQk1tS3FCbHo1Y0txSUxiRDlyNkhJVTlhU0o5LTUwclU?oc=5",
+     "source": "The Hockey News",
+     "published": "2026-12-19T00:20:20+00:00"
     }
    ]
   },
@@ -87,22 +87,22 @@
    "label": "Spurs",
    "items": [
     {
-     "title": "Josh Giddey throws down powerful slam vs. San Antonio Spurs",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWWpmN3lUd28zOHFQczJaTDdRNXpBRmc1SDA0Zk45cFFYRHB6NGlwWU1wYVFlWlEta21nRXY2MTNEVldxWFh0WDVrQ2hWWDlrZnJpX080ZEtTcUpERzJwZE9VOXhEamhySU0xcFdRQ1FkOTJMc3RVaHVtb2FYemphNExmXy1iYzdFN29ETmhwX0JnRFVVN2MzcDFhNHkwWGs?oc=5",
-     "source": "ESPN Philippines",
-     "published": "2026-12-19T01:51:13+00:00"
+     "title": "Bulls news: Tiago Splitter receives warm welcome from Spurs fans during return to San Antonio",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2VXcWxNbGtiVll5dTVIbWFUb0tLMUM4bGk5NFVwMTlSbC1STlpTSHNKTzc4MmVVWkJDUHNJS1VRMEY3NEJTYWlCWUxZbmdsNmpWUXk1N0pxOGd4Y2x6aTdSbEI4bmxNOHRfRXdxS1IxOVpXcmI0THhsLWtmOWprQUdZTlkweVRHRE5nSWJBelpGcVNnTTd0dVQ0Um1JMmc?oc=5",
+     "source": "ClutchPoints",
+     "published": "2026-12-19T02:35:00+00:00"
     },
     {
-     "title": "Keys to the Game: Who should the Spurs protect as an expansion nears?",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQc3ZkYzNzcS1PaDhwVlUwOUVxZ3ViV19lT1MzYnQ4dnhqZ3hHeWYyWnpJSlBhYlBoRHBfZU01NUtYd2dSNm4xQVhVR2xMQjQ4UlB2WlZ4eXpOekQwNzdUaVkyNjVsVmpLZ0F2WHJMdG5SS3ZERzkwSUtxNEhqQmg2Qks4QXJmUXljUU5VTXdUWUN2RGEyRDJWbjRIWTlxNjh5YlpLSzJCNTF2VVBLVksyZURUbWxxYVpOY21ydnFPWG45RkhDYUdXdkp2NE0tb2JaM1FicTdId2hiS3puNDFUME9PbWl4aTNU?oc=5",
-     "source": "kens5.com",
-     "published": "2026-12-19T01:42:16+00:00"
+     "title": "Clippers say Aaron Gordon trade should make them better, even after sending out 3 veterans",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU2J2Yk92TENTekZiZHNDODJJRzZvUHlneWtYdUVKWHRRUlNoNWdyUjY4SVY5VXBzY0tZMW5KU1RsTzFRcjU4Y2NkQS1fRlpxWVVERzhzTmJCQmpsYl9lcU83ejJiaXB1Rnd4WGZVRGhMVHlWZTJZTVg3Q3lGQzF3SWhhVHNDX0NheFdYWGNsUUswRGhlRHNwNG5tcmMyMDJSQmIxbkR3?oc=5",
+     "source": "Times Union",
+     "published": "2026-12-19T02:16:56+00:00"
     },
     {
-     "title": "Keys to the Game: Former Spur Tiago Splitter turning Bulls around",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaTkxbzYtQ1VYdXltaGY2MHNySHhwdFhjaXBET21DcjRqVXh0ZjdFMDZoZnpCZVp0QWU4WlluUlRZZ3RKdTVQcW1KVHMxQ1ZVVGJwNG92bTFoVDVIR0wwTC1fN2l1NEpCU0tRNVNpQTl6T3JJc1hzcXRZX2hsWk03Yk9rbDM4V1RtcHp6SllSTk5qU1RsWF9xZk5yNVdLT2ZrRVlCX213UUVIOGk4ekFHR3lfOHA4TldoZE5ydVpxU2tkQUlzcHlua1VnNy15MmNrOW5OSWRsOU9XNHI5RUZOVm4wUkU?oc=5",
-     "source": "kens5.com",
-     "published": "2026-12-19T01:34:10+00:00"
+     "title": "Bulls Spurs Basketball",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNmp0bzhrSWdRUGRIVEZXZ0s0Vkx3RDhYalB5aXN5UXl2X2drVHd4eUFzTnZiLWFEeEphVk1SNXBfbjU1YjhUdjlhbkdOeGx1S0daNXRkckUtNU9tNmlka0ZQQzFRTExFVXBoRkdvUTQ1a253OXRPOFppekc2cFR4QlBVNmdnaVFxV0R6cmxScGxLemJYWFhyMWlxdUJDNnJnZl9kVkxuXzdPcTVPNFQ0RzBDR3AwSUo5R294bw?oc=5",
+     "source": "itemonline.com",
+     "published": "2026-12-19T01:51:45+00:00"
     }
    ]
   },
@@ -110,22 +110,22 @@
    "label": "Cowboys",
    "items": [
     {
-     "title": "Rams vs. Cowboys: No time to waste | Game Trailer",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVGRweDVYVDVmUEVVMlR1REpXQjgtdkVYYkJaa0ZxdmVnMWo4WFhNM0R1NVdZMGMtelF0ZTAtTFBFUWZSd0RnWjd6eG1mYXNWOXlJUmhxS1JnQnFqbWdtcjJVNFUtTXQtNHVWVlRrMjhxTXRRMjVHZ0RIdkh4T25sXzFBNEpIUQ?oc=5",
-     "source": "Rams",
-     "published": "2026-12-19T01:30:00+00:00"
+     "title": "Stephen Jones Shares Family UIL Memories at AT&T Stadium",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlJubGpBMjhvd0o4WlRHbl90WmFoYnA3OVhPU1N4YmlCQmxqb0VjWE9PVzFmVHNaODdtSkxsdUVLWFUwOW5UWUd3anA0ZEFYWFVabGd1VmVVTkg5aEt6Y0N5SGJvUTVLUDk1cUc5MXhqNUx6WmxfamM3QVNVUHBJWmNEWVBGV2t6RFE?oc=5",
+     "source": "Dallas Hoops Journal",
+     "published": "2026-12-19T02:28:22+00:00"
     },
     {
-     "title": "Dallas Cowboys fans decide on a big 2027 free agent question",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa05TejNkb091b1dxN2lXemJCWGx2ZVctZXIyQkdtaG1mamlhTkNIZ1hKOTRrTXJiVzdQa1lXTjhFMC1STGc0ZGNUbzc3TktoelZnRUVEWUtZRmJ6X1dOTFV1R3RDWTZTaEMxa2xUNjBRMjZLNEVRVWFGTUpkNVgtc2FyRmhuLS01ckVZR1JidEozblY3MXZvdWtneWs1b2VHempXc2h2Y2hyOGpqTW51QU0teWF3NjdjN19oSUVRUU9KUQ?oc=5",
-     "source": "Blogging The Boys",
-     "published": "2026-12-19T00:30:00+00:00"
+     "title": "Stephen Jones Responds to Cowboys Front Office Criticism",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONU5WeDdOX3ZhNEVCaUxLWk5FTWVydHRfblBIaTJIMUZaeHhzVTFnQlRpYzNaeEVPdzNWSmxMM0xUVzI2TVpPc1N0V29PS1hCRHVyb3hLZnhMRXFmeUlpcXZFZ2h5SS1ubTRFOEpXaWJoaXlLV19VUTVlQzJrTXdvLUViU29iRWRJaXc?oc=5",
+     "source": "Dallas Hoops Journal",
+     "published": "2026-12-19T02:28:16+00:00"
     },
     {
-     "title": "\u2018He\u2019s an Absolute Narcissist,\u2019 \u2018Winning Is Not That Important to Him\u2019 \u2014 Cowboys Fans React to Jerry Jones Dismissing Idea of Giving Up Dallas\u2019 GM Role",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWFhkNmVwWllpSnRENDZGUVNDYlp0dndnNUQ4Zzh2eGE1R3JZMjRFdEZ0UktmaS02YzJBNHg1ZUlBcjFUMTV2RUpRcUc2Q3FYOGptV3RmUGNwNzVISUtHRjVJb2R0VS13ZFBxQjFvcFhLU3g4SGQxaW1KMTVkblBlUU8zVGNXUGdfTDcxYkZvMDNhNUc5SlJUUEpn?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-19T00:30:00+00:00"
+     "title": "\u2018Haven\u2019t Gotten The Job Done\u2019: Stephen Jones Faults Dallas Cowboys\u2019 Last 3 Defenses Under 3 Coordinators",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU3AzV0NVdlpQX2JTX1BweWU2NEkzQUoybEZ1MG5pcjVUWHVFYWd2WjhqMDJhNzYxRVh4UmpSSHMxZ0M1YzBkTDVfOUh2NVRWYWNMOEs3d1pqZVduTTFnSEFKRGRFLW14c1N5NkVlNTQ2dGphT1VhM0xCUGlqMUwxZ0tWOTJUUTlheGRDb0k4aFV0QQ?oc=5",
+     "source": "Dallas Hoops Journal",
+     "published": "2026-12-19T02:25:57+00:00"
     }
    ]
   },
@@ -322,7 +322,7 @@
     "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
     "state": "in",
     "completed": false,
-    "detail": "2:52 - 2nd",
+    "detail": "4:23 - 3rd",
     "score": null,
     "opp_score": null,
     "tv": "NBA League Pass, DAZN SAS"
@@ -589,7 +589,7 @@
      "title": "PNC Championship 2026: Teams, format and how to watch",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaThMUERKaUJXNjhkLWxrY2lWc1I2UUJRRzlkZUZiZDVkX0h0THNJR2lGUUtCQklTb3RQZVJtMUhDS1JHaFRZa0NTdF9nOXM2UUVDcTVfWXBoanNiazZ5cUlYOUpCcndvOVlwWWhPYjVPSmwyX29oUkMyTUJDOWtOdnRuNWR4N0pTbkpQQ0VBUnpLVVl2VktqNTNydEVUTDNDVFpFWHFB?oc=5",
      "source": "Golf Channel",
-     "published": "2026-12-18T22:54:47+00:00"
+     "published": "2026-12-19T00:42:09+00:00"
     },
     {
      "title": "Patrick Reed returns to PGA Tour after four years with LIV Golf as two DP World Tour wins secure his come",
@@ -738,9 +738,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 46978.36,
-   "change": 2205.8248437500006,
-   "change_pct": 4.92673652731965,
+   "price": 46886.77,
+   "change": 2114.234843749997,
+   "change_pct": 4.722169152074162,
    "currency": "USD",
    "spark": [
     59866.3711,
@@ -764,15 +764,15 @@
     44234.3945,
     43988.5391,
     44772.5352,
-    46978.3594
+    46886.7695
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1564.84,
-   "change": 129.60110839843742,
-   "change_pct": 9.029932867400033,
+   "price": 1567.05,
+   "change": 131.81110839843745,
+   "change_pct": 9.183914202000986,
    "currency": "USD",
    "spark": [
     1661.0833,
@@ -796,15 +796,15 @@
     1379.5851,
     1358.8394,
     1435.2389,
-    1564.84
+    1567.05
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7927,
-   "change": 0.03165001411437984,
-   "change_pct": 4.158730004777452,
+   "price": 0.7906,
+   "change": 0.029550014114379852,
+   "change_pct": 3.8827954355709022,
    "currency": "USD",
    "spark": [
     0.948,
@@ -828,15 +828,15 @@
     0.7413,
     0.7331,
     0.761,
-    0.7927
+    0.7906
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 59.65,
-   "change": 3.662306213378905,
-   "change_pct": 6.541269992896287,
+   "price": 59.43,
+   "change": 3.442306213378906,
+   "change_pct": 6.148326499209161,
    "currency": "USD",
    "spark": [
     71.5803,
@@ -860,7 +860,7 @@
     54.8685,
     54.1541,
     55.9877,
-    59.65
+    59.43
    ]
   }
  ]
