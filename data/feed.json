@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-19T22:58:42+00:00",
+ "generated": "2026-12-19T23:27:00+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-19T22:58:42+00:00",
+  "updated": "2026-12-19T23:27:00+00:00",
   "state": {
    "regular": 2.931,
    "midgrade": 3.4637,
@@ -45,6 +45,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Your latest forecast",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUGpWeUdHNDk1ZUZ5LUJRYVZvLVQ5SUdVUDVvT2JKRjFYWVg4VXZ1OHhKVlBBa250dVB6WGgzbDF3Z1ZIVUIzNWlWQXZHS3p3R1owMUlVcVhWXy1fdVRmQ0d5VmtaOXZxRmZkU0ZLSXRZTHdmTmJVLTZuUk1RUHFpT3I5WFNGdkt4U3NtZjZDZw?oc=5",
+     "source": "Spectrum News",
+     "published": "2026-12-19T23:10:00+00:00"
+    },
+    {
      "title": "Serbia seeks international help to investigate blasts at an explosives factory",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeGdEN3JGTWNzT0p6R0RZT0wyWGJxSnJqZHloOE5SeXlrMnJDM2JQOU5VNm5WN2ZFWWo4YWZ4MUU0Sy1jNDVmSGNtdVhOWjFMUFF0eDdNc3RQSmNoRTlvVF92YUZCVEoxaGk4TW11WjlOb3p1cXUwSHJXOGZwN1dhU3NBcU1CMHZ0Z19BWUpVajNsMVlRdTdrVGdQZGlOc1JaU0t3S0pnelZrd2IySUE?oc=5",
      "source": "MySA",
@@ -54,13 +60,7 @@
      "title": "Here's what's planned for Gina Hinojosa's historic Texas inauguration",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNm11ZngzVVAwQWRtWG1OVXVoLUVYS0V4UVpVN01nUmIyaGFnaXVJUEJUNlUyWWpZbENYcy1ZaHEwc2I3YzlYVENuYzk4WkZUV1lBcjhBZmd0R1YyQ18tZTRkbm83aDRRb0NIY0F6MWVaMTNCeDZGc296a09JaVRpVGpRS1JtcWlWdk15RDcwVlc2ckFZeVdvREE3TGo?oc=5",
      "source": "MySA",
-     "published": "2026-12-19T22:53:49+00:00"
-    },
-    {
-     "title": "Busloads of service members head to San Antonio airport, boarding planes bound for holiday destinations",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdUlSZFU3NlRqU2Vhbml2c2JscWxjRkE2ZUg5aE9xQ1A2OWEzS0U4aUdIaWl5VFIwTEtQaEtoaUpvRGROU0FTZHN0TWZoTzU5TmppZlNSOWg0M2pscnFIQVZkclMtSWtOWXhwanVFc3hIbGhyYkRDQ3hzYXFPYWpBOWxZTlBCekZ0X0MwazRMNGFsYVBFOUNTS0liRWRObGVXcjR1YnhIc3lPbHZ1Q3JXRThoMFlaMDZRTWhuZklhZk9tVTJRNk5rMzNFMWVURWFqeFlrSnBrSC1IQVZwb3c0?oc=5",
-     "source": "KSAT",
-     "published": "2026-12-19T22:52:55+00:00"
+     "published": "2026-12-19T22:53:16+00:00"
     }
    ]
   },
@@ -68,10 +68,10 @@
    "label": "Bruins",
    "items": [
     {
-     "title": "Projected Lineup: Dec. 19 at Washington",
+     "title": "Projected Lineup: Dec. 19 at Washington | St. Louis Blues",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KdVRNY2VFVlAydDhSbVhFY3lZejFLMllpemJqLUdJU2p3UHRiaV80YkxUZEwtanVUR1F5bDBra0JjeUtOX21PeDBfMnJOWW5RaXBxY3pKNDc3Q090WS1IMFdIdWRXc3IySmZlUGo1bDlJODVrY2Rv?oc=5",
      "source": "NHL.com",
-     "published": "2026-12-19T22:44:25+00:00"
+     "published": "2026-12-19T23:15:00+00:00"
     },
     {
      "title": "Devil of a time: Bruins score first, but fall behind soon thereafter on way to fourth loss in five games",
@@ -91,12 +91,6 @@
    "label": "Spurs",
    "items": [
     {
-     "title": "Spurs 'Underestimated' the Bulls and is it Time to be Concerned About Three-Point Shooting?",
-     "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNelE1Wl9zRUE0Mm1oV2hiRzJQSnFpVUMzZTdQWVJzenBEb2RwT3lyT3A1eXd6MkFLOUpLTTBtOTkzX21TeFNXekRGM01yVTJTSy1PNVB4RjVGNHhDRlZVYXRrQVJfR0Z3WVRQQ2E3bXZFY2JMWFZOcDY2dFRxd3BWcFdIQUtkdml0RkRaRFFjbkdmME5wTDdrSndWUzdaMVo0WUktM25BTGR0V2l5Vkl5Yk5GRktDYTRpRXBhUzhEWTVUT01UVF9mX0R6WEJZc1lTMTF2S2tFUjhvZ2FmNm5vTDB6TnBQLTJXdDZBdTUtUkRudnZfZnpURjA2SUJBbzZIRzNTVTM4Tng4dUt0XzkwRXVNTE43cUR3TW5IUkh3X0R6dUI0WERZ?oc=5",
-     "source": "kens5.com",
-     "published": "2026-12-19T22:57:16+00:00"
-    },
-    {
      "title": "Pelicans vs. Spurs: How to Watch, Live Stream, TV Channel, Time - Dec. 20, 2026",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRDNXZV9TNlVmTDhqRW5qbVBnb2NDMnZuejVHRGVoelpIcG9hWmtuTUF1ZnJqaThQcmFJeHZobDZRekVBM2xsNlY2c3NfU21fTzhXRnVaU2VrMjVqR211alpmamxETHlQWW1NLU5aN0otb1FjTlFYSHRSM1IxNnBiUFhXUDN5ZmRxNXJkekt3SDhqc3c?oc=5",
      "source": "NBA.com",
@@ -107,6 +101,12 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1pyaTR6RC1VaXRLaDRFVDBFbDJQWVFtOVBmSXFaY1QtMlVZdzBBTjdWcFpDZFpIV19Wb0tVX3BFclROZFBJck9nSmF2aU9FdE5lWTByUHhMXzc2ZEhCeERmYmQ0T2U5UEZ2LWIzSzQ5NEdCOHVsWVJTWnRLcThDdEtHZFFZMlU?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-19T22:12:17+00:00"
+    },
+    {
+     "title": "Victor Wembanyama posts double-double in Friday's loss to Bulls",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTmVSQUVEV0V2OVkySjVKenprejFXRVNOckdLYWI4WGlTQkV6QWFBVGNGZnhmcjNpRl92UFdGREl1STd2T21Ib3lIcUdqb2k4dXVyckR1d2RmRzEzMjZ0SVFvNjhPQkZjZFFtXy04UldjdGVTb0t3dmpFYzZTMTNOTk44WDR6MXlyWFVuZHhCR002RUtmbjZBTXBOZHZ3ZTVBSDMxLXNEOWpnSUnSAbABQVVfeXFMT191TEI4eVhlR0ctNGo3WEdNUUdwaUY1RkFvNzY2eTl0bXd4VHhISEg4LTNFTlJUdV96NjB5RzF4WHBXMF9kZllJNVFXb09UYUt5alYzaG9xdmFSQTEwcTJBWDdJVk81VzhOWTFfNmV4QzhIcFhSYnRBajlMMkhwZ1R0bzRjdE9zdEV5bWZyT2xwcks5UXA3Q2lrRFFkZ1QwWXp5MVR3X1ZEZVFaWjJRYlo?oc=5",
+     "source": "FantasyPros",
+     "published": "2026-12-19T21:59:53+00:00"
     }
    ]
   },
@@ -114,22 +114,22 @@
    "label": "Cowboys",
    "items": [
     {
+     "title": "Kenny Clark's Future With Dallas Cowboys Given Grim Outlook By NFL Insider",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQVVHSjMzZTMyZjQ2dW9lOFhPbTg2RFMxc1Y2cDEtcndGM1RDSVhxb01GbEJvLXQ0NjhtYTN4ZXhpTF9CVDJhWWJjZkFFZEl6WVVPZ1djcjgyaFJmc0w5WHFyd2dFdE1yZnE4N0lnZlJUcmdmcTVPd3dOWTYxdkhoa3BBa2puMXRweERXb3ZEYUZ6WWdUMHdSc1JSeVhjaVBO?oc=5",
+     "source": "Sports Illustrated",
+     "published": "2026-12-19T23:00:00+00:00"
+    },
+    {
+     "title": "'Needy' Cowboys Target Cornerback in 2027 NFL Mock Draft",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaUFVb1BHbXkzZmVQVndEWndOQ25yUHNYcERNNWgtMm5yaUtMZnc5c0hsYjNrMng0QmFUcWxpNEd5dHJEdlpyeEViZ3BnOVhLY2JXNTM4dExaWTdXVU9xcDhYU2NYQ0JsS2U3V0VGQTVrV1FORHV2WkRtS21BdFJYWU1VaVExRGIxMG8tdloyRGNrSjQ?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-19T22:35:04+00:00"
+    },
+    {
      "title": "Rookie draft pick set to make NFL debut for Cowboys on Sunday vs. Rams",
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQUxQS3oxblIzc3RPc0MyYzExQk82TU5Wd0FySnpSUnpRM2pxX0hXMDgxSk92ZnpfRmZHMFE1VlEyT1BxdjcyaEF5eFh2WmM3bWozYThOLTE0YkV5R1lFa0dqLU1WbjdMb0pIV3FZVlZ5QlczR0pPZTBWSEdkQ0R0YmZja9IBgwFBVV95cUxNZ2ZsZ01fY3RsQnR0dVpKajVJVFg4ck9iMVFueE1xZXNqZ0dLUjFCSnoyNE9RaWJaT0xJVk1mSnpQbVNkVFF6bmp0Qm1GRU90V0J6c21RQ3FfbUE1d2VOY3lpVVFBcUU5emN1RFpFdVVyRUp1aEQ5S2EtOFdOYUEyMlZXdw?oc=5",
      "source": "Fort Worth Star-Telegram",
      "published": "2026-12-19T22:26:56+00:00"
-    },
-    {
-     "title": "Dak Prescott gets hit with the brutal claim that he isn\u2019t a franchise quarterback",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdE5Pck5mV0pLTTNPWDlMeXZwZHFfQlR4TlExdzlBWjFIRGdaMEtTZHlIdGdLQ280OE9sQmUyakRwc0ViM3I5c2ZfZHJtM2M4bEp0Vmo0alRSVlpTVFBMLThZYXd4UllpU0RJdk5XX0lXX3pTeVZoRkFOeTd4WUtzV3FldmJSVXExY2trcUZncmU3VFUzY3NyYXE1cEF3MGFCaS1qZ1pySC1EVUFjeFFYWWNXWGNuWDF5alRpS2NxX0c2VjlfU1I3eU9SQ3pCOUNVSmxrQmtR0gHWAUFVX3lxTE5sUFRRUkNmc2o3N3F0QWp1NENJcUJUWGl6VHNsNm5FZ2UwOHkxUGFHRVpQNjJGSUU5a0hMOXFfelVkWnFxVEZCNExDeGZMSkFGeE5RNVBoOVpYX00xQUpBNWlwVEdGMjJ2UTE0cW5wSHFaN2xaM0RwQzFUYzl3WjFxUmptd1Zrc2lubU9HVHUwYnA4WUpRZl9SakhyZmgwTzEyaWlUanJIZGpBeEJpckNEVndmSzFuZVpYRC1zWktSaWNEZ21kMDBYSDBaVG9CSlZIQ3hpbGc?oc=5",
-     "source": "MARCA",
-     "published": "2026-12-19T22:03:28+00:00"
-    },
-    {
-     "title": "Cowboys Make 2 Roster Moves; 5 Keys To Upset at Rams",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcmk2aVRDZWc4QjQ1V3RaRXZ2Q3RMbUR0WWtLanFfLThlV1BZalh2amY1Um84eGIwdHY3OWc5eWUzYmRSWjJBWk9OLVdqTGRfRm5ScF9iYlBuQm5nOFZVUDVLNUhmbjNnWnhmTHQ4NXBoYlo5WXJaUWJFeHZfRTY4X2dmb2xTTmlnT2ZvYTlMMG40aVl2YjNEV3lVVXlKUQ?oc=5",
-     "source": "roundtable.io",
-     "published": "2026-12-19T21:52:20+00:00"
     }
    ]
   },
@@ -143,16 +143,16 @@
      "published": "2026-12-19T22:39:05+00:00"
     },
     {
+     "title": "College Football Playoff Live Analysis \u2013 Notre Dame to Face Iowa, BYU Beats Indiana",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONXNISFltOXRIaTl3YVp1bGVTc2Y2X3Rtc2ZwVUFpWnZfejkzaklmLUtreE4zLXVlSGNwb0U3bDlybGJyc083VGFHM1R5UkpMMm0zRUVoUlplNmwxTm9JcHl4c3c3ZG84T0gtaUI4U3NsMEI1WUFtZ21FSjhFbWV0dG5nSU0zbjRtTDBnd1hGTU1FbEdMLW9DVXVXUTZfbXZzYzBvUkdoVm51dUx2cjFabzdQLXo?oc=5",
+     "source": "BVM Sports",
+     "published": "2026-12-19T22:25:38+00:00"
+    },
+    {
      "title": "Who does Iowa play next in the CFP? Notre Dame awaits in Cotton Bowl quarterfinal",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYzJRQTNuUGh3NWpVa3VicWJpSmNwUEZZMkc2QTU5c2REWUxzR0NPbTBmZDFKbG4yQzlZaHpwSXpVd0c1S1U1N2gxbnRuVTJ5aHVwQmNYS1pTUUtNZXZ2NS1BSkY1WEFFNDExSl9oVERvUmhnaDlTc2J1bG9hMGZaN2QyLUNFdmpUNTEwVjJHVkpxeFRKR1kzbDdGOUoyN2JyTUx4eE5pUXdHUVE4SWV5NkhLOXhCS29IeXc?oc=5",
      "source": "FanSided",
      "published": "2026-12-19T22:17:51+00:00"
-    },
-    {
-     "title": "Notre Dame football gets Iowa in CFP quarterfinal | Three things to know",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRkFWU3NtMjlHWjRja1gxNHhMZGdZMVFMN3VJNzV6cG42NVRNcDNkRXhTeTJzVlh0YzVnOEVpNHZVN0stQUd5Y2NrdXhKSkY4c1RrTmZaX0dfMF95dzgxWGdNVWREQkEzZUp6R3pHaDNyRk5hS2JCdnhla3VBMlhkTlRNOGdhYkRwWW1JMEhjbmZGS1lKQ1FjRmpkcw?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-19T21:57:53+00:00"
     }
    ]
   },
@@ -160,22 +160,22 @@
    "label": "Golf",
    "items": [
     {
-     "title": "Scheffler Matches Woods With Fifth PGA Tour Award",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NVXp5RkYyRFBWbnk4NTVhcndJVzRDUnU2MzVwS1A3LUdnNDhwRzZiNEtSNHFXa1c2YmFOWXhxSFU1ZzhUYl9xdnFjZE1hUk8wUEdUVFVmWjVnV3E1UnpvOXNMVEJnOC1xX1daZjFRdw?oc=5",
-     "source": "Limapagi",
-     "published": "2026-12-19T21:34:00+00:00"
+     "title": "PNC Championship: Team Koepka struggle on debut as Team Duval snatches lead",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRUtLQVVJazQxRnMwYS00NUs2UnZjWGJBdlNZdmN2ZkxTZngzcWRLMHRkWTJkOUU5TkdyNGVIdk8zWTdpLTFXODRBaHY5al9QSFZlanNxQnZRSzZ2Zm9acTFXZERsd3BhWVZ5Qkk3MWRuSWVTUnVjV3I2X285QWVkZS1OMjVqX0RuQkExV1hSaFd2dmtWeFIzcHpJQlZrUEd5NFhXenB6UWtOZURV?oc=5",
+     "source": "Golfmagic",
+     "published": "2026-12-19T22:55:31+00:00"
+    },
+    {
+     "title": "Nicklaus Praises Scheffler and Shares Advice With Young",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93c2lRUWV2TTBHSHVreUc0U0xxTThwYjVSaF9ZbWJKMmZFMXlJTG0xWU5TWTVfM3JpZzZ3akJ2YzA0RmdLRXlQQVNLeXZxQ1pva25fZTlVWEJQc1JPVWlCb0lUWQ?oc=5",
+     "source": "Peradaban.id",
+     "published": "2026-12-19T21:27:00+00:00"
     },
     {
      "title": "PGA Tour Winners Rush to Defend Pro Slammed for Winning a Minor League Golf Tour Event",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkNXhUTHpHWVc2c0VZUHBNQjJhQVNGcmxKVzJOTWY2XzVlQzBnc0xHaE9QNzhWUlJadW5pMXdqRzdtSXlTZVktWGtxeVhNM0ZhMjloOUdMaVNEVS1jZVoyTEp2R1NzMXp4ZllJUFJ6bGhlUQ?oc=5",
      "source": "ziregolf.com",
      "published": "2026-12-19T21:02:52+00:00"
-    },
-    {
-     "title": "Matt Kuchar unsure whether PGA Tour could score \u2018huge win\u2019 by welcoming ex-LIV Golf stars back",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UV0NJRmI4UUw2VUptTk9QalVZdWJmT1BsVjQtdHl0czRfUFVES1NNV29qWVd3SUtGUkFCb2R5d0NBZ0tiTGF4MXBrNXY0bnZYcTdjX1Q0LXhPV2MxTlYtZGJpMEZwWlhvSXhKbmkzZXJjSWljYVZCcVRVa21pa1k?oc=5",
-     "source": "AOL.com",
-     "published": "2026-12-19T20:00:00+00:00"
     }
    ]
   }
@@ -262,16 +262,16 @@
      "published": "2026-12-19T19:53:53+00:00"
     },
     {
-     "title": "H-E-B and Dallas Cowboys team up for Texas-sized partnership",
-     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOdnBsemI2SGhXdUxYMUtKSDZaUlVhSnlUYVM1Q2dEUlpoVmdRYWlXd0sySGJBU0RKaXRJaEtRcWgyRzdNSERIQklOdzJNdkQzYklTZzFwWjNma0RuMDBLd05pcnppT2JLbkRqUGRCNUJwT0FpTlcyMDNoX09kTHA5VWZkc2pPRzg3akNBZlIycVptdVp4X2JpUG9yN0kyVEpjOV96MlFIYzRnMzNGQ3J1TFlrX0FqZlB5Uzl6NGc2OGFHRzZ5ZVI0X29OaC1Za3NjYWF5YVktbXZ2bGxBOXA2cTM3bHZrM1NJeWxKb1pTSGhJVWZvSVhnT3RzcUNDT0Z0aGl3ZVZGalZ5QzNwZFUxZWVURkRuOWxZU3Y3aw?oc=5",
-     "source": "KABB",
-     "published": "2026-12-19T11:50:41+00:00"
-    },
-    {
      "title": "Uvalde H-E-B shooting suspect confessed, police say; vehicle search turns up rifle, knives",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZEVnVUxMakJpQXZfaks4cGVDMXowN1Z3ZFpJMTg4R3oyYjlfY05nVzdsdUU4eFRmRlZjT0xDS0tzRlYwZkV2TS1TZWhkaEFOejgzWjF3NHM2T21lR09DNjRpQkN5Q1Fra0hkLXdRSnhlSmNidVYxWldibXQ4TS1ZYTNmTnlWbTZ3aFA2ZnBXVVF6akR3YUJvVjI4cldDWnNiVDJNN0xFX0tqRm83bHJqWmViZndIb2hPcXRZelg1UUg2Rl8tUjFQVw?oc=5",
      "source": "KABB",
      "published": "2026-12-19T09:10:30+00:00"
+    },
+    {
+     "title": "H-E-B and Dallas Cowboys team up for Texas-sized partnership",
+     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPRkJnakVPUWR1U29KQWRwaEJIbUhVTjdpZTV4R3MxeWg2cDZJWTFFOHpKSjB1X1lVUEFyd25aTHF0c1JEcWdadE92azA5bEpHZ0Y2c243NWxJYkNHWldDc1Q1X1otbldDMFhMU2duM1BIVlZqNGxSR0x6dHdFZjNPN0tKMjFDM2Npd3EtSFd2bmtFV1lkMkJZZVhnVk56TmloOV9yS0h5dWZvYjBieGZ4YjI0OGxSb0hsb0hVcnlfWUNVSnVOZHBOMEpNTXFvZEpCU1lHc3NKMHZtOHp6aFJoOUMxU25KajlaXzJCMnF2TE9DS1ZCbWp1cUZSTmdjQmxVc0NNd0VMZ2hTMTZjZllBVzJQV0c?oc=5",
+     "source": "WOAI",
+     "published": "2026-12-19T01:49:17+00:00"
     },
     {
      "title": "H-E-B discontinues little-known self-checkout feature",
@@ -584,12 +584,6 @@
    "label": "Golf",
    "items": [
     {
-     "title": "Scheffler Matches Woods With Fifth PGA Tour Award",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NVXp5RkYyRFBWbnk4NTVhcndJVzRDUnU2MzVwS1A3LUdnNDhwRzZiNEtSNHFXa1c2YmFOWXhxSFU1ZzhUYl9xdnFjZE1hUk8wUEdUVFVmWjVnV3E1UnpvOXNMVEJnOC1xX1daZjFRdw?oc=5",
-     "source": "Limapagi",
-     "published": "2026-12-19T21:34:00+00:00"
-    },
-    {
      "title": "PGA Tour Winners Rush to Defend Pro Slammed for Winning a Minor League Golf Tour Event",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkNXhUTHpHWVc2c0VZUHBNQjJhQVNGcmxKVzJOTWY2XzVlQzBnc0xHaE9QNzhWUlJadW5pMXdqRzdtSXlTZVktWGtxeVhNM0ZhMjloOUdMaVNEVS1jZVoyTEp2R1NzMXp4ZllJUFJ6bGhlUQ?oc=5",
      "source": "ziregolf.com",
@@ -606,6 +600,12 @@
      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRWxPTFNuaVpjMFRwTzFMRkxjWlY0ZmNIY3FUV1RvMzVoTW5EWVFhNGtnMnctWURFdTFRTmhyOGdVZjBmQTZzem13VVU1WXZ2enJKWFM0RFdwcDNfck1sTy1RS1JxZGpmZFlNWlh4VnpLaHdTVmozNXhBUy1QVmVwS1BxbFFFTEFxZHM3UVFzOU5KODc5aDI5Q2pINFItY1U2MGdGRmZTaHM4U3dRbVpQeF92VmRsTDlPRm5SOGM4eVRtQU9TME5Md29EZHhRNmNLQ21KRDVLUTFmd0ZBdVpiOVNtdlVGNXQxZHc?oc=5",
      "source": "EssentiallySports",
      "published": "2026-12-19T18:38:00+00:00"
+    },
+    {
+     "title": "Brooks Koepka lifts lid on LIV Golf exit as he makes admission about PGA Tour return",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYmpaVlNkUGlPX3lGUHYwcjEwbGpSRWEzZGdwcnJmb0lUMGdrTzJ5MXBONkZwQkl3bTlzd3dxZkpacFNUbTFqbVRHT2Q5dy1NMXZ6ZTVERlFOSW01QWpHc2Yyb1RzTHZqUnpmNjZaM1FqSkIwMEg5N0g2Y3QzS1BORGFtT2FHRXIwYk1IQ2pxWXhEWGpjMGtoX1lIVjZpRFJuRjVQRE5CTGVocVpZTWw5aXlhNVRJcHNsOXc?oc=5",
+     "source": "Golfmagic",
+     "published": "2026-12-19T18:22:07+00:00"
     }
    ]
   },
@@ -736,9 +736,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 47142.84,
-   "change": 1440.0118749999965,
-   "change_pct": 3.150815680512105,
+   "price": 47054.4,
+   "change": 1351.5718750000015,
+   "change_pct": 2.9573046799278386,
    "currency": "USD",
    "spark": [
     59321.4219,
@@ -762,15 +762,15 @@
     43988.5391,
     44772.5352,
     45702.8281,
-    47142.8398
+    47054.3984
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1562.14,
-   "change": 47.3469091796876,
-   "change_pct": 3.125635406354251,
+   "price": 1558.73,
+   "change": 43.93690917968752,
+   "change_pct": 2.9005221535499723,
    "currency": "USD",
    "spark": [
     1645.991,
@@ -794,15 +794,15 @@
     1358.8394,
     1435.2389,
     1514.7931,
-    1562.14
+    1558.73
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7942,
-   "change": 0.024206992816925066,
-   "change_pct": 3.1437938515160524,
+   "price": 0.7925,
+   "change": 0.02250699281692503,
+   "change_pct": 2.923012625694369,
    "currency": "USD",
    "spark": [
     0.939,
@@ -826,15 +826,15 @@
     0.7331,
     0.761,
     0.77,
-    0.7942
+    0.7925
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 60.19,
-   "change": 2.4963774108886696,
-   "change_pct": 4.326955560873062,
+   "price": 60.18,
+   "change": 2.4863774108886716,
+   "change_pct": 4.309622622584168,
    "currency": "USD",
    "spark": [
     70.4583,
@@ -858,7 +858,7 @@
     54.1541,
     55.9877,
     57.6936,
-    60.19
+    60.18
    ]
   }
  ]
