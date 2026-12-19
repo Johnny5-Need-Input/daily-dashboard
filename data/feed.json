@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-19T16:35:19+00:00",
+ "generated": "2026-12-19T17:07:39+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-19T16:35:19+00:00",
+  "updated": "2026-12-19T17:07:40+00:00",
   "state": {
    "regular": 2.931,
    "midgrade": 3.4637,
@@ -45,22 +45,22 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "SAPD seeks hit-and-run driver who killed man crossing Southwest Military Drive",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNXzlPMjlIVXpESzVuMEk4T0lIN0lmVDgtcTR4bUF4N0lUUC1MQTlxb2N4TDR6ZS1UNG5pNlBjWVZTaVRWRjFzVll0cEo3WG9zc0ZWMEd0Q1NiSFQyT3ZWeDduNWxsdVdiOE5RY3h0RWNZUmJteHd1VExMWXJDdXZxcGhDYkdFM240V1BHZ3JrZFBmUm9j?oc=5",
+     "source": "San Antonio Express-News",
+     "published": "2026-12-19T17:00:07+00:00"
+    },
+    {
+     "title": "CLEAR ALERT: Missing San Antonio man last seen Friday",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNU0EwQXpRNGlaaklXOTZuVFdONzVwbkdFTnlob3pDbUtOTWZBLVJQV0hySE5ES21PSG1mRFVIeW50RFdsUGx2dk1DTDUwZ2IzLU9VWGJVMkpFcUFlWHNlUUpYOVhsMC1xRXp4LTl0c0JraE82Qy1XR1VDdmFmOGZRb1lTRE9kQzQyWlRKbHN2czA1NXc3MU9kLW8xVFRwbWFsRDd2SnVkbElzYkZERjlUNDVUMC1USXhVRThaTTlfdnpPOXVtLXlXd2NhT21kdF9VRGFBOW1keUJYUk94aVZNOWtSSWZwZHpmbUppbTdka2U?oc=5",
+     "source": "WOAI",
+     "published": "2026-12-19T16:41:57+00:00"
+    },
+    {
      "title": "Schaeffer Oil office warehouse application filed for 3100 W. San Antonio St.",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLTdoeWV1ZEN6VE5nOGFzeUxYTElxdENEN0pWZklKRHlXcGNRMnZTVEI1b21JVUFOcC1sWGhaUk9jMjJTN01ZbGswLUtjTFN0VHV5b2JCQ3BST25nUFQ1NGJXb0xBenNZbXdldXFyYTRRWjE2REdzWEFjWnRWN2hYNml5SDVmUQ?oc=5",
      "source": "comal.news",
      "published": "2026-12-19T16:16:48+00:00"
-    },
-    {
-     "title": "Fire contained at a major aviation and defense company in eastern France",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdk9aRDRhWVR0SEI4R0NRSjFDc0EzRllpWlJPSUVlMzR2RW1NVkY3X0xsVzFNRENBdGNFMHhnYU4wWUpmN3VEcTM3Wk5JUnQtQWd2cm9CbjBFOUF5NFdYQ0pLYzRtaFh3T0dLTnY5ZnJIT0VwZlhjTTMzUTd4eEFfZ2xUNUs2UVZSNW9uSURtN1NYV0RLYlpPdGtmZVNXVWh4ZGEzRjhORmdWbXc?oc=5",
-     "source": "MySA",
-     "published": "2026-12-19T15:37:28+00:00"
-    },
-    {
-     "title": "Person found dead after being struck by unknown vehicle on I-35 off-ramp near I-37",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOV1NoYnlXdFIzQmxlTndDWEFaRVd6WThlTldQM2FRSG5LcW81TmRpVnVsS2lKUTFNM2R1cHVrR3dOaFF4ZXc2dW1hSGZiUElhVmlDbU45dUl4VEZheGg5TkZUekJZSDRBTll4QjdibDN0c3Ata3dIdmMxdEtWaUJnSW0wNnVXRlRBYWs4eFJYalBOUkxWcWFQVkdIa0FqOEhSeXRVdHBXdUpNZWJFOHU3dlF2NVVYX0xCc1c4MGpNalUteGRoc0E3NnZuSTRsVmJzR0dlOGViN1A0SXRjaGhmVVUxdzdfRF9WOGxKWHZmR3cwYk9SLVE?oc=5",
-     "source": "WOAI",
-     "published": "2026-12-19T15:29:48+00:00"
     }
    ]
   },
@@ -68,22 +68,22 @@
    "label": "Bruins",
    "items": [
     {
+     "title": "Boston Bruins vs. New Jersey Devils",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOWt3ZjNCeGpEWS1FRGVIVU1zQ3VCenFMQkVuYk1LQ0Q4V3NEcXFYYldfbXg2U1Y4LXFxTXZpblJsMlZTclZYaGlxZDIyQmpkSUJmdHQ5TWpUeTREdng1ODgwUDNZZ2xpUkZHUE5OUkZOZFk3Y3NlWWt6Q04zSUJ2RHlLaEZqU0RvT3Z5eVZlbnM4UVdWZ2x1MGdrbjBxR3I4U0JxRGVRdUc?oc=5",
+     "source": "ESPN",
+     "published": "2026-12-19T17:00:30+00:00"
+    },
+    {
+     "title": "Charlie McAvoy Deemed 'Game-Time Decision,' With Decision Coming After Warmups",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOGtTaTNtM2ZkdlBLSm0tN3NTVFM1SEdkVU1aTkgtbXlEWF9LN2xfYkFRQm5yVms0dDhBRzZFV0dON21nLXpIUklkcTF0WmMxZDVPWFdwWTkwb01lS05wMFJIZUFpMWJyeDFrOGJYZi03LUFPVkQ1SEJValg4eEtaTU9JNDZZX29ZN0ZKLQ?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-19T16:22:22+00:00"
+    },
+    {
      "title": "This 2014 NHL Draft Pick Just Secured a $90 Million Payday From the Bruins",
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeWtmYnFWcUFYT0c1TURNMlJiSDdfNXhvQWhtakxyZ2hGNXAycldTOXdISkhjdUJ2QWVVQ2RSTUN6VzllcXMyY1MxUUYxc0s3MEdnZXhOUE0zNlVGVExTX2NEendPNlJtaGY2SDBDTlpDZENLTWtILVlDbVdacUY4dmJNRQ?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-19T16:07:55+00:00"
-    },
-    {
-     "title": "Keefe | PRE-RAW 12.19.26",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10cEw0VzJ0WUxJNzZqR0d0dDhxeXlsaGM1M0VFNGk2VlNhcmdmOEp3SUlLT2x4R3lXSkIyNnkxT1JDZzBsS2lTRTlrTU1rSXBvaU5DaDFSX3BuTDlibUxBZGpETzhxUHdiZHJXTWd3aWJlZ3BReWx0YQ?oc=5",
-     "source": "NHL.com",
-     "published": "2026-12-19T16:01:48+00:00"
-    },
-    {
-     "title": "Need to Know: Bruins at Devils",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11QmRkVXV1ekQxYVRjQmZvR3FEa3pPN2pJcmFPdkxHTmVPN0F3a0oxWEh4NUVFMl9NeGZnc3lCd3ZPdFl6eWxPUGx6aWZ1Qml0ems3dU84dFljUlAtVGVPUHY0OGdjRnJXdy1aWmNjUU9fM0hRWFE?oc=5",
-     "source": "NHL.com",
-     "published": "2026-12-19T15:56:15+00:00"
     }
    ]
   },
@@ -91,8 +91,14 @@
    "label": "Spurs",
    "items": [
     {
+     "title": "Spurs NBA champion explains why Doncic is more unstoppable than Wembanyama",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM19wQVlPU2NWbHZkZTFlbWFZWmNoWk4xeVRzWFFxQ2xkcXFTMUhYZmJ4X0RfdTBYQWNGSzQzWXJJVXp6RHlzbDc0TzI5aUl6Tng4TDI2SWhuQUYyeDNqcVJDSXI2Q2laX2xHYkEwNm5oOVRRV3lDejlYX25DcmpCT28xdW1scEItV0c1Z2s1MFVfSzE2MXhBMllZZ29TbjEtVGFrdFA1U1UzQUEzYk9XUGN0V2k?oc=5",
+     "source": "BasketNews.com",
+     "published": "2026-12-19T16:45:01+00:00"
+    },
+    {
      "title": "Norman Powell's late-game heroics propels Bulls over Spurs 111-107",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNXRfZlVQTEl2S1lWYTU1Z3pfN1BvSnhvZ2VId1RvbWVwZC1EWVVuVjZmNmJNVkJmNkRnZ2xSY05DTE14eWRfNHYwR0pWaXoxczZ5eEpTNlVTelFpMkZLYnUzYVRuWElkTTQyYWVhYk5FcTRqUF9NR1VUbGVJV0RXY1d4WTdReWhIUF9PMmx2RG91NHEwLWk4QTRvazA?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNTFYZTkwalJOVGtNLUF6QkV0NGtQb1FkNHppeXVnZFhBbk1pcTVKMnFWWjdiN2hXRWFxbFBIS1E5SjdocTdEUkY0Q0gtcWN1OVpVYzRldGtCMlhfY29rT09HRmhpZXdkckNLUk5Ma3RJYmNVT1BEcXRfc21nQ1ZsTXlvVlUwMVo3U3Zrd3RfX25Idw?oc=5",
      "source": "NBA.com",
      "published": "2026-12-19T15:53:59+00:00"
     },
@@ -101,12 +107,6 @@
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV1FibG1aZU9leW1SNzZycEFTSnRjazJFZGhXZElQbUZxdWdMaVdvV3JtTGJOMTU5Z0lWVlJVOEEzZTZfa1ZlaHpUdC1hTjMwOXZiczlhb3JONXdVLUxMLW9vWW9lQkE5dXUyalc5LWlvVVQtVjlFcG9uclYwTTlmeUstWjcwRHNSRmxINDFhbjVGTGNu?oc=5",
      "source": "Heavy.com",
      "published": "2026-12-19T15:31:01+00:00"
-    },
-    {
-     "title": "PHOTOS: Spurs fall 111-107 to the Bulls in just sixth loss of the season",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbmlyQlBCeXdubW5kakZybUcyTUxwZEs1MnhxdUVZNmFfV29mSTBrOEdPYW1JanhKUU1HMzRyZHo2Vi1LZE8xdTJFQ0NSaXF5QWVqWXJsb0tYWlV4WGVYYWJCZFcxMVVJem5ETUp5NUo1dExoRVBrV1ZYeUNSWmNUNUhiSEpVaWJUdDhTem1Pa3cwLUV3SnpraTBsdFFOc3ZMVzlXZHhTb2cwREVYek9pcFRlNnZlY3hWb1BuZG5jRGJXMFo4MzRZTGtINnY?oc=5",
-     "source": "KABB",
-     "published": "2026-12-19T15:16:38+00:00"
     }
    ]
   },
@@ -114,22 +114,22 @@
    "label": "Cowboys",
    "items": [
     {
-     "title": "Gerald Sensabaugh\u2019s Son Jaren Plans To Enter Transfer Portal",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObEZ4WmRzeVhNWWkyaDBfemUzREtaNTVyMjFwRFJmZ2pOR1RXS01XWU9DeTR6cDk1LXAtSnJmXy1KdmxfTGlBdHNhQjNXcldCRVRuMXBEdkdfNWlUTDRGU3NJSm9TMTRvUjhhVmNLaXp6cDFFTlBtblROQ1Nsb1hlU3NVX29yb29LcXl3OFpxeGw1RlB3OVp0S0xGNnA?oc=5",
-     "source": "Dallas Hoops Journal",
-     "published": "2026-12-19T16:19:29+00:00"
+     "title": "Cowboys Making Costly Mistake With Jerry Jones' Late-Season Approach",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcmlzQ1ozb0JKNkVRV3FGTHJoeHdRM3BzZmMxbXpZdDNmMXozZ09haTBreDB3OGEtS1dmUDE5dm1veG9OX0NsTGhJY2drdjdLbnVLMVpTWG84eDB4dy04bzJmbVlYU2Y0d2tfYnVOalRvd1lpVmVFTmNkZk1OZklfdVN5b0RrZ1ZKeW54UkRqRXo2azh0aFY4bFhCeFJIRDZVYjlfbS13?oc=5",
+     "source": "Sports Illustrated",
+     "published": "2026-12-19T17:04:41+00:00"
     },
     {
-     "title": "Cowboys' next solution at TE may still be playing meaningful football",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aSW5KWWFjRXluYUo0UVFKYTZaVVdPZ2g0WVRNOTM5NHVJZ2YtaFNwSmNoQ0tXMXZReHp2ZHdmQWJEUkxhak95QTlXVVVUak1FUklvSkFkMzF4eWlsRjU2Qk5iNVVhWDNVeUE?oc=5",
-     "source": "Fort Worth Star-Telegram",
-     "published": "2026-12-19T16:15:08+00:00"
+     "title": "Michael Irvin says George Pickens wants to stay in Dallas",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc0tkbVNLREtFbzBDYmdxb0NYRThlNGxuNDB1cEN1cndFaEhRemU4eGFBVlNlcUk4WDh1bmNYVzBUbHd6eFRJSTdiYzcwaDFHVnlvX0lrQjlvbFctaEtpMzhna2NqajlneUVTV3EtTm1sV2oyVHJEaEk3OU1QY0xmWk5TR1BScWdkMXNqcXpKZGUtOUJMWGhZWVFwQTR3a0RwOFdfV0ZZSlN0dXNxMkhoRlg4dWFNRDBfcktYU3lCdnJCOHI0?oc=5",
+     "source": "Blogging The Boys",
+     "published": "2026-12-19T17:00:00+00:00"
     },
     {
-     "title": "Cowboys have \u2018no interest\u2019 in trading Dak Prescott amid 2026 NFL season",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT09kcXczR2REVGtJWU1hdmJhalRjSlV4R3NkUmwyeEZzNW9XbTdyTG42YTZTRmh4UnpQZkJGZjJROGJLTVFZaS1lelk1X1BySVZLT3Q5UDBlU3ZONmk4VENFblZCRnFRNXdUSWRlOHZueGYwWmRiMjlUeFBqNmMyNVAwbGVyckxsR2JZWjdTbGpIMlE?oc=5",
-     "source": "The Big Lead",
-     "published": "2026-12-19T16:07:30+00:00"
+     "title": "To stack or not to stack among questions Cowboys must answer vs Rams",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMkFfVGt5eWtSWnRldnk2YlhaeEoyS1pNTkxpNDZaRjR2bmVEa1JMUW9tekZpLWxETVhuM2VPVlN5VkF5WGJHM1FONWJiRUFWaWxzbEtuTEo2UVE2MndZaUQ5UEhHbjBoN3dSajRDaDRyUHN6NFVUZjNsLVF1TWxNYWs2R29yRm5tRk9yUTl3eVpLZHdGOEdBUXo1MXZvX2tBYUc5UUp3MklJbmZlSDhhOWtUQmtmaWMxNHZKaTY4VU14VlNQaEk3ZlNUMzAzQTUyODJOMGoxaTYxdkpj?oc=5",
+     "source": "Cowboys Wire",
+     "published": "2026-12-19T16:49:00+00:00"
     }
    ]
   },
@@ -137,22 +137,22 @@
    "label": "Notre Dame",
    "items": [
     {
-     "title": "Elijah Burress, Notre Dame Fighting Irish",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWa1Y3ZzN6dktiT05NdkhYSGtxQ2I0a21oRmthVlBlRklCS1I1LU5pTExFOWV0UXlQbmFhSnVZZmFuVXh1a0RrQ0NjaTlQbmJMVkNSN0hBLU8wX2k2dW9CNWNEaXNzVkFN?oc=5",
-     "source": "Pro Football Network",
-     "published": "2026-12-19T16:12:04+00:00"
+     "title": "NC State QB CJ Bailey's best transfer portal landing spots include a fit that should get Notre Dame's attention",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbW5HbmV0Y210VTRaYmlZMHE2bzJNam1tNWJYM0IwNGlXYXZOYVA3dHRKYk1tRWdLTG5sQ0piVWEzcy1SVXVBcFE4OS1xbGQyaktoM1p4QVY4VHk0Z3pQUlBVR0IzMkRuRkNzTUtkRUJrQUNMODk2NGxTVWpWV0FnbVRYbjloVFA1THZpTEVWMXl5SUF1ODdiY3JoTFZ1STRpczA0UE5vTTVjRkJGRlhZRi1tUlMxVG5mQnBWVlNCUkdkWFZMMlVLMDBDMllFUzNXdndUMFkzdVNGNHpZckhtdHJR?oc=5",
+     "source": "A to Z Sports",
+     "published": "2026-12-19T16:52:30+00:00"
     },
     {
-     "title": "Texas QB Arch Manning Gets Clear Advice From Daniel Jeremiah",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYjBfczY2VVVwZlc3MzU3QmpHUXpwSjNKb2h6SWtlcFF0Qjk4V1dCc29IanQ4QTZLSkFCYURIa0dYVGlmRGJ4MGtDV2ZjSmxJb2dqaExVQWNXNVgzTDljV01VczFvQlVVQjhGU0ZRTEVaeThIdjNUV29VaEZqSTJpcm5fbEFyeGRILWJEMjlCVVp3aldIVU4xSm1rWUYzb1prSE1LOUNtMEI?oc=5",
-     "source": "Dallas Hoops Journal",
-     "published": "2026-12-19T15:51:17+00:00"
+     "title": "BYU's win over Indiana just torched a lazy narrative about Notre Dame's schedule",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTGxTMXRpN19weTY3SHA4T1dFOE1XZnVtZnZOcndLQ25qT0tfNzVISGxrTVNzSVRSQXltOFRRejk3clVtSlF5Uk5SU0JfenBxQ1luR3FVT08xdC01enZQdEVoc3VLX183ME1Qd3RNbncwX3ZUak51OEE2UUNYbmF6MTlBTjJlWTAySURPMnBZcUp5bmlPNW5HMHh3aw?oc=5",
+     "source": "Slap the Sign",
+     "published": "2026-12-19T16:38:38+00:00"
     },
     {
-     "title": "Lucky Charms: Singer\u2019s thoughts on latest Notre Dame recruiting developments",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUlhYazl2MG9IWGdUVnpNUUtHczV3V1ZSUi1Ccl92dlY4dDZDUDlkSzExc3M5TmhTYXZxaVlLbVRETE1zTmM1Z05vRXMtZjVpaFZ6aXBsdHZ0Uks0QjZOMkFjZFg0NmlFQzhaaGtDTmhHV3NhcTl0M3JBSnVyMXEzaERFUkExVFBLMG10VVdsTUdCNWZvU2NsYmRNdmNvNWVGbjJDN2o4VmtWUzdYTG1tVmgzYTRJZmVsWU9kb0NCRGxyTnZMb1E?oc=5",
-     "source": "On3",
-     "published": "2026-12-19T15:10:32+00:00"
+     "title": "Notre Dame on notice? \ud83d\udc40 Nick Saban\u2019s advice to first-round bye teams | College GameDay",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeWNGZnF6UExnWkFhTHp0WHFqSm5JUXVRSXdxSS1SclNpU3RidmNSbUkySEhRU3R2MTdMb2VYQnJuamM1UjFHXzFFVV9YLVlTQWN4RmtwVXNWQXQxbjVmbk5UQVlkM2ZvVi1adFo2NzJkSUgta1B0RllrYjJpcm5MUmh0Ykx2NlJFWFgwNHljeG1NX1pnNU9QSm9PQTBjRVV4TUtPQVBWdGRJQjl3cnphOTctdlZHZ2RESS10YTR1S1dmallDU1E?oc=5",
+     "source": "BVM Sports",
+     "published": "2026-12-19T16:25:34+00:00"
     }
    ]
   },
@@ -160,16 +160,16 @@
    "label": "Golf",
    "items": [
     {
+     "title": "Cameron Young's dad helped build his game. Now they get to compete together",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdWpLR0lDTExTRXNsZUxCU1RkQWN3QjE0VUIyUjl6bTBQNlVHYU1JV01FRHlRcUpkSWphRmlNTXhCbXBaUDlmZ2ZsczRDb1JHbjdDUnJPTW55aUVZbm51ZkVkZXdabzB6TXN5ZXJhUEx5UmpIWk5nUkxDRmFscWVIb2MtUG1fbHBISXhnR25YSUtQRDJfVXdLV09Ta0xPaWUzMTVTdl9yeGNFbF9pNDM0ZWJUdlR0djlkVGNodVVZZFczdw?oc=5",
+     "source": "Golfweek",
+     "published": "2026-12-19T17:01:00+00:00"
+    },
+    {
      "title": "PGA Tour winner not enthused about Rory McIlroy designing 2031 Ryder Cup course",
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ0xZV3hmdjBKMUZQSDUyWENRZUw2M0FTRmZQOW95MzRfeTl0WV9rZEZiOWxxTU1ENDYwY0JuRDFOMmZYQjZZWllYaGNZYThmQVhIaG5VZHp0UFBKczl2WlRRR0lYR3lKdW9ZVDJYdmdqd3Y5OVRjRUxTVDBXTlJ3Zi1EWGVGaUlocy01WTBFdVo3QTY0SkRYWGpIQ2xPVjNIZzBuVzZVMVVFbG9zSFFuLVIxczhRVkR1a1ZGNw?oc=5",
      "source": "Golfmagic",
      "published": "2026-12-19T16:12:19+00:00"
-    },
-    {
-     "title": "Tiger Woods Announces Rare Personal News With Girlfriend Vanessa Trump Before PGA Tour Season",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOHYzTWlPLUktUndkcEk3eWJQQ3JOZ2haQ0gyelMzWWtXYkJDQVprdF91S1lUOFRERWJPcE1MRXV5RlZ3UjdoZlZOMTMzandwdjBRUEZ1Ykl5aEhkUGU2bXQ4WXR5aDBvMUN0SnhiblBIajQ4UTJweVNuVWN5NEdvQkJrTHZDb1RTYU51OWdjd0Q?oc=5",
-     "source": "Heavy.com",
-     "published": "2026-12-19T16:05:20+00:00"
     },
     {
      "title": "Brooks Koepka Admits He Mentally Checked Out of LIV Golf Long Before He Left",
@@ -212,6 +212,12 @@
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTkttVjVnMkp5bkdXeXJSVWZjUFljZXdCaXdvSHlJbkJIMDRPV2t2NHlpWF9senJZTVhWWGdlQ1hGZTlQSVJSNk1FYk1CWnZEYnVCU0wtY2RRekMydjlqZWZBR09QcVhqeG9BMF9qNWt0Z3BadjdSYnRJaDFjcGNhRmtHTkdTU3Z4elBGeWJzRHp1TW1x?oc=5",
      "source": "Toy Habits",
      "published": "2026-12-17T23:55:59+00:00"
+    },
+    {
+     "title": "NECA Reveals Ultimate Buddy the Unicorn 7-Inch Action Figure From the Horror Movie \"Buddy\"",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05T3lYVUpvbkR0QXFUYk9BV2xHTW1ZSnd6ZUhNQ3p6a0JIM1FVby1JalRwQU9XMG1mMWtMMDViX1dJSTF6X1V1WUpvZGtvLUVr?oc=5",
+     "source": "\u73a9\u5177\u4eba TOY PEOPLE",
+     "published": "2026-12-17T02:47:11+00:00"
     }
    ]
   },
