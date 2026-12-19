@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-19T10:31:03+00:00",
+ "generated": "2026-12-19T11:00:27+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-19T10:31:03+00:00",
+  "updated": "2026-12-19T11:00:27+00:00",
   "state": {
    "regular": 2.931,
    "midgrade": 3.4637,
@@ -45,6 +45,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Can you launch a boat at this popular Texas lake this winter?",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSnJtNmlzamt3QllyaWo5N3VXRzFQMmpEWnZ5ek1POGY0TVVFWXBUTDJoTVhETlJjRGZ0aC1oZXZhd1VqVF9RX09RYTh6czVsRXpkcjFkdDNXRGJ1MDFYNW8zT2VhUjNsM1ZkaTBfcEc1M2hzN25sY3g1QnVINTk0ZEtoWUZ1ZlI4bno3SjU2RWI3TXdWY0V2ZVpZZHNLaGs?oc=5",
+     "source": "MySA",
+     "published": "2026-12-19T10:38:20+00:00"
+    },
+    {
      "title": "Israeli strike kills 2 in Gaza as army ramps up forces in West Bank, and other Mideast news",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa1pwMVh4N2JCeWt2cUNxWHQzZ0RybmZkV2VSVnlLNEtvTGYwcGtVTElwbTZ3U1l4ckdrX0xaMFROOTk1Xy02ZFlKSE5FYi1fZ0w0d1NrLXVqWW5NWWh5RHZzdFFQUjRmRklpcFNsV1ZLRktNTWVZY0Y2T09LU2JaRUN0bDBoUk91YkpvX2daWlV0S1J1dnVtTnA3TE4xaUpiUjI1b040d05XUQ?oc=5",
      "source": "MySA",
@@ -55,18 +61,18 @@
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUjlscEd6RWs3anFiOFlPNkk0bHpzQTAzR05ZU2o4Wk5fbDZYSzR4NUtid0dkZzdEYlNJV3g4ZFNFRGpSYmxVRmpaVDhibm1weFYwY3pFakEzTEdWSDFKdGJYMWpZNS10NTRIendrVTNjNjVHYnA0NHZKeGRQS2pEXy1HbnFRbU9XTmdkMWF5WEhuQlg4UkJJM3lNeGMtYlRTVnJ6aEVwa014ODhTeDV3U2ZHUEt1dw?oc=5",
      "source": "San Antonio Express-News",
      "published": "2026-12-19T10:09:37+00:00"
-    },
-    {
-     "title": "Texas' children are falling behind after years of education underfunding",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQck9xMV91bkZwNHhYbGZLalRnT3NncEJTTWhKQ2l5T3hoZzdUUjBzWjNTbnBoaGRacnRheldsM0VmY3RhNXhwdjlWT2tFN2F4ekFqYm5lSnZNaHBXUF9pdHBuZnVLell2RWU0SWd5U0EwSmZPTWd0RXpYekdFb2JNTzdBYm9IWm84U1BSeGtmcTUyMnBxLXN4WGJsQThvSTFTd3RYV3FyTlVCMHdwYUlBVQ?oc=5",
-     "source": "San Antonio Express-News",
-     "published": "2026-12-19T10:09:37+00:00"
     }
    ]
   },
   {
    "label": "Bruins",
    "items": [
+    {
+     "title": "How to watch Bruins vs. Devils: TV channel and streaming options for December 19",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWTRRdFJ6LVlPMm5EcVNseGJCYlQ5ZUxuTHJpeTVvRXNMM2RfUm1Uc2VmSWlraFR1YTdUWTl3OEM0QUNYR1VWVkxicEJuOTRpbUdRNWg4LUg2cVl5SmpYU2FQalMxc3FpSTNzM1IxaUdLMTZrR3VNSTJWZV9FeVpQZEMySjFNMjdpSUZycUdfaE95RG5ENFU3N0ZNYjk?oc=5",
+     "source": "The New York Times",
+     "published": "2026-12-19T10:48:06+00:00"
+    },
     {
      "title": "Next Summer, the Bruins Need to Go Big-Game Hunting on the Blue Line",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNLZW04ck8xZTFlWXRucEo0LWlUcHY2cV9vUzM0Y2FPOEVTR05jdGZmVDZQaGs4U3IwbHVKZjMyTXJWb3NmU3RUT2hSV2NvZUU3UUpyVjJ2WkQxNGxZdWNFUFctdWhJWnJZbFpyYjR1dm1Tcm5LRm5aWlFPY2YzTEFHM0NPVnphaTZvczZUbzhKMnBiNFJkMVhB?oc=5",
@@ -78,12 +84,6 @@
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNanY0eXRiUmFKWEdhVjZQcDJzanNEaXJzT0liQjdaQ3FiSHlObWVwZGJoRnVPam1rdDllb1J4cmZFY3ZFNHFsZzZ2eEt6aUFmRndXZFNuaEFRMUtBVU54SzlOLTRXSnItN1d1UU4xTG5Zd3RodmtqOUs1QW9wckstb3M5NFRwT0wwelMwMXpQVkExVFlvM1RFNmxPY3ZPQW96RXVQd2hZU3c1dw?oc=5",
      "source": "The New York Times",
      "published": "2026-12-19T10:05:22+00:00"
-    },
-    {
-     "title": "Flyers Linked to Bruins Center in Recent Trade Rumors",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSWNkLS1qejhuLXlxNnFzRXhwbm5nTjFPcnNqYjZrU0tQTnA1UE9xeDFaaTZUN0dBU01oTEZTU1hER1RpNmlibXdLTUtuTmVmbWxMLTYySGpUbDVRN2NvSDNuRDFJRDNoR3JDamF5R0o3VWV0c2Z0N09CZG1DaUpmZS1EcGJ3SjJQZEpGM1QzLUE?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-19T10:00:00+00:00"
     }
    ]
   },
@@ -103,16 +103,22 @@
      "published": "2026-12-19T09:07:03+00:00"
     },
     {
-     "title": "Philadelphia 76ers - San Antonio Spurs Live - NBA: Basketball Scores & Highlights - 22/03/2027",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOTJzQWI3RXA2MkVfOC0wdEVCLVVvUjdFN20yZFRUWjZmOTdOLTFMcVlPbkI0eU1JTHU1ZmZOTGFBSGhTNXJCSDQza3RmdzRhZ3BmcTBvbnBCMHlPczNEcjBtVUZOSEdJaFhUdkR2S0hvdGhJa0cyUVNKa0FMTEJhR2JuQTl1M3NKcHo1SVlER095bVgwcnZyWnF3TXkybzBLUzRQVjZKNnVtc1dBTDIzWWtR?oc=5",
-     "source": "TNT Sports",
-     "published": "2026-12-19T07:46:13+00:00"
+     "title": "Spurs Can\u2019t Respond to Bulls in Final Minute, Despite Harper\u2019s Heroics",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRGd3Rm1lNEpPN3psVnJqd1p3YXhxUGlQSEVkWW5SMjY4UEhWM0ZQMGNpVGNPVjFLSVhLa1NXd081QVdRQ1pjOXRicklkR2NhWWFxc1B2elpfbFNBaVFKTDhXZ3BXTHhmOEcycVNud0swTEZ1eW4xRFhiZXV1M0tobU50NFRvSGlJNTVhVVE3eWlieWZDRVI2czBCQnV1al9LeVVCXzZn?oc=5",
+     "source": "Sports Illustrated",
+     "published": "2026-12-19T07:26:54+00:00"
     }
    ]
   },
   {
    "label": "Cowboys",
    "items": [
+    {
+     "title": "Jerry Jones gives \u2018money\u2019 reason for not hiring a GM for Dallas Cowboys",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRjBkYmh6cmhaYnlvSVZlLVp0ZjdhSlpSTklBclFQYWR6OTFWOWxrWGRBQXZMMGxJamc5dzFTOTdLamphUzFsTEdBTzN1dEFQQmJRTk9MZjZnQ3llYy1jMHR5bXUzY1I3aXMteFE4Z2hScmt6ckNGbW85RnVjY3lmNlVwR1FfaUtIcE90ZVJ3ZHhhdW1ubHc?oc=5",
+     "source": "HITC",
+     "published": "2026-12-19T10:39:19+00:00"
+    },
     {
      "title": "DeMarvion Overshown Climbs To No. 13 On NFLPA Hot List",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMGlkV0NYSzB5a3hlQ3FGTGZPQWFuam9fVjFpbjFBUFpsTlA3YnZ4N0FFN3RObEUzTjVRV1B1eERBdUM3dlh2SFpEajhYSlVrQ24xMHV4UVFtTUVCbHZiNUJlUkRzU3FEOE04azhOSmlYVXhtWWpSQm1Qb080eXNnWjBoM1JhMXpiQXdfeFp6WEpQWnVDVHdxQ3hiUml2QzFNSkQwTU56ZVF4b2NvYThYYjNfWk12WC1U?oc=5",
@@ -124,12 +130,6 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc1hUSlZHaE5tLTd2ZnlqN2p5b096MXAtemtWQ0JDVHc4UU94SmlpZ1dZXzRLYmNBT0hoMm5Hc0hZbVVSRmljREJhSEc4dTlJMVZwSHlkVnZfQ1M2SWljSUNiTlkwWkFPVU53ZjVRUDhJazB0dmpfRE9iRThTNHp4MEYwNEM1MWpO?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-19T07:27:00+00:00"
-    },
-    {
-     "title": "Jerry Jones hints continuity could be at root of Cowboys' defensive issues",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcmVfMVhsQjlldm5TVVVRdnFOcDYteUlranlzRTZwRWdaT2M3a0c2Z0YzUFhianNaXzFmT3owS2wtbDIyVmdQUWl3eUptSF9ZcmVXYzJ0ZE40a0pWeXlWSUhRYmRPeUVSdGp4TWloV193d2NKbS1NdzVENkZlQU1kU3JOUEFkTk9FR1p2bWRfdTR6cExMNHVkMTlMVzFnZUZEV3IyRWo5N1NRQVpOb1RN?oc=5",
-     "source": "Dallas News",
-     "published": "2026-12-19T05:24:24+00:00"
     }
    ]
   },
@@ -140,7 +140,7 @@
      "title": "Notre Dame Transfer Portal Tracker 2026",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX3ppOEpySGF2djNFd2c1YnhtdjljREFReGxQNG1XU1ZzRENJTUhLQnN5ckZoMXN6ejVhN0JmN2w4SzdvUjEySTNMTW9jekluWjk1alFOWVp2OTMybnc3UW5vZlhNZzFjS2gxMzdkVk52QzhKcmFwUDRLWG9UN0ZiUQ?oc=5",
      "source": "A to Z Sports",
-     "published": "2026-12-19T09:24:31+00:00"
+     "published": "2026-12-19T10:28:11+00:00"
     },
     {
      "title": "Where to watch USC vs. Notre Dame women's basketball: Channel, time, TV schedule, live stream for Saturday game",
@@ -231,10 +231,10 @@
      "published": "2026-12-18T22:30:55+00:00"
     },
     {
-     "title": "Mattel unveils exclusive collectibles for San Diego Comic-Con 2026",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTTZZWHdFWXRaVmtpMlhmZ3dMdkljLUNYdEhMcDUzY1FCTEhjc3pmVVRvODJ3LS1ueWJIeHduaENJLU9tMTFBTGVsT3ViaVQtT2prMGlRbGN2am1fZDRWd1hpdk1ILWVra04yaERGWHF2WWFsbnZyOWk4ZEZwT00yRFNVamZXcUVsMV9nVmtGbGVwdW41X2lxU3d1T2d2UkxUdVFxN2h2Z2RTOHU4Z1Q3R0xteEplb1JCTmhockFCZ1Q?oc=5",
-     "source": "scanx.trade",
-     "published": "2026-12-18T21:50:29+00:00"
+     "title": "The Circle Is Now Complete: George Lucas Is a \u2018Star Wars\u2019 Action Figure",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMTV1UlVxUXplYUhpVTVNbUZFcURDdXdkbFM2MVRRdDdIZ1RBdTZOQkVyTE5jWW10N0h1Z0F5UFJpUUlCN1l1TW1nNjNwbkRlSU1OcjdObENfVFpvMDRwbG16MktObjN3bmZGczhXeVhuTWdtbmlwRzhOY0pLSWVSWkItWm01S2lmeDctdmF1S3dFeWc5aFM3ZWpEVloxc09v?oc=5",
+     "source": "Gizmodo",
+     "published": "2026-12-18T21:00:14+00:00"
     }
    ]
   }
@@ -730,9 +730,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 46975.85,
-   "change": 1273.0218749999985,
-   "change_pct": 2.785433478029427,
+   "price": 47159.41,
+   "change": 1456.5818750000035,
+   "change_pct": 3.18707164251666,
    "currency": "USD",
    "spark": [
     59321.4219,
@@ -756,15 +756,15 @@
     43988.5391,
     44772.5352,
     45702.8281,
-    46975.8516
+    47159.4102
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1564.99,
-   "change": 50.19690917968751,
-   "change_pct": 3.313779913829958,
+   "price": 1569.48,
+   "change": 54.68690917968752,
+   "change_pct": 3.6101900326250282,
    "currency": "USD",
    "spark": [
     1645.991,
@@ -788,15 +788,15 @@
     1358.8394,
     1435.2389,
     1514.7931,
-    1564.99
+    1569.48
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7965,
-   "change": 0.026506992816925035,
-   "change_pct": 3.442497862921849,
+   "price": 0.798,
+   "change": 0.02800699281692509,
+   "change_pct": 3.637304826882161,
    "currency": "USD",
    "spark": [
     0.939,
@@ -820,15 +820,15 @@
     0.7331,
     0.761,
     0.77,
-    0.7965
+    0.798
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 59.98,
-   "change": 2.2863774108886687,
-   "change_pct": 3.962963856806216,
+   "price": 60.0,
+   "change": 2.306377410888672,
+   "change_pct": 3.9976297333840165,
    "currency": "USD",
    "spark": [
     70.4583,
@@ -852,7 +852,7 @@
     54.1541,
     55.9877,
     57.6936,
-    59.98
+    60.0
    ]
   }
  ]
