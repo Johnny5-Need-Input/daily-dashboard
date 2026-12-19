@@ -1,28 +1,28 @@
 {
- "generated": "2026-12-19T07:57:36+00:00",
+ "generated": "2026-12-19T08:38:27+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-19T07:57:36+00:00",
+  "updated": "2026-12-19T08:38:27+00:00",
   "state": {
-   "regular": 2.9417,
-   "midgrade": 3.478,
-   "premium": 3.8608,
-   "diesel": 4.5438,
-   "week_ago_regular": 2.9905
+   "regular": 2.931,
+   "midgrade": 3.4637,
+   "premium": 3.8446,
+   "diesel": 4.5138,
+   "week_ago_regular": 2.9707
   },
   "metro": {
    "name": "San Antonio",
-   "regular": 2.9322,
-   "midgrade": 3.445,
-   "premium": 3.8163,
-   "diesel": 4.4166,
-   "week_ago_regular": 2.8962
+   "regular": 2.9052,
+   "midgrade": 3.4152,
+   "premium": 3.7845,
+   "diesel": 4.3846,
+   "week_ago_regular": 2.8715
   },
   "history": {
    "days": 3,
-   "avg_30": 2.941,
-   "avg_7": 2.941,
-   "min": 2.932,
+   "avg_30": 2.932,
+   "avg_7": 2.932,
+   "min": 2.905,
    "max": 2.958,
    "series": [
     {
@@ -35,7 +35,7 @@
     },
     {
      "d": "2026-12-19",
-     "v": 2.932
+     "v": 2.905
     }
    ]
   }
@@ -45,22 +45,22 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "PHOTOS: San Antonio Spurs fall to the Chicago Bulls in sixth loss of the season",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdGJBWFlyUWpwUElkXzIwQkdVa0JWYU4xVGRQSjBLVUtuWjhFRllwbDBjSl9CSTJfWXlqSVJJTGxKZlJSVkVvZkRDZmxQX2gzUEVvdEJ6Qll5dkpaUGFvdWg4SmxjbFNBdjIySnFVemVsdWRaTlBFRmN5UXJVb0ttVm40U1V6VVVhTTlrb0FYN1VZRXE3RlBhZWl4eWNzY2pOX09NR0ZyeHllSlB2?oc=5",
+     "source": "KABB",
+     "published": "2026-12-19T07:20:55+00:00"
+    },
+    {
+     "title": "Katrina Webber",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XMFY4eFNlU1NfNnVoV09yMXZOYnBKTEZ3NWJ4NFRnekpsdk9uY2xvdDZoUnJGMmxFcGUyYk5GOExjWGdqRFUxT09zMER2dC00ZFlYNmtjM0cwc01XVTFJbjJ0TQ?oc=5",
+     "source": "KSAT",
+     "published": "2026-12-19T06:37:50+00:00"
+    },
+    {
      "title": "Chicago Bulls stun NBA-best San Antonio Spurs for 8th win in 11 games. Takeaways from the 111-107 road upset.",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWnk5Vm5Td0FrV053UEhvUzZ4R1dOeVc1UXNTeVlkYTJUUDhUSW9TX0hUb2VUeTZKYWFNS3hwUDI3cnR0cE14SldxMHlZWXZBR25JakF4NktaOVY0ZVZ2bmpvNGZESV9wZGxkTWE5SDZjTml2bHN6anNiWG05d1JXN29oUHpFQjA?oc=5",
      "source": "Chicago Tribune",
      "published": "2026-12-19T06:01:21+00:00"
-    },
-    {
-     "title": "3 Takeaways as \"drowsy\" Spurs lose to Bulls",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS29seVhHY0k5N2xQaGthNlI5NTRtTUo0UFZ5cFJJMFVyX0FGZzJJZGFLUjM5Q3RlNmtaZm54bTJSd2lNTTFhVEU0dXdDN0RLY1F2bXJvdmhPc1dhZ2E1OGJBWXFnRFU2OXdYMjVUU1l3N3BCYTJQYUFqc3NNWVh3dGNpYUlfdkxhTllHM21UTDZJUFFZdkgzRlgxVEc5Zw?oc=5",
-     "source": "San Antonio Express-News",
-     "published": "2026-12-19T05:44:21+00:00"
-    },
-    {
-     "title": "Josh Giddey records triple-double vs. San Antonio",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcXVjTmdyZXpSdjFQWjhXNExZOXo1Yl85dkJrX3FKbTdrWDJHY0RwRzlRZ0dqNmlVQ2hMbWRSYU1QbmlCNm85OXdfMF9jU2pKcGhxa2VBMDhIVTNTSmhqMUZCdzZ4TlZrdVdETTlQUHRNYUpQTHFtYnl4X3ZPUU9SSGpaT1ZOTUhORmVDTFp3TkNhMEJnZVI4anZ3TDc2Wl9LTHlpQmdRS3NjNjRld1d2c1FDTDNKUFk?oc=5",
-     "source": "NBC Sports",
-     "published": "2026-12-19T05:40:30+00:00"
     }
    ]
   },
@@ -68,28 +68,34 @@
    "label": "Bruins",
    "items": [
     {
-     "title": "How to Watch Bruins vs. Devils Today: Channel, Live Stream & Start Time for NHL Game",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWHB5UEhfQUdvSFRLdDdlNHVOR1huVkVyRWlfYm9MQnRfS0FtektkLUNvZDZoQVBxcHViMkxnaUQwOU5nY2lTYkpta3ZuQmVZaWQzSXIyV2JRTl9mWmpVZGJLS2JWOGVtc2ZYTlJLZ01iSlkzdUZQUm10SkJXVkJ2TUxkRGpwaDNU?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-19T06:00:00+00:00"
+     "title": "Will Arseni Gritsyuk Score a Goal vs. the Boston Bruins on December 19?",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVGQtTUtUTkdHXzdYMVgyaTc3dkVuNTloWmQyejlZWmd2MldtRG1pbDJKVThNS2N0NS1fNXAwaF9zUG1wLWlUMFI5VXdTcTJLdGRUZ0lkRW1oZXFNZVlfRlZORUc0cVB1VDBYY1I5bE5OZHh5SXJKX2xFbk5NcnRMaE0wb3RDUVc3ZU1kM2puckx4S0VYeGJ2Qld4Nl9SWHowdmlBLTdEZ3JiVFZLcVpkbGd0REV3Q1VZWXc?oc=5",
+     "source": "Bleacher Nation",
+     "published": "2026-12-19T07:12:48+00:00"
     },
     {
-     "title": "Blues Prospect Success Could Create Two Tough Cap Casualties",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOElWcXRwX2RLUC12MDVfQ2FIdllxUWV2V0l6Q2lsTHpwc05QOUNKdkVyUDM4X1VYRVhDd1NRdDNoR3VIeEVrNzB5RUhkZF9hM0FFSEh3dDRocF9majcxanZpMm9GNDY2OFlTMW54ZXlZYXJuYy0ySEFxa21CZzNDNmN4NXQ5V2V3TEJKU1lRYzUzZw?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-19T04:18:00+00:00"
+     "title": "Will Connor Brown Score a Goal vs. the Boston Bruins on December 19?",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOEIyc19nQURxT2RtTjdJNjYzTmRWUG1EQmtzMWxNQ3lsUTdOLWd0NUNyQUJqZG9xdlBuU05GSXZxWXVfREtTNkUtNFJyeFIyeGxOekRIYkdCcGNrRURCR19CS3RQQWxGeXItM1hkRFowcHVTYzNzYlFqYXRlX1F3WElQQm9tN3ZYdVZWRDRJb0JnUk4zUUpRYVhFdmI3QkFXRndickJMZVRxQzlxa2hGaXc5a3FfUQ?oc=5",
+     "source": "Bleacher Nation",
+     "published": "2026-12-19T07:12:37+00:00"
     },
     {
-     "title": "Marco Sturm Shakes Up Bruins' Forward Lines Ahead Of Devils Rematch",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeTNGdTViWEtVZFgwRnZESVFVNUNEU1lPdUFsMzNFbWE3ampGT0t5My1uRTBxV0M0c1BSY3BLMG9td054Q2tqaV91VkJpUWRWM0dVQnNOdUhzUjliTy1pNnBzZDVzcWJWNGtyM25OZTRGOXhEVkQ5Y3o1X2JkQy13Y3QtY0FJVDRVcUkwc3B5aw?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-19T04:13:00+00:00"
+     "title": "Will Nico Hischier Score a Goal vs. the Boston Bruins on December 19?",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVkVkMXFTTGhjZnRwck83dG9EaFZOQ09aXy1WU0VqTEJySlRiOGRlTG5FbVhHd2gyYU9MQ1g0ajBqLTJhZDlXdTQ4dTZLdy1vMXlDNG9KOFQ5UlJuREFqNEVRSmZDT0hwZ24zYlA5UEJYOXlwMlF2ajdZQXR2SzRGd3I4aDRZSEhwX1gwX3VwRFVvSm1aVDczTDRVOUJQS1RDaUJXX1JkamVKcV9mS3VNdzlvUGFZaGc?oc=5",
+     "source": "Bleacher Nation",
+     "published": "2026-12-19T07:12:35+00:00"
     }
    ]
   },
   {
    "label": "Spurs",
    "items": [
+    {
+     "title": "Bulls Spurs Basketball",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYTktRzc5N1k4MkJXQmE0UV93QUQ2YkFYaW1ZWXVzYlo5RmN3N3hvQTVJai1sMFlFX3ZSSGtBcmxYQmM0c2R2LVU5aFE2QXNxMDlSUVZoZHAzbGFZaWtmTnR0b2FVZnFPcXlWLUJzYzA2VF9XTmNKR3E3LVFhR0o0ckE3MEdiamwzYU00SENiZGliWDBLSFB3OWxXNHUzb2k1WGJWMUU3SVpCMVJfQ0E?oc=5",
+     "source": "Palestineherald.com",
+     "published": "2026-12-19T08:04:10+00:00"
+    },
     {
      "title": "Spurs Can\u2019t Respond to Bulls in Final Minute, Despite Harper\u2019s Heroics",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRGd3Rm1lNEpPN3psVnJqd1p3YXhxUGlQSEVkWW5SMjY4UEhWM0ZQMGNpVGNPVjFLSVhLa1NXd081QVdRQ1pjOXRicklkR2NhWWFxc1B2elpfbFNBaVFKTDhXZ3BXTHhmOEcycVNud0swTEZ1eW4xRFhiZXV1M0tobU50NFRvSGlJNTVhVVE3eWlieWZDRVI2czBCQnV1al9LeVVCXzZn?oc=5",
@@ -101,12 +107,6 @@
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZGFxWUJQQThvVVhhdnhEcnY5RFdTMzY1eC1uaXJkMERub3JBYTc4MGxYbUtuRFNNSUx6dTFJeTczaGVxbkVhSmFxMEh0UjZDUjlHTE1BdlpHZGhxQnhSQkFhUU1lRlVTT3RiVnVuU05KdmpqNHByNnlyQzBoVjk0NHd5UDh5X0VWQnpLbUNtRVpqWHoxUWd1bTBqSFh5NFZrVzFSbHZtWlVDSDdNWFBfQnZBMXBfWDZI?oc=5",
      "source": "NBC Sports",
      "published": "2026-12-19T07:23:08+00:00"
-    },
-    {
-     "title": "Pelicans face the Spurs on 3-game slide",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTmpBYVRyVl9zcTBZZWZrVVJBZElDazNDN1B0cXhEckFhYXdLZnpPYkZGSzM0bGdHS1llQ3BnM3hYV05ldk8tS1FLNnFLYm1XelFNd2ZwZWNad2V3TkJWMnpvMlEtMzNhQmNlamktRHBTS1pGRjhTQTJEOWV0SEd3VEY0NGwtbml1X0U0ZWJyLW5WZ3kxdXVJYXJpZmN5MlU0MEV5dHlkYjNBLTJaU3Q3a05ZSzNRX1VoWF9VbkxXVGhlSVJfSUlMUWxwbmtwN0RueUg5OA?oc=5",
-     "source": "Oskaloosa Herald",
-     "published": "2026-12-19T07:18:07+00:00"
     }
    ]
   },
@@ -137,6 +137,12 @@
    "label": "Notre Dame",
    "items": [
     {
+     "title": "Where to watch USC vs. Notre Dame women's basketball: Channel, time, TV schedule, live stream for Saturday game",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcjRINzNtb0NuaElIbmlRQktlSXRLT3hxbkIzTUw3ZjNJRUhxbmtHSFBOaU4weUgwWm9yVEdiX0YzR3BpcURTR2VlWXhReWVkYTM0MUUxSHFacVQxcG44dTVXWXN4a3JCTTZVMHZNOG1iUHhubGFKNUtxTy1WeWZUbzhSUmtoSm5qNHhzMjM4MjhSXzZ2QzZhYkZIOUVRbnMy?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-19T07:50:00+00:00"
+    },
+    {
      "title": "This Anti-Notre Dame Theory Will Soon Be Tested On The Biggest Stage",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOXRBMzRHMXhnOWNraGhlamhNZVB3WkNLcTI2UFU3c2FwRHVvR0Q4bEE1TW5rT2JKbXV3amVlenNGd1FBaGdEQmljakdmdEZkbko5N2FrRE1ZMGdDOFVyVGNtUjVyaExMejQtdWNnWkgzaWtLMHg5WVk0el8tNHFJT05jbVNYZmRRSmhqdlg0UQ?oc=5",
      "source": "Sports Illustrated",
@@ -147,12 +153,6 @@
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX3ppOEpySGF2djNFd2c1YnhtdjljREFReGxQNG1XU1ZzRENJTUhLQnN5ckZoMXN6ejVhN0JmN2w4SzdvUjEySTNMTW9jekluWjk1alFOWVp2OTMybnc3UW5vZlhNZzFjS2gxMzdkVk52QzhKcmFwUDRLWG9UN0ZiUQ?oc=5",
      "source": "A to Z Sports",
      "published": "2026-12-19T06:23:54+00:00"
-    },
-    {
-     "title": "Hannah Hidaldgo heats up as No. 5 Notre Dame heads to Nevada to face No. 4 USC, No. 1 South Carolina",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUlhtLU5PVXhkcm1wR3dzazZKOUZTclpMUVhZck94RlBUeE96S25sOGpSMmhNMVdZbEE1X0NzNkN2M0JyVy1nM3lBQlBBa3hwZkc4SUo0Y2dmQ3RDYWFrbElSejZvaDllVTRsOE1DV0VFWW14Mktpa3o2QUMyR3Z3RWF3b2V1Mk0wcFNPbHNXOFZpckdQX1JIVy04ZmNsSTRXUVdoTXloYw?oc=5",
-     "source": "Stamford Advocate",
-     "published": "2026-12-19T03:04:23+00:00"
     }
    ]
   },
@@ -160,22 +160,22 @@
    "label": "Golf",
    "items": [
     {
+     "title": "Brooks Koepka admits falling out of love with golf during LIV stint",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcEdybDFOdG44eGxjSmF5RExBQ3VEQ3VuVUFoc3hQSzVnT0NZX21WOUIwWlZjV2s1aVRFQW14OWhQMG82Y0FJTFc5RzAwNG5qY2Z3c3RZTXNzdVhEbjk0Nk50SUVrbXM1NDhnSldUTGx2X0JGZUF1RkU3LXBqeXYwNEZPMA?oc=5",
+     "source": "AOL.com",
+     "published": "2026-12-19T08:08:00+00:00"
+    },
+    {
+     "title": "'I Knew for a Lot Longer Than Everybody Else Did': Brooks Koepka Explains His Decision to Leave LIV Golf",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbmlKNHhRY2JBdEIwaDFwelJnQTc3SFBHWEZmcmJjQUF4X3I4Q1g2ZklFcjBhTzhSUkQ0M0dlUnIyd1FzSkFPVVpYalhLWFNEd01ac3IxbG9SczFqZm1rWDllWnFDYy1MNy05SUc5TDdDX1k1bkZ5Nk1aUEhtbXZOSWtPMFllTWVJSWxrRGVFQ1FzMFZrV1hVckp2M0RScHJlVDUtVnh0VTZienhxT0pBREhjTElSTWdrendrOHNR?oc=5",
+     "source": "Women's Golf Journal",
+     "published": "2026-12-19T06:03:34+00:00"
+    },
+    {
      "title": "Patrick Reed to Make PGA Tour Return at The American Express",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQODdBUnJ6ZWR0OWZWZG5HNUswT0FoU3pQVTEyVEFCaDJqNzlkYTA0b3ZiRklNLTlkZlNUU21sc0VoYU4tQlVmS2g1REJPM0l4Qk9LTzZzbVdMQVFYOWR3anNLUThlajM3QlBtX3NPcExScXBUTDh3ZDJKa19rTWs5MkVJVng?oc=5",
      "source": "On Tap Sports Net",
      "published": "2026-12-19T05:49:13+00:00"
-    },
-    {
-     "title": "PNC Championship 2026: Teams, format and how to watch",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaThMUERKaUJXNjhkLWxrY2lWc1I2UUJRRzlkZUZiZDVkX0h0THNJR2lGUUtCQklTb3RQZVJtMUhDS1JHaFRZa0NTdF9nOXM2UUVDcTVfWXBoanNiazZ5cUlYOUpCcndvOVlwWWhPYjVPSmwyX29oUkMyTUJDOWtOdnRuNWR4N0pTbkpQQ0VBUnpLVVl2VktqNTNydEVUTDNDVFpFWHFB?oc=5",
-     "source": "Golf Channel",
-     "published": "2026-12-19T04:57:35+00:00"
-    },
-    {
-     "title": "Nine years in the making, Bob Koepka finally gets his PNC Championship moment with Brooks",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZGZxR3htNVFYcldoemtrS1lNTW05VnRES2hJMWRIZ254UTY1N1hNaC1lZmN1THdPVkNwMGNORkMyWmN6bU9WYmNvQTBWdVF5RWNnYTYyVUZMN0NJSWtBR3RxSGxLSXlVOXlZUE1NTC1TUk1XLVJKc2V5QmVibXlwakRKbUtGZjZCaWZMSElXT01ueFBndk9zOTJ3a3ZyYko4ZUNtVE55bjZKWl9zcE9vSURaYXpxUVFxeTF4RUdOeVhzRjNoQlpkYlFNM2s2b0VOb1R4YjB0QjI5OGVycUE?oc=5",
-     "source": "Golfweek",
-     "published": "2026-12-19T03:45:00+00:00"
     }
    ]
   }
@@ -237,10 +237,10 @@
      "published": "2026-12-18T22:30:55+00:00"
     },
     {
-     "title": "Mattel unveils exclusive collectibles for San Diego Comic-Con 2026",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTTZZWHdFWXRaVmtpMlhmZ3dMdkljLUNYdEhMcDUzY1FCTEhjc3pmVVRvODJ3LS1ueWJIeHduaENJLU9tMTFBTGVsT3ViaVQtT2prMGlRbGN2am1fZDRWd1hpdk1ILWVra04yaERGWHF2WWFsbnZyOWk4ZEZwT00yRFNVamZXcUVsMV9nVmtGbGVwdW41X2lxU3d1T2d2UkxUdVFxN2h2Z2RTOHU4Z1Q3R0xteEplb1JCTmhockFCZ1Q?oc=5",
-     "source": "scanx.trade",
-     "published": "2026-12-18T21:50:29+00:00"
+     "title": "The Circle Is Now Complete: George Lucas Is a \u2018Star Wars\u2019 Action Figure",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMTV1UlVxUXplYUhpVTVNbUZFcURDdXdkbFM2MVRRdDdIZ1RBdTZOQkVyTE5jWW10N0h1Z0F5UFJpUUlCN1l1TW1nNjNwbkRlSU1OcjdObENfVFpvMDRwbG16MktObjN3bmZGczhXeVhuTWdtbmlwRzhOY0pLSWVSWkItWm01S2lmeDctdmF1S3dFeWc5aFM3ZWpEVloxc09v?oc=5",
+     "source": "Gizmodo",
+     "published": "2026-12-18T21:00:14+00:00"
     }
    ]
   }
@@ -674,9 +674,9 @@
   {
    "label": "Dow Jones",
    "symbol": "^DJI",
-   "price": 49574.63,
-   "change": 600.8409374999974,
-   "change_pct": 1.2268622644925604,
+   "price": 49574.6,
+   "change": 600.8109374999985,
+   "change_pct": 1.226801007235213,
    "currency": "USD",
    "spark": [
     49097.0586,
@@ -736,9 +736,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 47222.04,
-   "change": 1519.2118750000009,
-   "change_pct": 3.324109113871169,
+   "price": 47119.01,
+   "change": 1416.181875000002,
+   "change_pct": 3.098674487116331,
    "currency": "USD",
    "spark": [
     59321.4219,
@@ -762,15 +762,15 @@
     43988.5391,
     44772.5352,
     45702.8281,
-    47222.0391
+    47119.0117
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1575.49,
-   "change": 60.69690917968751,
-   "change_pct": 4.006943888740478,
+   "price": 1576.83,
+   "change": 62.03690917968743,
+   "change_pct": 4.095404815062387,
    "currency": "USD",
    "spark": [
     1645.991,
@@ -794,7 +794,7 @@
     1358.8394,
     1435.2389,
     1514.7931,
-    1575.49
+    1576.83
    ]
   },
   {
@@ -832,9 +832,9 @@
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 60.17,
-   "change": 2.4763774108886736,
-   "change_pct": 4.292289684295274,
+   "price": 60.4,
+   "change": 2.7063774108886705,
+   "change_pct": 4.690947264939908,
    "currency": "USD",
    "spark": [
     70.4583,
@@ -858,7 +858,7 @@
     54.1541,
     55.9877,
     57.6936,
-    60.17
+    60.4
    ]
   }
  ]
