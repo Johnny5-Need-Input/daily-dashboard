@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-19T15:32:52+00:00",
+ "generated": "2026-12-19T16:01:20+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-19T15:32:53+00:00",
+  "updated": "2026-12-19T16:01:20+00:00",
   "state": {
    "regular": 2.931,
    "midgrade": 3.4637,
@@ -45,6 +45,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Fire contained at a major aviation and defense company in eastern France",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdk9aRDRhWVR0SEI4R0NRSjFDc0EzRllpWlJPSUVlMzR2RW1NVkY3X0xsVzFNRENBdGNFMHhnYU4wWUpmN3VEcTM3Wk5JUnQtQWd2cm9CbjBFOUF5NFdYQ0pLYzRtaFh3T0dLTnY5ZnJIT0VwZlhjTTMzUTd4eEFfZ2xUNUs2UVZSNW9uSURtN1NYV0RLYlpPdGtmZVNXVWh4ZGEzRjhORmdWbXc?oc=5",
+     "source": "MySA",
+     "published": "2026-12-19T15:37:28+00:00"
+    },
+    {
      "title": "Person found dead after being struck by unknown vehicle on I-35 off-ramp near I-37",
      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOV1NoYnlXdFIzQmxlTndDWEFaRVd6WThlTldQM2FRSG5LcW81TmRpVnVsS2lKUTFNM2R1cHVrR3dOaFF4ZXc2dW1hSGZiUElhVmlDbU45dUl4VEZheGg5TkZUekJZSDRBTll4QjdibDN0c3Ata3dIdmMxdEtWaUJnSW0wNnVXRlRBYWs4eFJYalBOUkxWcWFQVkdIa0FqOEhSeXRVdHBXdUpNZWJFOHU3dlF2NVVYX0xCc1c4MGpNalUteGRoc0E3NnZuSTRsVmJzR0dlOGViN1A0SXRjaGhmVVUxdzdfRF9WOGxKWHZmR3cwYk9SLVE?oc=5",
      "source": "WOAI",
@@ -55,12 +61,6 @@
      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM0NMU2UwZ180MTE4eDdJVDBVNF9tbTB2T0NxeXI2OTZFTE13RXlKTm5RTVUxLXFEQlpRQUU4TGhtMFhkenpHVElPT2xuamt4ektEY2p3UWlBT2NUZXpHV285NFBLSEZJbFluR2dyOGg2c1dibkhwZjN0Qnh1WEs5bFk4VVdHTkhXS3NhZUJUcndpWXFQMVdRZTFnRFJzWHRzNHZ5NjZvYlloc3drLURFZGpKeTFSNXg0cE9iX1FQeTVzMzQ3SFI1NVd2em96amNyTWlkVFlGTk1KdUJ0a3FGZDB1QVNqQVVoX2FrNUNBck0zYUhGbm13?oc=5",
      "source": "kens5.com",
      "published": "2026-12-19T14:48:50+00:00"
-    },
-    {
-     "title": "1 dead after vehicle crashes into utility pole near San Antonio River Walk",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZmhfMVdhYjdwdFdkcnlBRzVvX183bVZkaEF3VHN1SVBCbElmQV9NaERlb0x1UE9qV3dfeXc5SzZzbk9BY29TVlIzRFY4R3N6WTBMUjBZQ0xVMmg1dmdSZzY2bjJnMEgxOEVPQUd3THVhbGJGTnBaYWhITjFNQVRIbTYwQUxYWHZJVkVna0hwMGk3TE9Dcy15MUJxODhCaGNNbm15REl4N0hRMlVUQUNvLUg0T1VjVFNnamRENWo0bmFRaW5sSDFZZHlNWDVtVUlJSTIxQlc1YVAxUkwzUGZtR1NnMThCWG11TWc?oc=5",
-     "source": "kens5.com",
-     "published": "2026-12-19T14:43:57+00:00"
     }
    ]
   },
@@ -68,22 +68,22 @@
    "label": "Bruins",
    "items": [
     {
+     "title": "Need to Know: Bruins at Devils",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11QmRkVXV1ekQxYVRjQmZvR3FEa3pPN2pJcmFPdkxHTmVPN0F3a0oxWEh4NUVFMl9NeGZnc3lCd3ZPdFl6eWxPUGx6aWZ1Qml0ems3dU84dFljUlAtVGVPUHY0OGdjRnJXdy1aWmNjUU9fM0hRWFE?oc=5",
+     "source": "NHL.com",
+     "published": "2026-12-19T15:56:15+00:00"
+    },
+    {
+     "title": "Bruins at Devils preview: Boston looks for better start against familiar opponent",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaEJpMEdUVHRXMnRGZkhQZ2dwclJGc2gteFNDNWZvRnNKVVlpeGpCTkFUTnlxM0ZFMFkwaGhiMU1pLWNBNGt3cWluX1dhaDk4MkRpRHp3aFN0enRkQTJMSnFwcnY3WFZBS3RzbHBhajNydGt6Q0hDMF83WmJVU0pyd3hxSm90bVk?oc=5",
+     "source": "The Boston Globe",
+     "published": "2026-12-19T15:20:24+00:00"
+    },
+    {
      "title": "Bruins prospect Vashek Blanar finds new path to North America after injury setback",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON0lnRzVYbTBmV25FQkN4NWVjaktiQW04cHI5MlFMaUZKaFI3Y0MzNDk5bTFZRDhrSThJZDloYXpvdkNRSWxuZi1MZDVLLTdjTW5YMzR6Y2dRR0lIUG14UVk2THhFQ29mdEdrU2xUanAtQUstMUdfcmZWTXExcEVpdHFSRmxTNGJkb0cwX0ZBRnRVQ1VPbmFNRERfMTBWQ2dCamwyME9vTWl6WkRX?oc=5",
      "source": "Causeway Crowd",
      "published": "2026-12-19T15:15:00+00:00"
-    },
-    {
-     "title": "Bruins Face NHL Superstar Who Has Been Nearly Unbeatable Since Trade",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWFlKMUxpY3ltM0gzNEtpZE9tRTBsN0FJN3NNaWJnb0l0dnE2Zl9Sa1BlbDNuY3hDZ0dQUy1FMkVOMDN3YUlCaDM5VE5JMmNVSUd6T1oyT3A4S19mbTU2Rk9hVjVXakVrWlkzRFdLclVkUGhSRGx5aG9SazFMX2VlZjVIWGpScHU1SmFkNTl3?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-19T15:14:29+00:00"
-    },
-    {
-     "title": "Bruins Face NHL Superstar Who Has Been Nearly Unbeatable Since Trade",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZlAwTF9Ea0tWelFYMllubC0zaWZGMkR0emtWcDQyX2d3VGsySGFMLVFuMkprQnB2RV9XWHVqZUdXVWFpSmtOU19meGRVZlhNQjZDTzc3OHBOaWtZSlpNUmhOaGprbjZlZERDVWtIbk5CdDA4VnpWUjNfR09EYXpkcEFSU2U4bUJYMG9vbGMzeWRrWVZLa1A0d0NSRXVONHR6TEF4c3FMOFY5QTZ6elRScjFIX19kVDR2Q2MtdDl0bFY?oc=5",
-     "source": "NESN",
-     "published": "2026-12-19T15:14:29+00:00"
     }
    ]
   },
@@ -91,9 +91,15 @@
    "label": "Spurs",
    "items": [
     {
+     "title": "Norman Powell's late-game heroics propels Bulls over Spurs 111-107",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNXRfZlVQTEl2S1lWYTU1Z3pfN1BvSnhvZ2VId1RvbWVwZC1EWVVuVjZmNmJNVkJmNkRnZ2xSY05DTE14eWRfNHYwR0pWaXoxczZ5eEpTNlVTelFpMkZLYnUzYVRuWElkTTQyYWVhYk5FcTRqUF9NR1VUbGVJV0RXY1d4WTdReWhIUF9PMmx2RG91NHEwLWk4QTRvazA?oc=5",
+     "source": "NBA.com",
+     "published": "2026-12-19T15:53:59+00:00"
+    },
+    {
      "title": "Victor Wembanyama Shares Blunt Message After Spurs\u2019 Loss to Bulls",
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV1FibG1aZU9leW1SNzZycEFTSnRjazJFZGhXZElQbUZxdWdMaVdvV3JtTGJOMTU5Z0lWVlJVOEEzZTZfa1ZlaHpUdC1hTjMwOXZiczlhb3JONXdVLUxMLW9vWW9lQkE5dXUyalc5LWlvVVQtVjlFcG9uclYwTTlmeUstWjcwRHNSRmxINDFhbjVGTGNu?oc=5",
-     "source": "heavy.com",
+     "source": "Heavy.com",
      "published": "2026-12-19T15:31:01+00:00"
     },
     {
@@ -101,18 +107,18 @@
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMFh4ckJ3V0VOWnNIS2hHOE00dHhFb3BIUXExSzZ6NDk4Qy0zNWM3dEhWeXFXcVF4UDlBOFBFSGdvVjV6dUEwY1FmNnd0VFpaNDdqZnNncU5ITXJ3X0drMGI4OTN6NjR6YWFsbWdIOF9HcUJnS0JuWWd5WnZSQmxhamJDMFA2Y0FTWno0OVRCQkVfSnREQ1BfMVFuQ0JTcmxxY2ViU3huY0JFdjRaR0Y5cHVzMTc?oc=5",
      "source": "WOAI",
      "published": "2026-12-19T14:48:26+00:00"
-    },
-    {
-     "title": "NBA Superstar Confesses to 'Underestimating' the Chicago Bulls in Loss",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON21LOElELXB0cDZFUzFfRFB0TEpBdUVaVDZsUGpuT3dIejFWZTQ0NTBqdkJwVzE0ZFFSWVVCUlZ1UDVQaE42VW5jUFJZNVJqNzRhOG1nT0ZrRmlPbWEtZ2QyME1zSzdHTXFoUmloVC1ITnR3Wm1zTkVBQ0hnRlBSZUtsM09nanlEazFZdUlMdmlVN2dFUVpSZFJIR2gyS0NOTnc?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-19T14:30:30+00:00"
     }
    ]
   },
   {
    "label": "Cowboys",
    "items": [
+    {
+     "title": "George Pickens Tipped to Join NFL Team That is \u2018Best Fit For Him\u2019 if He Leaves Dallas Cowboys",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQXBrN0tBNlAybllqbWNHMjN5aU1IMU1zWllWa0VOZm5rRFJRTFBabFRHdXZqS2pab0NmZFlheEpsWVZSaWd2WHRfUFVIY1l5b3h0X2dJZlByY2lma0NBLWZqcDlWSnROaEh0V1FxYlloby14azlieHZ2U1M5dTVjTXRESW52M09na3NJNGxTUEdXWWhBMC1BbFpXR0hqb0hR?oc=5",
+     "source": "GiveMeSport",
+     "published": "2026-12-19T15:52:54+00:00"
+    },
     {
      "title": "Cowboys CB Joey Porter Jr. Named Among Free Agents With Most to Gain",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQazlYd0ZqbzJsaF9FaVlkN2tBcXBOeWFUZkRjdHV3X3Vtemsyb0dPMUx1ZVBGLUtFVlBNb0tOR2tnWGFKTEROaDdvMjNKeVBLR2ViX3NXMzdYb3hPU2NqTUk0cTVsZ3pfQndnY00tYTNIWlc3QmZrZVBZRjNnOXNQNlVaZ3lHNElTRGJKVEl2dkRYRzliRHhSODVwTQ?oc=5",
@@ -124,18 +130,18 @@
      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbUcxc3BQS3FWeDhnLTV0ZlFaS3hQMGVNMVNILW1EYmR1X2txdnNRSUJXVXZNWWsybXUwcDRqVFZ3WnFOejlGNmR6R1JhNHdqSktZdzN4QUswWFRiMEhLMk5uQlpfdVEwV3R5TFdwNURyRExWYUdkTmxIdWdySEl5emc0enFoVGhObHFPNGRiWVczVGJ4N1duMUx2ZmVJSTBuaUh5VGZLeXVZMjltVlNQbkx2ZDVpYWdoMVFQQndDNU1YTGdvdjVRSkhlS2w2RHBQc2N2TnF4eFpXVTRxblBkTkFHWGhwZDY1a1l3X3lSRGx6azdFb2w4ZkktMHJOWVYyQWszbQ?oc=5",
      "source": "A to Z Sports",
      "published": "2026-12-19T15:15:23+00:00"
-    },
-    {
-     "title": "How To Watch Ex-Cowboys QB Joe Milton III Face Seahawks Saturday",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaXNuaWJRaFRoOUZxUXRfMXozMWVJajlZOERibjRBa3JyakJtYldxajBKWE80dUdkWnFXS1V1ZVlyVWx1MXpjZGxBUFZZQXc3cWltcUJsbjJaSlN3Qi1FRTRUZ1hpT3hudWVEZEFHRHlCQURYV3N3elZVSWJyODJUTEpRenNzZ0xKR2NjTlM3U1NtZk5hbVREWg?oc=5",
-     "source": "Dallas Hoops Journal",
-     "published": "2026-12-19T15:13:53+00:00"
     }
    ]
   },
   {
    "label": "Notre Dame",
    "items": [
+    {
+     "title": "Texas QB Arch Manning Gets Clear Advice From Daniel Jeremiah",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYjBfczY2VVVwZlc3MzU3QmpHUXpwSjNKb2h6SWtlcFF0Qjk4V1dCc29IanQ4QTZLSkFCYURIa0dYVGlmRGJ4MGtDV2ZjSmxJb2dqaExVQWNXNVgzTDljV01VczFvQlVVQjhGU0ZRTEVaeThIdjNUV29VaEZqSTJpcm5fbEFyeGRILWJEMjlCVVp3aldIVU4xSm1rWUYzb1prSE1LOUNtMEI?oc=5",
+     "source": "Dallas Hoops Journal",
+     "published": "2026-12-19T15:51:17+00:00"
+    },
     {
      "title": "Lucky Charms: Singer\u2019s thoughts on latest Notre Dame recruiting developments",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUlhYazl2MG9IWGdUVnpNUUtHczV3V1ZSUi1Ccl92dlY4dDZDUDlkSzExc3M5TmhTYXZxaVlLbVRETE1zTmM1Z05vRXMtZjVpaFZ6aXBsdHZ0Uks0QjZOMkFjZFg0NmlFQzhaaGtDTmhHV3NhcTl0M3JBSnVyMXEzaERFUkExVFBLMG10VVdsTUdCNWZvU2NsYmRNdmNvNWVGbjJDN2o4VmtWUzdYTG1tVmgzYTRJZmVsWU9kb0NCRGxyTnZMb1E?oc=5",
@@ -147,12 +153,6 @@
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdlFmQkpPbERuREsxYi1JNFR5UGdwTE5iLTBaR2xKNndaN0M2RmY5ZnBacDZoczBocTd4WUpWR0plLUxKVW43a0x1UC1PUzNNVHhVQU8zZnpQTHFtZUhsVHpfYXVBa1Ywd3FneThEMkV0RV9ZTV83bTNXRTY2R0V1SFNER1pSaUpVTFdHdVRQUFhzcnBJdWZfTUVCbDEtdw?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-19T14:46:41+00:00"
-    },
-    {
-     "title": "Notre Dame\u2019s Leonard Moore shares rare feat with HOF cornerback",
-     "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPUUVhcHZCenQyRjhHcmhkeU5fZHA5SFNDTVVpNV9FSHJtWWtoeFlKV19zNEo5MEhjLXFVcDk2RHFMNWZMdnYwSFlyNTJDdmtNSVE1d0lyVUxSaVdCMFl5RExQTHlpNXlZVUZEdTAxeXlCRnZtUHVMT29vUEhLS3Fhd3FNcTZ1VngxU2g1bnByOE5kUk9JU0ZwV2xCQlJVY0RSQjJMWTUwX1ppeDM0ZU0wQzdsNnYyMVBlYnVrdlNlTnZuMU9lUGV2Qmc4ZzEwNjNxeVRFaWRyNnN0blltdkZXXy11Q1pKNmUyaFZDOG5UNndNTWhMeWw4M0hjSkxNRWJJbnY5WGVyWkdBaTB2a0wxTVpSUHlLNGFCS0k4R3ZVaVh6c1VfUWtoTm9CMA?oc=5",
-     "source": "Fighting Irish Wire",
-     "published": "2026-12-19T14:46:00+00:00"
     }
    ]
   },
@@ -219,6 +219,12 @@
    "label": "Collectibles",
    "items": [
     {
+     "title": "Hot Toys Unleashes a Badass SPIDER-MAN 3 Venomized Spider-Man Figure",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTjhzU3lHS0xrZ2xUNF9aSDlmcUJicGw4UlJKZExBaEFOSEFSeFZjVmJFbDZuUW1KVTVVTjdYYzQ5NnQydTZiaDM1Mk1OWHRycURnOU1Va2ltOWowUHNmOHg4aDVnS0g5NjJoY3U3R3RDb3hYQzR2MVdCd3V0Zm5VaDBxbEFwMUZTaTZxZDUyTmgzWVdJWWZRT2Nwd2Y?oc=5",
+     "source": "GeekTyrant",
+     "published": "2026-12-19T15:32:00+00:00"
+    },
+    {
      "title": "Jon \"Dutch\" Vander Takes Flight for Star Wars: The Black Series",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYWdMUUJ2ZlZvU2Z3TjRLa0swTkEwVklFbmdUem93QmxKUmQ5RjhDX1J1Y2o3TjNVZFpTRDhRdVJvRXBSLTViT19wdEdmQ29vX0dldk9fUF9tTkxuNmJvWHpaY3pmWkEzSFduVlB1aWFDem1KN0V5UUZMN3d2ZFFXcDlmYndhU3ZUNU8xMXhRNFA5YU13SzdYMnhyVld6MWVx?oc=5",
      "source": "Bleeding Cool News",
@@ -229,12 +235,6 @@
      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdGt2aXc4UHhjVnNLTVAzbXU3eThocW5qeU5ONVBsX0RJVV9yM09DeVhsVGVYVDFzeW0yYlN6Rzg4Z1BCa1FjY2E1TU9YM0VmcUt1Qko0STBFRGNwbjVUTjZfRVJUQlFWZzFEdVFDbmFSaDlEMUt2dDhhR3Y5Tk1CMUkzS1Q2X0thSlV0TTc0VGhadmdSRmUyLVJ3THhVaDNKTVh4RVBKVmFNZHBxZWI1WDNKbUVpbGRpUS1SeElEQnJDV29VWktnV3MzWQ?oc=5",
      "source": "Inside the Magic",
      "published": "2026-12-19T12:57:58+00:00"
-    },
-    {
-     "title": "This Set of Teen Titans Action Figures Should Be a Holy Grail, But There\u2019s a Major Catch",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeWV1OWhZc1lZUjVTeHN5bzFsa2dsUEFTbFFvQS1ITTVvTXhtQXVrMUkxejFwbENSc1VtOGtDREZxTEdiLUdsdE5Wdm5PamwtR01wWWxRaElvV0UtVXNGbXZudjhnaUl3b1BCR3NZcXJfSVY1U2VfMnZsWFRCaXlCeXdkVXl1SGhQNVZfZkhCSHZOYmNSOGd5cExVekZHN2ZQWm9Mc1l5Uk5raGdzTzU5UHdFUGNNaTlXLW9GS0N4VGxTdTlaa2c?oc=5",
-     "source": "ComicBook.com",
-     "published": "2026-12-19T01:13:00+00:00"
     }
    ]
   }
@@ -584,6 +584,12 @@
      "published": "2026-12-19T15:29:51+00:00"
     },
     {
+     "title": "Rory McIlroy Hints at Major Career Move After LIV Golf Collapse",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVG0tNVlEVjllQTNXSzVnY3pQbmtIWm5zcFFXNkFnNmR6RXhLTjZFMV9ZNTJ1VW1jMlNyQ1QzdG5OdXVNY3Z6MkgyNDhoZzh5eERYVWpKZWZOa1JDTHU4RHFsYk9NN0hEWkdxcUZJQjMwOE5oSHZFUHRFN1A4SlJLQzRKTUF1ZTRlTnQxRDRR?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-19T15:25:52+00:00"
+    },
+    {
      "title": "Brooks Koepka reveals real reason why he fell out of love with golf at the end of his time with LIV",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcUlsODh6ejZfano2TloyUzFKRGNHR0dTSVdxdjU2a2owWWJ4RGVCcHRZcXNCelVfbTk0dm1YaUl5cnJqSFVIWWcxcS1oZ0kweW8yblh0RVNkeW1VOERkWEQ1R2F3SnZKRUQ1UzhWRGppbk83X1RCQlNobVB1WnF5RmNFTnFjaHZtaGptTFlhSW0?oc=5",
      "source": "Yahoo Sports",
@@ -594,12 +600,6 @@
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONk1rZFV1Y0FCajQtcUlFVmVxdzZyTTF2RC1EeFFnZkhuVllhVHVQYW4zcmNjekpHMGhYWThzTG9XUmhnUlRsMmtIeDFaNnA2aE5MZVcwWS15UXVEdnhkRF9EdXJTZFRNQnI0QVNsa25qbzJ5bFRtYmJJSmdWa2Z6bmoxWHVHVm52TjJ4Z1JBcENiazNhMW85SFFkNS1KYkZLcWpjVWhzTHhCNkdoSHpDTnNiSnJRR0ppRjZEd0dKdEJaZF9fUlR1YXhoQnpsblFETVJR?oc=5",
      "source": "The Golfing Gazette",
      "published": "2026-12-19T14:00:00+00:00"
-    },
-    {
-     "title": "Alex Fitzpatrick Rejects LIV Golf Offer to Pursue Major Titles",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OMnFsMVVVM3hKdWJySmVGRFZkMmdGUHpqQUJsS3ZqU0JPdVc3TDI1bk5USC1XU0pXZGM2Z2dWTGNXeFkzRmNEZm1jV3lObHhJZUwxejRsNTJSamJqS2NCQnlzVVBvZEN0?oc=5",
-     "source": "cwibc.co.id",
-     "published": "2026-12-19T13:37:05+00:00"
     }
    ]
   },
@@ -626,9 +626,9 @@
     },
     {
      "title": "Haotong Li becomes internet's favorite golfer with Optum Golf Games antics",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX1hINmlId2taNDZpMnRfemhxUFNKQnBlMHhDZEQ2YzRIQUgyeWcyb3hQZG1ZdGZUZW10bmhuYzNyNGNLNmNFOEJxU0RzZnU0dnZsS2FENWdWSWx2WTgxRk5qZWY1eDVyMVZHLXBfOXlHN1UyRzdDeG5kd1Q3a253U0lNTWRiMU5o?oc=5",
-     "source": "AOL.com",
-     "published": "2026-12-17T10:21:01+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYWppcGlTSUo5RG5ubEpiRlZ6V3RPZ2g4WjFvTWlkUmtMYnV5czY0Q2tBTzJnT25PMjEwcjJpeFJxenU2c1BMTjRNQjVFM3JjVElGNUlmTE9YZmhFaXpFVnFRNmhzT3BMLXlUdzJ4SXBhZjEwQ0xqaEZZMGhoMWItejFmeVhhMlN4OWtmUzlTQWxMbERKQy1rUTdjcGtLX1VoR1BfaXpUb2d0MjdCZjBEd0pJOGFpVGdDdFNUSEM2cnNGNXNqTl9wNnh1cm9HWWUtNlE?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2026-12-17T10:29:52+00:00"
     }
    ]
   }
@@ -730,9 +730,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 47412.43,
-   "change": 1709.6018750000003,
-   "change_pct": 3.7406916489372075,
+   "price": 47167.07,
+   "change": 1464.2418749999997,
+   "change_pct": 3.2038320932682973,
    "currency": "USD",
    "spark": [
     59321.4219,
@@ -756,15 +756,15 @@
     43988.5391,
     44772.5352,
     45702.8281,
-    47412.4297
+    47167.0703
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1565.92,
-   "change": 51.12690917968757,
-   "change_pct": 3.375174437322037,
+   "price": 1561.24,
+   "change": 46.44690917968751,
+   "change_pct": 3.066221351361915,
    "currency": "USD",
    "spark": [
     1645.991,
@@ -788,15 +788,15 @@
     1358.8394,
     1435.2389,
     1514.7931,
-    1565.92
+    1561.24
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7995,
-   "change": 0.029506992816925037,
-   "change_pct": 3.832111790842459,
+   "price": 0.7966,
+   "change": 0.026606992816925024,
+   "change_pct": 3.4554849938525347,
    "currency": "USD",
    "spark": [
     0.939,
@@ -820,15 +820,15 @@
     0.7331,
     0.761,
     0.77,
-    0.7995
+    0.7966
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 60.55,
-   "change": 2.856377410888669,
-   "change_pct": 4.950941339273365,
+   "price": 60.22,
+   "change": 2.5263774108886707,
+   "change_pct": 4.378954375739756,
    "currency": "USD",
    "spark": [
     70.4583,
@@ -852,7 +852,7 @@
     54.1541,
     55.9877,
     57.6936,
-    60.55
+    60.22
    ]
   }
  ]
