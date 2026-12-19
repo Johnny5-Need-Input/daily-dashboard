@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-19T05:35:27+00:00",
+ "generated": "2026-12-19T06:07:25+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-19T05:35:27+00:00",
+  "updated": "2026-12-19T06:07:25+00:00",
   "state": {
    "regular": 2.9417,
    "midgrade": 3.478,
@@ -19,9 +19,9 @@
    "week_ago_regular": 2.8962
   },
   "history": {
-   "days": 2,
-   "avg_30": 2.945,
-   "avg_7": 2.945,
+   "days": 3,
+   "avg_30": 2.941,
+   "avg_7": 2.941,
    "min": 2.932,
    "max": 2.958,
    "series": [
@@ -32,6 +32,10 @@
     {
      "d": "2026-12-18",
      "v": 2.932
+    },
+    {
+     "d": "2026-12-19",
+     "v": 2.932
     }
    ]
   }
@@ -41,22 +45,22 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "3 Takeaways as \"drowsy\" Spurs lose to Bulls",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS29seVhHY0k5N2xQaGthNlI5NTRtTUo0UFZ5cFJJMFVyX0FGZzJJZGFLUjM5Q3RlNmtaZm54bTJSd2lNTTFhVEU0dXdDN0RLY1F2bXJvdmhPc1dhZ2E1OGJBWXFnRFU2OXdYMjVUU1l3N3BCYTJQYUFqc3NNWVh3dGNpYUlfdkxhTllHM21UTDZJUFFZdkgzRlgxVEc5Zw?oc=5",
+     "source": "San Antonio Express-News",
+     "published": "2026-12-19T05:44:21+00:00"
+    },
+    {
+     "title": "Josh Giddey records triple-double vs. San Antonio",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcXVjTmdyZXpSdjFQWjhXNExZOXo1Yl85dkJrX3FKbTdrWDJHY0RwRzlRZ0dqNmlVQ2hMbWRSYU1QbmlCNm85OXdfMF9jU2pKcGhxa2VBMDhIVTNTSmhqMUZCdzZ4TlZrdVdETTlQUHRNYUpQTHFtYnl4X3ZPUU9SSGpaT1ZOTUhORmVDTFp3TkNhMEJnZVI4anZ3TDc2Wl9LTHlpQmdRS3NjNjRld1d2c1FDTDNKUFk?oc=5",
+     "source": "NBC Sports",
+     "published": "2026-12-19T05:40:30+00:00"
+    },
+    {
      "title": "MISSING TEEN: 15-year-old Christi Cano last seen on Tuesday",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZE9VNlc3S1lSUFg0LTlNcGNJRXVudEdwajVYcXQ1QmFDa3NIeDR4b3MwdlZhNHpmQ09aNFVkUV8tYzRUeGpRZEpMNzJ4QUV6NGNHY05zLUhpM0h2b0lZTHVITFpjNXl6SjFMNFRGMm9xY2Q2bjhRQ0wyNE01dVlyVVBIUzltdXVSdjBkeEVaNVRaVFUta19BanFOZ3BFdw?oc=5",
      "source": "WOAI",
      "published": "2026-12-19T04:48:49+00:00"
-    },
-    {
-     "title": "Residents call for stronger safety measures after hit-and-run in East Side neighborhood",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa2E1NDVwd3N5X190TDdheFpQWFNpUlAxRHBvSTVWUTlxSm5CUjdOd2VTUHZtQ0h1Q1Z5Tnh3TlZfSTBLZE44Z01ycW1OUjIwTHZQWUQxN3BicmdvdUJ4ZU9ZdFoxZHRZcGRQQWR6X0x2M2JFUjBKNHBqa2J3RDF5Mi1ILUZJWDRuRTlaUDJidFozWVAzbUcya3VRWWxDa0hWSWRnUVI5Q1dWdnBzRnk1Y0dKMHphWncxRFJoOXZFVUR2b3hFOXNZUUFIMA?oc=5",
-     "source": "KSAT",
-     "published": "2026-12-19T04:46:58+00:00"
-    },
-    {
-     "title": "Chance for rain in San Antonio before a chilly Christmas | KENS 5 Weather Impact Forecast",
-     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVUZXZWZwa3FSUnlSa013cVlMRHJEbTFnUVN1ZlBqUGF6Z3lIc29jWVdCVG9EcGhXa2REU3h6Q1FhTTFzcG9ScFVhRERhOTM2aFBza3JCeFNtTlJsS1BYb2NjQnBUMUMwejY2SXA4cUp5MVg4aTV2SzJUdXRlVDgzaFc0UXdzY2xVMFhSQUtiV01nMENxVkxNXzJMcElmLUJwMFZMSFphUGY3dHdGY3RHQTdwMnBtWTF3OVZOX0xZYVh2WlFvNHRGUkN0SEcxY0ZDVlpaaW9wZGtKUHRJeG5iSHRFWWtWOTZqWUpHZ1Q4cnRTWGdTb1JJ?oc=5",
-     "source": "kens5.com",
-     "published": "2026-12-19T04:33:54+00:00"
     }
    ]
   },
@@ -77,9 +81,9 @@
     },
     {
      "title": "NHL Trade Rumors: Bruins' Pavel Zacha Suddenly Linked To Rival",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOckRBSDdwRjJWd0ZpWFgyTS1URXNDRVpTSWFpeFozam1WSEZhTFFzOEpMSy1VaG1kdGV1S3JheUlMWUk4aDRIZmhReEJUOUpkZTRSR2ZkREF3UkRXc0c5ZW5wS2xENk9vQ0NzZTE0OVVxSUNTaEFjY1IxeEJQei1IdTFDRS03QjBCVUg0dlVjaGVKZzJUSEtwSkwzNkpIT1BZZnp4R3Z5YkZrOTFheE5qaXVmRk5YTE0?oc=5",
-     "source": "The Hockey News",
-     "published": "2026-12-19T03:44:12+00:00"
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdE82cGIwQzl5elNyYnluQWQwY3k5UzU3aG9SNnR5UFR4bnp3UFFoaDlwNkR5eE90TUp5c05CcnM3ZVlWUFNldnJid1NSUkR5ZC1LVzZWaGszaUhKcDI1Q0FuS3lnVFU0OXdrTDhsTkRNY0YzMGI1dFowV2s3Yk51TWN6SQ?oc=5",
+     "source": "Yahoo",
+     "published": "2026-12-19T03:25:00+00:00"
     }
    ]
   },
@@ -87,22 +91,22 @@
    "label": "Spurs",
    "items": [
     {
-     "title": "Chicago Bulls Upset Top-Ranked Spurs On Road, Powell Hits Winning Three",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd1laejVTVjVyU0d3TG9GclV3eEFWNnBpRjZqd3hrVGt2U1c2bHJuUWVtTHhIVmlVX0lvMjFpcnhDQkdCa0RhVmdwdUtrVFBXSmRLa29qUVhJQVZGUDdRVEl1RV9pUHdkLVJyM0hIWmEzbF9CX1VZUkdKdkZ1WmRkUjlwRVVkNkYzZERBQ0puVkNfZXZhYXk2RjZBS1dUWmtUTjh5Q2x4aVVIMThWVk1HYUVHY1YyVG5iTEE?oc=5",
-     "source": "roundtable.io",
-     "published": "2026-12-19T05:09:54+00:00"
+     "title": "Chicago Bulls stun NBA-best San Antonio Spurs for 8th win in 11 games. Takeaways from the 111-107 road upset.",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWnk5Vm5Td0FrV053UEhvUzZ4R1dOeVc1UXNTeVlkYTJUUDhUSW9TX0hUb2VUeTZKYWFNS3hwUDI3cnR0cE14SldxMHlZWXZBR25JakF4NktaOVY0ZVZ2bmpvNGZESV9wZGxkTWE5SDZjTml2bHN6anNiWG05d1JXN29oUHpFQjA?oc=5",
+     "source": "Chicago Tribune",
+     "published": "2026-12-19T06:01:21+00:00"
     },
     {
-     "title": "Bulls Spurs Basketball",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOenlLdnFkeTFxRHgtejZPRG1jbGJScHMyaDdPQk9BOGREbFVIX0dteVNacDMwaGVWamRvZU85Wk43aTJqWHNtcWlPMXBKZjdUQzMwSDBBbUFKZFc3eDZpRnMteXFqc2k3aTdLUU5IOTFCSDJNWkpCMFdPRkc2b2IxRS1ZNnpBOWZQbWxzYkFkb0IzZEVIX01tNGl1ZVV5RWN5SmdBVVFYTDJDQ0dpTndMTVlzallKVHlhbi1fSA?oc=5",
-     "source": "itemonline.com",
-     "published": "2026-12-19T04:56:59+00:00"
+     "title": "Victor Wembanyama records 28/13/3/1/5 line vs. CHI",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZGFxWUJQQThvVVhhdnhEcnY5RFdTMzY1eC1uaXJkMERub3JBYTc4MGxYbUtuRFNNSUx6dTFJeTczaGVxbkVhSmFxMEh0UjZDUjlHTE1BdlpHZGhxQnhSQkFhUU1lRlVTT3RiVnVuU05KdmpqNHByNnlyQzBoVjk0NHd5UDh5X0VWQnpLbUNtRVpqWHoxUWd1bTBqSFh5NFZrVzFSbHZtWlVDSDdNWFBfQnZBMXBfWDZI?oc=5",
+     "source": "NBC Sports",
+     "published": "2026-12-19T06:00:11+00:00"
     },
     {
-     "title": "Chicago Bulls vs. San Antonio Spurs: Game Highlights",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03UWljelE2TUNxb0tYVnVyLWtlbzF3SEJpSUh4ejhVbE01RW0xNzhFanRXYU1MRk9VOUJkblZmX2NwUlBtVF9PVTg0OVVSblJybG51aUR3TG9hRVVDNHlvbUpHSmtGUVNXQmZhWQ?oc=5",
-     "source": "ESPN India",
-     "published": "2026-12-19T04:42:03+00:00"
+     "title": "Bulls beat Spurs 111-107 behind Powell's 24 to end San Antonio's six-game streak",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTWpsSHRMSUxtWVRQUXBWVFI5aU5BTUx5RVg2N1FXbnN2TXlqV1JRZGJCMmM1VUxVb0RwMW5pQWJtWExMWWFiZVhCa1g4Q196R2VPYklsZkdlVUxpRktQWXdvTHd2T2ticDRSNURMNGZ1VTNvdW4yX1FlZnoybEdXclBKZUNvUk5FMFBSNHo0clBLNkoyeTF2LS1TbVl4NW5RTHhyS2R5WVl0aG5L?oc=5",
+     "source": "Geo News",
+     "published": "2026-12-19T05:57:00+00:00"
     }
    ]
   },
@@ -116,16 +120,16 @@
      "published": "2026-12-19T05:24:24+00:00"
     },
     {
+     "title": "Cowboys Legend Dez Bryant Breaks Down Charlie Becker",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc1lQVk0zVWFvSlgwRE13T2hXWXp5VFJpMTR6RU9jaFJqaktjZGJCM1o2eFhnR0hKbDZXazF1VnBpNTNmbnk4ZTNnRUVRVzRSa2hLa0RYSThqWlcwUWJNSFhaS1pZd3oyN1o2bTdLc0VjMlA5dk5FMnZod2xJbXJzdjJ1TnZVZTBjZHc?oc=5",
+     "source": "Dallas Hoops Journal",
+     "published": "2026-12-19T04:02:40+00:00"
+    },
+    {
      "title": "Stephen Jones Shares Family UIL Memories at AT&T Stadium",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlJubGpBMjhvd0o4WlRHbl90WmFoYnA3OVhPU1N4YmlCQmxqb0VjWE9PVzFmVHNaODdtSkxsdUVLWFUwOW5UWUd3anA0ZEFYWFVabGd1VmVVTkg5aEt6Y0N5SGJvUTVLUDk1cUc5MXhqNUx6WmxfamM3QVNVUHBJWmNEWVBGV2t6RFE?oc=5",
      "source": "Dallas Hoops Journal",
      "published": "2026-12-19T02:28:22+00:00"
-    },
-    {
-     "title": "Stephen Jones Responds to Cowboys Front Office Criticism",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONU5WeDdOX3ZhNEVCaUxLWk5FTWVydHRfblBIaTJIMUZaeHhzVTFnQlRpYzNaeEVPdzNWSmxMM0xUVzI2TVpPc1N0V29PS1hCRHVyb3hLZnhMRXFmeUlpcXZFZ2h5SS1ubTRFOEpXaWJoaXlLV19VUTVlQzJrTXdvLUViU29iRWRJaXc?oc=5",
-     "source": "Dallas Hoops Journal",
-     "published": "2026-12-19T02:28:16+00:00"
     }
    ]
   },
@@ -156,22 +160,22 @@
    "label": "Golf",
    "items": [
     {
+     "title": "Patrick Reed to Make PGA Tour Return at The American Express",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQODdBUnJ6ZWR0OWZWZG5HNUswT0FoU3pQVTEyVEFCaDJqNzlkYTA0b3ZiRklNLTlkZlNUU21sc0VoYU4tQlVmS2g1REJPM0l4Qk9LTzZzbVdMQVFYOWR3anNLUThlajM3QlBtX3NPcExScXBUTDh3ZDJKa19rTWs5MkVJVng?oc=5",
+     "source": "On Tap Sports Net",
+     "published": "2026-12-19T05:49:13+00:00"
+    },
+    {
+     "title": "Nine years in the making, Bob Koepka finally gets his PNC Championship moment with Brooks",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZGZxR3htNVFYcldoemtrS1lNTW05VnRES2hJMWRIZ254UTY1N1hNaC1lZmN1THdPVkNwMGNORkMyWmN6bU9WYmNvQTBWdVF5RWNnYTYyVUZMN0NJSWtBR3RxSGxLSXlVOXlZUE1NTC1TUk1XLVJKc2V5QmVibXlwakRKbUtGZjZCaWZMSElXT01ueFBndk9zOTJ3a3ZyYko4ZUNtVE55bjZKWl9zcE9vSURaYXpxUVFxeTF4RUdOeVhzRjNoQlpkYlFNM2s2b0VOb1R4YjB0QjI5OGVycUE?oc=5",
+     "source": "Golfweek",
+     "published": "2026-12-19T03:45:00+00:00"
+    },
+    {
      "title": "PNC Championship 2026: Teams, format and how to watch",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaThMUERKaUJXNjhkLWxrY2lWc1I2UUJRRzlkZUZiZDVkX0h0THNJR2lGUUtCQklTb3RQZVJtMUhDS1JHaFRZa0NTdF9nOXM2UUVDcTVfWXBoanNiazZ5cUlYOUpCcndvOVlwWWhPYjVPSmwyX29oUkMyTUJDOWtOdnRuNWR4N0pTbkpQQ0VBUnpLVVl2VktqNTNydEVUTDNDVFpFWHFB?oc=5",
      "source": "Golf Channel",
      "published": "2026-12-19T02:48:16+00:00"
-    },
-    {
-     "title": "Scottie Scheffler is PGA Tour Player of the Year",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVldiOUE0TnJCbDlNa2g4NHN0cEVNUnpSVVNfenBUUUh1QU82b1hPaXdOTG5sN1pyeW5aRnBldEJNWkZYWEJxZ2RRdXR5REl0TjhtSUswXzkxb0swM1FNWUpmeTBpem1QZFhnSWJPcnhwYXVDdGJOTF9tYVpDQjhGNzNNbVBRYXJBWEFPVHQzQ1UtQnNFSG14djlvUDZtWmhQNjlCV1FB?oc=5",
-     "source": "Tennis World USA",
-     "published": "2026-12-19T02:40:14+00:00"
-    },
-    {
-     "title": "2027 The Amundi Evian Championship Leaderboard",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoSDZYX2NDVE9UNjQyZERTNk15SFlHR2tBdENRWDRwRlU0ZHdIb1VfSHU4SFlUWmNUWDVhZ2RKQnRQTVNCd0dFZENKRzBINTRLTVU4NDdhSEZmZEQwRFc5YjlPbktjUUM2bzBlUg?oc=5",
-     "source": "ESPN",
-     "published": "2026-12-19T00:30:32+00:00"
     }
    ]
   }
@@ -203,6 +207,12 @@
   {
    "label": "NECA reveals",
    "items": [
+    {
+     "title": "Roboto MOTU Core Celebration 4-Pack Prototype Test Shots Discovered",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTkttVjVnMkp5bkdXeXJSVWZjUFljZXdCaXdvSHlJbkJIMDRPV2t2NHlpWF9senJZTVhWWGdlQ1hGZTlQSVJSNk1FYk1CWnZEYnVCU0wtY2RRekMydjlqZWZBR09QcVhqeG9BMF9qNWt0Z3BadjdSYnRJaDFjcGNhRmtHTkdTU3Z4elBGeWJzRHp1TW1x?oc=5",
+     "source": "Toy Habits",
+     "published": "2026-12-17T23:55:59+00:00"
+    },
     {
      "title": "NECA Reveals Ultimate Buddy the Unicorn 7-Inch Action Figure From the Horror Movie \"Buddy\"",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05T3lYVUpvbkR0QXFUYk9BV2xHTW1ZSnd6ZUhNQ3p6a0JIM1FVby1JalRwQU9XMG1mMWtMMDViX1dJSTF6X1V1WUpvZGtvLUVr?oc=5",
@@ -574,6 +584,12 @@
    "label": "Golf",
    "items": [
     {
+     "title": "Patrick Reed to Make PGA Tour Return at The American Express",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQODdBUnJ6ZWR0OWZWZG5HNUswT0FoU3pQVTEyVEFCaDJqNzlkYTA0b3ZiRklNLTlkZlNUU21sc0VoYU4tQlVmS2g1REJPM0l4Qk9LTzZzbVdMQVFYOWR3anNLUThlajM3QlBtX3NPcExScXBUTDh3ZDJKa19rTWs5MkVJVng?oc=5",
+     "source": "On Tap Sports Net",
+     "published": "2026-12-19T05:49:13+00:00"
+    },
+    {
      "title": "PNC Championship 2026: Teams, format and how to watch",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaThMUERKaUJXNjhkLWxrY2lWc1I2UUJRRzlkZUZiZDVkX0h0THNJR2lGUUtCQklTb3RQZVJtMUhDS1JHaFRZa0NTdF9nOXM2UUVDcTVfWXBoanNiazZ5cUlYOUpCcndvOVlwWWhPYjVPSmwyX29oUkMyTUJDOWtOdnRuNWR4N0pTbkpQQ0VBUnpLVVl2VktqNTNydEVUTDNDVFpFWHFB?oc=5",
      "source": "Golf Channel",
@@ -588,12 +604,6 @@
     {
      "title": "How a humble golf towel turned Jani-King into a PGA Tour icon",
      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb0hGTTMySEZqTW44OThtMnNfekYzU1BmLVE4ZDBJd29wRHB3clNZSjZlX2tfcXRmRUZmZ2tzMGplblkzMVplT1RmQUJpUkpEU3BrYXBwUHhUVzhsWFBIS2tPaHlXam1QVHdJdzQ2cDhHWXdmcF9VdGIxLTVIV0hJbnVOQVpnamQyZHRfR09SRDl2N1V5VWc1al93bDVGNVBuWU9tNDJEbEx5MVYweEgwZzVwLTBnT3RRd1BFQVF1ZUhCUGVMeWJhU0hnMGROUQ?oc=5",
-     "source": "Golfweek",
-     "published": "2026-12-18T21:26:00+00:00"
-    },
-    {
-     "title": "Brian Rolapp needs to balance promises with practicalities, and it will end his honeymoon period | Opinion",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZnR6UEpCdV9yaldoaEpDMnFBMUxSa21paHZ6VmZxX0FuMVc5cUxCVkZFS0hZd2ZmVDRJc3dnZTZNcGU0dXZxRXlDY3lYaVRPdTVUNnpWVWdqb3Y5SU92SmJva0dXZTN0VWZDSVhXMDdzQ3FvUU5ScmU3dWJCM1NhY0RiUWJwSWxNWUtEcWpsV0Rhd1E0MGVPTzl2dWtJMXJMNWg4NGx3akotQ0Jpdms3cUNrQUVyYm9NLWJCd0dGeThUcnJTMlZVNlZ5YzN3UUwxWVpoSDV2aw?oc=5",
      "source": "Golfweek",
      "published": "2026-12-18T21:26:00+00:00"
     }
@@ -726,9 +736,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 46970.52,
-   "change": 2197.984843749997,
-   "change_pct": 4.909225792283889,
+   "price": 47055.0,
+   "change": 2282.46484375,
+   "change_pct": 5.097912896342615,
    "currency": "USD",
    "spark": [
     59866.3711,
@@ -752,15 +762,15 @@
     44234.3945,
     43988.5391,
     44772.5352,
-    46970.5195
+    47055.0
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1556.89,
-   "change": 121.6511083984376,
-   "change_pct": 8.476018111708838,
+   "price": 1567.36,
+   "change": 132.1211083984374,
+   "change_pct": 9.205513393732339,
    "currency": "USD",
    "spark": [
     1661.0833,
@@ -784,15 +794,15 @@
     1379.5851,
     1358.8394,
     1435.2389,
-    1556.89
+    1567.36
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7916,
-   "change": 0.030550014114379853,
-   "change_pct": 4.014192849478784,
+   "price": 0.7929,
+   "change": 0.03185001411437993,
+   "change_pct": 4.185009487559039,
    "currency": "USD",
    "spark": [
     0.948,
@@ -816,15 +826,15 @@
     0.7413,
     0.7331,
     0.761,
-    0.7916
+    0.7929
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 60.08,
-   "change": 4.0923062133789045,
-   "change_pct": 7.309295912375674,
+   "price": 60.21,
+   "change": 4.222306213378907,
+   "change_pct": 7.541489795008981,
    "currency": "USD",
    "spark": [
     71.5803,
@@ -848,7 +858,7 @@
     54.8685,
     54.1541,
     55.9877,
-    60.08
+    60.21
    ]
   }
  ]
