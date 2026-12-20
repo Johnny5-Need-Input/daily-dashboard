@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-20T00:50:02+00:00",
+ "generated": "2026-12-20T01:34:38+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-20T00:50:02+00:00",
+  "updated": "2026-12-20T01:34:39+00:00",
   "state": {
    "regular": 2.931,
    "midgrade": 3.4637,
@@ -45,6 +45,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "US Navy\u2019s Upgraded San Antonio-Class Ship Passes Sea Tests",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOHBtVGJ0SVJCQ3FCdG5CV1VKRFZRZ1N6T1pfU0ptUzI4UTBFdDY1RFlPcm1Vcl90YXdaNGxvZUpyeHNCcmRMY3o0aHN1VEZzRTVFX3pLMnNuWEJmTmZIdHpqcGk4dHlqLUZnY0VhdkdKYTZjQllKbll6emNUSy1HVmRlYUV4V1duZE5mTThoSW00X3FNRDJWanlaR1g?oc=5",
+     "source": "The Defense Post",
+     "published": "2026-12-20T01:10:02+00:00"
+    },
+    {
      "title": "Texas Hill Country ranked No. 1 in the US for new moving hotspots",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSHJQTjNEYVU4OHExR1BTZ21ZODJ3YUxaUGJyZjk2djFEQnZfN0dHUkZTbDRGUjFjdHhfaXJzdFRHYmp2cFZOWUZ3ZmJ6d29DdjJXb2c5X1VCUmNUZTFqeTRMWmFKbVQyVTFFOEwwRThWUnpDbjh1empiWXFiRE1uVGtidk96US1YMFktRUJJOA?oc=5",
      "source": "MySA",
@@ -55,12 +61,6 @@
      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNLWdzM1M1eXdxd2ZrYndpTFEwVmhDRzNQMEk5VW11NWZ2YmkxLWxVWTEtOTNJdk9xU2EwaHlJNzZ5UGg1b09EWVlBbzZ6RE5hTFlRanY4UUhtRUtBQURqWlRFZTFXLXpkNWFEQ2ktMEVzY0ZsTnByYmVRazFISEt6VTJ3TTF2Ri13a01OTWQ1RzVBTE5kUHZTWnZDTElsb0JSc2Y4RXR4SmQxVFhjMGJEd3ozMFZGWHAwMm1OazZBQWNoMkZPQklJRGMyWUFLQ3FtUlNyT2ZiMElXZ0R2Y2ZEMkYzYzlyMkxIb2Q1QTkxUXlUeEJqZkwyYUYxM0hCdjNQZzRFZ2tqM2hnSXpHekE?oc=5",
      "source": "KABB",
      "published": "2026-12-20T00:13:34+00:00"
-    },
-    {
-     "title": "Suspect accused of 'horrific abuse' that killed poodle mix arrested for animal cruelty",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQWdMQ1VOYkVMbTVZLTc5ZFVKaVR1QUFRdEx6UzlUcHpTMDdiR013WnRvWm5QRjF5RVowNU1UeElRS214dS1KQnNfS1l0X1R5MVZESU1mdnNGNEdWS045S3BvQmROUHdZQjMwVVMwNDFoWEU4UHpXNWJYNHotUnBWamVYaHllNnJlSktOeGdMYXRkSTUzNGFjVllCWnZVcUdQZFZaSEVNaG05X09qRUhXLVF0alVfNGRINUdIaFlOM05uSkk?oc=5",
-     "source": "KABB",
-     "published": "2026-12-20T00:13:33+00:00"
     }
    ]
   },
@@ -80,10 +80,10 @@
      "published": "2026-12-19T23:40:19+00:00"
     },
     {
-     "title": "Charlie McAvoy not at his best, but he gave the Bruins everything he had against Devils",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wUnJObW9JeVlDSi1pNlROSmxkSHB5N3h2Z2FSYTAweUhZNC16ZV9GYUhsdlNwQVVVeFdNMHpPQW9zeGJKY29xS0xRWk1tLXcwTjdzOC1QSHZRY3FhNFE1dnFjWHh4Q19OdllDMFJZRC12RmlTVHIw?oc=5",
+     "title": "Devil of a time: Bruins score first, but fall behind soon thereafter on way to fourth loss in five games",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZSFJRajdoaVFOUmN3NzMtdHI4TWZFM3BxZExqeXdGLV84NEdwY0Y0YTVKelFoZWk1RWRpeFhQaVNDamp2U1JZNURDb0VXQUs2TVVWWlh2akQ3R2ViSkRQNGotLU1OSWY0V1pqV1lfeEZXZ1JhbUNJV2ZkMA?oc=5",
      "source": "The Boston Globe",
-     "published": "2026-12-19T23:29:52+00:00"
+     "published": "2026-12-19T23:18:19+00:00"
     }
    ]
   },
@@ -91,22 +91,22 @@
    "label": "Spurs",
    "items": [
     {
-     "title": "Bulls vs. Mavericks (7:00 PM CT): Stats to Know, Starting Lineups, Long Injury Report",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUXA4Tlhva2d2d1hoZENrMDZjVUlCNzZfTzhWZUF3dUM2X2xPVWRhQ0FzMVhqZkUyX1FSU0JWdUVpNlF3LS1HRmVFVDFlRGVnMk5qRHFYZ205Qm1paVgxMU5YdEQyV1VjSW94VkZtc0VxU1c0Q2NZczNBMl9DQVNpa2FMUG8tVTY3TXF3UjVPd1hWcFlkSXo0R214R1MtckR6U2dwbm80bGVyeExRMUozNWZWOG1lekE?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2026-12-19T23:56:20+00:00"
-    },
-    {
-     "title": "Spurs 'Underestimated' the Bulls and is it Time to be Concerned About Three-Point Shooting?",
-     "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNelE1Wl9zRUE0Mm1oV2hiRzJQSnFpVUMzZTdQWVJzenBEb2RwT3lyT3A1eXd6MkFLOUpLTTBtOTkzX21TeFNXekRGM01yVTJTSy1PNVB4RjVGNHhDRlZVYXRrQVJfR0Z3WVRQQ2E3bXZFY2JMWFZOcDY2dFRxd3BWcFdIQUtkdml0RkRaRFFjbkdmME5wTDdrSndWUzdaMVo0WUktM25BTGR0V2l5Vkl5Yk5GRktDYTRpRXBhUzhEWTVUT01UVF9mX0R6WEJZc1lTMTF2S2tFUjhvZ2FmNm5vTDB6TnBQLTJXdDZBdTUtUkRudnZfZnpURjA2SUJBbzZIRzNTVTM4Tng4dUt0XzkwRXVNTE43cUR3TW5IUkh3X0R6dUI0WERZ?oc=5",
-     "source": "kens5.com",
-     "published": "2026-12-19T22:56:36+00:00"
-    },
-    {
-     "title": "Pelicans vs. Spurs: How to Watch, Live Stream, TV Channel, Time - Dec. 20, 2026",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRDNXZV9TNlVmTDhqRW5qbVBnb2NDMnZuejVHRGVoelpIcG9hWmtuTUF1ZnJqaThQcmFJeHZobDZRekVBM2xsNlY2c3NfU21fTzhXRnVaU2VrMjVqR211alpmamxETHlQWW1NLU5aN0otb1FjTlFYSHRSM1IxNnBiUFhXUDN5ZmRxNXJkekt3SDhqc3c?oc=5",
+     "title": "San Antonio Spurs vs New Orleans Pelicans Dec 20, 2026 Box Scores",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93QjNMeGFTeUxsSDVPbGpoRGtkVmx4VFFTSWRCT0xvd3JmWWNNNXJKRnNjQzl4OFNpcXRUUENNa2FLZGprQ2VjeVhHc1ZSajlDQ1NwQURpUTI?oc=5",
      "source": "NBA.com",
-     "published": "2026-12-19T22:42:58+00:00"
+     "published": "2026-12-20T01:21:48+00:00"
+    },
+    {
+     "title": "Tobias Harris (calf) ruled out for Sunday",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVW5tcW1HdTl2Rkx3Wkd0ZmZHbVc4M045WjUtazVDelNfY0psczd1TTMtZlhFRnFDTHY1N1NoNWw3dTFENHVjNTlSU1R2UlpYTy1QSHBUbkMtbzBxbUdXU0ZyWW9DTlNzMjZHV2ZsUkp6NTRiblo5WkZ0LUdZUm9PYWpvU0wwNDB3eWxN0gGQAUFVX3lxTE9yOFBCcUJ4Y1pwcmRidGdNZEZCUWxjd1FwdDdQWEVDNXJBM1dGNGFobEVSTmJxMWlqVWFKc3dOZG9oNVpUZ3pKQU9NS1I0U05BaWxfQlU4UEhBTGNMdllPY1UxN0o0cFBCb1RlMmQ0QTItcl9RcHdrY1J1STNTQm9fS1h0NURxMGRxQzJ5d2RVUQ?oc=5",
+     "source": "FantasyPros",
+     "published": "2026-12-20T01:04:00+00:00"
+    },
+    {
+     "title": "NBA Says Bulls Benefited From Missed Call in Win Over Spurs",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQzhheEt4b3VaR0NBbWw2VFREWWlQQk9zOFBuVzdDbXVKbnRPV3RMUHlSUFdpNkdNdXMyRlJsNXI0dk1LZTFoNjMzRDlmTjlDYnlMNlFNVXVsVmNXT2lhVzVCUm9NbDFPXzNzSzBWMVRxMGNCcUpCVzBQUWo5akNSZUx4QjFXODBaMGRIbA?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-20T01:02:30+00:00"
     }
    ]
   },
@@ -114,22 +114,22 @@
    "label": "Cowboys",
    "items": [
     {
+     "title": "Cowboys Make Move on Rookie Draft Pick Before Week 15 vs. Rams",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY2lOWDVmZ3ZIOWNtcEE4bVl4bk9tTVBpaXpvOUJZZ0U4bzdPOVBKN3dSWkUyZThWeDctREZJTGx0V0JzYk1zQm5GX19rVGxlZl9xYmpvcTZJcDA1SmVyRjhHbkR5bVBraEFiNlhYV052ZHJiN1ZPODBiM3AzM3hZYll4QXpETG5PZWlR?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-20T00:41:00+00:00"
+    },
+    {
+     "title": "Cowboys\u2019 Dak Prescott Ripped by Former All-Pro",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbjZoMDFwandsQUpHV1U0ZkU2WC1YdFZycnR2TzNKeHpObWdCOURaUFA5ZmpHT3ZrUjV1MkpkdG51MDZyUEJJd1VpRllaM3AyN21FaVpoR19xemVXRFdvUnd3UGpSbFA4dTB6N3AwUFJhSFA2VDFBSExCcTlyRnFiclRjSFllVXpUd3JQYXoyanE?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-20T00:40:00+00:00"
+    },
+    {
      "title": "How to watch Los Angeles Rams vs Dallas Cowboys NFL game LIVE: Rams and Cowboys look to keep their fading NFC playoff hopes alive, online streams, TV channels, and kick-off time",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTg4WmxNYXpvcWUxODUxVkhqa0N2UmxXMkx5dUM1Vl9yR0JPb3V5Smg3TVROckVsUXRLaFpIb3VVak0zYVh0QWx6eFhvNWZwb2JvejRSUm9WRlpyODlIem4yQ25CMDE1ZGhscHRZQ2pCWW5VWjAtcDlNcWJlRW84cFViRG9RYmFPZlhSM01oLUdpemNBNW16Y2NPY0NWRmdmYVI4X1hKSWhLcjA0NVpfYTByUVk1TmtlNmxuNDY2RQ?oc=5",
      "source": "Goal.com",
      "published": "2026-12-19T23:45:37+00:00"
-    },
-    {
-     "title": "Kenny Clark's Future With Dallas Cowboys Given Grim Outlook By NFL Insider",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQVVHSjMzZTMyZjQ2dW9lOFhPbTg2RFMxc1Y2cDEtcndGM1RDSVhxb01GbEJvLXQ0NjhtYTN4ZXhpTF9CVDJhWWJjZkFFZEl6WVVPZ1djcjgyaFJmc0w5WHFyd2dFdE1yZnE4N0lnZlJUcmdmcTVPd3dOWTYxdkhoa3BBa2puMXRweERXb3ZEYUZ6WWdUMHdSc1JSeVhjaVBO?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2026-12-19T23:00:00+00:00"
-    },
-    {
-     "title": "'Needy' Cowboys Target Cornerback in 2027 NFL Mock Draft",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYWdHSFpCN3R4RF8zRkRCZDQ5Qm9Ja05KamkyUDByaVNLeXN5VTZJSVFrWXZ5dmhHUm5jalhTOFlwNVNQbGhUMEZyVXFKYWEydkgzNmZqaUNFTk5VQV9LQmNhMlJHUmR1dkVTZi1ZWDhaRHAwdzdtXzU2TVlMZzVRM0h1Y3dvN3JDNFZjQlBLTXBBbUhzMkJucTdjWTlpWndzRWtDM1ZR?oc=5",
-     "source": "roundtable.io",
-     "published": "2026-12-19T22:59:34+00:00"
     }
    ]
   },
@@ -140,19 +140,19 @@
      "title": "Iowa vs. Notre Dame: What to know about the Cotton Bowl",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdGM5dWphLVRfMFhXRFJyeFg1MEd4dGJKbldWcmFIWGQ2cDJfc2JFVTVLVjJ4R05yOWxCTXVhN080cTZKcjFiWFNGNlY4bVd5MWd4eHJKa0l3djZGTnpva3psdXo5cUFSOFdhVUFLMkM4MElqYzZ2UTFBNzVfa3VpRm5aRFVxY0lNelFqVw?oc=5",
      "source": "KCCI",
-     "published": "2026-12-20T00:30:00+00:00"
+     "published": "2026-12-20T00:49:00+00:00"
+    },
+    {
+     "title": "Eligibility Chart: Notre Dame 2027",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaTljZEF1WFhvOXNYWHRvejlBeWc3UkpSSEJpekZjbjZXSzg5NVctRnF2aDVoSWZPd2V6UzdDcE5wTzYtS01FWkRHMHQ5T3dsV0MyN2JlTkhKWEpoS3dNcmMxM3hubV9qaWt4cl9oMkRuaXFMcFdvUXQzYkZIQWV0S2dKc0hmWC1BYlFKLXBZQkJPVzZqa1ZpY251UG5iQ3VISklRbnRTSlJOVUVzeUJiZ3k0YlpfWWk0LTk3UFdBSGdXSjBM?oc=5",
+     "source": "247Sports",
+     "published": "2026-12-20T00:25:57+00:00"
     },
     {
      "title": "Iowa vs. Notre Dame in dream matchup for me personally",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQTBPa3l3T05UV25IWmFkamk1WmlxOFJFbnVfVWVNTGZWQXBiWkVhNXJMQ3RMUGdSS1dUQ1BkZm5IWWxQelZWVWZDT05WWm02dmY4clQzQ0N1SUdPcU9SR1UxX0E5TUt0Nl9uYnNUN2M4RWxtV1RMTnBoRTdBdlpYX1BLVHl2VHlNWDlFMHJMSWMtNFk?oc=5",
      "source": "Hawk Fanatic",
      "published": "2026-12-20T00:09:10+00:00"
-    },
-    {
-     "title": "How to buy Notre Dame vs Iowa Cotton Bowl tickets, prices",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQWZtTS1ybkdrbGdyRlBpQnZieDdPbzRBX29zcXpHdm44OUlJdUFlS05VZXo1SkRQd2pVYmY5VGsycEIzQThSOWlVY3N0UE54OWFVaU1CaVJtS19oRHlsa1ROSmRhSjZfUncwT0dSWUhKa21wX21VREZsb1U1R0xNRDJrZTNnM29zb29hUk5HcHFSY2NzUzlnTkdNSnV0dV9vMkgyWUs0N0lpYzhQVHdDZUdxUnF4V19ieHpkM210dWN1WEhucEstNUJMdHFrSHliU1JJQnNxWHFZRG1FOHpzNUhkcjZoZUs3dnNjM0lYRlE?oc=5",
-     "source": "South Bend Tribune",
-     "published": "2026-12-19T23:41:00+00:00"
     }
    ]
   },
@@ -262,16 +262,16 @@
      "published": "2026-12-19T19:53:53+00:00"
     },
     {
-     "title": "SCAM ALERT: Fake social media posts promise $8,000 H-E-B shopping spree",
-     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQaE1HQkNTNGVqd1pDZTNKNjFVOXpMUzcyZjhNWFowUnVaRURueDh3YnVkQUt1enlOQ3M0cUpQQkpjYkFJQnRTVlJEUXRhdklOYkJ3cHltSV9aY0JwYTJrTk44d0pvNm9VOXBNekp2Z1RlQW83anhKOUJGMDFIOThFS0lWaW1EbWRVNzFwa0ZQa0lYNHYzcDItbUowZ29qc3g0eXRvVkljTGNuZjBuV3FESFhILTgzdEtaTVlia3Vac3c1N3JyYzBRY0t4NlBfOUxicktXd2xpRzVUV2hlNXRIOWU1Wml5d29rTEF3YVdlWVUxT1dPRzlRaVBDOGtDM1ExWERTYnRvUzhWdHlmZ1pOOUJHbE14UlBua2Mw?oc=5",
-     "source": "WOAI",
-     "published": "2026-12-19T14:10:40+00:00"
+     "title": "H-E-B and Dallas Cowboys team up for Texas-sized partnership",
+     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOdnBsemI2SGhXdUxYMUtKSDZaUlVhSnlUYVM1Q2dEUlpoVmdRYWlXd0sySGJBU0RKaXRJaEtRcWgyRzdNSERIQklOdzJNdkQzYklTZzFwWjNma0RuMDBLd05pcnppT2JLbkRqUGRCNUJwT0FpTlcyMDNoX09kTHA5VWZkc2pPRzg3akNBZlIycVptdVp4X2JpUG9yN0kyVEpjOV96MlFIYzRnMzNGQ3J1TFlrX0FqZlB5Uzl6NGc2OGFHRzZ5ZVI0X29OaC1Za3NjYWF5YVktbXZ2bGxBOXA2cTM3bHZrM1NJeWxKb1pTSGhJVWZvSVhnT3RzcUNDT0Z0aGl3ZVZGalZ5QzNwZFUxZWVURkRuOWxZU3Y3aw?oc=5",
+     "source": "KABB",
+     "published": "2026-12-19T11:50:41+00:00"
     },
     {
-     "title": "H-E-B and Dallas Cowboys team up for Texas-sized partnership",
-     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPRkJnakVPUWR1U29KQWRwaEJIbUhVTjdpZTV4R3MxeWg2cDZJWTFFOHpKSjB1X1lVUEFyd25aTHF0c1JEcWdadE92azA5bEpHZ0Y2c243NWxJYkNHWldDc1Q1X1otbldDMFhMU2duM1BIVlZqNGxSR0x6dHdFZjNPN0tKMjFDM2Npd3EtSFd2bmtFV1lkMkJZZVhnVk56TmloOV9yS0h5dWZvYjBieGZ4YjI0OGxSb0hsb0hVcnlfWUNVSnVOZHBOMEpNTXFvZEpCU1lHc3NKMHZtOHp6aFJoOUMxU25KajlaXzJCMnF2TE9DS1ZCbWp1cUZSTmdjQmxVc0NNd0VMZ2hTMTZjZllBVzJQV0c?oc=5",
-     "source": "WOAI",
-     "published": "2026-12-19T01:49:17+00:00"
+     "title": "Uvalde H-E-B shooting suspect confessed, police say; vehicle search turns up rifle, knives",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZEVnVUxMakJpQXZfaks4cGVDMXowN1Z3ZFpJMTg4R3oyYjlfY05nVzdsdUU4eFRmRlZjT0xDS0tzRlYwZkV2TS1TZWhkaEFOejgzWjF3NHM2T21lR09DNjRpQkN5Q1Fra0hkLXdRSnhlSmNidVYxWldibXQ4TS1ZYTNmTnlWbTZ3aFA2ZnBXVVF6akR3YUJvVjI4cldDWnNiVDJNN0xFX0tqRm83bHJqWmViZndIb2hPcXRZelg1UUg2Rl8tUjFQVw?oc=5",
+     "source": "KABB",
+     "published": "2026-12-19T09:10:30+00:00"
     },
     {
      "title": "H-E-B discontinues little-known self-checkout feature",
@@ -585,9 +585,9 @@
    "items": [
     {
      "title": "Watch Golf Live",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSUdiZkNaRXU2b0pSd0tRNzlvS3Q1TkRveVlYVUh6Rm9nRUwwR1Q2TW93dGpneG9ZSmxRU3FhM1lTT1hwbjZ4TFY2WWlUWnFLN21uQloxdUc5aXJ2MUEtMGtLVjR4cTFIV3kwQnFzMFpsbURZaExCZkhRcjk3RTBxcGlPRFFpT1BYNXNwUlhuckFQNzVwQTJ3bDlZdGdfbnpuZ19mSU1XTXZOSEVaTldVX3JoYTk2UXo2Nm4zUWdKNA?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLWVEUzg4N2JudWF4QUZXN3dNV19NUms2NmlycU54ZjhYcEtFa1EwNWdQTk03R1RaZTdLTEF2Q0xaOTgtZU9OYnFUYmRJM0I2WngzMzBBeUpTemQxMGx5dXB3V1RGX2pxRmVOYUtxSjcyZkhGd0FPYlh2eTd0bzBsTVJaSFlydEZ5UE1aOHpldE1NUTZyS1JUZk5kN2xJZkFpY3BXamNvRHA2T29GMHdvYnYxcU9Ia3p2bld3eGVyN3pXQUF4dzI2eDljSQ?oc=5",
      "source": "Kayo Sports",
-     "published": "2026-12-20T00:39:20+00:00"
+     "published": "2026-12-20T01:11:18+00:00"
     },
     {
      "title": "PNC Championship: How to watch, TV times, leaderboard updates",
@@ -736,9 +736,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 46954.45,
-   "change": 1251.621874999997,
-   "change_pct": 2.738609242248063,
+   "price": 46984.0,
+   "change": 1281.171875,
+   "change_pct": 2.803266072497565,
    "currency": "USD",
    "spark": [
     59321.4219,
@@ -762,15 +762,15 @@
     43988.5391,
     44772.5352,
     45702.8281,
-    46954.4492
+    46984.0
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1562.96,
-   "change": 48.166909179687536,
-   "change_pct": 3.179768212013926,
+   "price": 1565.24,
+   "change": 50.44690917968751,
+   "change_pct": 3.330283817994494,
    "currency": "USD",
    "spark": [
     1645.991,
@@ -794,15 +794,15 @@
     1358.8394,
     1435.2389,
     1514.7931,
-    1562.96
+    1565.24
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7911,
-   "change": 0.021106992816925074,
-   "change_pct": 2.7411927926647572,
+   "price": 0.7892,
+   "change": 0.01920699281692506,
+   "change_pct": 2.4944373049817026,
    "currency": "USD",
    "spark": [
     0.939,
@@ -826,15 +826,15 @@
     0.7331,
     0.761,
     0.77,
-    0.7911
+    0.7892
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 60.22,
-   "change": 2.5263774108886707,
-   "change_pct": 4.378954375739756,
+   "price": 60.08,
+   "change": 2.38637741088867,
+   "change_pct": 4.136293239695192,
    "currency": "USD",
    "spark": [
     70.4583,
@@ -858,7 +858,7 @@
     54.1541,
     55.9877,
     57.6936,
-    60.22
+    60.08
    ]
   }
  ]
