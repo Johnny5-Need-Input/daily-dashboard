@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-20T01:34:38+00:00",
+ "generated": "2026-12-20T02:10:33+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-20T01:34:39+00:00",
+  "updated": "2026-12-20T02:10:33+00:00",
   "state": {
    "regular": 2.931,
    "midgrade": 3.4637,
@@ -45,22 +45,22 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Three suspects at large after robbing South Side dispensary at gunpoint, police say",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMHdWTzlMUlBxVHVXZEplcWtSQzgtOE5Xa2NQSGV4c3lwUnllN2lhSE5yUzBBVEE4YW0wbXRPVnBNREhPMi14UlptYXBzZFRWVTR5OUpTdmJ1WmNScjFLZDZGbEZJRkxacGJ5R0hVdXdVcVRUbGxiYWpRaWp3MVdrYl9rcXhraWRpS0dUSXlfb3B5VE9XTmR4b2V4UUR0TDQ5NVpnUHJtVG1NWC1ET2dHR2VjOWozbEZESjYwYmxFSzNwZHhG?oc=5",
+     "source": "KSAT",
+     "published": "2026-12-20T01:47:26+00:00"
+    },
+    {
      "title": "US Navy\u2019s Upgraded San Antonio-Class Ship Passes Sea Tests",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOHBtVGJ0SVJCQ3FCdG5CV1VKRFZRZ1N6T1pfU0ptUzI4UTBFdDY1RFlPcm1Vcl90YXdaNGxvZUpyeHNCcmRMY3o0aHN1VEZzRTVFX3pLMnNuWEJmTmZIdHpqcGk4dHlqLUZnY0VhdkdKYTZjQllKbll6emNUSy1HVmRlYUV4V1duZE5mTThoSW00X3FNRDJWanlaR1g?oc=5",
      "source": "The Defense Post",
      "published": "2026-12-20T01:10:02+00:00"
     },
     {
-     "title": "Texas Hill Country ranked No. 1 in the US for new moving hotspots",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSHJQTjNEYVU4OHExR1BTZ21ZODJ3YUxaUGJyZjk2djFEQnZfN0dHUkZTbDRGUjFjdHhfaXJzdFRHYmp2cFZOWUZ3ZmJ6d29DdjJXb2c5X1VCUmNUZTFqeTRMWmFKbVQyVTFFOEwwRThWUnpDbjh1empiWXFiRE1uVGtidk96US1YMFktRUJJOA?oc=5",
-     "source": "MySA",
-     "published": "2026-12-20T00:17:32+00:00"
-    },
-    {
-     "title": "Man arrested after slashing tires and stabbing woman on West Side, police say",
-     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNLWdzM1M1eXdxd2ZrYndpTFEwVmhDRzNQMEk5VW11NWZ2YmkxLWxVWTEtOTNJdk9xU2EwaHlJNzZ5UGg1b09EWVlBbzZ6RE5hTFlRanY4UUhtRUtBQURqWlRFZTFXLXpkNWFEQ2ktMEVzY0ZsTnByYmVRazFISEt6VTJ3TTF2Ri13a01OTWQ1RzVBTE5kUHZTWnZDTElsb0JSc2Y4RXR4SmQxVFhjMGJEd3ozMFZGWHAwMm1OazZBQWNoMkZPQklJRGMyWUFLQ3FtUlNyT2ZiMElXZ0R2Y2ZEMkYzYzlyMkxIb2Q1QTkxUXlUeEJqZkwyYUYxM0hCdjNQZzRFZ2tqM2hnSXpHekE?oc=5",
-     "source": "KABB",
-     "published": "2026-12-20T00:13:34+00:00"
+     "title": "Vance faces difficult reception at Turning Point as he tries to rally crowd after midterm defeats",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZk9MTVVocm1hY1ZhMTRaYmZGclFxdFl0TUpCMUtYQlphT0k1bEVMcEhNUkFrVG5QYnZXRllqbUQyVXY5ZDJpdjRaaUlKT0VZRk5vYkF0di00TkdYQzM4emtSWEI0VkdkX1BmUHloQ2JrOGZkUUFzeWlvTFctVzNGYUVGSWNKRnFudklDTTh5UkswUHFxMC1EenQyZ3h0Z3kwYWFHTUNUUk04SlZoOThBVEZ3?oc=5",
+     "source": "San Antonio Express-News",
+     "published": "2026-12-20T00:26:34+00:00"
     }
    ]
   },
@@ -68,22 +68,22 @@
    "label": "Bruins",
    "items": [
     {
+     "title": "Bruins\u2019 Michael DiPietro Draws Telling Assessment From Devils Star",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUWpCWWYxMTItNkhPSXRWU0dDVkdxOEdsQmc3TnFoOVpJa3BaQl8yemU1RF82dklJVmhwWDEzUW9JbUN1dHJ3TGJGLWIzNHFtdEx4anRaRmpleUlRMnhPSzVLWkgzb2FGWWNSUEtoYjZqaUVLLWdIcWJ6U2ZvQ0VLLVNpUVExd04yMU5pSDg2SVYwR2FNSlhV?oc=5",
+     "source": "Heavy.com",
+     "published": "2026-12-20T01:54:00+00:00"
+    },
+    {
      "title": "1 winner and 4 big losers from Bruins disappointing loss to Devils",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd3ZjWTQ4elZRazFKR0lKU1hrWVVkOF9NckM1Q1RTdG5HTVFRSnJQMWVUa0RsaVNoY3NxOVd1NWtWR2t6eUs4Y2JabGlCampsZGYwa3B1eXpRWkFpTS1kWENFb3VEQU5WU05JWEl1ejU4V2JKNG8wbTItMGtrWjc0YVowckY0UmtiSXlLM01aVmp1cmhZT2xZ?oc=5",
      "source": "Causeway Crowd",
      "published": "2026-12-20T00:05:00+00:00"
     },
     {
-     "title": "Bruins Postgame: \u2018Undisciplined\u2019, What\u2019s Holding Them Back",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR0h6WDZhc2ZGcno0MzBDcFhEdEM1QXR4SkVLYmpZbzV4UnR5VGFPazMyNXg2NTY2RUxvZnNCUFNxVnpWR2s3SG54UFBQQWRSbExlTGRPVjRaazdUeXktNlQ0NFhJUThHMDhRdExKQ0t6S0NXZlRZNGtmSUpGLXZPa2plSXpmeEQzb2thWW1uQ0dvVlU2YnQ3MFJOVQ?oc=5",
-     "source": "Boston Hockey Now",
-     "published": "2026-12-19T23:40:19+00:00"
-    },
-    {
      "title": "Devil of a time: Bruins score first, but fall behind soon thereafter on way to fourth loss in five games",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZSFJRajdoaVFOUmN3NzMtdHI4TWZFM3BxZExqeXdGLV84NEdwY0Y0YTVKelFoZWk1RWRpeFhQaVNDamp2U1JZNURDb0VXQUs2TVVWWlh2akQ3R2ViSkRQNGotLU1OSWY0V1pqV1lfeEZXZ1JhbUNJV2ZkMA?oc=5",
      "source": "The Boston Globe",
-     "published": "2026-12-19T23:18:19+00:00"
+     "published": "2026-12-19T23:49:26+00:00"
     }
    ]
   },
@@ -114,6 +114,12 @@
    "label": "Cowboys",
    "items": [
     {
+     "title": "The Dallas Cowboys Could Be Eliminated From The Playoffs On Sunday",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN1Vmc2M0eUlfOUYwLVItWS1pd0RyQWo3TmVtWmdPWE9vbjhRajRuZXBHZk13ZmwwTVo0UC0tak5WNlF1QUdFX05PMEh1UDNPQlpLVkdzVXhkVnBUYUFnX2hnWXRvUmQ4dnlFa3kyMm9ac09hZ0phdFdIV3ZVMXVndkFkQVZaTDVYWjhKRk5UNENGRGVv?oc=5",
+     "source": "The Spun",
+     "published": "2026-12-20T01:45:00+00:00"
+    },
+    {
      "title": "Cowboys Make Move on Rookie Draft Pick Before Week 15 vs. Rams",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY2lOWDVmZ3ZIOWNtcEE4bVl4bk9tTVBpaXpvOUJZZ0U4bzdPOVBKN3dSWkUyZThWeDctREZJTGx0V0JzYk1zQm5GX19rVGxlZl9xYmpvcTZJcDA1SmVyRjhHbkR5bVBraEFiNlhYV052ZHJiN1ZPODBiM3AzM3hZYll4QXpETG5PZWlR?oc=5",
      "source": "Yahoo Sports",
@@ -124,12 +130,6 @@
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbjZoMDFwandsQUpHV1U0ZkU2WC1YdFZycnR2TzNKeHpObWdCOURaUFA5ZmpHT3ZrUjV1MkpkdG51MDZyUEJJd1VpRllaM3AyN21FaVpoR19xemVXRFdvUnd3UGpSbFA4dTB6N3AwUFJhSFA2VDFBSExCcTlyRnFiclRjSFllVXpUd3JQYXoyanE?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-20T00:40:00+00:00"
-    },
-    {
-     "title": "How to watch Los Angeles Rams vs Dallas Cowboys NFL game LIVE: Rams and Cowboys look to keep their fading NFC playoff hopes alive, online streams, TV channels, and kick-off time",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTg4WmxNYXpvcWUxODUxVkhqa0N2UmxXMkx5dUM1Vl9yR0JPb3V5Smg3TVROckVsUXRLaFpIb3VVak0zYVh0QWx6eFhvNWZwb2JvejRSUm9WRlpyODlIem4yQ25CMDE1ZGhscHRZQ2pCWW5VWjAtcDlNcWJlRW84cFViRG9RYmFPZlhSM01oLUdpemNBNW16Y2NPY0NWRmdmYVI4X1hKSWhLcjA0NVpfYTByUVk1TmtlNmxuNDY2RQ?oc=5",
-     "source": "Goal.com",
-     "published": "2026-12-19T23:45:37+00:00"
     }
    ]
   },
@@ -137,16 +137,16 @@
    "label": "Notre Dame",
    "items": [
     {
+     "title": "Notre Dame WR Logan Saldate arrested on multiple charges including OWI",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdFZ5NnQ3RFUzX1lwei14aWhRalFpcnZSd1lMQW43QndJT0E4bEd1d2hZWFlSb3kwaGc2eENOSDdjdkxZd2JsNEdadXJha1dUalhlVTI0U3VPOUdVNUZERXAtWHJuRGVzaVkycUZlb2FyNkZzNVF5TVJzM1AyZnRYQ3JYTzZ1UW9BZHdCTTRvSDZPVGRkV1NWOE0zVko?oc=5",
+     "source": "On3",
+     "published": "2026-12-20T01:54:15+00:00"
+    },
+    {
      "title": "Iowa vs. Notre Dame: What to know about the Cotton Bowl",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdGM5dWphLVRfMFhXRFJyeFg1MEd4dGJKbldWcmFIWGQ2cDJfc2JFVTVLVjJ4R05yOWxCTXVhN080cTZKcjFiWFNGNlY4bVd5MWd4eHJKa0l3djZGTnpva3psdXo5cUFSOFdhVUFLMkM4MElqYzZ2UTFBNzVfa3VpRm5aRFVxY0lNelFqVw?oc=5",
      "source": "KCCI",
      "published": "2026-12-20T00:49:00+00:00"
-    },
-    {
-     "title": "Eligibility Chart: Notre Dame 2027",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaTljZEF1WFhvOXNYWHRvejlBeWc3UkpSSEJpekZjbjZXSzg5NVctRnF2aDVoSWZPd2V6UzdDcE5wTzYtS01FWkRHMHQ5T3dsV0MyN2JlTkhKWEpoS3dNcmMxM3hubV9qaWt4cl9oMkRuaXFMcFdvUXQzYkZIQWV0S2dKc0hmWC1BYlFKLXBZQkJPVzZqa1ZpY251UG5iQ3VISklRbnRTSlJOVUVzeUJiZ3k0YlpfWWk0LTk3UFdBSGdXSjBM?oc=5",
-     "source": "247Sports",
-     "published": "2026-12-20T00:25:57+00:00"
     },
     {
      "title": "Iowa vs. Notre Dame in dream matchup for me personally",
@@ -160,22 +160,22 @@
    "label": "Golf",
    "items": [
     {
+     "title": "PNC Championship 2026: Teams, format and how to watch",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaThMUERKaUJXNjhkLWxrY2lWc1I2UUJRRzlkZUZiZDVkX0h0THNJR2lGUUtCQklTb3RQZVJtMUhDS1JHaFRZa0NTdF9nOXM2UUVDcTVfWXBoanNiazZ5cUlYOUpCcndvOVlwWWhPYjVPSmwyX29oUkMyTUJDOWtOdnRuNWR4N0pTbkpQQ0VBUnpLVVl2VktqNTNydEVUTDNDVFpFWHFB?oc=5",
+     "source": "Golf Channel",
+     "published": "2026-12-20T01:02:28+00:00"
+    },
+    {
+     "title": "PNC Championship: How to watch, TV times, leaderboard updates",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSlZxWF9ETEJzYy1IUjhLdnVvekRQUkVFWmFJbUtVTXBMck54NkRacWNDcUlUaGtTM0NPMENIZmpYZGZocTg5R3ZDS2N3WGE5c01fMVRsaFFsNWQxMXpveTltYnZsWVlENWFwTkQ4QlQtcE00R3JlYjZkSXNhRU4tUGlrVTNoazRwalJWT1p5ek1aa05nWFJETWdvWlRxY0IzVF9MUG85STcyZjhFY1RlQmw2YUtQeXhfaGZRejZmdVdpMFlqRnR2d29nN0RIem5BR2dJU3pxbnRXUThLLVU5OGFOZ0xQZG5HYXM2NjBVVGRaa3oxdVE?oc=5",
+     "source": "PGA Tour",
+     "published": "2026-12-19T23:10:09+00:00"
+    },
+    {
      "title": "PNC Championship: Team Koepka struggle on debut as Team Duval snatches lead",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRUtLQVVJazQxRnMwYS00NUs2UnZjWGJBdlNZdmN2ZkxTZngzcWRLMHRkWTJkOUU5TkdyNGVIdk8zWTdpLTFXODRBaHY5al9QSFZlanNxQnZRSzZ2Zm9acTFXZERsd3BhWVZ5Qkk3MWRuSWVTUnVjV3I2X285QWVkZS1OMjVqX0RuQkExV1hSaFd2dmtWeFIzcHpJQlZrUEd5NFhXenB6UWtOZURV?oc=5",
      "source": "Golfmagic",
      "published": "2026-12-19T22:55:31+00:00"
-    },
-    {
-     "title": "Scheffler Matches Woods With Fifth PGA Tour Award",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NVXp5RkYyRFBWbnk4NTVhcndJVzRDUnU2MzVwS1A3LUdnNDhwRzZiNEtSNHFXa1c2YmFOWXhxSFU1ZzhUYl9xdnFjZE1hUk8wUEdUVFVmWjVnV3E1UnpvOXNMVEJnOC1xX1daZjFRdw?oc=5",
-     "source": "Limapagi",
-     "published": "2026-12-19T21:34:00+00:00"
-    },
-    {
-     "title": "Nicklaus Praises Scheffler and Shares Advice With Young",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93c2lRUWV2TTBHSHVreUc0U0xxTThwYjVSaF9ZbWJKMmZFMXlJTG0xWU5TWTVfM3JpZzZ3akJ2YzA0RmdLRXlQQVNLeXZxQ1pva25fZTlVWEJQc1JPVWlCb0lUWQ?oc=5",
-     "source": "Peradaban.id",
-     "published": "2026-12-19T21:27:00+00:00"
     }
    ]
   }
@@ -250,6 +250,12 @@
    "label": "H-E-B",
    "items": [
     {
+     "title": "Suspect accused of 'horrific abuse' that killed poodle mix arrested for animal cruelty",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNWhBVzRna0VqZWZKUDV4dGtubTYzbC0ybUtMbHZjQnEzb0g4cUQ1MXVpWi1aVFE0STJrcUdxbm5qLWg0RThxbk11ZUR1NjdUZnBER0YyNUFuTDhUUy1ZQm1sV3ExS2NRc25GOFMwWjFWVFlVQU8zdmdBUk91a0lfU2E2TGJOZmgwV3Z6SGlQbTNDT1Nic1Y5MHE4QVhBY25ZVlJWOUxscWhwdm92M21DSzRaWWI0TzB1cWZuUUNybGg?oc=5",
+     "source": "WOAI",
+     "published": "2026-12-19T20:03:38+00:00"
+    },
+    {
      "title": "H-E-B serves over 10,000 community members with Feast of Sharing dinner!",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU091Mk9SVUMxd21OV3Q1WFp6QVFmU3I4NElUY0hPbmVQVlpDalhiNHFNeE51Y2prc3ZTNXc5S05OeFFIaG5sYlRRYnpfeFNtMmhQRFFNVnB1aXNBM04xQWM2TTc5MnhWdjlYLURVWXFrS05PSG8ySEpiVEdMaFkzMnlTbXlxMXk0OUJlNXFTRUJCelhzYkROS2pUUS1tTmpMYk9hTVVMN2lXYjFKVUtNNTJqWmtyTXZ6?oc=5",
      "source": "WOAI",
@@ -272,12 +278,6 @@
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZEVnVUxMakJpQXZfaks4cGVDMXowN1Z3ZFpJMTg4R3oyYjlfY05nVzdsdUU4eFRmRlZjT0xDS0tzRlYwZkV2TS1TZWhkaEFOejgzWjF3NHM2T21lR09DNjRpQkN5Q1Fra0hkLXdRSnhlSmNidVYxWldibXQ4TS1ZYTNmTnlWbTZ3aFA2ZnBXVVF6akR3YUJvVjI4cldDWnNiVDJNN0xFX0tqRm83bHJqWmViZndIb2hPcXRZelg1UUg2Rl8tUjFQVw?oc=5",
      "source": "KABB",
      "published": "2026-12-19T09:10:30+00:00"
-    },
-    {
-     "title": "H-E-B discontinues little-known self-checkout feature",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa251YnZSSXdJX3pYWl9ockQ1QUxlLVZwYXJjTXRrSXhqSk5pcjN6QlRvNjQ5a1lGTVFzYmt6SnlUYldIQUpZVmtxNHV1YmtGRkUwWXgxY3A1LWlJTTRrMHp3d3lYZnlLMTcxbTVmck0tQzktUU5GSDE4S1RBOW9IU1E2cnZLUQ?oc=5",
-     "source": "MySA",
-     "published": "2026-12-18T17:12:52+00:00"
     }
    ]
   }
@@ -736,9 +736,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 46984.0,
-   "change": 1281.171875,
-   "change_pct": 2.803266072497565,
+   "price": 46793.26,
+   "change": 1090.431875000002,
+   "change_pct": 2.38591772049118,
    "currency": "USD",
    "spark": [
     59321.4219,
@@ -762,15 +762,15 @@
     43988.5391,
     44772.5352,
     45702.8281,
-    46984.0
+    46793.2617
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1565.24,
-   "change": 50.44690917968751,
-   "change_pct": 3.330283817994494,
+   "price": 1557.17,
+   "change": 42.37690917968757,
+   "change_pct": 2.79753779156327,
    "currency": "USD",
    "spark": [
     1645.991,
@@ -794,15 +794,15 @@
     1358.8394,
     1435.2389,
     1514.7931,
-    1565.24
+    1557.17
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7892,
-   "change": 0.01920699281692506,
-   "change_pct": 2.4944373049817026,
+   "price": 0.7852,
+   "change": 0.015206992816925058,
+   "change_pct": 1.9749520677542227,
    "currency": "USD",
    "spark": [
     0.939,
@@ -826,15 +826,15 @@
     0.7331,
     0.761,
     0.77,
-    0.7892
+    0.7852
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 60.08,
-   "change": 2.38637741088867,
-   "change_pct": 4.136293239695192,
+   "price": 59.81,
+   "change": 2.116377410888674,
+   "change_pct": 3.6683039058949705,
    "currency": "USD",
    "spark": [
     70.4583,
@@ -858,7 +858,7 @@
     54.1541,
     55.9877,
     57.6936,
-    60.08
+    59.81
    ]
   }
  ]
