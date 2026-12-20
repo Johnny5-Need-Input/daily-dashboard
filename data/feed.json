@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-20T05:51:27+00:00",
+ "generated": "2026-12-20T06:21:37+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-20T05:51:27+00:00",
+  "updated": "2026-12-20T06:21:37+00:00",
   "state": {
    "regular": 2.931,
    "midgrade": 3.4637,
@@ -19,9 +19,9 @@
    "week_ago_regular": 2.8715
   },
   "history": {
-   "days": 3,
-   "avg_30": 2.932,
-   "avg_7": 2.932,
+   "days": 4,
+   "avg_30": 2.925,
+   "avg_7": 2.925,
    "min": 2.905,
    "max": 2.958,
    "series": [
@@ -35,6 +35,10 @@
     },
     {
      "d": "2026-12-19",
+     "v": 2.905
+    },
+    {
+     "d": "2026-12-20",
      "v": 2.905
     }
    ]
@@ -68,28 +72,34 @@
    "label": "Bruins",
    "items": [
     {
+     "title": "Devils Take the Saturday Matinee over the Bruins, 5-2",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdTVwb2lRQXpzRHdSYm02MUhMeDdKQl9DaEZDdXdNdFFUMXQ4Z3gzY2NNSHFLemF3a2RJMEdJdHhZQlYzLXd3VDQ4UWhEbkN3Yjc1Um5HU0JadGJvUlJDdFktWVNqWk4yNWtnb2hjLVpRZEdZU1N2YTcxZHY0amZCNTBCb29fNnZsNHhMdjhnVkNPZw?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-20T05:49:00+00:00"
+    },
+    {
      "title": "New Jersey Devils defeat Boston Bruins, continue hot streak with 12 wins in 13 games",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zNFlTQTZ5Y2N2V0F3MnludGhXM1EzcTN2WXljZG1mZ3RiSm8wcS04VFBEVkphaVg1ZTJfMVNia1FDU0pqRXYzbTBtSkQ4d0xPOFA1X2ZuVlNiUW9FRlE1Tml3?oc=5",
      "source": "\uc7ac\uacbd\uc77c\ubcf4",
      "published": "2026-12-20T05:26:07+00:00"
     },
     {
-     "title": "NHL roundup: Devils beat Bruins 5-2 for 12th win in 13 games",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbkVVaGhQbGFRWGZtajdmclFuQU1lRHBfZHRocGh2OTNWWk9fUmZuMGpIXzVZcmNkTjNrbWFHX2laZzJWLTBmeEtFa1pCWE1ZQURRNVBnamlXQ3JQbmpoUkFGdFhkbG8xbVplbnZGdjMzMjh0RW01Qko1MFJIZ29YR0MwUU1HemVaQTV4UVh6bDlETEdvTFVKOC1PQ2plVFZ2VXBIVHoycFRmN1RIU29LejNWdG9CMWRmaHpPUjBCNVU?oc=5",
-     "source": "The Lethbridge Herald",
-     "published": "2026-12-20T04:52:47+00:00"
-    },
-    {
-     "title": "New Jersey Devils beat Boston Bruins for 12th win in 13 games",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYl85ajgwemdZcUtIWUplejN5eTFDWDE4d2xsSWd4aTQzY2wtUFFudlh1am1MbExFTU9oc3Zxc3BWMVhVOWpxV2hub0txa2pLajFJeV9RVVJEbEE5ZE4tT182NmF0dndhbGRJX1VvWkVhNktYSEpqcnQwZjhTWlNoSQ?oc=5",
-     "source": "TSN",
-     "published": "2026-12-20T04:43:00+00:00"
+     "title": "Devils beat Bruins 5-2 for their 12th win in 13 games",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVkJmQUhhbUZ6ajVLbk1mc0pOTm55b0FHQlVXMkU2Qi1OcHVlNUpDOTlLR0FBZ3lXT0hRX0RGd2xlempSME1QcVVWQ2s3U0pFV1pxNkFPT0dsRE5BYlhaa1lNX3NRRWJ6dmpfT1YtZUlBMy1HVEtHRUpqTHZDVjM1ZmkzSzFNRzNVa09XYnlkcVY5MDZsbU43TWVsRGVkQlR6eWtrRl80NTZydw?oc=5",
+     "source": "Huron Daily Tribune",
+     "published": "2026-12-20T04:51:14+00:00"
     }
    ]
   },
   {
    "label": "Spurs",
    "items": [
+    {
+     "title": "Auditions Saturday for Spurs Jackals fan section",
+     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPQUJuNFBfQk95ZEhCZFRlVGZCbTI1Z2dlVks2Q2hGRWNuN25kTUxLbGsyVFZJZlBWdUxFdU9WbFo4UmZobGh2OEZxRkFVNlBzTC1RNTgxOUxVZEt6enJQblFkVUdLTDhMV2FsVnN5M0ZHd05zUERqeVYwRTdtcmd0Qk5WRzJHTUp5NUNVelFCeXVLekRuUjNoLXhGM1pxa3JtdFUtM3IzMHhhQzJydlhpcjNsQjVwRW1uVU9mSHFfNVFJNXI5Q1JWWjQ5MjQxc0ZZakxqMGJYTTZBWE5MSUV0enpBYmtIc3Qtc2FhTkpEd1AwYXJXUk1yRFQzWjhsdWxyb0Uwa2xqS01mbU1vR0xYSW1qNElBNUU?oc=5",
+     "source": "KABB",
+     "published": "2026-12-20T04:24:17+00:00"
+    },
     {
      "title": "Bryce McGowens (illness) probable vs. San Antonio",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTEg0Z0xQMThBMHRBNXBmdlJOSGx5azdyNVFSU0xGME9RQmsxWGdibnRXUFJyd25adVNwUDV3clVQUGpDaFJzWlhZeDhZYnBWTHlrdWw0RFdqa1lVU3YwVXBlaFVsaUZSQk1RQ1JCOV9oNFJJX21kNGU2TWo3RnhlOFhpdWtWRHBKb2o2bHl1cEI1SFczMC1qYUNhdGhQeUdMZXVuV3lmSlZjSEd0eVlidmtBUk8?oc=5",
@@ -101,12 +111,6 @@
      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdk5wZVdBS1BQVWk0bzAxLWdNLW0tTUtNd3ZGS2o0OTdzNXBiektoVnNpWlhNZnk4eHpxUWw1eUhoZ0I4ZzI3eGtsV3gzMnNBd2NyQ3dwWkVBMU9yWkJXNUJFSVAwZGlBellfOFJucG5JcnIwekE2eUd0dnhaYUZfUURteEFUTTk1ZGc3ZE56dXNkM0Q5RzFQMEdBc25EVHF6OWFCaDJLVTNqVmZLcUxYWVd6LWd4bnNTc0ZscGVKbV9DXzZ5STRrMEN3QkNzdw?oc=5",
      "source": "KABB",
      "published": "2026-12-20T03:49:40+00:00"
-    },
-    {
-     "title": "Trendon Watford Hurt Ankle Again, Questionable Against San Antonio Spurs On Sunday",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbHhaZDNfT3JSMHhTcGRIQS1aTG05V18xeWxkX005VFR2RmRLOVlOYlFRNmg0NWEwUlFYdVlnV2ZGb3BBal9QZEl2X1V3STA1SVY5U3VrWlB2QmpYUzZNclBldDg0cG9LbjFhWENwWUYxTHQtQ2dQVTlPRGwtUGFzUDlYeThoNWZTU0htcUVSVTFsUkVQNHhXaHN2RjlyZ1FLNkgyTXNWaEtENHZSbXlYRTRSdXU1TTRlYUNkNUxZM21lUGZ1cEkw?oc=5",
-     "source": "roundtable.io",
-     "published": "2026-12-20T03:43:06+00:00"
     }
    ]
   },
@@ -269,15 +273,15 @@
     },
     {
      "title": "H-E-B and Dallas Cowboys team up for Texas-sized partnership",
-     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPRkJnakVPUWR1U29KQWRwaEJIbUhVTjdpZTV4R3MxeWg2cDZJWTFFOHpKSjB1X1lVUEFyd25aTHF0c1JEcWdadE92azA5bEpHZ0Y2c243NWxJYkNHWldDc1Q1X1otbldDMFhMU2duM1BIVlZqNGxSR0x6dHdFZjNPN0tKMjFDM2Npd3EtSFd2bmtFV1lkMkJZZVhnVk56TmloOV9yS0h5dWZvYjBieGZ4YjI0OGxSb0hsb0hVcnlfWUNVSnVOZHBOMEpNTXFvZEpCU1lHc3NKMHZtOHp6aFJoOUMxU25KajlaXzJCMnF2TE9DS1ZCbWp1cUZSTmdjQmxVc0NNd0VMZ2hTMTZjZllBVzJQV0c?oc=5",
-     "source": "WOAI",
-     "published": "2026-12-19T01:49:17+00:00"
+     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOdnBsemI2SGhXdUxYMUtKSDZaUlVhSnlUYVM1Q2dEUlpoVmdRYWlXd0sySGJBU0RKaXRJaEtRcWgyRzdNSERIQklOdzJNdkQzYklTZzFwWjNma0RuMDBLd05pcnppT2JLbkRqUGRCNUJwT0FpTlcyMDNoX09kTHA5VWZkc2pPRzg3akNBZlIycVptdVp4X2JpUG9yN0kyVEpjOV96MlFIYzRnMzNGQ3J1TFlrX0FqZlB5Uzl6NGc2OGFHRzZ5ZVI0X29OaC1Za3NjYWF5YVktbXZ2bGxBOXA2cTM3bHZrM1NJeWxKb1pTSGhJVWZvSVhnT3RzcUNDT0Z0aGl3ZVZGalZ5QzNwZFUxZWVURkRuOWxZU3Y3aw?oc=5",
+     "source": "KABB",
+     "published": "2026-12-19T11:50:41+00:00"
     },
     {
-     "title": "H-E-B discontinues little-known self-checkout feature",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa251YnZSSXdJX3pYWl9ockQ1QUxlLVZwYXJjTXRrSXhqSk5pcjN6QlRvNjQ5a1lGTVFzYmt6SnlUYldIQUpZVmtxNHV1YmtGRkUwWXgxY3A1LWlJTTRrMHp3d3lYZnlLMTcxbTVmck0tQzktUU5GSDE4S1RBOW9IU1E2cnZLUQ?oc=5",
-     "source": "MySA",
-     "published": "2026-12-18T17:12:52+00:00"
+     "title": "Uvalde H-E-B shooting suspect confessed, police say; vehicle search turns up rifle, knives",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZEVnVUxMakJpQXZfaks4cGVDMXowN1Z3ZFpJMTg4R3oyYjlfY05nVzdsdUU4eFRmRlZjT0xDS0tzRlYwZkV2TS1TZWhkaEFOejgzWjF3NHM2T21lR09DNjRpQkN5Q1Fra0hkLXdRSnhlSmNidVYxWldibXQ4TS1ZYTNmTnlWbTZ3aFA2ZnBXVVF6akR3YUJvVjI4cldDWnNiVDJNN0xFX0tqRm83bHJqWmViZndIb2hPcXRZelg1UUg2Rl8tUjFQVw?oc=5",
+     "source": "KABB",
+     "published": "2026-12-19T09:10:30+00:00"
     }
    ]
   }
@@ -736,9 +740,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 46354.66,
-   "change": 651.8318750000035,
-   "change_pct": 1.4262396918133904,
+   "price": 46644.67,
+   "change": 941.8418749999983,
+   "change_pct": 2.0607956085868553,
    "currency": "USD",
    "spark": [
     59321.4219,
@@ -762,15 +766,15 @@
     43988.5391,
     44772.5352,
     45702.8281,
-    46354.6602
+    46644.6719
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1542.45,
-   "change": 27.656909179687545,
-   "change_pct": 1.8257879143553777,
+   "price": 1551.56,
+   "change": 36.766909179687445,
+   "change_pct": 2.4271901821110697,
    "currency": "USD",
    "spark": [
     1645.991,
@@ -794,15 +798,15 @@
     1358.8394,
     1435.2389,
     1514.7931,
-    1542.45
+    1551.5601
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7803,
-   "change": 0.010306992816925042,
-   "change_pct": 1.3385826521505582,
+   "price": 0.7833,
+   "change": 0.013306992816925045,
+   "change_pct": 1.728196580071168,
    "currency": "USD",
    "spark": [
     0.939,
@@ -826,15 +830,15 @@
     0.7331,
     0.761,
     0.77,
-    0.7803
+    0.7833
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 59.23,
-   "change": 1.5363774108886687,
-   "change_pct": 2.6629934851389163,
+   "price": 59.48,
+   "change": 1.7863774108886687,
+   "change_pct": 3.0963169423613497,
    "currency": "USD",
    "spark": [
     70.4583,
@@ -858,7 +862,7 @@
     54.1541,
     55.9877,
     57.6936,
-    59.23
+    59.48
    ]
   }
  ]
