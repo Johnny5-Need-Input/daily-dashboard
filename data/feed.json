@@ -1,28 +1,28 @@
 {
- "generated": "2026-12-20T08:03:20+00:00",
+ "generated": "2026-12-20T08:42:44+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-20T08:03:20+00:00",
+  "updated": "2026-12-20T08:42:44+00:00",
   "state": {
-   "regular": 2.931,
-   "midgrade": 3.4637,
-   "premium": 3.8446,
-   "diesel": 4.5138,
-   "week_ago_regular": 2.9707
+   "regular": 2.9197,
+   "midgrade": 3.447,
+   "premium": 3.8263,
+   "diesel": 4.4895,
+   "week_ago_regular": 2.9534
   },
   "metro": {
    "name": "San Antonio",
-   "regular": 2.9052,
-   "midgrade": 3.4152,
-   "premium": 3.7845,
-   "diesel": 4.3846,
-   "week_ago_regular": 2.8715
+   "regular": 2.8815,
+   "midgrade": 3.376,
+   "premium": 3.7524,
+   "diesel": 4.3578,
+   "week_ago_regular": 2.8478
   },
   "history": {
    "days": 4,
-   "avg_30": 2.925,
-   "avg_7": 2.925,
-   "min": 2.905,
+   "avg_30": 2.919,
+   "avg_7": 2.919,
+   "min": 2.881,
    "max": 2.958,
    "series": [
     {
@@ -39,7 +39,7 @@
     },
     {
      "d": "2026-12-20",
-     "v": 2.905
+     "v": 2.881
     }
    ]
   }
@@ -55,16 +55,16 @@
      "published": "2026-12-20T07:14:12+00:00"
     },
     {
+     "title": "Official Best of SABCS Italy 2027 \u2013 Back from San Antonio",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjYUdONERDNVQ5U25ReF9DOTg1cVNJUlcyV2FNZURWeUpMUWZVQ1Y4dlF1OG5ieGdlakRqN3ExOFlTb3BkcVk3MFoxc2c4WlNiTTdYLWtnNmNadkpo?oc=5",
+     "source": "Oncodaily",
+     "published": "2026-12-20T06:02:35+00:00"
+    },
+    {
      "title": "Why the Longhorns remain an enigma despite advancing to the CFP quarterfinals",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVFdxTFdHckdudjBhci0weEpOQkxDTWo0TjNRQjlvVFNEU0c3LTVNVlRLYVhHUjlWZXVZU2Q4NmtwT0xtbGRNQ2lUSWs5ZFd6VVFZU2hoTEVnczVMdkRQUTI2bS1hUDlSWDk5Qk1fNDdIWVBudXBoNWE5WGRfZmx0M1g0cUJkNVVlQVY5QWU3ckJ0V3RMdlZHekVTWWM3eEV3SXpJ?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-20T05:27:00+00:00"
-    },
-    {
-     "title": "'I'll never be okay.' | Memorial dedicated to 13 people killed in 2025 San Antonio flooding",
-     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQdlU0dmZybWZCbjB3TVRCaThnUDduenZsYldFLTZkMk9ueDZwSlRLZy1TT19qYnZxZEZ6N05rSEhtcVJJSFREbE5BUUZRNzVDQ1h6eDBlS2RxTzVQWG51Rm92OUxPNVpXRUN4Nm5qX2p3eG9wejIwRFpYNlBNSmNPNGRNRTQ1MDg1TU1rR1lQUUh1QkptTEExXzlxRDlqY0hQVkhVdFIwb2hIN0Y3TGpsTEdzV2JWRnZVbmVVMDBlWklycjJhSnNiZEh5dUlSS000cjk4Qm02U0h5TExPaHFWTEIyMTZ3X3IzbTZydGVNTFMtOHpsSVhZQ0xMY1owZWxKSHRJUmR2VzNqTWd2SWdxaWd3R3dqMTg?oc=5",
-     "source": "kens5.com",
-     "published": "2026-12-20T05:19:12+00:00"
     }
    ]
   },
@@ -95,10 +95,10 @@
    "label": "Spurs",
    "items": [
     {
-     "title": "POLL: Outside of Wemby, which Spurs player will have the biggest impact on the NBA Finals?",
-     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNci0yWjc1dXZJbmdtd1hncDYwaHVQbTR2am1tdWJkMFJ4TVNwUExDSTRDdTdfdmNLbUpQVHJuWVR0dDdZVEZad2ZUUEdhdUp1QlhJc1ExcWdtYzBzcWU4czR3ZGxXcnBEd21WTFV6LUZ5LUhUTklsS1BhREpFN2lXcjg2SXQ3S0F2a2xlcUNYcV9ydC10bWtVamc5Smw4NGdHRnJ4c043NkxPaFJ1MTBzQnJlWGFLdVRmb0hOYXRYYk9tb3dqUGhfVzd6UDQtS2NUZGI0eF9IOFkzOFRPY1NTeFl1RGpXY056Nl9UandHZzJOcnI0blFPNHduX09BUklzeWxFX3NscGE1QVhPSXh1OWl3?oc=5",
+     "title": "Tarris Reed Jr. embraces Spurs 'humble and hungry' culture",
+     "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQcVZLcjE3bEJFRFBIV2FRcmF1djJXVlNoZy1MNHZvelFHT3duT1E2NHptelBzbUlBbGZtXzJvRmFSNWh0OVBxOE9NbF9jZHk5WnRDcV9weGVkdm9TR3pjWHNSTzRuUjJoNTZCSjFQS0JqNTVWQTFlUU1YVlE1ZUkzZERzS1B1RG5qMG1ia3o2RWt3S20xdkpVZUp6ZloyRXpfbGtOSnRtZWg1M1c0WVZLWjNLQm81UmlhcG1JQzNrNzNSUzl5VmQzdmJJTzhmNmxsZ2lsb0NTZkZqSGszUjIxbTFzdFpqdll0NzN4MmR4S0F2NGY2ZUdfUE52SUhrRTY1YThlNzdCZTBfajdCUmVuRXpvckJOT3VMNjdSTWxIZUJ4aXQ5ZnR2a0l6Qm4tZDA?oc=5",
      "source": "KABB",
-     "published": "2026-12-20T06:36:17+00:00"
+     "published": "2026-12-20T07:09:15+00:00"
     },
     {
      "title": "Spurs vs Pelicans Game Overview, Stats, Injuries, Records - NBA Game on December 20, 2026",
@@ -118,22 +118,22 @@
    "label": "Cowboys",
    "items": [
     {
+     "title": "Dallas Cowboys vs Los Angeles Rams Preview & Start Time \u2014 December 20, 2026 | SI",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QOGlBMG1wNVdhRVozcFlsZEo4RWpMUjlMMWRmOHhFYjhJalg0b2JYNVpXWDAzdUNtSEJHVDZJUFMyTllfeW03a0piU0pJT1BzOENRUFlUU1M4Zm5iZGktWDBjWXlRc3p6Q0U1U2paX054dw?oc=5",
+     "source": "Sports Illustrated",
+     "published": "2026-12-20T08:05:03+00:00"
+    },
+    {
      "title": "2 LB draft prospects Cowboys fans should be watching in CFP",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GV3RHYVhZUUphSnRqbXdfVlljS01VdC1mS0tzSmRFUVg2Z0lRdEJvSnJIQ2dvendhWU9ZU1cwNm1DZFdWWW1BbzRlblRNczhEX1lmSFpkX2ZuMWJ1ME5xd1dfdktFNUdQeVE?oc=5",
      "source": "Fort Worth Star-Telegram",
      "published": "2026-12-20T07:29:00+00:00"
     },
     {
-     "title": "Dallas Cowboys vs Los Angeles Rams Preview & Start Time \u2014 December 20, 2026 | SI",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QOGlBMG1wNVdhRVozcFlsZEo4RWpMUjlMMWRmOHhFYjhJalg0b2JYNVpXWDAzdUNtSEJHVDZJUFMyTllfeW03a0piU0pJT1BzOENRUFlUU1M4Zm5iZGktWDBjWXlRc3p6Q0U1U2paX054dw?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2026-12-20T06:35:02+00:00"
-    },
-    {
-     "title": "Cowboys Make Surprising Move With Seventh-Round Rookie Before Rams Matchup",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeTFXTXluUWIwWnplSnlZN3duRUJKS3lsSzNQUzFGMmxfSG5kYWpSNFJZUTJVTF9BRmdhb1pQc2VpekN1ZVBWRWdLODA4SW84dzAwZ1BWTFc5T19QRXJ4R2xGNTdhRjcxMHRqMHZWcHNoVmJJODZJUHRmUzh4NjNjTEFLREpDTVZhVUxQcjZ1OGVqWk9m?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-20T05:40:56+00:00"
+     "title": "Updates: Rookie WR Smith to make NFL debut",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Xa18zanNFenFQcEhPYjVIeXBrT3Z5cnhHTjFnLXVqZ0phOWlDeThhb2lHVlFzMWYyU29CNV8tSUpNYlNkZjRDNUplekN0RGZHQWp6YURpZmljOUplbWIxN1loQlR5TmM?oc=5",
+     "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+     "published": "2026-12-20T04:51:23+00:00"
     }
    ]
   },
@@ -141,22 +141,22 @@
    "label": "Notre Dame",
    "items": [
     {
-     "title": "USC 86-75 Notre Dame (20 Dec, 2026) Game Recap",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtWXFLRTZDRnc0ZUlaaXpjUUxBWlpIanl6eGVKaHdKUWl3cUxPbHVYbjg1a2RVQjh0TGJIaUU1MWJXcEItTDZieEtBdUtySlh3eDNqR2NxNDUtNnp5aXZhTFVsQU5XcTVZV21kd3FwNERwNGUySEx3RTJrdTg?oc=5",
-     "source": "ESPN",
-     "published": "2026-12-20T07:52:30+00:00"
+     "title": "Notre Dame vs. Iowa - January 01, 2027",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSzBSYzluLXN2TVJnOEVMOGJaRndvZ1l6ZjI0VjlIcm93a3UtZVMxT2EtOU9sSTluanByZ0dsWXVGcUlkOFRSZGhDZ2hndHBpQjBpckNrOVo5ejZPLVRmTW5HY3NqWXlHSVZkUXpreTJ6MmE0My11Ry0wVmdqMVFZY1ZRN2c1T0VuOFBwSnZ4bTNHWUtacHNn?oc=5",
+     "source": "Bleacher Report",
+     "published": "2026-12-20T08:05:33+00:00"
+    },
+    {
+     "title": "JuJu Watkins and USC best Notre Dame in Players Era showcase - The Athletic",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOUxfQklZNGM3RjBPMnpQTk1XVkg2RlV2NTNTb1NkbGlvVXJJMlJONHdodW5NLVRTRnNtTVZ0R0FjZ3hlUFhXaXFMZkRuUmV6OExySXNDY21uMkVSTlZSV20zS0JEMUsxTGs3U1FVbEZnZlBaNGFwQWxTSjBrdGdIWlVCM1BTa2FPSzEtekFzVjkzUmt4c21xNE9xX0NtUlBtTkE?oc=5",
+     "source": "The New York Times",
+     "published": "2026-12-20T08:03:45+00:00"
     },
     {
      "title": "Trojans flex their depth in statement win over Notre Dame at Players Era Showcase",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNci1ITF9sSUNHMUY0dER5TDVBdjdVSHVrV2huNHgzMUxNNkxsdXdiUVJmTHVfaHlBTkYzVmlreWNGTklxUWdoSE1NMFpMOTIwMjdkV0F6QmVHbGFZdm5kNTkyZVdkTlh2aTNlb0JHVnhETmFfMDJkd0xNZC0tYkpuU01Pdnp3NzMtMDZsR3RaRmpNWHRvNzY3U0k1OTEwRk1ib2hDanBiWWJQdkU?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-20T07:26:00+00:00"
-    },
-    {
-     "title": "JuJu Watkins and No. 4 USC prevail over No. 5 Notre Dame in duel of title contenders",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSENxNXdTUU94V1B5a2lVekNPZmV1NnctWUlnb1FtRDUweE02SUR3SF9udkdpckpaWUNFVnVoVkQ0ekZxb012TGtQekw1Sl9VYTdQaENzQ2ZZYi1SdDBUN1A2TzRINWtNYnQ5UFp4bXFGVDl3NF9iUVktZWl6RWJRWVFnWFVqeWlMN004c2NCdXRpMk4xdmtNTTIzaW95RXpVSVRRaDRB?oc=5",
-     "source": "Los Angeles Times",
-     "published": "2026-12-20T06:39:00+00:00"
     }
    ]
   },
@@ -167,7 +167,7 @@
      "title": "PNC Championship 2026: Teams, format and how to watch",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaThMUERKaUJXNjhkLWxrY2lWc1I2UUJRRzlkZUZiZDVkX0h0THNJR2lGUUtCQklTb3RQZVJtMUhDS1JHaFRZa0NTdF9nOXM2UUVDcTVfWXBoanNiazZ5cUlYOUpCcndvOVlwWWhPYjVPSmwyX29oUkMyTUJDOWtOdnRuNWR4N0pTbkpQQ0VBUnpLVVl2VktqNTNydEVUTDNDVFpFWHFB?oc=5",
      "source": "Golf Channel",
-     "published": "2026-12-20T07:02:28+00:00"
+     "published": "2026-12-20T05:17:38+00:00"
     },
     {
      "title": "PNC Championship 2026: Final-round tee times, how to watch Sunday scramble",
@@ -273,9 +273,9 @@
     },
     {
      "title": "SCAM ALERT: Fake social media posts promise $8,000 H-E-B shopping spree",
-     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNa1JlX0FJR0xyYVhPdFIzOE9ONjZTckJ6OFVDOXhZSFcwdzNHajdhWXBOdVdhTEJfcXlfalRwTEF4R0k1N0lWN3lheFlNb0Mwc1lhcHBNVkljeXVqdEhIdm92ZkFkTzQ1Qk5GUHkzUG1GMC03Rk9CeHd0VFJ5TlFQLVBLSGNYcTV5X0NFc2pPdjNveU9MRVJ0Y2d5WTR4OWx5ZDlaaTZoajFKNkRPNEdRUlFsYW9LQk40VFdnRVV3VjZnTzRYczloc19ZOEJTMVpydTFzd0ZaRndLdjN4Vjc5bmJSN0xXajJ0VEFDLURPUmtkQ2pFbFFraWIzd2R1RmF4dUdpX3lmUmhfeHVrNUpQYUgtMnE0cnZf?oc=5",
-     "source": "KABB",
-     "published": "2026-12-19T19:11:04+00:00"
+     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQaE1HQkNTNGVqd1pDZTNKNjFVOXpMUzcyZjhNWFowUnVaRURueDh3YnVkQUt1enlOQ3M0cUpQQkpjYkFJQnRTVlJEUXRhdklOYkJ3cHltSV9aY0JwYTJrTk44d0pvNm9VOXBNekp2Z1RlQW83anhKOUJGMDFIOThFS0lWaW1EbWRVNzFwa0ZQa0lYNHYzcDItbUowZ29qc3g0eXRvVkljTGNuZjBuV3FESFhILTgzdEtaTVlia3Vac3c1N3JyYzBRY0t4NlBfOUxicktXd2xpRzVUV2hlNXRIOWU1Wml5d29rTEF3YVdlWVUxT1dPRzlRaVBDOGtDM1ExWERTYnRvUzhWdHlmZ1pOOUJHbE14UlBua2Mw?oc=5",
+     "source": "WOAI",
+     "published": "2026-12-19T14:10:40+00:00"
     },
     {
      "title": "H-E-B and Dallas Cowboys team up for Texas-sized partnership",
@@ -591,19 +591,19 @@
      "title": "PNC Championship 2026: Teams, format and how to watch",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaThMUERKaUJXNjhkLWxrY2lWc1I2UUJRRzlkZUZiZDVkX0h0THNJR2lGUUtCQklTb3RQZVJtMUhDS1JHaFRZa0NTdF9nOXM2UUVDcTVfWXBoanNiazZ5cUlYOUpCcndvOVlwWWhPYjVPSmwyX29oUkMyTUJDOWtOdnRuNWR4N0pTbkpQQ0VBUnpLVVl2VktqNTNydEVUTDNDVFpFWHFB?oc=5",
      "source": "Golf Channel",
-     "published": "2026-12-20T05:17:38+00:00"
+     "published": "2026-12-20T07:02:28+00:00"
+    },
+    {
+     "title": "PNC Championship: How to watch, TV times, leaderboard updates",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSlZxWF9ETEJzYy1IUjhLdnVvekRQUkVFWmFJbUtVTXBMck54NkRacWNDcUlUaGtTM0NPMENIZmpYZGZocTg5R3ZDS2N3WGE5c01fMVRsaFFsNWQxMXpveTltYnZsWVlENWFwTkQ4QlQtcE00R3JlYjZkSXNhRU4tUGlrVTNoazRwalJWT1p5ek1aa05nWFJETWdvWlRxY0IzVF9MUG85STcyZjhFY1RlQmw2YUtQeXhfaGZRejZmdVdpMFlqRnR2d29nN0RIem5BR2dJU3pxbnRXUThLLVU5OGFOZ0xQZG5HYXM2NjBVVGRaa3oxdVE?oc=5",
+     "source": "PGA Tour",
+     "published": "2026-12-20T04:08:40+00:00"
     },
     {
      "title": "\"LIV Does Have Guys That Add Value\": Defending PNC Winner Backs Returnees as Bryson DeChambeau & Co. Face Uncertainty",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaXFWZnhDaHFEaEk1TE1xTEFzUzVidEFDTWh3VzZpTUtKUEM3RXNLZnd1OUNlcnRYQ01UMHJtRnAzUHpGVmhyVU5UTEZxNkZ2TjFPa2NfS3hVLUpuTnhqeVgzMkU4RHNHOFdUOTZ1SVcwd2Q4eGQ3M0VqU3U0Z1JFb1FJR2k3NkthcUd2WHJRVXVpSktFaE9Oa2toakVBd0tsckZ0aDhBazhvalNmMjRWc2VNNUs1MEhuNk04TGRpX2Vocy1GTFRFSG1PdDdiakh5bkt3WXdIeXg4VzJQMDRRRjhKNDMzWEJpeGxzVg?oc=5",
-     "source": "EssentiallySports",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYkZCdzVKRE1GT0RtRXRRbHVDd0VsbGp4R0gwbkd1enA2MWxQdzlJMW1OZ1lVTFl2VUpDTW1mQUJ5ZkhNbV9kbUtSelpiaEVqUS1MSE9rc0pjUGRMeEl4dlgwXzhfRGZGYl9xQ1Rtd1NCOTA0azk2Z2o3eUdZR2hrZGF1MA?oc=5",
+     "source": "Yahoo Sports",
      "published": "2026-12-20T02:58:00+00:00"
-    },
-    {
-     "title": "Watch Golf Live",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLWVEUzg4N2JudWF4QUZXN3dNV19NUms2NmlycU54ZjhYcEtFa1EwNWdQTk03R1RaZTdLTEF2Q0xaOTgtZU9OYnFUYmRJM0I2WngzMzBBeUpTemQxMGx5dXB3V1RGX2pxRmVOYUtxSjcyZkhGd0FPYlh2eTd0bzBsTVJaSFlydEZ5UE1aOHpldE1NUTZyS1JUZk5kN2xJZkFpY3BXamNvRHA2T29GMHdvYnYxcU9Ia3p2bld3eGVyN3pXQUF4dzI2eDljSQ?oc=5",
-     "source": "Kayo Sports",
-     "published": "2026-12-20T01:11:18+00:00"
     },
     {
      "title": "2026 PNC Championship leaderboard, live updates, tee times for Saturday's Round 1",
@@ -740,9 +740,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 46490.11,
-   "change": -556.7298437499994,
-   "change_pct": -1.1833522625515067,
+   "price": 46544.64,
+   "change": -502.1998437500006,
+   "change_pct": -1.067446496763408,
    "currency": "USD",
    "spark": [
     59959.4844,
@@ -766,15 +766,15 @@
     44772.5352,
     45702.8281,
     47046.8398,
-    46490.1094
+    46544.6406
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1549.8,
-   "change": -13.558154296875045,
-   "change_pct": -0.8672455674734921,
+   "price": 1550.83,
+   "change": -12.528154296875073,
+   "change_pct": -0.8013617521002183,
    "currency": "USD",
    "spark": [
     1654.6525,
@@ -798,15 +798,15 @@
     1435.2389,
     1514.7931,
     1563.3582,
-    1549.8
+    1550.83
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7833,
-   "change": -0.0102900092124939,
-   "change_pct": -1.2966404683830413,
+   "price": 0.7819,
+   "change": -0.011690009212493857,
+   "change_pct": -1.473053979610233,
    "currency": "USD",
    "spark": [
     0.939,
@@ -830,15 +830,15 @@
     0.761,
     0.77,
     0.7936,
-    0.7833
+    0.7819
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 59.64,
-   "change": -0.6419747924804682,
-   "change_pct": -1.0649531550524913,
+   "price": 59.66,
+   "change": -0.6219747924804722,
+   "change_pct": -1.0317757416236086,
    "currency": "USD",
    "spark": [
     71.3433,
@@ -862,7 +862,7 @@
     55.9877,
     57.6936,
     60.282,
-    59.64
+    59.66
    ]
   }
  ]
