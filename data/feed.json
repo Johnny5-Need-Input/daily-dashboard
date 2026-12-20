@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-20T19:18:28+00:00",
+ "generated": "2026-12-20T19:52:24+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-20T19:18:28+00:00",
+  "updated": "2026-12-20T19:52:24+00:00",
   "state": {
    "regular": 2.9197,
    "midgrade": 3.447,
@@ -72,28 +72,34 @@
    "label": "Bruins",
    "items": [
     {
+     "title": "Flyers Bruins Hockey",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb2FhV2NkTUtXTFh1M0EybXR2NlN1ZndPdDRBSXJtOG41b0xXNjJEQThWU1Vzbmg5ZURlZzlHdEQ4WUhSUFE2NVU0UHZqeXc0Nzh6ZHJNVUsxdElUVWJabnlLbXpJRHU2VXdrN1piRW5TNHV0LTlKdkE5QWl5U3N5WVV3NWkzRm51eTFmTEtXM1Bvb2Ywb20wM1l0ZXE3NFBCSTAxRUpyMDFpQlN6RHpUT29IRmZnNGdEQWozV1E4MXF1ZWM?oc=5",
+     "source": "Corsicana Daily Sun",
+     "published": "2026-12-20T19:24:35+00:00"
+    },
+    {
+     "title": "Bruins' assistant coach delivers scathing review of team's first period performance",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcVdWbmZxR3BNVGVLc2dtX0xNTEx2YnF0STJRQWlYQUhBekJXQmFsYWxWR3ZvSU9aN01hdzZPUTZTdXRkVU43SWhQNE41anBBTl9UM2hDRDJ5VmloYVRDbEk0UzBjRno5ZFdxSU5Ec1NQM0xSMy1YTExTRU1GdE9nZ1FVRzVJQWpuc003bnh4VU9HQ2FmMWlGSTQ5RVdnOUE?oc=5",
+     "source": "Causeway Crowd",
+     "published": "2026-12-20T19:14:01+00:00"
+    },
+    {
      "title": "PHI@BOS: McAvoy scores goal against Aleksei Kolosov",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN3Ezek5QOVhWNWJIOU5PZmRITEpWODhNSmZienFhelZpTzJPY1hLandxZWcwVmx5RVhNSGVEWkdWRS1WUGEtMThDS0pkX3ZpM1JxSE1Fc19sczl5b1hjVUQ4SGluNXBMNXNTc09HVmk1cFVfdHpPSUZ2cG1kRXlEX0VNNUROdTA1T2xQWFVKRjczM1NLMW5sOGdNcENUZw?oc=5",
      "source": "NHL.com",
      "published": "2026-12-20T19:01:24+00:00"
-    },
-    {
-     "title": "'No second thought': Devils applaud Timo Meier for defending Jack Hughes",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWHMwV21qdGtKMVBPU0VXUTRsQzhRcXY1NDU0ZEJxQk1pN0tvNGJ3QzJ2QzV5dE1vWDZhYmpDa245UFk5WERFOXVEOUFNZkVDa0Frcnh0amJHcF80ZWFCaFp2VEZDVmQzUGNDQUdQdUhKMnVDYndnbFhIU0hnSDV4WWl3ZXRuek5wUVZJTmpfUWNpbmdTTk96YTRWR1lNVFBJWTVPamFVN0ViUlBHODZsZzBydnZMVTlsQUpRRTFySENCSWdlYXJyNUhDcnFRYWNPbEQ2Tg?oc=5",
-     "source": "DAZN",
-     "published": "2026-12-20T18:59:25+00:00"
-    },
-    {
-     "title": "Philadelphia Flyers at Boston Bruins - NHL Game Summary - Dec 20, 2026",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPa2xMQVJlSWdVR2ppSHE2ZVJxVVRwcFNsVnNEVUttNWJFOFV6RktEcDVXOWNGTHN6Y2ZFNERnTGtDSk9UVUhaNFBQdFdhWFlVYjFOQ2E5Y3FpX1RKY2c2NzVQNWpMOEMtUWY3SklzOHVPVl9WRW1fYVVPR0VIUEF6WmlnUUZSSEhueXd4RXBGUGVxZ1JRaVlhcEFzS2dSOXJGaWd4eXFWWllMYVkzdlpXa0Z3VXFMSlp0R3JTV2dLZVJyYk85VDNiVjRyWkl3SzJka0UzT2VzMkRJbGVaVnhISmQ0NjhfclRPc2pKakJB?oc=5",
-     "source": "USA Today",
-     "published": "2026-12-20T18:56:30+00:00"
     }
    ]
   },
   {
    "label": "Spurs",
    "items": [
+    {
+     "title": "Pacers sign ex-Spurs 1st-round pick after Tyrese Haliburton injury setback",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX2I1NzZlSzI4RVVZMTV5UHU1SXFPaFlCYzFna3pPU0QzbGdlUzd3b1lVTll2Ty0zSlc1RXR4cFlVQ3NVT0RkenV6UnYwMm1Rbm5IZGtmMGFRMFdSZDVDVjhhSHlVVmRpRUhMTHFTNU5hNWljTDA0bU1KNmF5OXI2ZWNBTQ?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-20T19:26:28+00:00"
+    },
     {
      "title": "Ex-Spurs 1st-Round Pick Signs in Eastern Conference",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTEs1ckgyQ1hWem1Tck50UVpCdEk4djRaNEVqbVVCMHRZV2hDbmxtaHkwNTVtVGkydnhjX2VhQWpkeWhQNUxtaTJtM3lZWnlBRHIyQjVieWRyNl9Fc2FlS2c2UDJkaEpqM0dQaTFHNFBOeXRzRVdyV1AwOGFJeHBpdkZZVms4MEZ0UTB0bVY2U1BtX2dCRlg2M0hjbGE?oc=5",
@@ -105,12 +111,6 @@
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVd2OHFweklqWVIyb01IbGd4WDMzMUk1QkVjSk0xcWpHVmM5dm5uLTYtLXlzQW83WExFR2xORlp0by1aWkkzQWhUWE9lR2hCbUdySHgyVjQtVlJUZXVXbHY5M2xOUVVfbUhkVV9wUmFuN2Y5TlNrUjFiaTV4Q0lqNEhGRQ?oc=5",
      "source": "NBA.com",
      "published": "2026-12-20T17:10:52+00:00"
-    },
-    {
-     "title": "The Spurs have themselves to blame for Dylan Harper\u2019s tunnel vision",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcWRHOXZlQTJiNDRiWVM1TkZ5Z1ZLdHgzYUJkWnJOTUpiQUZMY3BuVGVCLXMwTk1STTZESnNQXzRtcDA0Um1LNlFZbEQ1SGo4cDBCOHI1dUNvSVNmYlFjSnBkREptQ2t3cGVwcFVDcVdSVTY4Q05NMmtkSVFoWEJWVHV3?oc=5",
-     "source": "Air Alamo",
-     "published": "2026-12-20T17:00:00+00:00"
     }
    ]
   },
@@ -118,22 +118,22 @@
    "label": "Cowboys",
    "items": [
     {
-     "title": "Rams vs. Cowboys Arrival Photos",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYmdBVUdqTy1pN0tLS0ZYX3AtNUs1OXZrRVkzYkV2cDdGTGhzREYxU0VjamZsRncxTk8tZTViMmZSUmQ2bzNRQXhvU1Z0dk9MVGl3Tm9feEpZeUNXeVFtT0JvbHJ3SWJqcVRNcmtxN3JueEQ2dGZFMGtnYVFraGtKa0p3?oc=5",
-     "source": "Rams",
-     "published": "2026-12-20T19:08:01+00:00"
+     "title": "Russell Wilson thinks Cowboys Dak Prescott could need change of scenery",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR2NmSXdpZjNSbmgwTXYyaHRyQ09iRjZJRTNzVG96T2ljc1ZERDJZSlF2LXFLSXNmZURuUTNSd1RHb3FjSjVNZmlHM2dBOHV2cjZHMmFIRlVuNGxQMzJHLUdJSEZZa0dyTkpPUkF0RnZOQmtwblU1dlJJOXRIaGdTR2ZOQ2FublVFR3kxa1gybw?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-20T19:27:58+00:00"
     },
     {
-     "title": "Super Bowl-Winning QB Wonders if Dak Prescott Must Leave Cowboys to Win",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRVJHc1pORS1CYXowTTlGMk1VSlY3SzFacENyWUthSUluVm1rTEl5S3VCdFZDNTRveUtveG01Y294bEZmakw5RnRrX1p5TlRPcVFwbDhseC1iSy0ya3Zhcl9JWHB2aHAtSTRqbTJDbDZCRHIybjZpakRwclJkTHVleF9vNEcwUVJfeVRqQ2ZUQ3p4MTNCb0wtMk1YLWdxVWRUcXdyczNzRVpjc00?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2026-12-20T19:00:56+00:00"
+     "title": "Russell Wilson suggests it\u2019s time for a Dak Prescott trade, and the Jets get brought up",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNU1RdTFDU1ZxZ1VQZ2wwQTdCNGJNQndTQWhfYmJjakNtMVdFaFVHZHhsaUxxWkJaWWgxaFFsY19BR1lJcktXd0dmbjIwTG83R21jR0ZEOUNPZlExa0dhc0pwOVc4Rmwydmhnb3NNdnlYalBreThJWWhFYzFBUlR5UE5IQ1E1Yk5CTlFnVUln?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-20T19:14:03+00:00"
     },
     {
-     "title": "Jerry Jones keeps proving he\u2019s the root of every Cowboys problem",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQODlkTkNuTnBjV3JHZEtNUTJhZzJucENFcTRsMHFaZjRuYW1KdlFPeFp1MHQ4NzN0M3ZQT0Ftb2lqY29pX29iamRjVzI4REMzOU0tc04yYWxXTThNUHBTcEMxVzh6RzJ5YUI5cUV4TFU4ZGNTU29xNmxRNVRCaTdvTkd6ZnlGOGRLZGJvc1JpNHdrOVFPdXROY29OX1I2OFRwMERDbA?oc=5",
-     "source": "FanSided",
-     "published": "2026-12-20T18:47:43+00:00"
+     "title": "Dallas cowboys \ud83c\udfc6\ud83c\udfc8#SuperBowl #NFL #AI #Vikings #ChiefsKingdom",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZmVOQVk3RU8xLUY4djJUODZFX3M1T1hNMjQwc2VpTDdQM2ZFUXdmNXFFakdaOWx3a3Z4XzRyV1pUTlRsUl9tX1hFdXJSR01QVVlfTVQ1WHVMVzV0ZExLZ3M2SjlORDZxSjg3NFBoM3ZQRUgwZFg2SlhNZXM2Mjg3V1BvcnVHbWV1VVdnUzNfLTloYVFkYmhjMkNKWjhqTFg4Y1VhTE5Talh4OUFrMFRVZ183d1lzT0ZvbE1feA?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2026-12-20T19:09:37+00:00"
     }
    ]
   },
@@ -141,22 +141,22 @@
    "label": "Notre Dame",
    "items": [
     {
+     "title": "Notre Dame leads Iowa 8-2 in one specific category",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOWFPczFmYUV1SVVSM281eFBEb3Mzd29yMlk1bVp0LUVwdm5zcXFfT3o1dkJKZjh1MVNYdVQ1cnVOaWJYdnBnQTZZVlhidGNtOHBPUXVzandPTlV3cEdXek9XNlZPMGlHSVJReXV5VXNJREtvUDc2MWVDS1R5WDFQMTNSYkhrSWhXUERCNDF5VQ?oc=5",
+     "source": "Hawk Fanatic",
+     "published": "2026-12-20T19:50:01+00:00"
+    },
+    {
+     "title": "Notre Dame vs. Iowa Cotton Bowl | Early thoughts, reaction, analysis | Who has the edge?",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMjJQck1fbDA2N2F4aGhrM3lNMk5KY2psQVJCTktxWUd2b3lOSW9lVEhUM3RhWVNWN1llVldVclRCZ2tfWWdhdUYtaGRKNzRkXzZURUpPOHRFVWVQQUJtN0VzbXVqMGhtb0dtS2RwZnpHTEFzLTNKdDRpN1FNZklVbnk1Z2ZaRmhHV0hlUC1sWmh0d1RacFFONjdVYlgyT2paYWx2SERlMUVsaHlYSGVTejhJV0c?oc=5",
+     "source": "BVM Sports",
+     "published": "2026-12-20T19:21:38+00:00"
+    },
+    {
      "title": "No. 3 Notre Dame and No. 11 Iowa match up in the Cotton Bowl",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbDh5V0pTUzk4WWNDQ24xTGdfZ3dmbzlqenZCbS1xWEFWRXdGVHJJdi1UeU5OQnAteS1sTlMyQ1RUYnp5YzF3SXZhMmhnOWdfZDZmOGhFSHphcFVEUWNNelR4RWN3ODR3ajJ3WndBX1pla3IxU2VTLTJIRUgzS0xqT09sNUQ0Y1ExSTFZd2VR0gGTAUFVX3lxTFBGal9IVGtPcmR5NktjdUlETlF3OWVaXy1fSERoVnhVMS02NWFSR0pNX09zNmlxN2Y1Vm9OVEU2VU1FVDU2T0FBb3BILV93NUdxSGc0Rl9KZDRpZ3ZhYTNKaVdlUnh4ZXdadHE0WlJXclFBZFA0VnRSWmJReWFfa1BPMkdiRzJKM1ZLcHhCU1pfQy1Jcw?oc=5",
      "source": "ABC News - Breaking News, Latest News and Videos",
      "published": "2026-12-20T19:08:27+00:00"
-    },
-    {
-     "title": "Notre Dame, Georgia Open as Big Favorites in CFP Quarterfinals",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2VPNWJoQm5VS2JRQWliZzNaUDAtVGtqUmFVUHlZVlNEaTBkMV9ReUJMSHJiVUF4MlpJWklxY2p2Z3RYVU9MRzJJOEM5MjYtNGVBaEF5ZnZYcFlaeXRlQ1FVdDF0dzdZV3JZVllNZ3VJZkNMMjV2ZFU3dDhjcFZJNTNGQnVYWmxhRGc?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-20T19:03:25+00:00"
-    },
-    {
-     "title": "Notre Dame Football Reporter \u2018Wows\u2019 Fans With Tiny Swimsuit Photo",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS1pHckJpN0l3ZXE2MlJEV3lJZ3pYb2lrdXNOTVltWHMwVHMtdHNTLUdpRDFxWmpTT3NIaUlJMzFiTnRzMFk4RVVGXzFaRENsUDgxZzFkTGJXNlNoV192emFpSEpEdGdNV1Y4bWxZUWoxX2FWekpPVk5KY01IUGdHSVR6R2RSQm1Gb1N4T01fNlZ1bW9xQk9N?oc=5",
-     "source": "The Spun",
-     "published": "2026-12-20T18:59:53+00:00"
     }
    ]
   },
@@ -235,16 +235,16 @@
      "published": "2026-12-20T18:51:36+00:00"
     },
     {
+     "title": "The rise of \u2018kidults\u2019: Why adults are adding toys to their Christmas wish lists",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdzQwSmhZeHUyNF84UzFRX0J3Ulc2YUNZckpIVTg4cF8yRGFaMUx4ajBUeVVqQkZmQmowVWF5bWdCd1RyNE53VGY3RzY5VUVZSjhHUHlZVG5iMWNlb2cxZmdmdjB5LVFYU3N6alctTnJnTndLVnRQUnVicTlCSUJ4ZW1vaVd2dk1sekhCUmVCanAtRWxnM3h6QlRYa0M4ZzlHdjRMOW1LblpqUWZxa1dyVDZEd0hwdC10SHdLN21WQlZJMFE4TTNoeU9kMVdlVWNm?oc=5",
+     "source": "South African Daily",
+     "published": "2026-12-20T18:49:33+00:00"
+    },
+    {
      "title": "Toy Brew",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96TmdSS0dlYk1ONmRyRXBTcElZSExKU3lmVmJrM1hva2RtdTVzV21yd3FEQkZXbFdFbmdvQ3A5RUJQR0JRbGVEM0VJNTd0R3IySThKcVln?oc=5",
      "source": "Morning Brew",
      "published": "2026-12-20T11:20:54+00:00"
-    },
-    {
-     "title": "nekoSHARK \u201cKeiya Soso\u201d MINA 1/6 Action Figure Features a Surreal Air Conditioner Wand! Collector\u2019s Edition Limited to 399 Worldwide",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNTVJpZURLOWNjTXFacllPTmlBZmR5ckZKUzItcml2U21qOC1qQzFtUDBkcXZiakZjemRpR001dHA4Y2QteTNHam1kMFB0Wk9a?oc=5",
-     "source": "\u73a9\u5177\u4eba TOY PEOPLE",
-     "published": "2026-12-20T08:50:01+00:00"
     }
    ]
   }
@@ -253,6 +253,12 @@
   {
    "label": "H-E-B",
    "items": [
+    {
+     "title": "Vehicle Crashes Into H-E-B Store Near Loop 1604, San Antonio",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGxtdGUyVFcwbVpkeTdSZS13Q1dxM1FQWGFHNEZ2WUY1cHMycmpoMnlPa3R1QkQ4MnoxRzVGQlYtWUozQTlOMV9SaE1PcmpIejgySzBTWGYxTnU2UUNvVkxZbjVfcHNtSG5uTkNBLTEzYjRGZmlCYlJnNG5RZThIWnNlYW1BRmktRl91NXpzXzd5MzN3TG00Z1BRT0xfTFk5R3VCbVFDOA?oc=5",
+     "source": "Hoodline",
+     "published": "2026-12-20T19:23:03+00:00"
+    },
     {
      "title": "Change coming to how some True Texas BBQ fans will order from H-E-B",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdWp3Q2tpODItZC1lZjBxejJRcml6UDZpTTY4d25VTE9idTJjbFVQYk9waDZ1akx2N2sxbFFvWTZ4bEtIV0l2M3Z0VGk2RHZkVWFCWUwzeTBmOVhVazV0eTVuSXZUSG5wa0tZeVRMY3pUWHBkT01iWGlZZlZxa1o5cS1PX1U0ZXB0?oc=5",
@@ -276,12 +282,6 @@
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQajV1N2gwZ0U0bHFBREFyZHVuMFp0YU13Y1luZEQyckpzVXIyV3JvZFZTLXJ5TC1LNlotd3RMcFhJY3FJR3RjbjdCbElYd19PWmY2VVJjZVdTbFItRy1BMlVLTHpBLWVmcnBDXy1iYzFjOHNjZUdENUwwSEtVdGotdzVfcVZMcUpkT1piaHI2X0dzOFZhMFpLek5SMWw1U0xDUG03T1JZUFB4UHVqNWU5eEFn?oc=5",
      "source": "KABB",
      "published": "2026-12-20T13:00:22+00:00"
-    },
-    {
-     "title": "H-E-B's 38th Feast of Sharing brings holiday meals, cheer to Corpus Christi",
-     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPYUNBRWU2cU14ZzNMa0poTEZsNENER0dlcHZiYWEzWC16aENEdk84WWdvR3JEN0RpWHdxOEw4T3lMdWJDVE90YVpSZEhpQVFZeGh2NURweTJKM1NEc0RRNGRwMlRuakswcHdiZTE1OUI3TXpvNWJ1SE04dDJmWkg2RURzdzBzdnZfdjduSFk3ak5wRnlOSi1EV1FZZDZReDZTR1I3S2pJdVJES0RXSTJ6TVI0azdHZnJOZnA5LW5KUDZMZEZ6STAzNGYxcW1KZ2F5V19fTHhtVFpPNGRFMUp5MFVnNkNuWjBHRDFqRFVDYmtfa3Zyc1dQbU5oaDNHdTBCa3c?oc=5",
-     "source": "kiiitv.com",
-     "published": "2026-12-20T02:32:07+00:00"
     }
    ]
   }
@@ -302,9 +302,9 @@
     "opponent_logo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png",
     "state": "in",
     "completed": false,
-    "detail": "10:41 - 2nd",
-    "score": null,
-    "opp_score": null,
+    "detail": "End of 2nd",
+    "score": "1",
+    "opp_score": "3",
     "tv": "ESPN+, NBC Sports Phil, NESN"
    },
    "last": {
@@ -752,9 +752,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 46819.16,
-   "change": -227.6798437499965,
-   "change_pct": -0.48394290563650455,
+   "price": 46894.41,
+   "change": -152.4298437499965,
+   "change_pct": -0.3239959246067114,
    "currency": "USD",
    "spark": [
     59959.4844,
@@ -778,15 +778,15 @@
     44772.5352,
     45702.8281,
     47046.8398,
-    46819.1602
+    46894.4102
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1550.78,
-   "change": -12.578154296875027,
-   "change_pct": -0.8045599955649376,
+   "price": 1555.54,
+   "change": -7.818154296875036,
+   "change_pct": -0.5000872177233934,
    "currency": "USD",
    "spark": [
     1654.6525,
@@ -810,15 +810,15 @@
     1435.2389,
     1514.7931,
     1563.3582,
-    1550.78
+    1555.54
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7882,
-   "change": -0.005390009212493885,
-   "change_pct": -0.6791931790878482,
+   "price": 0.7889,
+   "change": -0.004690009212493851,
+   "change_pct": -0.5909864234742452,
    "currency": "USD",
    "spark": [
     0.939,
@@ -842,15 +842,15 @@
     0.761,
     0.77,
     0.7936,
-    0.7882
+    0.7889
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 60.35,
-   "change": 0.06802520751953267,
-   "change_pct": 0.1128450216730758,
+   "price": 60.38,
+   "change": 0.09802520751953381,
+   "change_pct": 0.16261114181641145,
    "currency": "USD",
    "spark": [
     71.3433,
@@ -874,7 +874,7 @@
     55.9877,
     57.6936,
     60.282,
-    60.35
+    60.38
    ]
   }
  ]
