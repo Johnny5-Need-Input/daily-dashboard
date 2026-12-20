@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-20T16:55:10+00:00",
+ "generated": "2026-12-20T17:49:38+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-20T16:55:10+00:00",
+  "updated": "2026-12-20T17:49:38+00:00",
   "state": {
    "regular": 2.9197,
    "midgrade": 3.447,
@@ -49,6 +49,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Man dies after single-vehicle crash on Interstate 35, police say",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ05pbE1iSkJKR284Nm51UkUwYWpyZk5lem1wX092SDVQRjN4bFcwRWEwRWwxQy1aa3IzRG5Ib1dZeWRQRzN6RjBwWXRpZFRqX2VFMkRjZjNWTFltVThrd1lhN2Q1cUtwdlRVYi11RFJNSUxaZ3ZXNnNMRmQ0aXpmTWlkOG1zd2oweGFDbHJmNWlsWUNKZnhKbmRJOTV4TFE5WmlTOUhCZ2IzaWc?oc=5",
+     "source": "KSAT",
+     "published": "2026-12-20T17:03:56+00:00"
+    },
+    {
      "title": "Three men at large after robbing man at gunpoint on South Side",
      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQjdDMkF2U0xicGZBUE1Rd2xnMk01R0ZCeUdXcTZQVzRXVVJYejhyTHNyclFQZGhFWkNIcjdoN3NERDhETEF3MTBsYThWUmJEdS02a01qMEdkTUFiWFBXSVZEaUJWb3BtYmdnQURxT0NhXzlTUmFxNktMQ3VoYTFaYnFWT1QwbHQ4cVhiMFF4NDRkN3JpekRHallWaHE4dEdLQVBsUXlOVGFQY0gteGJyb3VlY3BUV1ptSHhFakF5NlpveXFwcXQ4TDZ6RTI?oc=5",
      "source": "WOAI",
@@ -59,12 +65,6 @@
      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQRlNFZjFURUZFZHBPS18xcl9yaVJPLXRodEFSNlViVGU2MXdHVzFlNUQwU2ZRVmVDNFdlSkNkMWpmbldsbEJrWGFkVE5rckFDT0NEWFRpUktHRjJsMHRnckVTWmduV2dkZnhjUHpRQlpoUm5ybDdkeDZEOW50Y0hEUVh4N3dBaVBXbmRkb2R2WnN2d29MOWVVNVhJbGd1emhhV2R0QmE0THV5cXI4T3FfWmRiWHZQVjR1QUJtcXZxRDlBc1luMUxUSGZkUmRRSjV1cGxHU3hsa3JZNVJIWlBDZEc4RU9wbWxtY2h6Ry1qd1hfa05Qelp0dkUyV3NXQzFLTlhkUXN6MTFqNno5X09rcldtTi1CUGZRMkE5NDFudnNjazJzUXRYRg?oc=5",
      "source": "kens5.com",
      "published": "2026-12-20T16:19:11+00:00"
-    },
-    {
-     "title": "New developments in $1.4M shopping center planned for San Antonio",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV3dXUjFCa1htbmh3dHRLd2hQRlJyTkFjZWQtcnhvZUU1REFBMThEZlpGNkx4UUR2REdNUk1laFFQbEdZNUpkWkVVTHlYZGV6TFQzWHR3ejJfd1RvaEozTDJraDQxdUp4R3dMVVFuaE9CbW1SYXhhTVBTN0s0enBOMHh3eWQzR09feEVobHBTeUJ1bDdvV0RseElLM2RXc3Y5Z2c?oc=5",
-     "source": "MySA",
-     "published": "2026-12-20T16:11:11+00:00"
     }
    ]
   },
@@ -72,28 +72,34 @@
    "label": "Bruins",
    "items": [
     {
-     "title": "Injured Owen Tippett to miss Flyers' game vs. Bruins; Aleksei Kolosov to start in goal",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTnA5d0VJaGhUUm5YTUQyZ093TmtUWHB1N0IxZkRPSERuZnhPQ1B5MnI1dlpNT3daY0xzWmNOemZ1QzBhZ0FhVHhka0JMN1hBVzBCNlg3alZpajdPRVFZeGxSZGFHRnV2THdRbGNYbXhxclJ6eXpxV1ZLRDFRRnhiaEFvNHBvV3ZEYnNCMTM5dkRKSGcyV2xWN3M5U0JHa2VlLTA1RnZn?oc=5",
-     "source": "Inquirer.com",
-     "published": "2026-12-20T16:36:47+00:00"
+     "title": "Flyers ship up to Boston to take down the Bruins",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQXdpajVJRm1fdUJZZ0gtejBhbUVxR0lNYTdCR3F0QTdFaHc0d2lGQmhKYUhYX3NBcS16QkhjWG9CbUN5VTAwYjdMRVllVmtkTG5JNDNpZ2l1Q1RHOHB4Y2l0dUxibEc4bi0zVDNqWlBnZEZ5WldpQ1piR3NSYURxMEFWbS1tUG5yeGQ1Tk9kY0dabTJ3?oc=5",
+     "source": "Broad Street Buzz",
+     "published": "2026-12-20T17:30:55+00:00"
     },
     {
-     "title": "Flyers' Aleksei Kolosov: Starting in Boston",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNclFYM2dBXzN0NFlGNTBPamxEWFFPczc1YWRoNXVkd19hSVdPZjlpQXNjXy1qbU9vNHVoUXRGQUJudG5maGptcmZHdXRKYUxaMlZQSU5yVko3eGFwVnQxWnZsdHhBM1pqYmpPVEZHWkkyLXRhSnAtWTU1cU03YUJzSlBNNmlaVnlMR1lDaU5oV19Jdw?oc=5",
-     "source": "CBS Sports",
-     "published": "2026-12-20T16:02:19+00:00"
+     "title": "Bruins coach Marco Sturm gives concerning Will Borgen injury update",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeFlVSGhXbmRwVjhuSlN1c1RZNDVoSXFRajgyeW45SDNnRVZxVUw4enBPUGpURUcxYS1jQVIzazBsUDZSc180YUpwX3NrSEJ5cVVWSWl0OEctTUNpUmNQRm9iNzd3OWpMak80SHg1NDUxQ3EyeUFZdmNQSXZPdTNvWW5GMGw4aXVqc0ZtVFc5ME5UREN5STRnVw?oc=5",
+     "source": "Causeway Crowd",
+     "published": "2026-12-20T17:30:00+00:00"
     },
     {
-     "title": "New Jersey Devils' Connor Brown Has Been Key Piece of Early Success",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU0hrLXl1Q09CMHNxcnktU1R3ekFGU3plS3ktRER6bUpyZHRyc2czRmU1VUJXS3NISVlZdTJjTm8xRV9pWmtxcE1wVktqdHlzN3NKeng0bVMzcFUwSDRIZTM5RXpWWVQzcml1NXFYWkhlQXd4aTA0WTVNZDZkRWd4QjZUZnZLMndkRlE?oc=5",
-     "source": "Devils on the Rush",
-     "published": "2026-12-20T15:46:10+00:00"
+     "title": "Philadelphia Flyers vs. Boston Bruins",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLUhzQWowZHIyeEVjamhySF9yZThueUZadHZWNkRkRVFKVmZGR3FyVWM5dEE5SWpnOE1NOTAzbXljMWxCX3k3dWgtSnU5VWRHVmdkZ25YbDdZeGdqVHFIdE41WTBBZFA1SlVJbFdkUzB2ZVRCM0ExQUlhbGh4U3U1QzhDNjg4ZURkX3AwN2xYZEVsMVo0MVowQktiN0kxeC1ZaG4wWXc5X3o?oc=5",
+     "source": "ESPN",
+     "published": "2026-12-20T17:28:15+00:00"
     }
    ]
   },
   {
    "label": "Spurs",
    "items": [
+    {
+     "title": "The Spurs have themselves to blame for Dylan Harper\u2019s tunnel vision",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcWRHOXZlQTJiNDRiWVM1TkZ5Z1ZLdHgzYUJkWnJOTUpiQUZMY3BuVGVCLXMwTk1STTZESnNQXzRtcDA0Um1LNlFZbEQ1SGo4cDBCOHI1dUNvSVNmYlFjSnBkREptQ2t3cGVwcFVDcVdSVTY4Q05NMmtkSVFoWEJWVHV3?oc=5",
+     "source": "Air Alamo",
+     "published": "2026-12-20T17:00:00+00:00"
+    },
     {
      "title": "Spurs\u2019 Tobias Harris Sends Clear Message on Sixth Man Role",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMmxISFdoUDNJeGlCNmNRbmd3c0FhNVhDUDJEeEQxV2NWMl9zVmRQUEVveDVqekxYSGM3SEh6bHRqR1M4d1JIamxEeFYyck9wSElWMFN2QXQ0eXJwZWwzaGl0ZjRqUWFLRUtTYmptb2d1QUQ1Y1h3eHZUb29DZ1A3cFk2N0xQeG9CaFYwTA?oc=5",
@@ -105,12 +111,6 @@
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4aVBvWlZaUkRiRjdrR2VHSEM0SW91YXBWbHowdGp6VkFsUE1fZXJVVXhlZk5YbjFEWmh3UGt1cWRjSG1ZaldoN1JMMWFrZzdMdkQ3WUllVFZlWVI1aDBOS3FVRVMxVEhaMVE?oc=5",
      "source": "Covers.com",
      "published": "2026-12-20T15:36:24+00:00"
-    },
-    {
-     "title": "Spurs-loving Salesian Sisters turn viral fame into support for San Antonio youth",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdjhEZVAwZllMQVRFeVd0UmdlYS1qSEtNOXRVRXNTMkdibXZLLUNBMHJQYzBPaFpQUl9FY003b0QxaWhjb0ZHU0NGcnA2NkxKM0IwVG5rQk9xZmlGUVdzSXlFU3FWRjQ5bkFhb3pMZHYzTnJqVmxPbkdRVTBiWHFwQ3VMdjRubWtocU5WLTVCOEpKR29NNXZkSEh2WHJ4SnJxU3VRWTJqcHFUdnllcWVOdkFGS0Y5bkdYcnFpd2prZlExUnNicEhiLVEzRkdjQQ?oc=5",
-     "source": "KABB",
-     "published": "2026-12-20T15:11:37+00:00"
     }
    ]
   },
@@ -118,22 +118,22 @@
    "label": "Cowboys",
    "items": [
     {
-     "title": "Cowboys Injury Report: Jake Ferguson, KaVontae Turpin Questionable vs Rams as Myles Garrett Plans to Play",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTGxRc0Z6VmtWZ2RZNGNvWlNOR3VMTkFoTUJOc0FsX3ZWdzYtOE9fdS1WbHBGZUtyelZuZktUc0JGTm5qVThVX0JCWVJTVXJwNVRwNmRwZWRjcXlJd091Z1FubVp6YUhNS2tRc0lUbThUSEVxM2NuVHBiakdxSGtDSXM4OWZOMHhzVjhPWGN5clVscjkwczB3VGxWNElBZlN3M0NWa2Z2UU81WmFFcnljLUx3ekd5NlFVZDVRQ1hrMDlqdmx5R1phSTJZRmhfdUlfTDRnSXVsaXVMWTNkdmVNXw?oc=5",
-     "source": "Lyndy's Sports Annuals",
-     "published": "2026-12-20T16:17:00+00:00"
+     "title": "What time do the Dallas Cowboys play today against the LA Rams?",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYmxtNUVSNTBndGdpOHNXVVp1QjU4Y2FRUF8ySFdQbEp1VFJKZ2R4NzIxRFQtOW5zcnlYd1lnRUs2VmRfSXpmczBmaWZsTTFwTzJQRDBWZDk4N01KX2ZKWndUdVpZVS1fWEROakJZRE1jd3hSdW8zdWwwMXVsTEJfdktEN29rb1dkbzAzQmdEVU5oZmZyeXV4bW1tbm5MYlBYRWhLS2V4cVctbXdrSWNjODNGdjI4bl9ybHJIVUV2QWtVNXR6VFc2YnhrclBhVUZtUmc?oc=5",
+     "source": "El Paso Times",
+     "published": "2026-12-20T17:38:00+00:00"
     },
     {
-     "title": "Los Angeles Rams vs. Dallas Cowboys: How to watch, listen to and live stream Week 15",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcnp1Uk1mUXJOM2NZRTBrLWExUDhoLVBhaXFtbmlDSG1BTnFZTmZtYkxKbF9kSElRRXl3X0U0d1EtVVR2d0ktc3JOekZyaGtOSG5tdTVMdWRTVHhDdk1NZExjWl9yMG5uMXhjbGtnWDZ1M2xXNnMyT2E2bjRqMVF5Sm1GTkp2UXlsY0ptTGM3R09tbVloeDV3ZFRmVC1tMy1ISU0xUVlWOXVENEtncGxkX0J1ZjNqUQ?oc=5",
-     "source": "Rams",
-     "published": "2026-12-20T16:15:25+00:00"
+     "title": "Dak Prescott's daughters become his \u201clifeline\u201d after another troubled season with the Cowboys",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZzZabFQwTlEwY0xlYnJWTXRPUllaVzFXcWx1RGd5TlhnWWp2NEhqUEIwYi1XejBQMzVld29tX0hDekwwUGJQSlQwMEVUUmhyMGxuVFI2WDJPZGtBS1dreFRtUmQ3OFRaVWFweWc3Rl8yLVc1OGRySDNtM0s5REtETUpwMmpmckJDbjdFck9faEQ2bnNNaUhFVFMxT0g2NUZpX1gxYWdfQzIyMks4SUotVVNMZndCcDdMZkFValUtNEE5VEhaTjJUUkNScGFFOWtacVphQmhNWno5c0lWSmJtVHdNR3V4QdIB5gFBVV95cUxNNEJZbmZxNThZOTlkYWJmSlF6UGVSdVhuZE01SFlDdkI0Vm1ySFBUeDMwWEFNS3MxeVNDWkh5T1NPaVVYS1VXTGdNejNxVVFxZ011X0FKbjVsQ0M3S1p3NUExdExMR3ZOTlYzcU13bmRNaUh1WVB3TWRGSWh1RWUxNGtxTUpCSE0wUnFsMVFnYVhoWTBRTDhsUDNCcUZZQnBrdmhFSXNZckRzSFZyN19CLTd4bE01dDR1UzFTa3JPZUtKd25wcGQxRnpUaV9OU3Q3d1FRUEJ4VDAyNWtzMC10b09OZkJ3QQ?oc=5",
+     "source": "MARCA",
+     "published": "2026-12-20T17:32:34+00:00"
     },
     {
-     "title": "Inside Why Cowboys Owner Jerry Jones Won\u2019t Hire Troy Aikman",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQTVaYUpxWURONDAyUnNEblJDbG5ad2xjbGdMLUNoYW8xSXlZXzJjZkE4T1FXbHBhSXVKa0hGUGNSTmxsWGtCVHk4YmtVVmRyVWRBNU1zNmZWanlBcFBGNXpYU1dBSUhkY2pJQ1k5c24zLXVLNjh1VUpwaFJxZkY3UFFIMDdVM1JWNTAw?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-20T16:03:12+00:00"
+     "title": "Rams vs. Cowboys Preview: Rams Look to Snap Two-Game Skid Against Struggling Cowboys",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdGdxRHJYRjZmYy1oN0dvOHdQcWJTR1d5Z0twcXBaV3JKSk53LWlxWmpRRXBIYlYzWU1xUUZmWHVPeUEyLTdPZlB6eWhDdXBfWkhOeVFjaWVCWXlwVm1rUVlMb0VnNHhhYkNGQ2dTTEJKcUk0RC13QWlVOEN0cmZxZmlqUDV1X19UbU5yYkVxVEROWW9Kd05IUm44RjlHVWotNmJB?oc=5",
+     "source": "Athlon Sports",
+     "published": "2026-12-20T17:25:05+00:00"
     }
    ]
   },
@@ -141,22 +141,22 @@
    "label": "Notre Dame",
    "items": [
     {
-     "title": "On Paper: Breaking down every matchup of No. 3 Notre Dame vs. No. 11 Iowa",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOWt3RlRsSnlRR3Q3UnRNdFBpY0dGTmpwM19JX004TEJfQ2hETWtnendOblBXYjZoSHVTdHRWQTEzbk9pV3hiQk13amU1ZWZsUEZwLUFaUE5yRTdOeWlhbnhkZFBkU0hFdVBmUGNQZkUxYjR3UE5hSTN1Z0dTbHBTVW96akJxNDhxTTU2NGY4cHI2enctV1dCa1JyZ1hOSXRxWGRKM3JDUDhIMkdWV2FOcFlHamVZbk9wQjIwNjJKdmY0WDVUbVE?oc=5",
-     "source": "On3",
-     "published": "2026-12-20T16:32:54+00:00"
+     "title": "President Trump Expected To Make Surprise Appearance At College Football Playoff Quarterfinals Game",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbGlNenRSVkxaWFdoZHVvSmx3cUg3R2hqVXRiR25BUkRrVjhRNkpsNUNSckxhNzBxVGJubWNVTkd1N3dpZWg3NzBvOWxLUDExelNWSGY2NjNzbzJvWFlrRVFnRDZLa05ZTFhOdjQtOHJnS1ZjcldiOGFOd1RQMTQ5aFMzcnRONHcxLUJnTHJ1dThxSGl3eHhXdTNfQ2hyaDBqdzRhOUNmQVAtWlRULVQ1elhyWGUtdDZSTHEyYy1BaFJxazFvd0JTTHpGMFB3cEM4MXc?oc=5",
+     "source": "The Spun",
+     "published": "2026-12-20T17:43:45+00:00"
     },
     {
-     "title": "2026-27 College Football Playoff full bracket and scores, schedule, matchups, how to watch",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTGlKaEdVMkJzYXBLS3kxV0x4dnJxdlRzUmpXckR1LV8xRGdOdFJCSkwzRVFwZGp3RktKNWw0SjlwdGFKVkJqWGJpeEY4bDg5d0NocE9CSUJRVmt5WDRGODNoYWZBRWRFU0thNl92MHQ0NjhzZkZtUWV0eEpuVERyeDVGRDV6NW5uSmZtUGlBV2gwbm4welFKZ3BLVFp5Sk9LeldqRjJSTmhaNnJVZDhMRUNRQlh5cXRxZk4zTng0Ty1GZ1RkMURxUzFJYTI5UjFk?oc=5",
-     "source": "NBC Sports",
-     "published": "2026-12-20T16:07:30+00:00"
+     "title": "A 1968 rematch and Iowa's first Cotton Bowl: Notre Dame awaits in the CFP quarterfinal",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNTlXS3QtdXNuQk1GT2NqYkNsWWxsZWp4N2ZreVNySzB1cWFvYU1JSjg2T0xlbXRrWVNMT3duRWNnam5CQXlnemRSRUM3dXRyV1EwZi1NYUVwbml1LWZ4WlBCUHRvNGMyckVPQjdhS1lpUV96OERsVi1MUUJPc1prazFBRDBJVzRoWG5LTUV2Y1dGSERodVpEV09LYTZrazdtVFhEb01iSVFsQk41X0NmV0J3SlR3VnVFdUE5N0hHWW4?oc=5",
+     "source": "FOX Sports",
+     "published": "2026-12-20T17:32:33+00:00"
     },
     {
-     "title": "A Nice Matchup in Dallas",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNlhZQXk1S2VkNWJKTGxHemFPQUVHYlJVRG92VXE0c1A3OEJrc1pZXzVDeHZUR2hsd1FLcmJKblk5RDM0bnpoVG1GODA3X09XNUJZTk53Qk04N0FlTFp2cGtCSnBySWpxSWVzcXFYTV9jdFR6R1NGN051eW1SLWhnMjlQXzh2SFM1LVNQRnFB?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-20T15:43:16+00:00"
+     "title": "A 1968 rematch and Iowa\u2019s first Cotton Bowl: Notre Dame awaits in the CFP quarterfinal",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNc2RZUDR6dExpTzhDSTVvcEZDMkJnMEkxSUJyUGJOZ0wwNUxtTWJpaFlGVkNVdXUtQWhqdkY3MnpIeWduSUh4SmZVbjU4REZuLVpJU2lJdWtiOGc1VV9WLUNhdk9RaUh1dmdhTFlNamhaeE10dDdycHZ3Sk01dmN0WHAwUzRwMnBUZ2tNcENVVmR4Y3NQTW1XOWJrTUpNMjBwaGdhbnNVTEFSSGxEcEpzOXJPZzJ2SDJQZ01zWVBBZXhUQ1VGbFBaamVYckMyd0lYaXdKdTU1c0hPUzNLLVNyZXpncW16REZoVDVLckIxYWNVeVFXQVdXNXVn?oc=5",
+     "source": "Cecil Daily",
+     "published": "2026-12-20T17:32:33+00:00"
     }
    ]
   },
@@ -164,22 +164,22 @@
    "label": "Golf",
    "items": [
     {
+     "title": "How did Minneapolis land coveted PGA Tour scheduling spot?",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV3pVNi11NHh1ajc5Y0w4TjlRSjZKXzA3c291ekRPZzlDaDY5MnlZQlVBdGEwazdVclhhRmpmQVF3Zm85UVNzU1ppbVpMNUs4OGFHUDZVNHYydXhxM203TXZfbE5kUVhzcFh2a19hVGRaa1NIaG5uMGo0eUN4MmdsUjRLQ1lYbmpYRTNxNjg2WGs5azNWcThwdTNnRE9ZNmlHVU5NWXJvVQ?oc=5",
+     "source": "Golf Channel",
+     "published": "2026-12-20T17:31:32+00:00"
+    },
+    {
+     "title": "Why Grant Hill believes he's a golf good luck charm",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcnU5UFdjUHVLVURBX0c4TWNCYmhQdzc0Z3F0YjBVNTJTWTBFLUIycTRqSG9FNTZCNmhZTnQ1RE5zR0xndzByb181M05rcjFlcm9TNE5OeFpnWDQzbi0wNVBtMW9zb0VZQk5nVElJRHh6TUdEWFF1MHp6QXpTM0otRDRRbUV5MWx1bGtha2psblN2WFlWQzV1bw?oc=5",
+     "source": "Golf Channel",
+     "published": "2026-12-20T17:30:26+00:00"
+    },
+    {
      "title": "Rory McIlroy\u2019s plans could be exactly what the PGA Tour needs if he decides to invest in the DP World Tour",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYnRabzVqREJGSFJXTXp1eGZkdFdIMFA5bWRxdjhnaHl1QnNUemU4NHpEY3g0a0kzZm1LVGNSZEozb0hURGlGV3AwWXBsZ3lWd3Y1Q3BlYm9pQVFtcU1YT3NieE5kVlUyTFB3eWtKdV8weVRKbzVmS3kzSENKTy1xVjllaUdwR295N0dPX1BwNA?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-20T16:30:00+00:00"
-    },
-    {
-     "title": "Stewart Cink makes his feelings clear on Tiger Woods joining PGA Tour Champions",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTllJY1lUcS1ERjJkeXBFM2xNRy15VGJmS3owX3IzOHQ5OTRmdVNiNmdnT2c2MmFsUV94LWJkQzFyT0gxRFp5UVRMejIzelhYVDJabFhVN3RVV0FKOUhabWx2ZG1WTVVDam5WaEF4X3dneG8zQi1SbnNIRk5ZZnE4VEtuMA?oc=5",
-     "source": "AOL.com",
-     "published": "2026-12-20T16:16:32+00:00"
-    },
-    {
-     "title": "PGA Tour Winner Announces Engagement As Big Names Offer Their Congratulations",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRmMya1FCZ3dEckVySWQ0bmFMVlFkUnF3ZmVNRGpVLWNFUUIxQUZha2FUS2NaOUdPQXhQSkpKUTNTaVFTeUc2eGU0Y1JvY3AzZWNUdXZUSXBCUUMzdmVfNkthUnZ5SE1kMG1EdnBuZ08tU0I1NDRiY2RvTktwTXpnT1gtTWlZTnJYZnN6TUlVR1NOY1ZWcXRXOXBSQWxVZGdUN21SbjZXNVZFRGpjTmhn?oc=5",
-     "source": "Golf Monthly",
-     "published": "2026-12-20T15:43:35+00:00"
     }
    ]
   }
@@ -254,6 +254,12 @@
    "label": "H-E-B",
    "items": [
     {
+     "title": "Change coming to how some True Texas BBQ fans will order from H-E-B",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdWp3Q2tpODItZC1lZjBxejJRcml6UDZpTTY4d25VTE9idTJjbFVQYk9waDZ1akx2N2sxbFFvWTZ4bEtIV0l2M3Z0VGk2RHZkVWFCWUwzeTBmOVhVazV0eTVuSXZUSG5wa0tZeVRMY3pUWHBkT01iWGlZZlZxa1o5cS1PX1U0ZXB0?oc=5",
+     "source": "MySA",
+     "published": "2026-12-20T17:13:42+00:00"
+    },
+    {
      "title": "H-E-B Feast of Sharing Serves 10,000 in San Antonio",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeWpPaEh2ZFJMR212SEh5SkRsMExsNmIzZnBXbjFXMmxMOUVveDFUaTNJZ3JiUFFKYldYbkxGZWJUaFpJeHdFYlZIcHh2cFhlbXNhWVFqNlREbEZ4UHJRWER1OFR3NWRtTHI3bFA5YmtOck4zanFHbzhZUjF2N2x2ZmhNcTRrWjlUZjJKbkpxU05IQQ?oc=5",
      "source": "Hoodline",
@@ -276,12 +282,6 @@
      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPYUNBRWU2cU14ZzNMa0poTEZsNENER0dlcHZiYWEzWC16aENEdk84WWdvR3JEN0RpWHdxOEw4T3lMdWJDVE90YVpSZEhpQVFZeGh2NURweTJKM1NEc0RRNGRwMlRuakswcHdiZTE1OUI3TXpvNWJ1SE04dDJmWkg2RURzdzBzdnZfdjduSFk3ak5wRnlOSi1EV1FZZDZReDZTR1I3S2pJdVJES0RXSTJ6TVI0azdHZnJOZnA5LW5KUDZMZEZ6STAzNGYxcW1KZ2F5V19fTHhtVFpPNGRFMUp5MFVnNkNuWjBHRDFqRFVDYmtfa3Zyc1dQbU5oaDNHdTBCa3c?oc=5",
      "source": "kiiitv.com",
      "published": "2026-12-20T02:32:07+00:00"
-    },
-    {
-     "title": "H-E-B serves over 10,000 community members with Feast of Sharing dinner!",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU091Mk9SVUMxd21OV3Q1WFp6QVFmU3I4NElUY0hPbmVQVlpDalhiNHFNeE51Y2prc3ZTNXc5S05OeFFIaG5sYlRRYnpfeFNtMmhQRFFNVnB1aXNBM04xQWM2TTc5MnhWdjlYLURVWXFrS05PSG8ySEpiVEdMaFkzMnlTbXlxMXk0OUJlNXFTRUJCelhzYkROS2pUUS1tTmpMYk9hTVVMN2lXYjFKVUtNNTJqWmtyTXZ6?oc=5",
-     "source": "WOAI",
-     "published": "2026-12-19T20:01:57+00:00"
     }
    ]
   }
@@ -588,28 +588,28 @@
    "label": "Golf",
    "items": [
     {
+     "title": "How did Minneapolis land coveted PGA Tour scheduling spot?",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV3pVNi11NHh1ajc5Y0w4TjlRSjZKXzA3c291ekRPZzlDaDY5MnlZQlVBdGEwazdVclhhRmpmQVF3Zm85UVNzU1ppbVpMNUs4OGFHUDZVNHYydXhxM203TXZfbE5kUVhzcFh2a19hVGRaa1NIaG5uMGo0eUN4MmdsUjRLQ1lYbmpYRTNxNjg2WGs5azNWcThwdTNnRE9ZNmlHVU5NWXJvVQ?oc=5",
+     "source": "Golf Channel",
+     "published": "2026-12-20T17:31:32+00:00"
+    },
+    {
      "title": "Rory McIlroy\u2019s plans could be exactly what the PGA Tour needs if he decides to invest in the DP World Tour",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYnRabzVqREJGSFJXTXp1eGZkdFdIMFA5bWRxdjhnaHl1QnNUemU4NHpEY3g0a0kzZm1LVGNSZEozb0hURGlGV3AwWXBsZ3lWd3Y1Q3BlYm9pQVFtcU1YT3NieE5kVlUyTFB3eWtKdV8weVRKbzVmS3kzSENKTy1xVjllaUdwR295N0dPX1BwNA?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-20T16:30:00+00:00"
     },
     {
+     "title": "2026 PNC Championship money: Purse, winner\u2019s share, PGA Tour Champions prize money payout",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSHdtVEZBdld6YUJocDZVNzU3Q29GeS1CNlM2VHpXUEJVMmNNNUdFSnB5SlNZbHQwbFJVN2NPdEpvN1hHWFR0OHdpSVBfQW9kYVdyNG1GOGZ5NlBNRWo1Z0Y4YV9XX056TG50eWh2V0pCRmpjU0FFdVp2cDRLRXhEYjJEVG84SUVnUmZ2cENvUnNpZGNzd2xnTmxESjFuOWZlUi1lSTc0TDFFdnlGTFRGSk1aUFh6RnFMbWVOUU5PYWo2TEkwR2J3ZmNpOFdNOW5KSUZodTRuMUdxRmtiX2NwT1J3NVE?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2026-12-20T16:08:37+00:00"
+    },
+    {
      "title": "PGA Tour Winner Announces Engagement As Big Names Offer Their Congratulations",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRmMya1FCZ3dEckVySWQ0bmFMVlFkUnF3ZmVNRGpVLWNFUUIxQUZha2FUS2NaOUdPQXhQSkpKUTNTaVFTeUc2eGU0Y1JvY3AzZWNUdXZUSXBCUUMzdmVfNkthUnZ5SE1kMG1EdnBuZ08tU0I1NDRiY2RvTktwTXpnT1gtTWlZTnJYZnN6TUlVR1NOY1ZWcXRXOXBSQWxVZGdUN21SbjZXNVZFRGpjTmhn?oc=5",
      "source": "Golf Monthly",
      "published": "2026-12-20T15:43:35+00:00"
-    },
-    {
-     "title": "2026 PNC Championship money: Purse, winner's share, PGA Tour Champions prize money payout",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVkhQb2tZZWNfWDBVdENOZExreG1kNFFNZS1raW9EemJma2Yxa3pHLXV4UG5tbmo1ZlZnNEdfUDlXc1E1aUFhV3NvUWRtNkF2XzM1SGhNa0pUUEpJekJpUHhYYU5YY0dQMjRCV1hqNEhDbWYweWtaSHNMZkJyRXRfVFRJdkJiN29tTGNOeVdkNWwwZ0NRTHBPUzdXSEE3dTlLMVZWUXVsZXN5NEpSejgxckdPVHlYTWdjSzN4enhwREg3LUloVzV5aEVHX1BFRXFzZlAzX2lQWXBvMzZudmFnZQ?oc=5",
-     "source": "Golf News Net",
-     "published": "2026-12-20T15:36:07+00:00"
-    },
-    {
-     "title": "Anthony Kim\u2019s Ex-Caddie Targets PGA Tour Return After LIV Split",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM2xJQmFQc3JMajZ0QmpldkpYQ0YtRHBDaUE5WEw0RTNpNnc5cEo5dUY0bEJPRlU0QVY3Y1dUX1Bwa3pKMldvODNmcUprUjZoMVR6LWNqaThLWnFsTjhwdHEtYjJzX3Fic01sbTJLbk9qeGd1YXJodTNvRlNhQm9LU0c1WGhLMzRETVU5ZmJhdDI0c2RQTklyY3E3SDNsY3N1MC1SaWh4aUxhcVk?oc=5",
-     "source": "EssentiallySports",
-     "published": "2026-12-20T15:23:00+00:00"
     }
    ]
   },
@@ -740,9 +740,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 46667.74,
-   "change": -379.09984375000204,
-   "change_pct": -0.8057923656701547,
+   "price": 46710.41,
+   "change": -336.4298437499965,
+   "change_pct": -0.7150955194171027,
    "currency": "USD",
    "spark": [
     59959.4844,
@@ -766,15 +766,15 @@
     44772.5352,
     45702.8281,
     47046.8398,
-    46667.7383
+    46710.4102
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1541.34,
-   "change": -22.018154296875082,
-   "change_pct": -1.4083883617044755,
+   "price": 1547.6,
+   "change": -15.758154296875091,
+   "change_pct": -1.007968279921268,
    "currency": "USD",
    "spark": [
     1654.6525,
@@ -798,15 +798,15 @@
     1435.2389,
     1514.7931,
     1563.3582,
-    1541.34
+    1547.6
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7824,
-   "change": -0.011190009212493912,
-   "change_pct": -1.4100491541719553,
+   "price": 0.7861,
+   "change": -0.0074900092124938755,
+   "change_pct": -0.9438134459286432,
    "currency": "USD",
    "spark": [
     0.939,
@@ -830,15 +830,15 @@
     0.761,
     0.77,
     0.7936,
-    0.7824
+    0.7861
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 59.92,
-   "change": -0.36197479248046704,
-   "change_pct": -0.6004693670480409,
+   "price": 60.27,
+   "change": -0.011974792480465624,
+   "change_pct": -0.019864632042478063,
    "currency": "USD",
    "spark": [
     71.3433,
@@ -862,7 +862,7 @@
     55.9877,
     57.6936,
     60.282,
-    59.92
+    60.27
    ]
   }
  ]
