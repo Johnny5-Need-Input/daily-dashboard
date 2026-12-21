@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-21T08:06:56+00:00",
+ "generated": "2026-12-21T09:01:19+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-21T08:06:56+00:00",
+  "updated": "2026-12-21T09:01:19+00:00",
   "state": {
-   "regular": 2.9197,
-   "midgrade": 3.447,
-   "premium": 3.8263,
-   "diesel": 4.4895,
-   "week_ago_regular": 2.9534
+   "regular": 2.9196,
+   "midgrade": 3.4362,
+   "premium": 3.8175,
+   "diesel": 4.4451,
+   "week_ago_regular": 2.942
   },
   "metro": {
    "name": "San Antonio",
-   "regular": 2.8815,
-   "midgrade": 3.376,
-   "premium": 3.7524,
-   "diesel": 4.3578,
-   "week_ago_regular": 2.8478
+   "regular": 2.9173,
+   "midgrade": 3.4344,
+   "premium": 3.8035,
+   "diesel": 4.3223,
+   "week_ago_regular": 2.8653
   },
   "history": {
    "days": 5,
-   "avg_30": 2.911,
-   "avg_7": 2.911,
+   "avg_30": 2.919,
+   "avg_7": 2.919,
    "min": 2.881,
    "max": 2.958,
    "series": [
@@ -43,7 +43,7 @@
     },
     {
      "d": "2026-12-21",
-     "v": 2.881
+     "v": 2.917
     }
    ]
   }
@@ -53,22 +53,22 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Seguin invited to Zoo Lights in San Antonio",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMnh3SVNPdTJqbE4xbUdwZ1d6a3F2VlpPeFF0RDY3X2Q3OUEwOUlIR1E4ZW9qUERNV0RhR2NFaW9hTWI1RVI0bXE3aVk0a05Ealh4Ny1wRXM4LUFpaGZsZnZUVzY2RG84bDc4NmxCQ0ZYc25hWlFjdmFEbW85UTJKQVV6ZWc2Zw?oc=5",
+     "source": "Seguin Today",
+     "published": "2026-12-21T08:26:15+00:00"
+    },
+    {
+     "title": "Winning lottery ticket worth $26.25 Million sold at Northwest Side gas station",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRUo0LTZ3SmkzejNZT1lwWFA4ZmowazVJLTY5dTBRMk13UnpXOHFJX0FKZHFlamF4QktKYkN2LUtIQ1VYNUROMHVFRUV4cjMxSWJmZWMzWlRKSnFKVjBKdVpXZU9qVzdqeHdPaTRidHRqZnJMQ3VBOGxicEZjVGRrUUxyMWJzaUNkV0cybUs2WENMdDMxZlpwX1ViQUdiWWZuUVo5TllNempVVGo5dmJDY05DdHNYQQ?oc=5",
+     "source": "WOAI",
+     "published": "2026-12-21T06:11:15+00:00"
+    },
+    {
      "title": "Family and friends release lanterns one year after man shot and killed during confrontation",
      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSF9vSVdnQktlUWpxdkJQSllGblFuX2pXbldFVmVrQXJJMDdlR0o3cnZNQUJ1czZHUXpIYTg0TWE2UEhzQW94bHJBTGdnbms0QXlrUEJfOGtMTEdLd1lKYTBmUDRUOWh5eGNqamNscklfU0V1RVFCcjQxUXZ2ek9RR2MyajdVZWVSSTVLS2FIc05LRnZQbzMzbjhHbk56X3p2dzZfak11d014eEFnYnlJV3pxNnJRaDRwbVlUMnhaUG5LdFdGRFFjUnFzTl9kbFRz?oc=5",
      "source": "KSAT",
-     "published": "2026-12-21T06:03:55+00:00"
-    },
-    {
-     "title": "Sunday's NCAA volleyball attendance at Alamodome breaks 24-year-old record",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb290MFhOLWZEZ0gxWGdVZDFvNEpUX2hlS2ZwN3IxdklPcjg3Z1VrQWRzcWdIRlRjOWRQN1lWNHhwSmdvbWFQVTZ6cDRHRzRROWNOc3JCOFc2THJhZlpMRmFrcWdEcjRCRExNNjZKc2RPLVVTUEVWMzZWVGVZdG9VX0ZVS1h0eEcwaXpDdVczMzNMOVRCR0lHNjVlMVd3Ri13QXJvLXN6aEZuU0Np?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-21T05:34:00+00:00"
-    },
-    {
-     "title": "Investigators asking for help finding suspect in November hit-and-run",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQendZaW1MSTBHZ0NfVjFDV0ZEbHJJVjBoOHpDTmw1Q1A2MnlrVFY4WWUtUUNwN0VvQnB4MHZuWFhscmFZdm9fVnhRNmkydHh1YUFQbnBLVUVQUGd6UWpPcHRXN3c3VG4xc0phSHZqcjVGdXZnOF9kWVBHazlqbm5TVnpFbU1xdGdsYVNCMUVKeTAxN0dyQmRERjZwaW1XdmlzcWVFQ1BoOHFhbndpTUNXX3ZiM2pGTmQ1cVpLV0dfVDQ0dmJnaGpuYmpvaGx6UVVvZ2NMNFdQcG5WUkxxSEVVWDh1bw?oc=5",
-     "source": "kens5.com",
-     "published": "2026-12-21T05:05:13+00:00"
+     "published": "2026-12-21T06:03:09+00:00"
     }
    ]
   },
@@ -99,28 +99,34 @@
    "label": "Spurs",
    "items": [
     {
+     "title": "Devin Vassell scores 21 points Sunday",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZWMzYXF6TzQ3OVJUUDBQcGdqcnhGZlZFY3FuLS1EcEV3TW9yeHZzU0lGVU9UWHBZYVI2X0ZiNE5kcFBWOWYzMm1ybW1qcDJsaDhEY3laX19ocGY0RUhkd3B3NHBMWS1HNVJ2SVBhN3p5ZlotTmZXUU1xTVFtN3RYX3cyOHJkZnNMckJSd2F30gGTAUFVX3lxTE1aakprVklobGFPbUFTN0dfejUzbG9ocUEtd3ZhOW80ekhSd0dOV0ZISFAyQ3IteV9IcGhmc2NUa2t3Sml0OURPZC11WkhoWjlhaC1DRlhjSV9CMVVOaU0ycmFwc1R4VWlyQ2dmdlEtRHJhMDl1c0hqd2cyVGdOdmpsaUFJMmdHMVM4WFpNMmpzTGZDYw?oc=5",
+     "source": "FantasyPros",
+     "published": "2026-12-21T08:53:58+00:00"
+    },
+    {
+     "title": "Game Preview: San Antonio Spurs vs. Milwaukee Bucks",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM3Z4aFZMUURQbzhyTTV0dGxVWV8xM3ZpcnpCc1o1UmJIR09EbHR3cXl3VzZnNGxNdlpBMEN1RkFiZXdETWJucExUMEhlaTlmYXJaMTlHSnFZWkU4cjZMX3FrZHVUbnMzS0pBRG9oeTJpd1hSc1lBVWpGMl9tRGpIZU8xeVUzaG9Ha012SGFiUDR3emtBSEhzMlprNzlETGhrWU5tV1dzekY2UmJi?oc=5",
+     "source": "Pounding The Rock",
+     "published": "2026-12-21T08:01:00+00:00"
+    },
+    {
      "title": "Mitch Johnson sends Spurs message after Pelicans win",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ25NOEFXbjBPQTFyTG1JTFJWQ0JDVzV5UTAxU3VURU8yaElGdmhIa0VDelpkWHV6eTVBMllaaGQ0S2laV3BrcExXS0dEaGFXT1FLd09kS0lWelRpaHRjRVVvbC1kdzBTckJGRmR3LVhINE5lOVhMblN1RmR6MVdRTXlmQjEyU1VOWlotWGZpYw?oc=5",
      "source": "TalkBasket.net",
      "published": "2026-12-21T07:54:54+00:00"
-    },
-    {
-     "title": "Bucks vs. Spurs Time, TV & Stream \u2013 Dec. 21",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUXo2dFVYNDlpODJxVTRvaTJYQ2tfNnhKM0FfS2sxN3dLX0tNTlVZWnVRd1g4Mjc1VWw2ZlhFUlZ5MFhNWHhQeGx0cjFidlpQRjV3dE5nazNYWEE1SXRFM1pPeEpsblVTNDkyME52anRkdTkzOE91NEV2ZUgyekVORTlUYkdyODFYWVFabXlYcmdEWmM?oc=5",
-     "source": "Fox Sports 1070",
-     "published": "2026-12-21T07:14:52+00:00"
-    },
-    {
-     "title": "Milwaukee faces San Antonio, aims to break 7-game slide",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbTg4SVdXNFlMSUE4bUd5ZS03bE5GdjRlb0pwLUJ0WTZyczAzV2xDTzdlXzI2TGMxUFltd2lWcjZ4WG5LbXFuQ19oVWVzcUJZOWlfU1p1RHN0blQwUC1ZeEt4bndVVUN4ZUdOSTFwbEZBc002bzN6VlNrd1NBWFgzemxCNmJMN0RNZXNLUDZBYnBuVk1WR1l3?oc=5",
-     "source": "FOX Sports",
-     "published": "2026-12-21T07:02:51+00:00"
     }
    ]
   },
   {
    "label": "Cowboys",
    "items": [
+    {
+     "title": "Rams beat Cowboys, shift focus to beating Seahawks: \u2018What a freaking great challenge\u2019",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUjFyTGYzaWVlMWJmV09tVFprQ3Q5TWVtZDVNTHVCSjNMemE3Z29oT3FWaUlSM2F6QXRmM0dKbGRjQXlrRG9kTmlmN0J5OWl0ek1aV3p4d2x5WHFZbFZyem1NU19iTE1adnZoU01BeTl3WWxEOWU3M1BpNWJGRlVHODFUVDI5YlZ1bXZRZFV4M2FudjA0NW9LNm8wc2xpejlfUVRMejdUQUZJQQ?oc=5",
+     "source": "Los Angeles Times",
+     "published": "2026-12-21T08:03:45+00:00"
+    },
     {
      "title": "Bryce Young matches Tom Brady feat, Shedeur Sanders struggles and the Dallas Cowboys are eliminated from playoff contention - NFL Sunday Review",
      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQWXNwaXh2QTFMTTNFeW5DSmFENS1oRjZEQ2o3QnNGTHJtb29vTHpJQ2s5b3hQUTNacHdGNXZGLWJ0X0N3LUJaSVhqRnRUX09hNVI1R1Q0VlJaRzM4MU5JZkZ5c0tFcnBXVExUSTdCNWM4alhrNGgwaHh6RGlhQ0dzY2VISHBkYUU5djBSZWJOYzRvYnNneC11YjVfNVU0cnlDSkVNRjNpVDY3emR0cUEzMDNUMGhPUWNicTVxN0FBM3JETzhpT0t4T1RUR0RXY0JhcmkwOXJURmVORTNrd3hYRTZIZkt6VUM2VndUYkJXUTRYSnhJRTAzT0E3eFNNTzhhM3hoMjNEamY4OFJ3MWFhYnR3?oc=5",
@@ -132,12 +138,6 @@
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNS1vQ1RBWk41V3prWV96dWR3TGpONGd5S0xrU0lTRDYxYUxZVklEeEtlM2VmNkY1U1h3TFFQd0NsYVNQekU4QTlRZlZ6SXlUQXVxQTVCbWJMQ284S0MtcEc1ei11cjM4QUk4UDYwdFkzWEhVdDVaNTNra2xrbW9WNXFodVBkQ1VhRDdPQ1FiQnQ?oc=5",
      "source": "Dallas Hoops Journal",
      "published": "2026-12-21T06:17:36+00:00"
-    },
-    {
-     "title": "TST Images: Rams defeat Cowboys, 30-23, at SoFi Stadium",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYUY3clZxd2xFSHNmcGh5akg5cDc1YWI1MUZaVkJ2NnZJVk1lMHY0MFN5VG5MVGZka3Rqa3NHYjNkNk1HcmlWX21wTDhHQUtTUTJLQXMtbG9oN1o5QkVPbzNUSW1lc3JLV0ZuSUhoUk1ZWWZIQ29CMEc2Q2NaSnlOYw?oc=5",
-     "source": "The Sporting Tribune",
-     "published": "2026-12-21T05:54:05+00:00"
     }
    ]
   },
@@ -145,22 +145,22 @@
    "label": "Notre Dame",
    "items": [
     {
-     "title": "Position by position: Picking a 2028 target to end up at Notre Dame",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa2VwU2RJeVhYVVBWZGowaHl0OFhvd1lCVXk5eEZGWjhWS2dIVHFGYUVGcm9GYUc1MEdnbU9JYmFqZGx3SElMWEpNekhHVURqNHpWV1FhRWJIRDlDUUd5bFVkdGFWbnlpUWJ1YUI0THNRaU1DWFpobFgzZ3FLTjFQMHRrdzN0ZGtMYlkwaGlqWG1URTB1OXNKNFJlM0h5ZHNLa3RKSDA4bFh1TllxQzg2ME9PSklMV2dhenR0UEZkUU1CQl96MWg3S0ZmTEJjX0k?oc=5",
-     "source": "247Sports",
-     "published": "2026-12-21T07:22:15+00:00"
-    },
-    {
      "title": "Eligibility Chart: Notre Dame 2027",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaTljZEF1WFhvOXNYWHRvejlBeWc3UkpSSEJpekZjbjZXSzg5NVctRnF2aDVoSWZPd2V6UzdDcE5wTzYtS01FWkRHMHQ5T3dsV0MyN2JlTkhKWEpoS3dNcmMxM3hubV9qaWt4cl9oMkRuaXFMcFdvUXQzYkZIQWV0S2dKc0hmWC1BYlFKLXBZQkJPVzZqa1ZpY251UG5iQ3VISklRbnRTSlJOVUVzeUJiZ3k0YlpfWWk0LTk3UFdBSGdXSjBM?oc=5",
      "source": "247Sports",
-     "published": "2026-12-21T06:44:35+00:00"
+     "published": "2026-12-21T07:42:55+00:00"
     },
     {
-     "title": "What challenges will Iowa present Notre Dame in CFP quarterfinal? | Football Never Sleeps",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSzVLNDlEUHRJQm9KVGxmZzlMaDlXZEpvRC11Qks0aVlFYjgwbGdZMGdFRjM5elZMMmNCZUp0d0VHMlFFR0Q1bVpqWWw0QkNwS1QyVVdmY08xaU9acmhtUmtFcGlkblViUnZUaVZkbl9tX01oUEw0YmFmenFucUlqRDVnZTgxYjJLYlRHZ2pqMHVqeFV6X1Zvc2o4LXI5cmJMUjJEdjdoMjhDd2t6cUp6U2lRVDh5RlgybzNJaQ?oc=5",
-     "source": "BVM Sports",
-     "published": "2026-12-21T06:40:28+00:00"
+     "title": "Mentock Ranks Notre Dame\u2019s Class of 2027",
+     "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNSF9IT0ljTkVoZ0pUMUZkbjU0NWljeXpXYVV5RE5NbFZLTFJ4UDhUalFGbk9neFE3SXJmODFCaTRvUXU4OE93cTE2ZHpKQ3VtMTlEMmd0SnZfem1Ya2VwdjdHZXlPZUV3SjJPV1BjWkJSRnp1Wmx0UXlKSV9hek1MRzRVcjZCZE5ZQlhPTk9LZ2JyVlFQUzFKOEVWS1NFNTBqcXktNFZfbFF1NHp1MUloRUlzWHVhcnVZWTRrcGhaWVYtR1JiVFB0a2VQaUwzOHFQSkZPeGxHYkhRejdpN2JhaFZQZjUzbWlNMFZyeWpBVFRPYlNVTDBfMktXM3NaVkRWN2FYZENOVVNuYWo3ZWlrTDZpVmwzaERKT25SYnB3R1RGUlJWTnc?oc=5",
+     "source": "247Sports",
+     "published": "2026-12-21T07:36:57+00:00"
+    },
+    {
+     "title": "Updates from Notre Dame Player Interviews Ahead of Cincinnati",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQdGtZWkstellhYUxwVmNyMzBrM09rOVNLcnRWLW4xMXZmc3Znc1JTXzB0Wmh3akJNekpONzV2VVVROVZpdWZ4U3d5NnQ2SldxcDBqVUU2dWZXZ25EX25RQ2R5ZDlZMmx4SjRibFpRWmx3UlZiaXJQTnZNdlh1U3JYcGVVNDBjSkJzNjY4RU9BejV5NndtUkJLSTlPdFduQ2VSRi05dDhnV3B3a2tSWnlTd0JjbzdWN08tUHlsYjBTbENPQVRwejlEMUNRQ1hsMWRnaV81MTdraDJ1SGJqS0w1TXhOOGdlMUhTVVY2VjBaQ3lISVhBY0UtM3FacDVpZldJLU0xRw?oc=5",
+     "source": "247Sports",
+     "published": "2026-12-21T06:48:19+00:00"
     }
    ]
   },
@@ -174,16 +174,16 @@
      "published": "2026-12-21T07:53:46+00:00"
     },
     {
-     "title": "Choi Kyung-ju Targets First Win in Three Years at Senior Tour",
+     "title": "Choi Kyung-ju Aims for First Win in Three Years on PGA Senior Tour",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOHgtOGJlTV9rYmU3WUFGMnpWR3Nrd0pHdDVGekRNZzdvN3RNS2dxTmptS2VIaHB5NVFjNkFNTWloN0k5NEFPZHlXZEwyajU5eE9fRWJPRFF3aFZkb2VLSFVMUjItc2VRMHdUaWNCbmVfZWtIOV9WNFVQckxiQWxnU0EzS0ExZU4t?oc=5",
      "source": "\uc870\uc120\uc77c\ubcf4",
-     "published": "2026-12-21T06:46:52+00:00"
+     "published": "2026-12-21T06:58:05+00:00"
     },
     {
-     "title": "10 Things You Must Know About Rory McIlroy",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83ZVN0bXl0YkUtZDJha0FVX194dzMwYkptQUtPVlNOTnZkcHFQVF9naHJLcTRpbkRzSGdrellGeEluWHNPUEVCMS1USXdETHVfZlpRSVB3Y2JDQmtVMU10MWln?oc=5",
-     "source": "\uc7ac\uacbd\uc77c\ubcf4",
-     "published": "2026-12-21T05:18:49+00:00"
+     "title": "Team Duval birdies No. 18 to win 2026 PNC Championship",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOelE4U1NOQ0kwUXU5WmRFMi1RbWpXMVRaMEh6UHJ3Qm9hT284WEYyQVFlMVlpYkJhbGU3djB6YTlJNXlqUUFLSHJoSVJ5UzFhUnFJUnY5VlROTUlSa0lBa0g5cTJ3NEhQZVhvVGR1bk94cWU4WkF4WXF5U09yTG8zUi1aMnp3NDZvSks2MlJOV0E2X1JPZE5NVXN1TVhPZw?oc=5",
+     "source": "PGA Tour",
+     "published": "2026-12-21T05:52:59+00:00"
     }
    ]
   }
@@ -586,12 +586,6 @@
    "label": "Golf",
    "items": [
     {
-     "title": "Choi Kyung-ju Targets First Win in Three Years at Senior Tour",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOHgtOGJlTV9rYmU3WUFGMnpWR3Nrd0pHdDVGekRNZzdvN3RNS2dxTmptS2VIaHB5NVFjNkFNTWloN0k5NEFPZHlXZEwyajU5eE9fRWJPRFF3aFZkb2VLSFVMUjItc2VRMHdUaWNCbmVfZWtIOV9WNFVQckxiQWxnU0EzS0ExZU4t?oc=5",
-     "source": "\uc870\uc120\uc77c\ubcf4",
-     "published": "2026-12-21T06:46:52+00:00"
-    },
-    {
      "title": "3M Open gets PGA Tour Championship Series status for 2028",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRVBMdktqUGZvM3FVNm1RUThNUHkzNzhpQjdvcWx2ZVd0Q0doRDFqcW43Q1k3RzE1MTJJeFgzbzhEMi1aWG56bkdnM1RFVkhGQW83ZXdBSlJEMHNGaDBBU2RuZTRYUURIV21Tb1liUTdJTmlldTNIajdxSUNObndFUFVhaG1nMU9xWV9NQnVrWkY5Q0xFNjh6S3h1RklocFE?oc=5",
      "source": "Golf Channel",
@@ -608,6 +602,12 @@
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SeFdaY21QTnhpd2JGR3BBZ2lUaTNndkJaMUpCTkRWVHZkUm1sUjdmZWwtQkNwaGRKZ1ZYOGctWUEyR1hKMVBJb2VZU3RtTnVSaTViRVI4SmMzQWc?oc=5",
      "source": "Ranker",
      "published": "2026-12-21T04:07:30+00:00"
+    },
+    {
+     "title": "A decade in the making: Childhood friends Jarvis and Schaper take the East Rand to the PGA Tour",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRnkyLWcxcmhPem9zWm5wQjhVWVdQYkRuVW9NNmdWQTh2ZXl5aVZfa3EyNU5JLXVKOXo5eWo1WnRkUzJxaFMzR19iMmtrNUpUamoyS1VFbER1VHhjOG9nWlByMTJwcHNENmVseFZOU1N4ZURKaEpHeGQzVmdmTTRYSE40NGpqbVhWTWpyajNSTk1CMFlVckRKdzRFTlI1UXZxUUw2OXBxNmVjVVpqdXlYUVVsWlJDVzhZelVOMzlMMTlvZ29RSk9ORklLSjVWZmkt?oc=5",
+     "source": "IOL",
+     "published": "2026-12-21T04:00:00+00:00"
     }
    ]
   },
@@ -738,9 +738,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 45890.05,
-   "change": -516.2781249999971,
-   "change_pct": -1.1125166455948665,
+   "price": 45330.17,
+   "change": -1076.1581250000017,
+   "change_pct": -2.3189900353703146,
    "currency": "USD",
    "spark": [
     59535.6602,
@@ -764,15 +764,15 @@
     45702.8281,
     47046.8398,
     46406.3281,
-    45890.0508
+    45330.1719
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1518.37,
-   "change": -21.78747070312511,
-   "change_pct": -1.414626174113126,
+   "price": 1492.99,
+   "change": -47.16747070312499,
+   "change_pct": -3.062509619980074,
    "currency": "USD",
    "spark": [
     1663.0746,
@@ -796,15 +796,15 @@
     1514.7931,
     1563.3582,
     1540.1575,
-    1518.37
+    1492.99
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7686,
-   "change": -0.008974002742767384,
-   "change_pct": -1.1541027234852286,
+   "price": 0.7612,
+   "change": -0.016374002742767346,
+   "change_pct": -2.105780631169597,
    "currency": "USD",
    "spark": [
     0.9421,
@@ -828,15 +828,15 @@
     0.77,
     0.7936,
     0.7776,
-    0.7686
+    0.7612
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 59.1,
-   "change": -0.34287872314452983,
-   "change_pct": -0.5768205216666726,
+   "price": 57.98,
+   "change": -1.4628787231445344,
+   "change_pct": -2.4609822985826417,
    "currency": "USD",
    "spark": [
     72.4694,
@@ -860,7 +860,7 @@
     57.6936,
     60.282,
     59.4429,
-    59.1
+    57.98
    ]
   }
  ]
