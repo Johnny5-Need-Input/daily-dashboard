@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-21T05:44:06+00:00",
+ "generated": "2026-12-21T06:43:55+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-21T05:44:06+00:00",
+  "updated": "2026-12-21T06:43:56+00:00",
   "state": {
    "regular": 2.9197,
    "midgrade": 3.447,
@@ -19,9 +19,9 @@
    "week_ago_regular": 2.8478
   },
   "history": {
-   "days": 4,
-   "avg_30": 2.919,
-   "avg_7": 2.919,
+   "days": 5,
+   "avg_30": 2.911,
+   "avg_7": 2.911,
    "min": 2.881,
    "max": 2.958,
    "series": [
@@ -40,6 +40,10 @@
     {
      "d": "2026-12-20",
      "v": 2.881
+    },
+    {
+     "d": "2026-12-21",
+     "v": 2.881
     }
    ]
   }
@@ -49,22 +53,22 @@
    "label": "San Antonio",
    "items": [
     {
-     "title": "Investigators asking for help finding suspect in November hit-and-run",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQendZaW1MSTBHZ0NfVjFDV0ZEbHJJVjBoOHpDTmw1Q1A2MnlrVFY4WWUtUUNwN0VvQnB4MHZuWFhscmFZdm9fVnhRNmkydHh1YUFQbnBLVUVQUGd6UWpPcHRXN3c3VG4xc0phSHZqcjVGdXZnOF9kWVBHazlqbm5TVnpFbU1xdGdsYVNCMUVKeTAxN0dyQmRERjZwaW1XdmlzcWVFQ1BoOHFhbndpTUNXX3ZiM2pGTmQ1cVpLV0dfVDQ0dmJnaGpuYmpvaGx6UVVvZ2NMNFdQcG5WUkxxSEVVWDh1bw?oc=5",
-     "source": "kens5.com",
-     "published": "2026-12-21T05:05:13+00:00"
+     "title": "UPDATE: Extreme cold watch issued for Southern Salinas Valley/Arroyo Seco and Lake San Antonio",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvbEdxRnlra1JCX2RycGJDX0Jqa1Y3cXJITkRLeUVGTEpaUHJYSU1kYU16d3M3VUwzbVNCSkhUTzNlRWIxOGVXX0t6MVE2dW5VUTdad0NQYm5RUVQxazJOb3RFYzdfWWtNSTB2WndVMA?oc=5",
+     "source": "Sacramento Bee",
+     "published": "2026-12-21T06:14:06+00:00"
     },
     {
-     "title": "\u2018We\u2019re missing you\u2019 | Lina Khil\u2019s family still looking for answers five years later",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNOTRhR1lSckRoWk5EOWtpOU1NMWIzYkZWWDhNZGdzOFp5XzNtUFVrQ255VVJ2RGtNWmJLR09PbExIZ3BHakdpN04tZ2g3ekctSy14MUl1THJlYlhlVy12NmY3TS1LZWxLOEVBbDdIN1Q1dW5zTWhEX2I1LXBnTklEM2FBeTI4VW5LOTJkLTR5V1lCX0o3dlZnb1pTaXhoWHc1SXA5X24zSW9FZlBiSGFvNVZNa19ZVVktaVBHT1dzaEJQdzRTc2EtM0pmTUpzU3NRMHhBXzlxX1FEdWFHV0NoSUg1WlJGX0ZxQlJhX29RUGhYTlU?oc=5",
-     "source": "kens5.com",
-     "published": "2026-12-21T05:04:41+00:00"
+     "title": "Family and friends release lanterns one year after man shot and killed during confrontation",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSF9vSVdnQktlUWpxdkJQSllGblFuX2pXbldFVmVrQXJJMDdlR0o3cnZNQUJ1czZHUXpIYTg0TWE2UEhzQW94bHJBTGdnbms0QXlrUEJfOGtMTEdLd1lKYTBmUDRUOWh5eGNqamNscklfU0V1RVFCcjQxUXZ2ek9RR2MyajdVZWVSSTVLS2FIc05LRnZQbzMzbjhHbk56X3p2dzZfak11d014eEFnYnlJV3pxNnJRaDRwbVlUMnhaUG5LdFdGRFFjUnFzTl9kbFRz?oc=5",
+     "source": "KSAT",
+     "published": "2026-12-21T06:00:00+00:00"
     },
     {
-     "title": "KENS 5 News - Sunday at 10 PM",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaVpnbGQ5OEQ2SVBoUy1HMk1sbGVib1VaX010S0JITGVpZG5qUzFUM21WcXVaVWVFb051N1Mzd2RpYk5maEtOTWkxQ1hQNkhkT0RIdlJBaldHXzVKdmZzVG45dGtHMUtONkFUZjhYSlE1UFVlUVowZGNYYnpuVUQ1RzJKZWRTMU9YSFVVUVQxamVLWGhSeWU4aHBnWkhWRkZfRXdEazF6SXd3eHo3Yk1pVWlEVQ?oc=5",
-     "source": "kens5.com",
-     "published": "2026-12-21T05:01:42+00:00"
+     "title": "Sunday's NCAA volleyball attendance at Alamodome breaks 24-year-old record",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb290MFhOLWZEZ0gxWGdVZDFvNEpUX2hlS2ZwN3IxdklPcjg3Z1VrQWRzcWdIRlRjOWRQN1lWNHhwSmdvbWFQVTZ6cDRHRzRROWNOc3JCOFc2THJhZlpMRmFrcWdEcjRCRExNNjZKc2RPLVVTUEVWMzZWVGVZdG9VX0ZVS1h0eEcwaXpDdVczMzNMOVRCR0lHNjVlMVd3Ri13QXJvLXN6aEZuU0Np?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-21T05:34:00+00:00"
     }
    ]
   },
@@ -72,28 +76,34 @@
    "label": "Bruins",
    "items": [
     {
+     "title": "NHL Notes: Bruins facing major decisions with Zacha, Mittelstadt",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU0RIOTVjNkx1MHd3d2NMZGo3RzJ3LS1VMnpBSnpoNjlLczYzb3ViQmQ1X3hOWDdSMVA2ZXQwNWRnYXlTUDgxOVI4WGdnTU1PZGczWjgtLW5SOGo4OVdIeUw4NVc4bi1ETGoyOWp2MmYwYlVYUGMzZ3FiNFhPZmViZnVoMlpIcmVxLVJxUDRZMXJReFlCaHBWdmlxbGdMN3hEbGl1c3Zaam9aTm5DV2c?oc=5",
+     "source": "Boston Sports Journal",
+     "published": "2026-12-21T06:26:29+00:00"
+    },
+    {
+     "title": "Philadelphia Flyers - Boston Bruins - Dec 20, 2026",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBONFY1QXBxblpHcmtSU3NrdHdIUDVEeVdwOHNWd3pSUm5wbDRLU05ZX1RCRmZOYnVDaElqdHNBelYwUEs1dm5OT2NUNU44OU1WalJCM2lCenZhc252WHVVWkk3RHpOLTA3RWkwd01Udmo?oc=5",
+     "source": "NHL.com",
+     "published": "2026-12-21T05:52:35+00:00"
+    },
+    {
      "title": "NHL progress report: One quick thought on every team so far",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QbHZxbHpRajVGM2xqSTlKSnhDS0FsNVRjRFFKMU9FMU9NUXg5NHlXeDYyYWdSZll2M2dKMWVDT2txV2JUeWFJUmZYWHh0NjZ6MVU0SU1EX0c3ODlxeGd0Sm5fUnZBX3FsOVB1b0ZkMGNSaXdneDMtWEZ3?oc=5",
      "source": "Substack",
      "published": "2026-12-21T05:20:08+00:00"
-    },
-    {
-     "title": "Keefe | POST-RAW 12.20.26",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2aFozVEZOeHF0cG1lZXV1SVI4clBPMllKTGRZOUVzNzk0MFpvQ2h1cHA5YXBvYzlrLU1jODVybW1uOTVZQTJRNDY2YVMybmZTY0l5SmE0c1RuNmRTa3I5MzZCVFN5RFVHa0VrbW43THZVSWlSWlZOdzZR?oc=5",
-     "source": "NHL.com",
-     "published": "2026-12-21T04:07:27+00:00"
-    },
-    {
-     "title": "Dillon | POST-RAW 12.20.26",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83dVFUSU9COXFISERXTjBvRXpUR0xKX0d3dDk2VV9JTTV0N2pRSHF6ZGJRWnNaNk5IUHBTWml4MDBPLUhETl9VYTA2QlR1WUdMQy1oRW9DdHJ5enFnOXNxbVhSa3YzMTZMR1ZfanBQTkZ1OXBPcXFmb01HTQ?oc=5",
-     "source": "NHL.com",
-     "published": "2026-12-21T03:39:57+00:00"
     }
    ]
   },
   {
    "label": "Spurs",
    "items": [
+    {
+     "title": "Watch Dunk the Halls: San Antonio Spurs vs. New York Knicks",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaXg4NTg3Wk1zNXRPN3Y0SldiRXFia3ZrVHF6U1Q0WDB2Nmg1ck5MWDdOSGxVaVZmNXJDTFZ5U0VQM2NHLUNuUG5zNk9iampVbUJEOFZHdHdoZjM0Q3NYdmlUUEp5aGxMN3lrUVBQeHBNSEc4aGJieWpXV0RENnpWNE9FMVpvMkZiTTQ0?oc=5",
+     "source": "Disney+",
+     "published": "2026-12-21T06:19:04+00:00"
+    },
     {
      "title": "Victor Wembanyama sends bold warning to Stephon Castle after viral poster dunk",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTnR3WmZnSkxiRFAxTG5xZUF3YTNoR25xdWdXM3N5SzdXVXVPelNya3YyYUpvdTBHTkw3WjlSOHJDQ1lYd0FSOFRxYy1IamVnV29MTkVfZHRyZkdoeDY3WUZoeFd5U1M2QnJ4NGJiY0J2QUZtNUZPN1hRcVNPbHVQZk5kWmY4WS1sVTlWLU82aEh3SnRjbmdQVDFvUWVSaklyM1RzcXYwaThZM1p3QVRsX2VEaEtuZjM5YWc?oc=5",
@@ -105,12 +115,6 @@
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQmFyTDRZVFRsTVlYMmhIdDY5WHFoaDVOeUl2RXlRTkdnTDVtMTNGZS0wNmhZTEVwS1pRSTJQcjVCSDFsQ09LWENMaEx6TzVyNHY2RkFkZDljV3laUTNkV1JPdjQ2dkEwR0NOVmRLZndFYk5wTm8wN0N0M0J0ZDVvY0tsX0FpQTJqTl9jb3JQd0JHWWJmRXdjcUNZUDZPbVpIRXVuQlV0X2xrbGZXY01nTlNtUFVDa2s?oc=5",
      "source": "WOAI",
      "published": "2026-12-21T05:17:04+00:00"
-    },
-    {
-     "title": "Spurs' Dylan Harper injured late in loss to Pistons, severity unclear",
-     "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQZVhkQ3BVMjJTTTFyTlN1WDNIamx2M3NjeHlRMDdWd1VxNGVuZzVXUDB6bmpRa3o5Y3ByNFdiSGhWdloyR19LNVdwT0tLOXZLVnZjenVNUlgzQ2hyNlJreTBGbU1SZUxhVVpOUVZLLTE3clFaZmxUNVo0LW52Y2s4MHE2S3c1d053NEZJRVFqakN4cUNxM1RYUG13bVlIMGlYQk9SRVRMR3J0bXNhVjZ0Tjh1LU1McjRka0tyTjVmaXpmUkJuVjA4a3UzclZOTjdfMzV2VWQtd1lSTkpQM1pqVXVFNFhhb3ZLUy1tNUtpcE55NFF1dk1sTXhKTTNjMHM4aWRqMGNSZk56cUo4M21ra3JYZTFlWlB3TTZZdkU3Z3NKTlBC?oc=5",
-     "source": "WOAI",
-     "published": "2026-12-21T05:11:32+00:00"
     }
    ]
   },
@@ -141,22 +145,22 @@
    "label": "Notre Dame",
    "items": [
     {
+     "title": "South Carolina Gamecocks tie program record with 114-point barrage vs. Notre Dame",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdUNSSzhKSFoyVEFFMkloTzZ5OWZDS1l6SVVpa29EWmctWHJtNm5KQXdrdUNXblk2dVJIYS0tTnlLLTJ2THZvdDdqMVRFRmwyREE1bGJ5SlhWNUJIVmNBUDZrMXNkazNmUGkxX2ZCekZGYlQzZ0VlcXZrQXhhdVI2dFN1dlVmQ2tsT3d2TkdnVlVPR1lrZTVKY1JxSzVFZVpET1hmZnJuR1dpdkhSWFlJQw?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-21T06:05:00+00:00"
+    },
+    {
      "title": "14. A Monday Matinee with Le Moyne",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS0dFeEowSlVYc3ExS2dNT2hmSWtVR2FBUTZKNzVGSy1RVzR4OTJpZ3hseVNseVJyQkQ5OVF6dVI0d2pGQ2kyM1pyeGM2Z2lIUEVod1BQNWJDM2Nqdjl6VnRlMU1CU2lhbmRRZUVDNHpEQXVrOFlSQ2RWQnVRZk9Eeg?oc=5",
      "source": "Notre Dame Fighting Irish",
-     "published": "2026-12-21T04:58:45+00:00"
+     "published": "2026-12-21T05:53:38+00:00"
     },
     {
-     "title": "Everything you need to know about Notre Dame\u2019s College Football Playoff Run",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNTljanNBSFFKeTNxRHRBdHJXdkV0NUJ4RXBUZGM3WjFseWlKc29UOERQS1dVMm9FbGNfbHNCdktTeG12aVl0d0VMbkJQODBZMmV0U1FvV25feTQtQnBkaE9ENkI3bmV0eW5BS3dISEN1b2M1Vk9yOUJXUDlnQndZdVZNblpReWt0bWdhZjhGdzY3SW5VRkJrNEI3VmZ2aGQzMTVfUUJFODh5WnZSRFJVYlQxdWlJMWJJQVZjOEkxelZVZUh2QkN5VTN3ck0?oc=5",
-     "source": "One Foot Down",
-     "published": "2026-12-21T04:38:34+00:00"
-    },
-    {
-     "title": "Notre Dame Women's Basketball vs. South Carolina | Postgame Press Conference (12.20.26)",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZXNKLTgxQ3ZKWFZjd1dxcy0zYnptRmt6NkZ2cmQ4OURXUFdnUlM4RFo3cjQ3ek9CWWplQnBKZG5ST2N1dUhySGxoZGhnTFhVS3hZdEVNUjZJWnQyQWJ2a0R3d05wNThnRFRvVHpWV2dBeEFTWWtSV3o4cnRBeWJtVVNvei1WOU5SNld5QjZRdUZoWXItZW1oQTQybGs4NXE5NDBocHVsOXhXT3dPbkFrOTlzRUpOeWFBbGhKbVhR?oc=5",
-     "source": "Notre Dame Fighting Irish",
-     "published": "2026-12-21T04:18:40+00:00"
+     "title": "Notre Dame joins USC, UCLA and Miami in pursuit of '29 standout Lance Brown after recent offer",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYWNxNUdacUM3TFpwekZBWnFCNVZSU3Jka0N1ajB5eEVpbTVTaTJpYjYtZHZoem1jUmo5M3lnOEg5dkgzZm9kSkZyczRRT1l0dnVkMV9sbFZlcWlTT21XUFpFVUt5N1ZtZERKT2hJOEg0ZzZtRS0yQnd6RDNqbC1JV1dtZnZJcGItWXdjSjNXQzlNQThER082d2J4aXZVRnBPLTFQT3hBLXNZckY3bVM1SjItOER2WnNRZ2hVVnRISFBVZWpTWU5yOFVnVy1na3VKYkRoS292MC1pdkxBZG5FRW9pVW0?oc=5",
+     "source": "On3",
+     "published": "2026-12-21T05:46:23+00:00"
     }
    ]
   },
@@ -164,22 +168,22 @@
    "label": "Golf",
    "items": [
     {
+     "title": "10 Things You Must Know About Rory McIlroy",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83ZVN0bXl0YkUtZDJha0FVX194dzMwYkptQUtPVlNOTnZkcHFQVF9naHJLcTRpbkRzSGdrellGeEluWHNPUEVCMS1USXdETHVfZlpRSVB3Y2JDQmtVMU10MWln?oc=5",
+     "source": "\uc7ac\uacbd\uc77c\ubcf4",
+     "published": "2026-12-21T05:18:49+00:00"
+    },
+    {
+     "title": "Bernhard Langer embraces golf's back nine with no plans to stop",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeWpQS1pzN0ZXandkUEpIN0tJY0syNS1MemIyMHJvakdVTk1zb1IxRUhOR0JFSlhnZk9RWVBhZTQzWW9neW82d1JIUW9sTmNHN3FFT2FxMnpUSVp2MWZWQ0V3YkNZN3lvMWt1akNWR0dCWFMzRlg4bXg3OWNBd0dWV0ZrbF9vT3U5cjgxMkVzV1BlTWlraUMw?oc=5",
+     "source": "PGA Tour",
+     "published": "2026-12-21T04:34:46+00:00"
+    },
+    {
      "title": "The Best Fat Golfers Of All Time",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SeFdaY21QTnhpd2JGR3BBZ2lUaTNndkJaMUpCTkRWVHZkUm1sUjdmZWwtQkNwaGRKZ1ZYOGctWUEyR1hKMVBJb2VZU3RtTnVSaTViRVI4SmMzQWc?oc=5",
      "source": "Ranker",
      "published": "2026-12-21T04:07:30+00:00"
-    },
-    {
-     "title": "A decade in the making: Childhood friends Jarvis and Schaper take the East Rand to the PGA Tour",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRnkyLWcxcmhPem9zWm5wQjhVWVdQYkRuVW9NNmdWQTh2ZXl5aVZfa3EyNU5JLXVKOXo5eWo1WnRkUzJxaFMzR19iMmtrNUpUamoyS1VFbER1VHhjOG9nWlByMTJwcHNENmVseFZOU1N4ZURKaEpHeGQzVmdmTTRYSE40NGpqbVhWTWpyajNSTk1CMFlVckRKdzRFTlI1UXZxUUw2OXBxNmVjVVpqdXlYUVVsWlJDVzhZelVOMzlMMTlvZ29RSk9ORklLSjVWZmkt?oc=5",
-     "source": "IOL",
-     "published": "2026-12-21T04:00:00+00:00"
-    },
-    {
-     "title": "Would-Be LIV Golf Savior Breaks Silence on Why Rescue Deal Collapsed, Eyes PGA Tour Next",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PdFNiVVNkaktxMExoQXByUmZKY3lNd2k2NnQ4RjB6LTA4YkxlWkt4aHBFUGpHNjRrR296Q0lWclpVQzVpNWM0OFllS296NzVTWTl1dU5MajJLRHNKOE9ldFY3M1gwSmg0OXRaejRoUEM?oc=5",
-     "source": "ziregolf.com",
-     "published": "2026-12-21T03:31:25+00:00"
     }
    ]
   }
@@ -248,6 +252,12 @@
    "label": "H-E-B",
    "items": [
     {
+     "title": "SCAM ALERT: Fake social media posts promise $8,000 H-E-B shopping spree",
+     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPVHo3UGUwZnRwdzNHTlhiakVZS0szNzRwNGowQVhDd1lCbUpjWGZtd2Y4bmc1aFZEV2lnZS1GeC13YWFFVkxrQzFaVVVrR3c1ZHNwbUxRTV91RlZ3cmxXdGlCZDNHZmVuNkM1Z2tPdnB3cnhhSE8yN3NsU0FGSGpuNzNWX19SRFlNVVNHVzdXVS1uM1FHRzBLUFhwdS12Zk16LTRuTDFlazNWaldLRXFMTUFrQ2RheHg5clZHN0tfVjRkd2hmT0NIa2dxQWIzOC1TZk9nUGthQ2pISjhSRUxLSElhSUJRYmM0VHFFZXc2dTVudGtsRUhNYjlzV0FxaVAwTjhFUi01YXRJUXBVV1Fvel93dUl2N0JFM1Rn?oc=5",
+     "source": "WOAI",
+     "published": "2026-12-20T20:19:55+00:00"
+    },
+    {
      "title": "Car Slams Into San Antonio H-E-B Near Loop 1604, Police Still Investigating",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGxtdGUyVFcwbVpkeTdSZS13Q1dxM1FQWGFHNEZ2WUY1cHMycmpoMnlPa3R1QkQ4MnoxRzVGQlYtWUozQTlOMV9SaE1PcmpIejgySzBTWGYxTnU2UUNvVkxZbjVfcHNtSG5uTkNBLTEzYjRGZmlCYlJnNG5RZThIWnNlYW1BRmktRl91NXpzXzd5MzN3TG00Z1BRT0xfTFk5R3VCbVFDOA?oc=5",
      "source": "Hoodline",
@@ -270,12 +280,6 @@
      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQbWdFNmEzd01yMEQ5TmliaGVIbE5XVlRuT2d5Q0ZCaTNFTzFPSzUtWms1c1hvUnh6VUZUYm5JYUROY0lzZVJtOHVGSHdHQ1FfSG9lUWJTQk42amZTanBwS3hYSzhpb3RkVHFsUnVMWVR1TmdXV2dGOFZrZnVPX2lwUHhYY0NHMEN3M0Uwa203a3FXZlJCcXF5bnluRXZ6QS00eGw0TWdoZmhSeFowN1ozQXhPRmZUWnQ5RjBLOEg4dmd5bmVhUnpYY1NlNUkwSnV4ZkJYNkllZ3Y4dWowTmRmTGw5VUZNN3c2UXlsQ05zVG9keGNlSjlVSkRWRF9mV1h4Tk5hMEpGdW1JQU9tZDN4bzBrZTJNTEhpcEVZbFROWjFCdWJ0aVRKNlEwRW94VkhCelZkNk5rMjZFcWZXZ0puOFNtbDVxelphX3pqd3R0VHl2Zw?oc=5",
      "source": "NewsBreak: Local News & Alerts",
      "published": "2026-12-20T13:13:33+00:00"
-    },
-    {
-     "title": "Vehicle drives into storefront of H-E-B location, police investigate",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQajV1N2gwZ0U0bHFBREFyZHVuMFp0YU13Y1luZEQyckpzVXIyV3JvZFZTLXJ5TC1LNlotd3RMcFhJY3FJR3RjbjdCbElYd19PWmY2VVJjZVdTbFItRy1BMlVLTHpBLWVmcnBDXy1iYzFjOHNjZUdENUwwSEtVdGotdzVfcVZMcUpkT1piaHI2X0dzOFZhMFpLek5SMWw1U0xDUG03T1JZUFB4UHVqNWU5eEFn?oc=5",
-     "source": "KABB",
-     "published": "2026-12-20T13:00:22+00:00"
     }
    ]
   }
@@ -582,28 +586,28 @@
    "label": "Golf",
    "items": [
     {
+     "title": "A decade in the making: Childhood friends Jarvis and Schaper take the East Rand to the PGA Tour",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPM3RFdmNLZW9EdUlsNWdVcWprX01tR2dQNVkwWGVHa0NlQkpTMjFrc2NxeUVhVGZObXRDbGFGd3plTVF2TS04RThDLVNYTkt4bWRBLUhvdUUxbExRQzd4MWp3aTZ0N3dXZWxnekQ2cUYyNHNSbVRFRlpld0N3RXpESGFlN01aNld2LXFCdXJZNmJ1RVFEOFdJNS14WVluaV9wWTdwY2w2UFlYR0R2QXl3ZzRYQU1uMThzOFowcThFMnZpdl90WWswSjgwMzNIN3Q1VlJsRWJtS2NMVjNKWVEyWjRwUQ?oc=5",
+     "source": "sundayindependent.co.za",
+     "published": "2026-12-21T04:42:49+00:00"
+    },
+    {
+     "title": "Bernhard Langer embraces golf's back nine with no plans to stop",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeWpQS1pzN0ZXandkUEpIN0tJY0syNS1MemIyMHJvakdVTk1zb1IxRUhOR0JFSlhnZk9RWVBhZTQzWW9neW82d1JIUW9sTmNHN3FFT2FxMnpUSVp2MWZWQ0V3YkNZN3lvMWt1akNWR0dCWFMzRlg4bXg3OWNBd0dWV0ZrbF9vT3U5cjgxMkVzV1BlTWlraUMw?oc=5",
+     "source": "PGA Tour",
+     "published": "2026-12-21T04:34:46+00:00"
+    },
+    {
      "title": "The Best Fat Golfers Of All Time",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SeFdaY21QTnhpd2JGR3BBZ2lUaTNndkJaMUpCTkRWVHZkUm1sUjdmZWwtQkNwaGRKZ1ZYOGctWUEyR1hKMVBJb2VZU3RtTnVSaTViRVI4SmMzQWc?oc=5",
      "source": "Ranker",
      "published": "2026-12-21T04:07:30+00:00"
     },
     {
-     "title": "A decade in the making: Childhood friends Jarvis and Schaper take the East Rand to the PGA Tour",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRnkyLWcxcmhPem9zWm5wQjhVWVdQYkRuVW9NNmdWQTh2ZXl5aVZfa3EyNU5JLXVKOXo5eWo1WnRkUzJxaFMzR19iMmtrNUpUamoyS1VFbER1VHhjOG9nWlByMTJwcHNENmVseFZOU1N4ZURKaEpHeGQzVmdmTTRYSE40NGpqbVhWTWpyajNSTk1CMFlVckRKdzRFTlI1UXZxUUw2OXBxNmVjVVpqdXlYUVVsWlJDVzhZelVOMzlMMTlvZ29RSk9ORklLSjVWZmkt?oc=5",
-     "source": "IOL",
-     "published": "2026-12-21T04:00:00+00:00"
-    },
-    {
      "title": "Would-Be LIV Golf Savior Breaks Silence on Why Rescue Deal Collapsed, Eyes PGA Tour Next",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PdFNiVVNkaktxMExoQXByUmZKY3lNd2k2NnQ4RjB6LTA4YkxlWkt4aHBFUGpHNjRrR296Q0lWclpVQzVpNWM0OFllS296NzVTWTl1dU5MajJLRHNKOE9ldFY3M1gwSmg0OXRaejRoUEM?oc=5",
      "source": "ziregolf.com",
      "published": "2026-12-21T03:31:25+00:00"
-    },
-    {
-     "title": "Bernhard Langer embraces golf's back nine with no plans to stop",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeWpQS1pzN0ZXandkUEpIN0tJY0syNS1MemIyMHJvakdVTk1zb1IxRUhOR0JFSlhnZk9RWVBhZTQzWW9neW82d1JIUW9sTmNHN3FFT2FxMnpUSVp2MWZWQ0V3YkNZN3lvMWt1akNWR0dCWFMzRlg4bXg3OWNBd0dWV0ZrbF9vT3U5cjgxMkVzV1BlTWlraUMw?oc=5",
-     "source": "PGA Tour",
-     "published": "2026-12-21T02:26:58+00:00"
     }
    ]
   },
@@ -734,9 +738,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 45564.94,
-   "change": -1481.8998437499977,
-   "change_pct": -3.1498392850011214,
+   "price": 45856.01,
+   "change": -1190.829843749998,
+   "change_pct": -2.5311579857540534,
    "currency": "USD",
    "spark": [
     59959.4844,
@@ -760,15 +764,15 @@
     44772.5352,
     45702.8281,
     47046.8398,
-    45564.9414
+    45856.0117
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1507.79,
-   "change": -55.568154296875036,
-   "change_pct": -3.554409726533008,
+   "price": 1518.32,
+   "change": -45.038154296875064,
+   "change_pct": -2.8808596528625334,
    "currency": "USD",
    "spark": [
     1654.6525,
@@ -792,15 +796,15 @@
     1435.2389,
     1514.7931,
     1563.3582,
-    1507.79
+    1518.3199
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7665,
-   "change": -0.027090009212493937,
-   "change_pct": -3.413602603109415,
+   "price": 0.77,
+   "change": -0.02359000921249388,
+   "change_pct": -2.972568825041414,
    "currency": "USD",
    "spark": [
     0.939,
@@ -824,15 +828,15 @@
     0.761,
     0.77,
     0.7936,
-    0.7665
+    0.77
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 59.06,
-   "change": -1.2219747924804665,
-   "change_pct": -2.0270981444902745,
+   "price": 59.22,
+   "change": -1.0619747924804699,
+   "change_pct": -1.7616788370591667,
    "currency": "USD",
    "spark": [
     71.3433,
@@ -856,7 +860,7 @@
     55.9877,
     57.6936,
     60.282,
-    59.06
+    59.22
    ]
   }
  ]
