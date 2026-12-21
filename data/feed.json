@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-21T11:33:18+00:00",
+ "generated": "2026-12-21T12:18:50+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-21T11:33:19+00:00",
+  "updated": "2026-12-21T12:18:50+00:00",
   "state": {
    "regular": 2.9196,
    "midgrade": 3.4362,
@@ -53,22 +53,22 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "The fight over Selena's estate just hit another roadblock",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT2JGSmJKMDVhMjNqbHhIMTgxbVljOW1TN09JVjdWRTVXZnlPOVo3TDhBX3RoakRVbk9zWDllZHRVMHJoS3NtekJRV3g4RERRWW1vbTctWV9BaEtoSWF4QU9TMTZ5cWpYZjRjdTAtSkVldmdBSFQzak5tUmQ1aUlNMXhKbFc5c1F0T0g5bHFWWW5mWnVmQm9rdTVCRzAtWmdQb1E?oc=5",
+     "source": "MySA",
+     "published": "2026-12-21T12:10:40+00:00"
+    },
+    {
+     "title": "KENS 5 News at 6 AM",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc19ueWNXdnNNRnJ1Si0xd2paakFtMVhzMFJCT0U4Y2Q5WFlfcDdTOHlCWEhidThuczFubHdhOTVmamZKZFFMQTJocGgwSUkwSUhEellOUG13R3M3X2twa0JDU000Rmd3VzVVRWRCRjlXODNIQWRLRjJfSFBTMXdKSm9VSzQ1NmlDalc1TzBlMEZYRWZBcExRYm02bk1fZHJKSkZIT2lOSnk?oc=5",
+     "source": "kens5.com",
+     "published": "2026-12-21T12:04:59+00:00"
+    },
+    {
      "title": "KENS 5 News at 5 AM",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaG1NX3NVN0dYM3FjaFRrVXRvRUs4bS1kNTNadzFJbEEydGlUMGp3dXFocE9sdUNtaVNZTFk4TW9zVUxnWVR5SEIzYjhaRldKUE1HTm84SXdDZjA2WHFVT2FMZzRNOHZJWC1tY0hGSVNIYU1wd2N2TkFJR194c2p2UlBadGpBQ2FkSkU1RFJWRnhpSkZNTW1OYllfSE91UXRjdHdUbmFsb3c?oc=5",
      "source": "kens5.com",
      "published": "2026-12-21T11:09:59+00:00"
-    },
-    {
-     "title": "Massive $1B manufacturing plant could bring 3,200 jobs to Texas",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRl9wV0RWdFpJUk9Ya0ItVVQtR2plc0ZSYjN4RV95c0F4UGdGcVJHNGVKekR4ajBJNDNLVjFrTWZqYXd1VFhHdkVwaUVvaXN1Q3lqNXdXWmtYYTVBNzE2U3dnRjZzRWxDSHhSWGNpaElHendvb0JSZF9tTWVyVkRRTk9oMGhLaWV5YWhzWHM5aGpBSmZ0NTBrNTduZTV0UQ?oc=5",
-     "source": "MySA",
-     "published": "2026-12-21T11:08:14+00:00"
-    },
-    {
-     "title": "Fog, warmth today & tomorrow, then BIG changes",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdXo4MXZVVUE5NDNQY3llV3VSdTljWER6T2tTU0JsMldPT0JnbEwzTzRJNWx5azV1eFZocExfQk9DcVZnajJjSm15bjVkSTFPalptZU5rWWxZTUVneFVpb3FEUlh6M1ZpZDdEVGE5RnpDMWpOS0ZVU2EyLVh4SXZyUWJGU2t4UTljdjFB?oc=5",
-     "source": "KSAT",
-     "published": "2026-12-21T11:06:41+00:00"
     }
    ]
   },
@@ -76,28 +76,34 @@
    "label": "Bruins",
    "items": [
     {
-     "title": "Joseph Woll, Denver Barkey and more top fantasy hockey adds for the holiday slate",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcG16WkxUazFnNlgzbGIyc2ZPaDZZTndONURfU1VNZ2tWdEFadlMyUm1IVnppZ0J1UDJzZUM5Z1NSX3VlWE1zMC1VOUxSVE9sSUVRaGNPVTJYTS1FNVZxZjFZLU9qOE4tSm5OMlVaWWxWZFhSeXpveV9aNEM5MmpPbGx1Y0RMV0N0OVJSQloySk5MSzlVMzlsQU5JYUdzNlc2RVFrZjJqdw?oc=5",
-     "source": "The New York Times",
-     "published": "2026-12-21T11:00:40+00:00"
+     "title": "Bruins\u2019 Morgan Geekie Recognizes Unfamiliar Challenge Facing Younger Players",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNczA5VjY1dFRScXRJSHVVSl9TSDItM2xWQjhuVHdhUG9kd2FhXzA0UTJJbXBBd0hKS3JWcC1BcEVRZGV0c3E3ZHkxczZkdks3cXlHa1llV0drNXB1eEhLZWJDYTI4X1Jyal8weGY2RXNHWE9jU0hhRkowRXZBZ3hCZGhEWHRkMVBURTdhc2x6M3NZX0ZSRWZVMS15cms?oc=5",
+     "source": "heavy.com",
+     "published": "2026-12-21T12:17:39+00:00"
     },
     {
-     "title": "How Jayson Tatum continues to deliver in the clutch",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMGdEMUNOb0NFTGxidkhoaWRYSkNxSS0zcHQ0Q3ltMXFpUWdRYzhPU3N4ODZRVUdteWhLbmtJbEZ1SFVCVHJkSVdTQ0dDZWxKQzA5bWx1ZmFONUZPN1lieVpHRmN5VnJSVDctY052cjZBVXZlb0VxTW9USk55ZUowU3kzWGlqRldFcVdqa1Y3UjltVzFYNWtWR3ln?oc=5",
-     "source": "Audacy",
-     "published": "2026-12-21T11:00:00+00:00"
+     "title": "A sportswriter\u2019s diary: How I covered an NCAA prospect, AHL game and Blues-Bruins in 6 days",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObG1OR2U4eWpHa0NweG55RFJ6SzBIb3YzUHlYZF83YlgtcTZqeE5PRktpWFY3WllmS2h4Y1hpdUtDb01hUDFlM3ZaQmVfX3drN1d0OWpFemxDNTJpaDVrRUJfd0JNUUNrMFBjWWR1MjhDMVQ3VHZfVU9hTGVWWWJVaVlRUXVEenh6UjdpVmJXbVJfcVhwQkZpeVRVN3ZvMVVQbVByVg?oc=5",
+     "source": "The New York Times",
+     "published": "2026-12-21T12:00:46+00:00"
     },
     {
-     "title": "Bruins are crashing down the standings with more room to fall",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaUFBNEZkbzNxSGVIaVNhR0U1eXlLYVQ0R0NQOUNrQloySHpObDhsQWdDVlV5N0ZXejhwdFVsYW5Hc21RMUYtTTVjbHA0NkZfMFhoR3hBQzFIWTZpaW5hMlcwUEdWV2tnQ1JjVHRKMVlDWDZsWms5cUNWNVVQN1pxTUE1SXNpZzBYelVsQzVuckZmcFJhbDY5RktOdw?oc=5",
-     "source": "The New York Times",
-     "published": "2026-12-21T10:55:00+00:00"
+     "title": "Morning Skate: Spiral",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkazJlUGplN1pZUEI5b2J2SXdvU1RJSW1adEJsR3VJNXVoQW15Mms1M0RUdHVzYVg3Y3hPYzVvdTE2VG51dUh0V1NMclprMWJIU29pR19zaTNBc0hLWU92TEdQWnlMd0ZpYkpJWUZRWThOOWdCNV94bDBOYW56dw?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-21T12:00:00+00:00"
     }
    ]
   },
   {
    "label": "Spurs",
    "items": [
+    {
+     "title": "The Spurs are building a necessary cushion for the intense January schedule lying ahead",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObFFZbTJmQ3NkcTlZclhNeHpPWTNiWFl2UUtBWjdrQTBKSmRPZThDWXhnWlppUi11eDM0Rk4tX3BTcnE2Y0xqT3ZZbGZDbjV6MnpsQjY4RE0tT2hQRXRsdUZ0Y3RyVmZuaUM4aWRRSFN0UjNsbzFzNnBjdHlETlVEdU9GQS0xWTZER0dvR0ptckc5LW12ODkwaUhvcGZfQ0h6cDlEU3pIU0pUWmVr?oc=5",
+     "source": "Air Alamo",
+     "published": "2026-12-21T12:00:03+00:00"
+    },
     {
      "title": "Watch San Antonio Spurs vs. New York Knicks",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY2xwNjk2ajBYR2ZBMlZWSnh4bXdHOEM0YURWYVpRMHRMT1ZzWW5WV1NTWXdsWVNnYnlUOGo1dlFvb21qejNKZlNIZXFGYWxhQzg1NE1jVUhid1JfQjhtcUUzVE16VnlKRmVJUjNMQWNFbWFEOUFVMTFRWmVDMVJzSXlhSERxMWpTRjN3?oc=5",
@@ -109,12 +115,6 @@
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNXVDdkZDWVNVR191M1RnU01hNVpjUmNoXzZhSDJHUjhRYUVKMUhiR2czdGlZUjNnS3h3R1BfdTBocFZuNlVhcExQVjRDbTh5elZ4OWd6YWZRZXJBS2o0ODhVd1F4Zmt5MXEzSXZHNEFKZWNLcEhDbzBFeDdkX0x4RngxM3dvdk9VN3hVUGlUcVN2M210cFpZ0gGcAUFVX3lxTE9ZSGttRG4wbV9NNklMTlNUM1d5R3NKQm9LM1l1SGJ4WFg0WVpUNDAzanJxdERWdUY3UXVqWXRPUTNhWEF1S2lvQXNHT1duMFhoUjdZWDN5N1BFbUhRUUVHQjJwRl9DOTJXQzhXRlNjempPanhRWndxRXhBdGw1TWszOXhqZURiU0hZQWUwcWg3WERqUU5kM202T2hhRw?oc=5",
      "source": "ABC News - Breaking News, Latest News and Videos",
      "published": "2026-12-21T11:00:43+00:00"
-    },
-    {
-     "title": "Bucks vs. Spurs Injury Report \u2013 Dec. 21",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR01RbGh5LThqbnl2V09TMTc2bGdUMVQzaklxdHVTRXlXYTlXd2xwcFVtRlJqOE1TU3pHY1owN1ZZZjZfRkFCbjViOWgtM2YwLWVTM05aQm5YWFI2OU5FbXYtSE0wVm5oRDlZTUgwdF9jdVotNnNjZ0xabWtIa0duN1IwcUQ0a29ZZGJUUVl4d1RWZw?oc=5",
-     "source": "Fox Sports 1070",
-     "published": "2026-12-21T09:23:53+00:00"
     }
    ]
   },
@@ -122,22 +122,22 @@
    "label": "Cowboys",
    "items": [
     {
-     "title": "George Pickens Takes Predictable Approach With Media After Benching in Cowboys' Week 15 Loss",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHJGWW01N2ZsMFRrdUhuUkh3d0pFR1B3Yl9oblY3YWI4MFhwYWhWMERKYmxzZ0tIdi0tUno4WEVKVHY2UXJ5V0xXRVA1czF3ZldDWFZ3bGFIRzBRTElEdURZSDlLQVAxTzUtcHBVc0l4dHp0cUpTMzZwQTNhRDZIbDBTRDFINmJQZFVoRHNYZ1h6djVBb0txak9YaEw2bGw1b2FCeW9PdFY3VUl4NTZycVRfTlctc0s3VHRRUkxQWjhuQ0k?oc=5",
+     "title": "Cowboys join Eagles in no playoffs (but Philly's future looks a lot better)",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQakh3SE5zNHZKTndiWEZNQzZITlpaMU1xMF9ONWdicnRkakFzU19aSE5TUUx3blRSMkcxZ2tyY2ZwbWtlU2VETnA4MUtKTFBzeWVTVi1mNm41d1E4ME1aR0tYenptVl9oblJaQkJoeUhKRE85YUZkZXVqaERoY1EydW9zaF9QZV9BME5iY3RzWUE3WEY0SHdhbVQ4c05fTXE5bUR3?oc=5",
+     "source": "Inside the Iggles",
+     "published": "2026-12-21T12:00:12+00:00"
+    },
+    {
+     "title": "4 Winners & 3 Losers From Cowboys' Season-Ending Loss to Rams in Week 15",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLXpvOC1sNE1MOVNPMkZ2X0lqenFpQ21sNGxkdnlyc1ZRV2ZtcTYxbnBKbE5sNW9pcklOUkxIaVdDb0JrY25RNEJNSkJ0VEZxNHN5QUpZSWtSZUVOcFU1MzJQM0pJUHJfZ3phbXVRaHZiWmpNcHNDSVd2QlVpS3BvOUVKLUVjMVpmZTdnSVltRnRlc3lNdlQ3a0xtUzJaQ0NRRkZKbU5mYVM?oc=5",
      "source": "Sports Illustrated",
-     "published": "2026-12-21T11:20:00+00:00"
+     "published": "2026-12-21T12:00:03+00:00"
     },
     {
-     "title": "Cowboys endure another lost season. Now comes a decision on Brian Schottenheimer",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUV9vNjkyX2tMS0k4MU5EMjY0ckVKd2NsdFpBYk95THpkaDRmVHFKV0N3VmluSEgzaUlZMlpNNkcwVkxhcjhoY1JtdVZxX2wtNHlhZVlwV1N4NnNPUHFPdzV2bndIYzJOc1ZjaHJCRVc2Q2RnUzBIR1F4THlsalBnY2s1OGxMNnRaemRKWlBxcHBzM1RFc092MmpPMUFOdw?oc=5",
-     "source": "The New York Times",
-     "published": "2026-12-21T11:02:11+00:00"
-    },
-    {
-     "title": "3 Cowboys to blame the most for season-ending loss to the Rams",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQXJLVF9yTVpKNzFtakRJaGk1cnliaWZiX2ZWcjliX2gxeVZ5X0VPaFBYV2JJWllWNTVxZ2FHLWI2SXlSMV83SHlmWEs2YnkyREFDOGRrZmt0MzBvczhKZHpBVTREckF1eVRITWlvSk9ESWFjeGxlRE0xXzF5d2FSbjdnNndKd2hHWXRWOXlPSWk?oc=5",
-     "source": "The Landry Hat",
-     "published": "2026-12-21T11:00:02+00:00"
+     "title": "Cowboys news: Dallas loses to the Rams, officially eliminating them from the playoffs",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbHloMVJCZS1pX0tKaXAySGpZLWZqMGxXaWl2cXBvcUJpX0kzOUlmeGlpOG1CUllaTXltSGJaQ1pCZVVEalRsUGhIZ21VQUhFUUtfWTBiZjJ0WDE1cVhmZHdTZE5yRm93dVdvMlU2ZWtJbUlFa2VMN0Z3Mld0bHV1Y1RndVpKYXFud01hX3U3TF9ITDkwX1VVTWVkMlBMbTZ4T2VoU3YwUDJfbmd5ZFZScDFva3hqNUdSeGRrZGZYa3NULXJGSUc1Y0pR?oc=5",
+     "source": "Blogging The Boys",
+     "published": "2026-12-21T12:00:00+00:00"
     }
    ]
   },
@@ -145,28 +145,34 @@
    "label": "Notre Dame",
    "items": [
     {
-     "title": "Notre Dame Opponent Preview: Iowa Hawkeyes",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSThSVzc5ZnFVcEVobFMzUlphSF85cy1HTVEzamRsdEkxUTUyTkpYVDg4SlBBUUVMZTZqYTFPdEVBdDBZZGV2YW9vZThyTFBDaEV4NWgxYl9Vckx4SFY4aEpnT01IQVVjUlQwejE3Qld3eTRGbmE0OTJKb0cySkhvdVdNQ09zelEtd1NtUHF3QkltaWhQdVNKamNZUGFPZEk?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-21T10:00:34+00:00"
-    },
-    {
-     "title": "Notre Dame Has an Abundance of 2028 OL Options, But Limited Spots: Analyzing the Board",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeDl2emVxWUQ0TFpNYjR5NFZOYzZ6amJZOHg5SV9aZTZQcXFnSjVNSlRyQk1ENkZtdHZzZ0JfNG90N21XSmxnQ2ctb2RXVlNib2xFNHZDZDFPdi1mTDY2MEhjbDFLWWlKQklWaU5pRXlfcENFZE5Ea3BBV2JGZlliVWFQLUl1QXJrcVl6cnJkaUpqd0V4aERTaFBGdy1ic3ZfeTdkV0pWSFhHWHZWTjZUa1ozUjA0R3MxeF9mZ2hfT2VZcG8wRlQxZUpjWVVMSXgtT0NZbWxxUWJpOVBidVBRTkFKX25sWTg?oc=5",
+     "title": "Iowa Football: Five Monday Morning Thoughts And Five Things To Know About Notre Dame Ahead Of Cotton Bowl",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdWR2NFhEdDdweGQxd1E4MV9tYTJvX25CT3g1dUxjQWdWZEotd0R6NlJqaHVBMTdQMmlRbktyMmUzajlnQl9TTGhVOHlXR1NsSUx4SnA4TG45Mk04WWl6MFVKX090WktzeGVfeXppaldBU3BHcWJILWU2Qkp1b0UwREQ2QV9EdHFQZ05GTzV1RmNSSy1pRkNXdlFHVk5YU2NDMnZrZlphQTBEaXFDcm5pNXd0bW04UXJZc0hzTFVTSDZMVHpuNW9FMjdIN0FaX3hKd1dscTNnV29DbEpLRFRlSnNzZURJX2FYUUE?oc=5",
      "source": "247Sports",
-     "published": "2026-12-21T09:35:17+00:00"
+     "published": "2026-12-21T12:07:16+00:00"
     },
     {
-     "title": "A 1968 rematch and Iowa\u2019s first Cotton Bowl: Notre Dame awaits in the CFP quarterfinal",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUWpLdjNjd04xYzNBOUFFNUFlZWoyZzlaSmpKdjhkN202QVZYTUszZmtjdlB6ajNGdmI1VHRQZk00QnhMcWZ3OWJfcFpHeE5xVmVJbG1vbnIwQTdMSXRtNll2cDVqV1ZBanRIZ0NqbTNMdlZmRjItRzZuTEtQcU5FcHRteFNkZUcxc0lRV3owZmpicU96a3R6NFlqSjBaTm5TVjRV?oc=5",
-     "source": "Greenwich Time",
-     "published": "2026-12-21T08:41:18+00:00"
+     "title": "Iowa\u2019s Hank Brown keeps Notre Dame in perspective with \u2018another good one\u2019 playoff message",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0I2WXpqWjAxTGZfTHhPSUwxTzAzaExnYUw2YUVHTGd3SC1qU3N2N2RoT2NpUENhMmdPV2llQ1BpR1NwVHRVUERESS1oeWM3NWE2OWZMYUdFVkd1UXRYT1N5MWJFU3ZQWnVKbkNJalR0UXprTTkwOEVDMi16RHpHNWFfVkNvbDl0VXVVdkw1a1BaX0NkVklMVQ?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-21T11:44:18+00:00"
+    },
+    {
+     "title": "Notre Dame Opponent Preview: Iowa Hawkeyes",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVkJEQlY5Sm5RQU51NHRSZ1N6c28xcGdKZHFGbEZWeC1ObTVOYndaaHdvblRReTIyVkFQMHM1TjNMeWRTS0ZXMm9IUlhobTJXc1A1Rmh4bVNneFF4azVsbXFuRmlXdTdWSEFjaXBxUUJUMGZJLTZjejlHb0NhMlVvSjh5b0xOY0NxYUstaHFOd3FLX2RtVnZZdFcwTQ?oc=5",
+     "source": "roundtable.io",
+     "published": "2026-12-21T10:38:23+00:00"
     }
    ]
   },
   {
    "label": "Golf",
    "items": [
+    {
+     "title": "Justin Thomas explains why he \u2018treads lightly\u2019 when speaking to Jordan Spieth about the swing",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMVIyU2lNREFrcmdicFdaN0VwSnlDRGktOFk0Z3NMV0NnR0RtV3E0SVNjOExaczUyODVJZFNfRWh3TW5GaV9ybzBkTG1mZklSZDhFdVZ4dF81OVlHWUsyRUx3cEM1WnVVNjFmcTFFT0RzT194VU04QXQ1NHZPVVRncTVkcG9wZUVaMGNKZ092cHM?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-21T11:30:00+00:00"
+    },
     {
      "title": "Brooks Koepka admits he fell out of love with golf during LIV stint",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUUhYXzhSd3AyQVhrN1F6Vmk1TGg4OXdXcjlzcjJNbU5IaTJ5d0VsbzFDVG0zWlhQSVNCSjYyeU9JTG0xZGhRX3gwcDZXMmZYY0F6Z1lfbnVWNEsyUzBtZUV2cU5jYWJ1c0FZX2E0NjdSb1BCTjE3US1UMDdFMHNuZndGOU9TeWMzWEdBLU1kdjRXNmtfLTZMZmZuNEh2V1pQTEE?oc=5",
@@ -178,12 +184,6 @@
      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSFlBWWtURzhDbnlmTVR4MWhuamM2SUFaYUdfamJYOXZ1b0xWM01Xa2dkeFdtc2NhVzgxTVhQaUU0WkNGa2JPcWtfRFEydjZMZUFteVl3RGhEMDg0VDJwT0xKbUlqZmlWalFPU3lWV0NISlVWWEJ3ZVJjekFnd2R5UWEzSER1YS1mVGhVLVdvWWdyM0R5Qmc5OTNOM2hnVHlOT1JNMTlwWU04Y2ZObUM3Mk9jSTU5OEhDbHZmWXlfSXYxS04zRmtxRzFxZWk3Q2M?oc=5",
      "source": "The Commercial Appeal",
      "published": "2026-12-21T11:03:00+00:00"
-    },
-    {
-     "title": "Charlie Woods surges up leaderboard in round two of prestigious junior golf event",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcmFnVURnWmcwSzdCeHdPZVJVRXdhUE9CMXQ4QnFTVldSSnZuLURTcDBCZzVJTU9TSzBsaEhSRlR4bW1jM0RQT2g1amxfeUtoR2NDMXZVOHYtU2tfUWFHeDlaUU5iNVNCeFdfTEw3YTJ5RzVuQkxLSlQ0UUVwODBTZm5lNzI1QmN6UGNzLTh0STNMbWxyY0VMTkYzVmRQZk94SS13NVMyaW44OEVhQTNCcE5n?oc=5",
-     "source": "Golfmagic",
-     "published": "2026-12-21T10:43:07+00:00"
     }
    ]
   }
@@ -598,16 +598,16 @@
      "published": "2026-12-21T11:14:44+00:00"
     },
     {
+     "title": "A decade in the making: Childhood friends Jarvis and Schaper take the East Rand to the PGA Tour",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zOEczdWpHeU1BM0tQOGprMm5QOE00VjRlQ1ZMaWJ6SXJIc1VwTm1jaTZQZnpoX3hYT2w3dzlRZWp3WGxma2RvRkt6QVYyaE5IMDN6T0huZWVQVmtCWDRV?oc=5",
+     "source": "thepost.co.za",
+     "published": "2026-12-21T11:09:45+00:00"
+    },
+    {
      "title": "PGA Tour CEO and Commissioner: Golf's Hardest Job",
      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSFlBWWtURzhDbnlmTVR4MWhuamM2SUFaYUdfamJYOXZ1b0xWM01Xa2dkeFdtc2NhVzgxTVhQaUU0WkNGa2JPcWtfRFEydjZMZUFteVl3RGhEMDg0VDJwT0xKbUlqZmlWalFPU3lWV0NISlVWWEJ3ZVJjekFnd2R5UWEzSER1YS1mVGhVLVdvWWdyM0R5Qmc5OTNOM2hnVHlOT1JNMTlwWU04Y2ZObUM3Mk9jSTU5OEhDbHZmWXlfSXYxS04zRmtxRzFxZWk3Q2M?oc=5",
      "source": "The Commercial Appeal",
      "published": "2026-12-21T11:03:00+00:00"
-    },
-    {
-     "title": "The luckiest golf shots on the DP World Tour in 2026",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV2M2V1hCeDFCYWp0X29zRS1nTTZpcXI3M3VhbDRpSi1qMlRCNGE3aW9ZeXZWREpHWHFGaTNiYnkyVzJ5cXlWU0g3TEliSUZPcHRJNkpSbk9qNEtQQms0MHpKcm9rOGlZbm5YLUIxZzFJWXJfYVRLRmlwVnhDWE1uNlZHanlRV2VaN3I1NzBiQjFjTzNWX0t1UjNKY0JVVGdrMzY4eA?oc=5",
-     "source": "DP World Tour",
-     "published": "2026-12-21T10:53:22+00:00"
     }
    ]
   },
@@ -634,9 +634,9 @@
     },
     {
      "title": "Haotong Li becomes internet's favorite golfer with Optum Golf Games antics",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYWppcGlTSUo5RG5ubEpiRlZ6V3RPZ2g4WjFvTWlkUmtMYnV5czY0Q2tBTzJnT25PMjEwcjJpeFJxenU2c1BMTjRNQjVFM3JjVElGNUlmTE9YZmhFaXpFVnFRNmhzT3BMLXlUdzJ4SXBhZjEwQ0xqaEZZMGhoMWItejFmeVhhMlN4OWtmUzlTQWxMbERKQy1rUTdjcGtLX1VoR1BfaXpUb2d0MjdCZjBEd0pJOGFpVGdDdFNUSEM2cnNGNXNqTl9wNnh1cm9HWWUtNlE?oc=5",
-     "source": "NewsBreak: Local News & Alerts",
-     "published": "2026-12-17T11:21:28+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX1hINmlId2taNDZpMnRfemhxUFNKQnBlMHhDZEQ2YzRIQUgyeWcyb3hQZG1ZdGZUZW10bmhuYzNyNGNLNmNFOEJxU0RzZnU0dnZsS2FENWdWSWx2WTgxRk5qZWY1eDVyMVZHLXBfOXlHN1UyRzdDeG5kd1Q3a253U0lNTWRiMU5o?oc=5",
+     "source": "AOL.com",
+     "published": "2026-12-17T10:21:01+00:00"
     }
    ]
   }
@@ -738,9 +738,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 44945.65,
-   "change": -1460.6781249999985,
-   "change_pct": -3.1475839266263828,
+   "price": 44980.99,
+   "change": -1425.338125000002,
+   "change_pct": -3.071430519477244,
    "currency": "USD",
    "spark": [
     59535.6602,
@@ -764,15 +764,15 @@
     45702.8281,
     47046.8398,
     46406.3281,
-    44945.6484
+    44980.9883
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1489.49,
-   "change": -50.66747070312499,
-   "change_pct": -3.289759110150852,
+   "price": 1491.13,
+   "change": -49.02747070312489,
+   "change_pct": -3.183276491899395,
    "currency": "USD",
    "spark": [
     1663.0746,
@@ -796,15 +796,15 @@
     1514.7931,
     1563.3582,
     1540.1575,
-    1489.49
+    1491.13
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7552,
-   "change": -0.02237400274276735,
-   "change_pct": -2.8774113671299006,
+   "price": 0.7576,
+   "change": -0.019974002742767283,
+   "change_pct": -2.5687590727457703,
    "currency": "USD",
    "spark": [
     0.9421,
@@ -828,15 +828,15 @@
     0.77,
     0.7936,
     0.7776,
-    0.7552
+    0.7576
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 57.63,
-   "change": -1.8128787231445287,
-   "change_pct": -3.0497828538688703,
+   "price": 57.73,
+   "change": -1.7128787231445344,
+   "change_pct": -2.8815541237870974,
    "currency": "USD",
    "spark": [
     72.4694,
@@ -860,7 +860,7 @@
     57.6936,
     60.282,
     59.4429,
-    57.63
+    57.73
    ]
   }
  ]
