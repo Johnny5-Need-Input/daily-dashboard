@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-22T08:53:31+00:00",
+ "generated": "2026-12-22T09:50:09+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-22T08:53:31+00:00",
+  "updated": "2026-12-22T09:50:09+00:00",
   "state": {
    "regular": 2.9443,
    "midgrade": 3.4616,
@@ -57,28 +57,34 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Texas Cities Like Houston And San Antonio Could See ICE Surges In Coming Days",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMlZCNnFPX3N5OXJZYngyY3dOVE1RdWU2R0EtUkNmZEl1SUpMeDdObnVKNDhQYkhyZWZfUW16V2ZFaUNOSFRBNndoTHRoT3lVTHVCQlRzZ19oN3RVMkFfVmEtVzdwV3doZDA1V0hwOWpCaHNRVEwyRG12eTk0NUpNNjN0cG1qZm5CVHlka2lWRmRzUWdzeG5VWUV6eW5TenlFdWNndUd4OTk4dklBdWlucl9kU1ZhYWVaZ0FTUWdPaWdFU2ltb2xTYW1VXzljMjhPM1hfWlVJVWpoN3FBbk1OTFRRckEtWWluWXc?oc=5",
+     "source": "News Radio 1200 WOAI",
+     "published": "2026-12-22T09:30:00+00:00"
+    },
+    {
+     "title": "UT San Antonio raises $148 million in philanthropic support",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUzJjcHdxbEFmRkFEUWhrQ09HUmh0aFVRYnBSZGZFbGpudThSSklkeEJkSnZYcDdFQXFfNGNiTktUZmxMd2o2LVo4NkNVdmJJbU1xS0xKa1BFdXFkdEx2eVhfQ0tOOGd0Rml0M284eTl1UnpJYUtXU2pXcThYb1E4R2hZOEtUUXJMd195bmxycXRBWVE?oc=5",
+     "source": "UT San Antonio Today",
+     "published": "2026-12-22T09:10:30+00:00"
+    },
+    {
      "title": "San Antonio\u2019s first River Walk hotel reopens as S\u00edtio El Tropicano",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeXFUZGNWempKWE5UNVFTeHNETTVVM0lXYzBnMUhDaVBpQzhYY1NHUzB6S1lfTlBCTHg4YWpFdXk1NFhTamtrLUtLd25TRzBQR2tHMXlYTHdjemptbi1hM3RLOU4tS0dYUi1jSUxRbkh5Y1RiLURfUDlIMTF1Y1dIWkt4WHM1ZjlzWG5neUVHSVVZbXE2OUpN?oc=5",
      "source": "Travel Daily News International",
      "published": "2026-12-22T08:04:20+00:00"
-    },
-    {
-     "title": "Phase II curbside construction starts Jan. 5 at San Antonio International Airport",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcXBiZkdnQkRxM3NLcHRJbVpBcWVTZUtfTXliREpfaDV1QWFXYlItTXhEODhmSlBCaWtVOFpYckNacTdLbE5ZQlBZeXptaV9fLUhMWXpEaTdHOUpQZE1IZU9PaTVLVkR5MzM1bTNzRS1VM0toQ0Z4Um1SMTNIeE1tOTQtLVZPWENYeHFTSWZtWnhycEF2SVVZRURMQjFBWWdRd2ZoeFptRWh5R0VQd3lDZFd4QkQycUU1bncwcEVR?oc=5",
-     "source": "KABB",
-     "published": "2026-12-22T08:03:46+00:00"
-    },
-    {
-     "title": "Elderly man fatally struck in hit-and-run crash identified, suspect remains at large",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcEtBc3BIMEZ2U3F0R1JaREZIMW9Da0VObzJIVkFSdDR1eTZwZUVMeU9sdFpqaFZ0OWxoT3NhMlFhTE9pY2xkbEZVeHg3TzJSbmNOSkxjV01DUlEtdWpkWkliX3pLVUpLeDl5X214ZENIcE92aEF6V1RzQ3V4MGJjLWNiVDR4QjVDX1ZPYWlCbXhhX1JXbE5nTnMtSEl5MUtjWEEzYm1jTDd4cXBCMWpGeHZuRWRQQkJPX1VtNUQ5RUpiZw?oc=5",
-     "source": "KABB",
-     "published": "2026-12-22T08:03:46+00:00"
     }
    ]
   },
   {
    "label": "Bruins",
    "items": [
+    {
+     "title": "Will Matthew Schaefer Score a Goal vs. the Boston Bruins on December 22?",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ1NQWUdSNVZIejkwaWpSQ3Vfc3IzV1dReEtTeHBiTzNnN1d5ZHhUaUJ1dWhBMEwxWWZ4WS0xNDh2Sjd3ZTFuZG1wU2J1RzhkcE1GVnVyb3huU055c2FMMEdSUTdUcW55YVNXX2NaTGRabFFjTFhmUUt4cmZMSDJzV2prR2djdUlIV2lib2hMSmJVQk5ocU1najNKYk9uTHJwYWU0bVJOSzhiMi03NDhkMXdUV0c1Wjc4UzFZ?oc=5",
+     "source": "Bleacher Nation",
+     "published": "2026-12-22T07:13:35+00:00"
+    },
     {
      "title": "Will Simon Holmstrom Score a Goal vs. the Boston Bruins on December 22?",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTlFyemNVa1VncWxYeFM4cENYQk5zTkI3SV9RXzdncmE3TkNiTTh4eU5LbGFmaElscEV0aHpVellVS0syc0dNaUM4dzZZWjZsRVZTMFBYbFlsUEwwdXVkLW50Ynk2VGNFT1pZVUNKVGJzNXVrZ2d1cmVZVDNJS0VNaDZKNUlDRUNZZFoyLUxzQm4yMS1qdVQtQVB3R0RTXzFiTnZyTGUyQVdxSkZpdFFVUjlzVDVDODlMQXc?oc=5",
@@ -90,12 +96,6 @@
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUDdaNWlONGc0Sk53N3plVGpiM2oyQjYzTXZfSVVhUTVjeE5zZlBwODk2MHUwVG1yZzltT3JVRDNzbFR0YUZJdTVULTMwaGozb2lrTkxGOWRTMi1Ld2JLejBOeWxuNl9zZ3lrdE80ZVNXb1FtaHhpSjlrSWVFR1FwLTQ2eUZTZmpGMzNyR2tFd2l0ZHUyQ3BNX0RzLS1ZZW1G?oc=5",
      "source": "Inside The Rink",
      "published": "2026-12-22T05:09:30+00:00"
-    },
-    {
-     "title": "Game Preview: Islanders vs Bruins",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOS0hJd0dzdXkzZjRGMFFZQ1JvV0ZLUTliaDg2RDJGSUdmUWsxTlF5aWEyQTUyZGF5Nk9ZRDRhb0ZoLUVycU00M195NllUd1E0a2NaenA4ajJYWlAwOWJvR2JfbG01QklJWjkzc2lPTHFKOWh6UXVOSEpSNjE1dk1FM0lUWERSZw?oc=5",
-     "source": "NHL.com",
-     "published": "2026-12-22T05:04:47+00:00"
     }
    ]
   },
@@ -103,22 +103,22 @@
    "label": "Spurs",
    "items": [
     {
+     "title": "Dylan Harper: what he offers the Spurs without Wembanyama \u00b7 SNA",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWjRJaU9UMnRpenI0Z3kzcGplT1ZNMjBoR01NMHBpYUNDalY0b19LYUhERTVSUTY5VkdpTHR6OVhrbnBzR1p1akxSdHo5WWRHSjd4Y3hWWEJrLWhDVExzb0lsUkNaOWJwbm1ZamEydVpFb19ST2QtWXFUMDNqVS0xTDk2QzdtZ3BGUXFlRl95QUExdUVCbDl3VGxMRQ?oc=5",
+     "source": "Sport News Africa",
+     "published": "2026-12-22T09:08:35+00:00"
+    },
+    {
+     "title": "PHOTOS: Spurs win again, Bucks skid hits eight straight in 118-103 loss",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMV9wc0dndXdSNDZKMFVWTW1xY1lNYU5VYnVMLWZzTGZTYjVZN3l3MTNPVFBZblZXQzJfTWZhQ3dIZkR1b0ZXMWttMXMxOXh4MVlsckRBVUliSXhVWF9peUxiMWxPWGNFNG1YemJla1c2alJvV1pEWml4N3BudHR2cnJDSVFTNjFIWFBGMUZJbVpmcTdiemJSemZBSElod0ZGdzhXRkVrT0NWU3dXbUwzYXVfUkxPeHJvZDkwWWdn?oc=5",
+     "source": "WOAI",
+     "published": "2026-12-22T08:59:33+00:00"
+    },
+    {
      "title": "Milwaukee Bucks vs San Antonio Spurs | December 22, 2026 | NBA Matchup",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvNkYyalJ2SEE4dVN2XzROaEp3cGtXSnFfOHlMVnQ2NndzMHFOWk5GUGpYVXlwWkVQLVQ1SlNSSVRVdkc0d1J1eVE0RE1pNExrc3kzVFYtMEloVWhYdFkyOGhNdUdkVGtCWkljRXB3?oc=5",
      "source": "theScore",
      "published": "2026-12-22T08:37:05+00:00"
-    },
-    {
-     "title": "Spurs 118 - Bucks 103 (12/21/2026): Harper Shines With 30 Points",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNTVyc1dmMnNUX0d3d0xpWnBmR3J4TUNuLThLakY3OTc5VlJRM3lMd0RUV2ZzaG5wRG9fM2VNcE9CRXktN1Eya3ZMSE0yUS1MX19LLUkwazFIc2pzbE14c0NsaVFBcUJIaHV1QnZ4cF84a2Q0Y0c4SGVIYVppOEhic1pUSHJhcFVpb0NBUHhTalctQlFpNGoxRGg0QlJnV245U1E?oc=5",
-     "source": "knup.com",
-     "published": "2026-12-22T07:28:06+00:00"
-    },
-    {
-     "title": "Spurs' Dylan Harper expects jersey retirement ceremony to be an emotional affair",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWG9jS0RjWEFZckZYNTZFWXl0UnlmZ3NRb1FGRjZpUUZXbVdfckZERy1aLTd0cThhNDJkcm5wN1NqV1NZR3ptdjBiSFk4WXRlcUh4QkZzNFRKcVlhYnMtc1hpbUd5YlQ4VzFmd0l2eTM4RUxqdVJ5TUFHUzJpT1JySDZEcF9yNl9NUzdudXg4NUcxaW9kUkliRE1Xdy1SRUFTUDlrZGRyRV85UQ?oc=5",
-     "source": "San Antonio Express-News",
-     "published": "2026-12-22T07:10:20+00:00"
     }
    ]
   },
@@ -149,28 +149,34 @@
    "label": "Notre Dame",
    "items": [
     {
+     "title": "Notre Dame vs Iowa Preview: A Look At The Irish Offense vs Hawkeye Defense",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOV9naE1hLWFVTUNLamY2Umg4STZxRnc2bzh1YWh6d2FmdThCYWsxWlFiTGJ0cDJGdkg0Z3JtMDdIRTVSOFpYZTIyX3dyM2tCWUJhRVdRS2VOdWppaWhkQzdFUllBQ0Z6RUFHRTluUTc4T0hkcWJpTFRSS2ZGRkNmd2p5NEs1T05rYVU5TF9zaEpOcE5TdTEwNktCN2dDVXNTZ3UwUHFxSXBWSVk?oc=5",
+     "source": "BVM Sports",
+     "published": "2026-12-22T09:37:21+00:00"
+    },
+    {
+     "title": "Notre Dame football looks healthy and dangerous, especially on defense",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNekVUMGhkUVdXSWRmZXNKajQ4R0E4eklfbHRZUzNaSlBGcTVqcVAyUThnLVl2QlBGbXJzZ1hhYnpwQ19mSEJna1NSMmpHemhfd3huQUJZWTBOeEtna0VMREpTb0kyeXF6Q3ZRcTBVd3gtSHVveTlpSlhEbHZRd1A0cmFRVWphU3NkZUFCb3A4eTZqWjI0eU9XcGZNaXVVMWFYckdqNzBmbVpJS0RNemZQS2hpYURtdGp3QXdQRjhmVG9iOTdPRm1Kc3dJb1NuWTZwN3F1b1ZDcVA5aXhvaW1sdWw1SWk?oc=5",
+     "source": "South Bend Tribune",
+     "published": "2026-12-22T09:02:00+00:00"
+    },
+    {
      "title": "Several injured Notre Dame players expected to return for Cotton Bowl",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZDZ3M2hDRkctMWowelhaX2JSaTJTaFQ2UG1ha1E5M2xVZHVZVGtNZ1N5cWEwRU1hd1dMS1J0eHRSYl83MFhTQWFqdnR6eUc1N1AtYlgzQW16Uno5XzhURmtmcUdpVkpvWnZIQzFldGtNRENmdVdpQ2RfMzlKbkFMMFczaU9NcTNpN1VQdEtuNTJTZWxyR2JtTVJfR2RBcUJ2ZmVB?oc=5",
      "source": "WSBT",
      "published": "2026-12-22T04:19:28+00:00"
-    },
-    {
-     "title": "O\u2019Malley\u2019s Monday Musings",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZnZ6U1IzdnJfVWxEVFNjaDZtMmRidGRTcUk2OUo1b193dWQxNUhyc1RsWXN3ckFORHo5MWE4Y0NRZUFsMzBxRHlPMUY2Z3FLNThLSVhaY1ltdVlvRm9uY3oxMDdQQjE0ank1bG5VR0RZZV9OTkI1VkxjV2Fkc0d4SGtfUlZidlUtTW5iNnd3bjJ0dEhiWHlRWXY4WVJmZTl0RGQ2M09LNVFkZkpkMjZ1aE9pZnNEeHJyVzM3a2hjV090MktOY0M5TFB4UWhweGhJMXVz?oc=5",
-     "source": "247Sports",
-     "published": "2026-12-22T04:11:58+00:00"
-    },
-    {
-     "title": "Why Notre Dame must prioritize touchbacks against Iowa",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN3JsWEV5S0RDci1NYkl5MUFhSEN5R3lEb1BmeW1FUUVMd1VtaEhjM0l5RjVvRXBqLTkyRTNKbzVuaWtFcmFpM3BSZUZuS2pyOWduSmtwMnVCMEs1UnZoMWt2QTFoNEFlNXI1QlU1RFkwdUFsQ29HSlowMWdBZEJzSGMyT0lzOC05ZjJGSV9kem1MeWsxVDNXam81dG80U3B1TVZycW5yWGcxVmtQYlpCSnJRTDc?oc=5",
-     "source": "On3",
-     "published": "2026-12-22T03:35:21+00:00"
     }
    ]
   },
   {
    "label": "Golf",
    "items": [
+    {
+     "title": "Charlie Woods ends prestigious junior golf event tied 45th after skipping PNC with Tiger",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcDRFTDlZRkk3ZjFlbWxURGd0c0ZlUU9vN1AyX2JFLUo0MVdWTm54Q3BLTTlYNTJaYnpSMG9VYm9RdC1KeUI5T3QydURDeWgtMzdWWHFiQ3B5VmZRVG5yVXJYZ3I5d3N6aENmdGZqa0o0VTNscEx1emp5OTU0cmFRem1IQmpkWXJSSl81T2R4RVllcC14OGhUZUFmT2FuZ0dtREhvLTVUY1BVdUt1U1BjXzgwRGYyRVlwWkU1REtSdzY?oc=5",
+     "source": "Golfmagic",
+     "published": "2026-12-22T09:11:58+00:00"
+    },
     {
      "title": "Tiger Woods' Genesis Invitational Set for 2028 Venue Change",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM2RlUmJ5MlQ5bktWa3ZfQ2JjRGUzRzRzRlVoWFV2bGU3YXJ0ZDFVX2F4OUlLRkhMODhGSVg2Y2NWdUE4VExiNXQ3Nlh0OHh2YnRueDZPXzd2d3BSQURWd292czZCMml1UXYyc2VOcDQ4dm9OZHpiYzNGTHJCZ2RWM2tva1hnWEhCNElUTWp1WEt3VnI5RWl5b1NKZmJDYVNVY2w3NWJidWo1MkNmMkYxU2dB?oc=5",
@@ -182,12 +188,6 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZHhNdHhlbnR1Q1dvY3o2WVAyNWR2WEc4NWJzUnhpOVlIYjlZdzBpSU1YOHkwN3FCWXlzTHRGV2JzVF84dzFtLXVIemxDem14V25UWWdPb2k4ZU14NEtMbGJEdzZueXVIMGtNRkttc0ljVmt0UXpBcnhxNVphVUh5Ykt3MXlMeG8?oc=5",
      "source": "Jamaica Gleaner",
      "published": "2026-12-22T06:10:07+00:00"
-    },
-    {
-     "title": "\"Obviously the Cart Thing Would Help\": PGA Tour Veteran Maps Out Tiger Woods\u2019 Champions Tour Path Amid Walking Concerns",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdmVtRkFOaGQtdFY2V1ViMUtyMlRIdDdyYjQ1VVZBT0pxYk1IUU1ackN3T1ltdU95a3Z1VjhBNFU2MnFUWVJZa2VaSTRpYnV0SVVzeTZWWEF1TmF1dWNfM1owVXNPSXROTkx1cWR0dHFMcERTcS1vVjNxTFJWN1hlVG9pR19zOXRUcUJ4TlFSa0JySEJOWW5hSm5QYlhOQ2puY2dkd2o0bG13Rmd5dkkwT0xGTkd4YjNaVUlydGduNFF3QXE2VnV4U2VLdzQ1UExZVzdyMld5NUp6Tm5MMUJvdUVfMVdoZGN6c2lhcFNzTEFFQQ?oc=5",
-     "source": "EssentiallySports",
-     "published": "2026-12-22T05:29:00+00:00"
     }
    ]
   }
@@ -596,6 +596,12 @@
    "label": "Golf",
    "items": [
     {
+     "title": "Charlie Woods ends prestigious junior golf event tied 45th after skipping PNC with Tiger",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcDRFTDlZRkk3ZjFlbWxURGd0c0ZlUU9vN1AyX2JFLUo0MVdWTm54Q3BLTTlYNTJaYnpSMG9VYm9RdC1KeUI5T3QydURDeWgtMzdWWHFiQ3B5VmZRVG5yVXJYZ3I5d3N6aENmdGZqa0o0VTNscEx1emp5OTU0cmFRem1IQmpkWXJSSl81T2R4RVllcC14OGhUZUFmT2FuZ0dtREhvLTVUY1BVdUt1U1BjXzgwRGYyRVlwWkU1REtSdzY?oc=5",
+     "source": "Golfmagic",
+     "published": "2026-12-22T09:11:58+00:00"
+    },
+    {
      "title": "Motor City Golf Club celebrate after defeating Los Angeles Golf Club to reach the WTGL Finals",
      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQRHJ2OEFScFZlYmVWQkV5NDd6YndsOXlkemtqOU0zNFVBVFhNZGFLYnF4UkZiRUJyNWhTenFoYk05MktKZWpTM1ZhVmFHVHk4T3k1R29veEFQMFBXZTQ2a2preGR3TDJrZFJpRUZQbVRZR0U4a1ExWW1RT3lGOHJvclpoMXlvVEp0WFVURHVNYWcwY0RoYVJTWFllTXNWNnpIVWhGTWZ6SHVzODhKcFpneXpmcUxaRWNMcHJ3V0VYYmpMbHd4UURWd0NyTjhXRzZVZlljSFFOd082blJKZHJzTzNlcXUyZ1BKU29pWC1UZXJ5elo0RFBuZ3BjMV9FWnNT?oc=5",
      "source": "Sky Sports",
@@ -612,12 +618,6 @@
      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdmVtRkFOaGQtdFY2V1ViMUtyMlRIdDdyYjQ1VVZBT0pxYk1IUU1ackN3T1ltdU95a3Z1VjhBNFU2MnFUWVJZa2VaSTRpYnV0SVVzeTZWWEF1TmF1dWNfM1owVXNPSXROTkx1cWR0dHFMcERTcS1vVjNxTFJWN1hlVG9pR19zOXRUcUJ4TlFSa0JySEJOWW5hSm5QYlhOQ2puY2dkd2o0bG13Rmd5dkkwT0xGTkd4YjNaVUlydGduNFF3QXE2VnV4U2VLdzQ1UExZVzdyMld5NUp6Tm5MMUJvdUVfMVdoZGN6c2lhcFNzTEFFQQ?oc=5",
      "source": "EssentiallySports",
      "published": "2026-12-22T05:29:00+00:00"
-    },
-    {
-     "title": "Tiger Woods' tournament move to PGA National reportedly now expected",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZWhQUEI2R0haU0tKQkZhUF81ODhYQXVrMEdTOTF2S2Q1clNmS1VRTFA4M3JsWEFfWV9yM1ktSzdZdHEwcm90VElzdDVfM1ZDNzlDV2ptRUJialNpa3BlWmRTWWEzNFFxbi1LZjRTSXlSbmgzdVpnM1RnajRydVZxVVhVOUZEMFBEWDRGR0lnTVd5UQ?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-22T02:57:00+00:00"
     }
    ]
   },
@@ -644,9 +644,9 @@
     },
     {
      "title": "Haotong Li becomes internet's favorite golfer with Optum Golf Games antics",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYWppcGlTSUo5RG5ubEpiRlZ6V3RPZ2g4WjFvTWlkUmtMYnV5czY0Q2tBTzJnT25PMjEwcjJpeFJxenU2c1BMTjRNQjVFM3JjVElGNUlmTE9YZmhFaXpFVnFRNmhzT3BMLXlUdzJ4SXBhZjEwQ0xqaEZZMGhoMWItejFmeVhhMlN4OWtmUzlTQWxMbERKQy1rUTdjcGtLX1VoR1BfaXpUb2d0MjdCZjBEd0pJOGFpVGdDdFNUSEM2cnNGNXNqTl9wNnh1cm9HWWUtNlE?oc=5",
-     "source": "NewsBreak: Local News & Alerts",
-     "published": "2026-12-17T11:21:28+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX1hINmlId2taNDZpMnRfemhxUFNKQnBlMHhDZEQ2YzRIQUgyeWcyb3hQZG1ZdGZUZW10bmhuYzNyNGNLNmNFOEJxU0RzZnU0dnZsS2FENWdWSWx2WTgxRk5qZWY1eDVyMVZHLXBfOXlHN1UyRzdDeG5kd1Q3a253U0lNTWRiMU5o?oc=5",
+     "source": "AOL.com",
+     "published": "2026-12-17T10:21:01+00:00"
     }
    ]
   }
@@ -745,9 +745,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 45495.1,
-   "change": 510.77968749999854,
-   "change_pct": 1.1354616096268233,
+   "price": 45344.96,
+   "change": 360.6396874999991,
+   "change_pct": 0.8017008704248145,
    "currency": "USD",
    "spark": [
     59621.582,
@@ -771,15 +771,15 @@
     47046.8398,
     46406.3281,
     44984.3203,
-    45495.1016
+    45344.9609
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1471.65,
-   "change": -14.023950195312409,
-   "change_pct": -0.9439453517690586,
+   "price": 1464.02,
+   "change": -21.653950195312518,
+   "change_pct": -1.457516986985321,
    "currency": "USD",
    "spark": [
     1661.6531,
@@ -803,7 +803,7 @@
     1563.3582,
     1540.1575,
     1485.674,
-    1471.65
+    1464.02
    ]
   },
   {
@@ -841,9 +841,9 @@
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 57.49,
-   "change": -0.5166871643066386,
-   "change_pct": -0.890737240075611,
+   "price": 57.32,
+   "change": -0.6866871643066403,
+   "change_pct": -1.1838068986107877,
    "currency": "USD",
    "spark": [
     72.412,
@@ -867,7 +867,7 @@
     60.282,
     59.4429,
     58.0067,
-    57.49
+    57.32
    ]
   }
  ]
