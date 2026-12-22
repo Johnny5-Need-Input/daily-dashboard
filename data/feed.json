@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-22T05:52:32+00:00",
+ "generated": "2026-12-22T06:59:02+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-22T05:52:32+00:00",
+  "updated": "2026-12-22T06:59:02+00:00",
   "state": {
    "regular": 2.9196,
    "midgrade": 3.4362,
@@ -19,9 +19,9 @@
    "week_ago_regular": 2.8653
   },
   "history": {
-   "days": 5,
-   "avg_30": 2.919,
-   "avg_7": 2.919,
+   "days": 6,
+   "avg_30": 2.918,
+   "avg_7": 2.918,
    "min": 2.881,
    "max": 2.958,
    "series": [
@@ -44,6 +44,10 @@
     {
      "d": "2026-12-21",
      "v": 2.917
+    },
+    {
+     "d": "2026-12-22",
+     "v": 2.917
     }
    ]
   }
@@ -65,16 +69,22 @@
      "published": "2026-12-22T04:45:46+00:00"
     },
     {
-     "title": "Tobias Harris, Post\u2011Game vs Milwaukee Bucks | 12/21/26",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcXRuYzhRd0hVLTBJWmxXWXdJRlF0dXJqQW9hVHFnb2V3WUZOb1A2RlRZWjlkSG15dWlZd3l3cVVvVHEwbzNMaWdPeF9OVmgtX0RZWFdhLVVnX2hvSG00UFNNR01tZ2VEMF9XdHJIdDNMUkZyWnFLaUVWc0ZxWjhZS3dsRDgwMHpkWWcydg?oc=5",
-     "source": "NBA.com",
-     "published": "2026-12-22T04:35:37+00:00"
+     "title": "7 charged in alleged smuggling operation from Laredo to San Antonio",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOGprWE9PX3VGSHIydzhkWVJTQW1NNlgxbEVuSWhmaGdldU1FeVRhMjZERVBMdFd4YldxcTEtSVg0Z2ZIdkdzVUtyTzFORUlpVTZoMEdTY2w3MU1PWDVnWkVicjhqQ1pzNW5BemdXYV9rVkt2N2RyYWYzek8xVDNDMDRlTVByd2tKZ05JRm51RlJSMlBHTmdacUtB?oc=5",
+     "source": "KGNS",
+     "published": "2026-12-22T04:22:00+00:00"
     }
    ]
   },
   {
    "label": "Bruins",
    "items": [
+    {
+     "title": "Boston Bruins News",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUDdaNWlONGc0Sk53N3plVGpiM2oyQjYzTXZfSVVhUTVjeE5zZlBwODk2MHUwVG1yZzltT3JVRDNzbFR0YUZJdTVULTMwaGozb2lrTkxGOWRTMi1Ld2JLejBOeWxuNl9zZ3lrdE80ZVNXb1FtaHhpSjlrSWVFR1FwLTQ2eUZTZmpGMzNyR2tFd2l0ZHUyQ3BNX0RzLS1ZZW1G?oc=5",
+     "source": "Inside The Rink",
+     "published": "2026-12-22T05:09:30+00:00"
+    },
     {
      "title": "Game Preview: Islanders vs Bruins",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOS0hJd0dzdXkzZjRGMFFZQ1JvV0ZLUTliaDg2RDJGSUdmUWsxTlF5aWEyQTUyZGF5Nk9ZRDRhb0ZoLUVycU00M195NllUd1E0a2NaenA4ajJYWlAwOWJvR2JfbG01QklJWjkzc2lPTHFKOWh6UXVOSEpSNjE1dk1FM0lUWERSZw?oc=5",
@@ -86,12 +96,6 @@
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeENmZzBVYTNldWNIcGtJN1Y5OG54a0FyMHFuUkdxWTZHcXZNN2tHa0pEVDdYRmJlbGxTa2diZzFWeWNmY0hGV2JHYTRzNXpCX285UnE3VWlHTGNDdjZnb3ctNTVaMndPV1RMMnZrZ0RmLTVtT0ttb1NIY0FnWENhc0U2NTF2aG9XMXN3?oc=5",
      "source": "The Boston Globe",
      "published": "2026-12-22T04:26:24+00:00"
-    },
-    {
-     "title": "Bruins make emergency recall for Tuesday vs. Islanders",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRDluSEZDbU1ydURPbHAwMzJ6bk41Q3lzeUhiUnlDcXUyMEtfeFVPdEpKYjNwNDJ0X1ltUlUtUmRNVldEUzltdDhTOVpEOUVYbFpNVlYtWmxnd1NSUFFCQzVuckotMWFQdWJUc0dBQjBia1hYSUkzblFoOUpBNFNYYW9RVVVDTnRVRVlOM25FZGF1bmhqdzk0?oc=5",
-     "source": "98.5 The Sports Hub",
-     "published": "2026-12-22T03:16:00+00:00"
     }
    ]
   },
@@ -99,22 +103,22 @@
    "label": "Spurs",
    "items": [
     {
-     "title": "Spurs news: Dylan Harper achieves a bonkers career first in win vs. Bucks",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPajdoVkhJTzNhVWl2d29kUGdJWHdGelpkRXR1ek96YmhtN3ZaeGc2RVF0dW1Xa2dscjlnMm03NEpaZUdtd0NrbEF2QVZxUEVGMG5oQklyOEx0emVaUEJpZEhmRzlvOUJsNXhmQlMwNHlGRWJVcGhEZ2htclpMLXBFZ0hMRDJPOGVQTkRyemdhTWUzQlRwM2VRcjBESEZBenh1bDk0VklWMmx0c2lfWHNLcjVKQ2s1clE4S3c?oc=5",
-     "source": "ClutchPoints",
-     "published": "2026-12-22T05:46:40+00:00"
+     "title": "Harper and Castle lead Spurs past Bucks without Wembanyama",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVUZ4eXhoOVo3dy1jVTFXdW5KYm05Wmw3cjVPaE1YNnFzTFE2NFdSMUEzUnh4ZHN5bktGdFU4QjFob3NSemZGZWpXREQ1QXg5UjVCenhmMHJFZmE3OEp4TEJsM1FhY183ZFNHbzZUd3AxbXhOWXN2NGZHYlZZTWp4Umc3LXhXOVI3Wm5IWVZidnlTRTdiMXAw?oc=5",
+     "source": "TalkBasket.net",
+     "published": "2026-12-22T06:49:33+00:00"
     },
     {
-     "title": "3 takeaways as Spurs fill Wembanyama-sized hole vs. Milwaukee Bucks",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaS1EVW1MeURJSVFWbkNablpydVF1azl1LURXa2x3RkZMLUhLcFFwX1RHSS1kZzYtaXBkN0FtOTBkQ1N3dTVsaGo0NjQyNkotdGR5dlRheHpfRFdNOFlaUlQ2UzdhQWg5aHpzU29tcFdRc085Z1JHckh2TExFaU5pU0FiSGFYQ1VMbHIxcFRYY0tXVzF0QkdxWVpKQmlvRy10SmRpZjVWX003ZWZOeXc?oc=5",
-     "source": "San Antonio Express-News",
-     "published": "2026-12-22T05:21:31+00:00"
+     "title": "Spurs use fourth quarter surge to pull away from pesky Bucks at home",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMXBOd1pOMXprZG1mM3B6M2JuTl9DNGJ6WEJiNzQxY3FxaXBqbzZRSzZGbEN4WWxoYXdScTRSWHAyaU1KaVBJeG5PaTBDVDl0bjRqSnhLYkl1ODRKeFEteWRoMVBPUWFYYmQtOTg4aWp5NndaUk5wbXJ5a1RBVmFuczdTYm1keXM4N2pLa08wRXhZZEVKMWdQMzFEbmYxNGdud1BjYnB4aHNORXd4eTdTeGNVeFlGRjlKU2Vz?oc=5",
+     "source": "Pounding The Rock",
+     "published": "2026-12-22T06:24:00+00:00"
     },
     {
-     "title": "Dylan Harper Lifts Short-Handed Spurs To 118-103 Win Over Bucks",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYU5Qb2VhVmhhUzZaMVEzUUYyRkFfNU5GbXd5TGdzYlpIbjRMUVRKOVQwRmlMRE9kbWFDNFk1dG9fMmtFZjM5a2hvSGNWUm5aSFhLd3EzQ05pczJrUkpMcVpxVF93TnBJdnVFSmpsU3JqbHJhM2twZEhRLVZXdENzUXpQMmxtMC1pX0ROb3Q5YVlWVXZXZDVaUXI4NDZ0Y1l5ZEpxZmRKTHRVckFHbHZoek1KOTBRenktXzFFOGpfdGJmS3RtbXNuREllQ3FpbWRfRDJnamFaWQ?oc=5",
-     "source": "News Radio 1200 WOAI",
-     "published": "2026-12-22T04:57:00+00:00"
+     "title": "Harper, Castle lead short-handed Spurs past Bucks 118-103 with Wembanyama sitting out",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HZjNpV1QxMzBHaDduTk90WENpQXh0NmVZTlZ6ODhhTVkyUm5rMnBiLWNzR2l4eWpHeEw0emxBMk93NmJhcU43Ymc2bHF3UQ?oc=5",
+     "source": "theScore",
+     "published": "2026-12-22T06:14:28+00:00"
     }
    ]
   },
@@ -122,22 +126,22 @@
    "label": "Cowboys",
    "items": [
     {
-     "title": "The voice behind the Dallas Cowboys: Brad Sham\u2019s 1,000-game journey",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX01wNC00WTN0QkluX0p6YzRzZG1IQVU3dXREcXIxUHVOdjVONFNiWDlaTXotT2d6dFg5MXUtMF81QS03UXFpTXRVQnN5Nk9GOWZoR080VzlwZ0ZkRXRsNEZEVzFRSEJmSV9paXkwTGdRZGhodHNUWi04X3VqUm1pLWUwb1gtenp2VG9rQ1ZTY3czUEVxdjN1am1JRU05Nmw1QTRUNVhUZzVBQ0oxWGY4UW9aVm5HcFpUTDhZWXV2UXAwT3hsVm1XaExXbjFHZUxzMnBUVEtyZzN4UQ?oc=5",
-     "source": "WFAA",
-     "published": "2026-12-22T05:20:29+00:00"
-    },
-    {
-     "title": "Cowboys George Pickens Latest Statement Could Signal Star\u2019s Departure",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYXc5ZlZJTTNpdjI3MUN0UnBiel9IV1RpRVVucDNYVTF6WnRoQW90cXRzdzl0cVk1UUNQZzl3UjBTVjFUdTRCRmtzN0QyMWZZdUM4UHNRRkdHRGRJVmRpMUVfX2d6SVp4cTJtWFJURWpCb2FWMTlHc3hKNEh6UG9Td21jWk1kT3NwZWRQZmQ4WkM5dXc2WkJF?oc=5",
+     "title": "Stephen A. Smith Knows Who's To Blame For Cowboys' Disappointing Season",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR3gxWFZ2b3ZJblQzajZoSFdDOERWNGNxaC1NU2s2ZnE4X3cwWXI2NWZ0QlVDVzZzb25Jbml1eGJrTkhzSjItTkJVU0VqUkhqTFhMNS1rSFFONWVmR3RnZHVEdzdsUXhIMmNkdm42MEgySXlpVWhDOTJnLU9KMjk0cnRjc0FtVGhtblFR?oc=5",
      "source": "Yahoo Sports",
-     "published": "2026-12-22T04:43:00+00:00"
+     "published": "2026-12-22T06:19:51+00:00"
     },
     {
-     "title": "George Pickens uses Boston tragedy to take shot at Cowboys coaches",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM2poNDlXYnNsY0daaUtRWHZRYm9PcExOaHVPUmNaTmhhdmtmTzhyRElOVUozcEFGNHlSZDdBUTVwa09jTUVnSGRhdldPd1BMal9uYklZOTE5SVBZWmQxY2JKSi1CSk9hOXhuaVRielZ2NFNxRnY1T052RXR3SE9taE9Fa0VFZFA2dkNFQS1NSXNpQ201dTlNNjhTWXpGT0RsTXdhc21kNA?oc=5",
-     "source": "New York Post",
-     "published": "2026-12-22T04:18:00+00:00"
+     "title": "Updated 2027 NFL Draft order following the Cowboys' disastrous Week 15",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2tuOEx1TzZYQnpyeGYwdTZEd0RwbjhIa2Y1ZGtfZDAxVmt2NUczcklGVnVqa3JweTI2Sjh1b2Y3U0FtZkhUclRkM0NRUWl5TmxDVDBwcmxLd2NudXdOR3NIQzFseVpjSWQ4S1d4VVJOSVc3Y3BlQkFDU242amd5T21rQ3BPb01IczRMNGJmbnFVNUdKeXNzWUxn?oc=5",
+     "source": "The Landry Hat",
+     "published": "2026-12-22T05:52:53+00:00"
+    },
+    {
+     "title": "Dallas Cowboys Legend Michael Irvin Ready To Put His Own Money Behind Bill Belichick Hiring",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWE1UWFJ5U2t5SVo5UDI4RXNpblBTdk1BanpsQTYwbGxoeWhnWS1SeFFfUHR0YlZES1VsZTRyODZJY3FYb1JNX1d3NUI4WmxYMVZhazFyLTh0M2NTOU1FWml4VzVYb3dkMVJEMjdhdkttdzY0TzR2UGNDTF9WWE1mbVVueUxBbDVLcUJIS25LTzlybTJSemE2bHdXdUJycW4tdVdsWFFqWkxjQ2ZPUFA5eEVyUUlVbVJMS09UenpGQUw3UHpfTlJ4SlJVOA?oc=5",
+     "source": "NDTV Sports",
+     "published": "2026-12-22T05:39:03+00:00"
     }
    ]
   },
@@ -168,6 +172,12 @@
    "label": "Golf",
    "items": [
     {
+     "title": "PGA Tour trims fall schedule",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbV9OeXlJZGgxWGk2djdwNERYTVBaWFAxc0FvNUhFLThzM1ZYSl9hbzJBQjlYN3hDRndMNWFQTjV3SFRzVnFQNXVwM09iSGF3Q1RIX0wtMjh2Z1k3VWM5ZVpwc1RlNWpxM0N1eG5UOEtTcW9yclFFVW8zSHVMaGl2c1Fjc3ctQQ?oc=5",
+     "source": "Jamaica Gleaner",
+     "published": "2026-12-22T06:10:07+00:00"
+    },
+    {
      "title": "\"Obviously the Cart Thing Would Help\": PGA Tour Veteran Maps Out Tiger Woods\u2019 Champions Tour Path Amid Walking Concerns",
      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdmVtRkFOaGQtdFY2V1ViMUtyMlRIdDdyYjQ1VVZBT0pxYk1IUU1ackN3T1ltdU95a3Z1VjhBNFU2MnFUWVJZa2VaSTRpYnV0SVVzeTZWWEF1TmF1dWNfM1owVXNPSXROTkx1cWR0dHFMcERTcS1vVjNxTFJWN1hlVG9pR19zOXRUcUJ4TlFSa0JySEJOWW5hSm5QYlhOQ2puY2dkd2o0bG13Rmd5dkkwT0xGTkd4YjNaVUlydGduNFF3QXE2VnV4U2VLdzQ1UExZVzdyMld5NUp6Tm5MMUJvdUVfMVdoZGN6c2lhcFNzTEFFQQ?oc=5",
      "source": "EssentiallySports",
@@ -178,12 +188,6 @@
      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeVF2YUZ3bXRUZUVBRUQ1Qkt4ZnJvclRCcGJmYkI4aXNpdlRXM0p5V0xwdFAwanZMd2JjdG5vSnhvUVNzeWxUZXp1Z1VHN1NvekhfUnVSSVlySlppOG9KbXRzUVpkYWJLTVJSOGI4ODE5aUpPdS15SGF6YkNaNGhFcEdHTHZwcjFXZmdMd0NOM0VHOUkweXEyZnN3VXU3eDZONUhIeFpnSzVJZzBDRkNXaVZJSHphaUVMMHN5UzFZOGZUQ1hHQkVYaGFPSUlLdw?oc=5",
      "source": "The Palm Beach Post",
      "published": "2026-12-22T02:57:00+00:00"
-    },
-    {
-     "title": "'Don't Be Annoying Helicopter Parents': PGA Tour Pro Issues Blunt Warning to Parents of Aspiring Golfers",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNV2xLbGJKRG9RWS0wNFllQUhCNklVOG5RWEE3RVhNR0xobnV6Qk5CRFJoM1d4SjlYSXJxRnhtSWw4UTBlZmxycDM2ai1Eajg3blV3RVBuckY4bG5TeUpoZDRLTUdBdnVoR3BERXZySzVidXlQbEdtb0lteFBHSndmQ0M3UkRmU2hLNEZCSzB6RHZLQnhxYUNyZF93ODVNa3B3SXVxekRDblRueThhTHpzS0NUekN0Yk1CbzZnRGMzOFh0b0FZQTB1NGlxTEhMQXVRYkxUU2RxdnlJSWMtQ1E?oc=5",
-     "source": "EssentiallySports",
-     "published": "2026-12-22T02:21:00+00:00"
     }
    ]
   }
@@ -235,7 +239,7 @@
     {
      "title": "Transformers \u201cMinMins\u201d Blind Boxes First Look",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUHQ2WWtId1d2UkhYZnBUM1YyS0Y3UGJwY0ZqVVB1YWhWQkxqckVsTHU1cnFGNjE5cU92Q2hmWWpoN1NxUjVRNVR4T1JwSkdGMEJpTGhXdUVUb0tqbmFDU05BNjZON05Ud1FFVUdsakp2WVJydHFkRXZQX2lfS3dCWUNzcHBBc1RiRk9ranJuTQ?oc=5",
-     "source": "Transformer World 2005",
+     "source": "TFW2005",
      "published": "2026-12-22T00:17:03+00:00"
     },
     {
@@ -264,18 +268,6 @@
      "published": "2026-12-21T12:44:47+00:00"
     },
     {
-     "title": "Man hospitalized after stabbing near H-E-B parking lot on West Side, SAFD says",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUDRDUnB0OEEtY0ZGX29BdV9vTDJzYmNkd0RmaGstYXpsYUNmS1k5aXZFNDBkbTVORjMwNjlXR0pYcmNIeHF1NjQ5WkFpX1JJQzVnRERKSXloU2djaFprVHp4UU9YNjZpSGIyNjRXenM1aUtac19ZRXltUFM4WFo3dTM0ajRaeXR1UDI3cGhSZU5xVjliMWd6Rzc4LU5feDN6djNYNW5uZmQyNUs0eUU5Y0V5UmJLU1J1UWVQNnE5VlBQdWJqZ0h2ZXd3?oc=5",
-     "source": "KABB",
-     "published": "2026-12-21T12:43:57+00:00"
-    },
-    {
-     "title": "PHOTOS: H-E-B gives $1 million in grocery gift cards to 10,000 Texas shoppers",
-     "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOTTlrNEFXMlR4R2s2SnJfN0ItNmphUkdqbXZCRm5pT21nZkItRzd2Z0RvLWc4emF5UjdJUFl1R2JmUFNYaGZmMHJKV21Xb3dNSDJqODU1WHl6WXBxb2lHbFIxLXBzdUlrejR2Y0oyUjhFU3lXVHVOQmxlRkg5NnJQY05zODVHeHBCTUY5eHZqOURDbTJZei1lMkJSd3dEblFFYzZOTFl6ZkV0UE9xOTRlWDZHYVl2NFpGb2lKVFh3WUh5OE9hOGdUZlYyM2xVcXhTNVdja3hvR3VCSjBPOFpLcHpwbVpyWXNyM1NodGFTUnFyMXEwNEdyZXdxVlB4UkFsbXRiUFc4RGZNdzBSby1CRGhUVTlraTgwZW1JUEtTUm05WFljMS1qUA?oc=5",
-     "source": "WOAI",
-     "published": "2026-12-21T07:58:59+00:00"
-    },
-    {
      "title": "How to save big at H-E-B on your holiday groceries",
      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQN2t1TEljTHhlWC1mZm13aHFsRUxXT2NldUVSYXBGRlFTSFl2bE9janBXckVDYkhtMnpNenBpckd2SzVJVVRFbC11NXFpMmd5dmVZdFFXME9XYkZNdnQ4STY4Z0Jta3FCM3Y0eHNTa0VjUVZ3QWxNeC0wenhfVTRwUk5zUmdSV3ZSMndSWUkxN29sZkhSa1FYN2kzMk9FUDVzM0x1SmNtNlVyeFV1bjV1UTFFcEF1clNOVFpkMkJaV21NVlZrMEtvZ3FvdnUtM0tQSzB2R19VZ2Jyc2VOdktkek5UeVRUZ01CTzBNQ0swOGZVeDh2d1E5WFZMa0xPNjREN2pRWV90SS1fdw?oc=5",
      "source": "WOAI",
@@ -286,6 +278,18 @@
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ0JZN2t5c3lsdXRRXzh1RG5Qakp6aDBIcWVTc2tpbjFmeWV2OVdWTmpwazZUSmNiaDN2U0VQc2F1YUI1bEpxMXFqR2JPRGlFVGdXcVRYbnZpNUtYNFVHLUZVSDdKYWRINm9JOWxtcUcxb29NeGNDY2xVSGxwdEJfWlVZWVpTMUgzRmwycA?oc=5",
      "source": "hccommunityjournal.com",
      "published": "2026-12-21T06:00:00+00:00"
+    },
+    {
+     "title": "SCAM ALERT: Fake social media posts promise $8,000 H-E-B shopping spree",
+     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPVHo3UGUwZnRwdzNHTlhiakVZS0szNzRwNGowQVhDd1lCbUpjWGZtd2Y4bmc1aFZEV2lnZS1GeC13YWFFVkxrQzFaVVVrR3c1ZHNwbUxRTV91RlZ3cmxXdGlCZDNHZmVuNkM1Z2tPdnB3cnhhSE8yN3NsU0FGSGpuNzNWX19SRFlNVVNHVzdXVS1uM1FHRzBLUFhwdS12Zk16LTRuTDFlazNWaldLRXFMTUFrQ2RheHg5clZHN0tfVjRkd2hmT0NIa2dxQWIzOC1TZk9nUGthQ2pISjhSRUxLSElhSUJRYmM0VHFFZXc2dTVudGtsRUhNYjlzV0FxaVAwTjhFUi01YXRJUXBVV1Fvel93dUl2N0JFM1Rn?oc=5",
+     "source": "WOAI",
+     "published": "2026-12-20T20:19:55+00:00"
+    },
+    {
+     "title": "Car Slams Into San Antonio H-E-B Near Loop 1604, Police Still Investigating",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGxtdGUyVFcwbVpkeTdSZS13Q1dxM1FQWGFHNEZ2WUY1cHMycmpoMnlPa3R1QkQ4MnoxRzVGQlYtWUozQTlOMV9SaE1PcmpIejgySzBTWGYxTnU2UUNvVkxZbjVfcHNtSG5uTkNBLTEzYjRGZmlCYlJnNG5RZThIWnNlYW1BRmktRl91NXpzXzd5MzN3TG00Z1BRT0xfTFk5R3VCbVFDOA?oc=5",
+     "source": "Hoodline",
+     "published": "2026-12-20T19:26:54+00:00"
     }
    ]
   }
@@ -592,28 +596,28 @@
    "label": "Golf",
    "items": [
     {
+     "title": "PGA Tour trims fall schedule",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbV9OeXlJZGgxWGk2djdwNERYTVBaWFAxc0FvNUhFLThzM1ZYSl9hbzJBQjlYN3hDRndMNWFQTjV3SFRzVnFQNXVwM09iSGF3Q1RIX0wtMjh2Z1k3VWM5ZVpwc1RlNWpxM0N1eG5UOEtTcW9yclFFVW8zSHVMaGl2c1Fjc3ctQQ?oc=5",
+     "source": "Jamaica Gleaner",
+     "published": "2026-12-22T06:10:07+00:00"
+    },
+    {
      "title": "\"Obviously the Cart Thing Would Help\": PGA Tour Veteran Maps Out Tiger Woods\u2019 Champions Tour Path Amid Walking Concerns",
      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdmVtRkFOaGQtdFY2V1ViMUtyMlRIdDdyYjQ1VVZBT0pxYk1IUU1ackN3T1ltdU95a3Z1VjhBNFU2MnFUWVJZa2VaSTRpYnV0SVVzeTZWWEF1TmF1dWNfM1owVXNPSXROTkx1cWR0dHFMcERTcS1vVjNxTFJWN1hlVG9pR19zOXRUcUJ4TlFSa0JySEJOWW5hSm5QYlhOQ2puY2dkd2o0bG13Rmd5dkkwT0xGTkd4YjNaVUlydGduNFF3QXE2VnV4U2VLdzQ1UExZVzdyMld5NUp6Tm5MMUJvdUVfMVdoZGN6c2lhcFNzTEFFQQ?oc=5",
      "source": "EssentiallySports",
      "published": "2026-12-22T05:29:00+00:00"
     },
     {
-     "title": "Report: Tiger Woods' tournament move to PGA National now expected",
+     "title": "Tiger Woods' tournament move to PGA National reportedly now expected",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjEyWjRwRXhJREJ5WlZzRUd3cjByU0JYMXgwTVE1dkd1TmVrRDJVa3hkTzhqMTJUUmctVXRNU2M2Q3F1U2JYQ0hyMDhURTBrMXU4Z2ZpcWMxTVNLbTdfdFYtSDJyTFBGTy1LVzl4ZV84THZjSkdtX3M5S081NzBzNmRZMDRLT1p1WG85azM4NGh1dw?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-22T02:57:00+00:00"
     },
     {
      "title": "'Don't Be Annoying Helicopter Parents': PGA Tour Pro Issues Blunt Warning to Parents of Aspiring Golfers",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNV2xLbGJKRG9RWS0wNFllQUhCNklVOG5RWEE3RVhNR0xobnV6Qk5CRFJoM1d4SjlYSXJxRnhtSWw4UTBlZmxycDM2ai1Eajg3blV3RVBuckY4bG5TeUpoZDRLTUdBdnVoR3BERXZySzVidXlQbEdtb0lteFBHSndmQ0M3UkRmU2hLNEZCSzB6RHZLQnhxYUNyZF93ODVNa3B3SXVxekRDblRueThhTHpzS0NUekN0Yk1CbzZnRGMzOFh0b0FZQTB1NGlxTEhMQXVRYkxUU2RxdnlJSWMtQ1E?oc=5",
-     "source": "EssentiallySports",
-     "published": "2026-12-22T02:21:00+00:00"
-    },
-    {
-     "title": "PGA Tour will have six tournaments for its shortened 2027 fall schedule",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbDBqbWtZX0VOb3k5YlBnV3U2VWJSU21qemc5VTR0Y0Exdkk5clI2TzVMUVpuYmZiRGcwaGxLbzVYdVRBRTZwaFlpdnBXMEIweVBlcDNyMG9GOGFYMldmWmxsN0pZcFVlZlpIcGJBNlktM0JmWnJvNjVsTEdVVXhVcWFVNEQyc0JwMGxuYW5LWWxvZkNDbjRHOHI3S092empUQllob1NzSEp2MDBNZXZ3aDUzdmVGQQ?oc=5",
-     "source": "The Globe and Mail",
-     "published": "2026-12-22T02:02:55+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZHpzblFtbE1uTUhRd3BqRVR1d01rX3FOd0NsMXNwNGVteVFXUVRlRjZvS0I1S2V3VFVrTzY0czlOY3h1TE50a2l1Tl81Sm8xYUF1V25oS1FBR3pHbVoyX0xyQm0wUDlacWpfd2dzYy1idnVxakJZdkYzbUwtS1h3blJRTkpnbEg5TF8ybXB3OVl0YTNmbXFaLXVUWVJoZHVhNG0xYlNUOFlQR2NwTHBad2x6NFRkTko5b0ZuRlgyaTNOYmU2QjV0SVIxWVVuUkpncDBLc09ZY1R0OEZoZ0phYlRDRXVKTXlSZzlkSkFtNEt2UjdyX3N2RWllaDM3NVU?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2026-12-22T02:25:07+00:00"
     }
    ]
   },
@@ -640,9 +644,9 @@
     },
     {
      "title": "Haotong Li becomes internet's favorite golfer with Optum Golf Games antics",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX1hINmlId2taNDZpMnRfemhxUFNKQnBlMHhDZEQ2YzRIQUgyeWcyb3hQZG1ZdGZUZW10bmhuYzNyNGNLNmNFOEJxU0RzZnU0dnZsS2FENWdWSWx2WTgxRk5qZWY1eDVyMVZHLXBfOXlHN1UyRzdDeG5kd1Q3a253U0lNTWRiMU5o?oc=5",
-     "source": "AOL.com",
-     "published": "2026-12-17T10:21:01+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYWppcGlTSUo5RG5ubEpiRlZ6V3RPZ2g4WjFvTWlkUmtMYnV5czY0Q2tBTzJnT25PMjEwcjJpeFJxenU2c1BMTjRNQjVFM3JjVElGNUlmTE9YZmhFaXpFVnFRNmhzT3BMLXlUdzJ4SXBhZjEwQ0xqaEZZMGhoMWItejFmeVhhMlN4OWtmUzlTQWxMbERKQy1rUTdjcGtLX1VoR1BfaXpUb2d0MjdCZjBEd0pJOGFpVGdDdFNUSEM2cnNGNXNqTl9wNnh1cm9HWWUtNlE?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2026-12-17T11:21:28+00:00"
     }
    ]
   }
@@ -741,9 +745,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 44719.12,
-   "change": -1687.2081249999974,
-   "change_pct": -3.635728559379524,
+   "price": 44814.77,
+   "change": -1591.5581250000032,
+   "change_pct": -3.429614428258545,
    "currency": "USD",
    "spark": [
     59535.6602,
@@ -767,15 +771,15 @@
     45702.8281,
     47046.8398,
     46406.3281,
-    44719.1211
+    44814.7695
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1457.17,
-   "change": -82.98747070312493,
-   "change_pct": -5.388245830813574,
+   "price": 1453.31,
+   "change": -86.84747070312505,
+   "change_pct": -5.638869554259069,
    "currency": "USD",
    "spark": [
     1663.0746,
@@ -799,15 +803,15 @@
     1514.7931,
     1563.3582,
     1540.1575,
-    1457.17
+    1453.3101
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7402,
-   "change": -0.037374002742767365,
-   "change_pct": -4.806488207030659,
+   "price": 0.7383,
+   "change": -0.03927400274276738,
+   "change_pct": -5.050837940084756,
    "currency": "USD",
    "spark": [
     0.9421,
@@ -831,15 +835,15 @@
     0.77,
     0.7936,
     0.7776,
-    0.7402
+    0.7383
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 56.63,
-   "change": -2.8128787231445287,
-   "change_pct": -4.732070154686693,
+   "price": 56.69,
+   "change": -2.7528787231445335,
+   "change_pct": -4.631132916637632,
    "currency": "USD",
    "spark": [
     72.4694,
@@ -863,7 +867,7 @@
     57.6936,
     60.282,
     59.4429,
-    56.63
+    56.69
    ]
   }
  ]
