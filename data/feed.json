@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-23T20:57:25+00:00",
+ "generated": "2026-12-23T21:37:12+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-23T20:57:25+00:00",
+  "updated": "2026-12-23T21:37:12+00:00",
   "state": {
    "regular": 2.9567,
    "midgrade": 3.4949,
@@ -61,16 +61,16 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "S.A.-area Asian buffet closes less than a year after opening",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc2ltSUJXTG1penlFSjd0UjNQc2xwRzA4WklPdUxrSnZkOTg1U013a1RadjRXcFNVNU9MWkZWN1g2c1l6SFpkUVFxTG4xTUdZMTVFRUh4U0MwN0tXQXFiUTc4R1lJdU10Ym9hV25LQWVDYWZQUUNyMi1ob2NUczhJYmdidkdWdXU1dHc?oc=5",
+     "source": "MySA",
+     "published": "2026-12-23T21:07:43+00:00"
+    },
+    {
      "title": "The Alamo City\u2019s favorite reads of 2026, according to San Antonio Public Library",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUU8zeGNTMndTNms5bThVR1JkTVoyN0tmUy1PM1dEVGYzWGlwT0lCWG9SVVdiX003YXhQUUhOTVliVWtrWUhpenZQZEZvbUljWWhZaW1BWjBiVHViVDFCTDhkT0E1ZFJ3Um9KR0plQ0ZMb181M1lfSVZQQjlDOGU5c1pLUC1jdjRic0V3WHA1alhLUFlMMnpIYnpkN3BHZw?oc=5",
      "source": "San Antonio Express-News",
-     "published": "2026-12-23T20:52:52+00:00"
-    },
-    {
-     "title": "CAUGHT ON VIDEO: 3 killed, 2 injured in Laredo warehouse collapse",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPN19xaUYyZXJSRUYyM29FZHBwa3RfNlphNVlhcm1GZkxpMDZMRXZwZFI5NUFYMjJuZXgxU3J0TU5NOGI3X0VBWTdZdDN1VWFudmVHRmdHanJZVkJLQ1c0bmUtU0szZWZHaUFCb05pNnVmTTZZTFlKbUdqOFdrWWtBVHpzMHJkWC1KSlM5Tnc3SWxfaUdzcmhxZWp3N0wydEJiYlZNQU91a1kxcW9GZDFCRHNPaHNid3BxM3ktQVhhb3hoY3FFaEladTYzS2N3MnZFX1YtYXpBamJGTHdkWmhmYW0tb3AxVVg1ZFlJOUhR?oc=5",
-     "source": "KABB",
-     "published": "2026-12-23T20:46:06+00:00"
+     "published": "2026-12-23T20:53:41+00:00"
     },
     {
      "title": "San Antonio developer renovating former Cavender showroom on Broadway",
@@ -84,6 +84,12 @@
    "label": "Bruins",
    "items": [
     {
+     "title": "Boston Bruins and Philadelphia Flyers Could Explore Pavel Zacha-Owen Tippett Trade",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNURYRXZFZ3RZSVVtcFBoRVhSNlFkQnR4WWZlb0EtTHJSUVBBVWNpT1VBN3ZhZ196VUNRbkxQMEM4RjVmWVkzQ2xRakYxUVR3NUFvT3VjUjd0MlBhbWw0QTRlSTFySVdGcFhFZkZZMFI4ZWFDS1ppcTRBSmZiclF5c2RFcmNydUpjdkktWTVQOS1OZjNTU3M0ckpaQ0tOLTREZlR1NDVmdXBzd2VZcHc?oc=5",
+     "source": "Inside The Rink",
+     "published": "2026-12-23T21:00:00+00:00"
+    },
+    {
      "title": "Andrew Raycroft says it looks like the Bruins may never win again",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM090Zk1EbHg2cFZiWTlDMHZxd3lCbDQzYldEOVQtR00xU2NTbzR2VXViZ2pqWXpseWRhdDI2eEVfc3pIZUdzRndjMGlNODlJYmU4OGFRMFlMLVlNbEE3WWYyd3U4R0M4aFcwZkEwYW1KU2piTG52aEdLSE5RWVNRT0stMDZ5dGxMYTBCN19MbXRhNThDU2hhcFpwN0ItSVVmc3RmQmxYY2sxc28?oc=5",
      "source": "Audacy",
@@ -94,18 +100,18 @@
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb1VEVl9mNDVIVWt5clNCanYyeXhNSUFuSU04dTBfUnpzMkVENHVTSFY4QUhCWVBldVlQN1JaVDNQMXA3TUowQVc2UThZTEVSTlpLYjhmNmd3cHVKUERfN1A3RGttdGY0V3E2ZzdnWXl1NXRfcW1hNnRLODdQVmc3VXdTSGtTa3ZzX0NnMEtCMVpwRVdiU2VzNlRJSmNacEstUlhnX2ZaVnRrdzNJYVdKQ3RKUUFFalZvTEJlWTdaelk0VzlCdHVtNDd3?oc=5",
      "source": "NDTV Sports",
      "published": "2026-12-23T19:43:10+00:00"
-    },
-    {
-     "title": "NHL Christmas: Who is the naughtiest team?",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUHhtRndQVGVDQkJUVUY1b3pIcGlyZGQtUmVka3BVbldZVHJtVUpWeXhRNll2NG1KejBTUW1xaU9uVVBNSEhfZ041ZTd0VGloREl4YVg1djgtSC1YQlU4T0tEUWViZ1RfWkdKZG5mdmEzVkIwYnI0cE1BdU9pc2FUUDJ2cy01VWpaekkxZFFkUVYtcEo4X01feG1FUWNUeVJ0MnVZb3lWTzZ3RUpvNWtBTUxsVDJ3Q1ZzeWphM1h2N29LNjNlUjZlcjhYbExzM29vUENKM1FWQQ?oc=5",
-     "source": "DAZN",
-     "published": "2026-12-23T18:58:41+00:00"
     }
    ]
   },
   {
    "label": "Spurs",
    "items": [
+    {
+     "title": "Nets vs. Spurs Preview: Hot San Antonio Heavily Favored Over Brooklyn on Wednesday",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWlkLVBxWDFTd0liRUl6UVVueC1ib1Axa3Z4YkZrWWlaMzBWYWo4LXc4cGU4QnE5T0FRbml1VkN1SkRtblFVc0liaXowVFJyQmpmZ2lNV0tuTF9wNWtERnRCV2hIcGEybmVRV1ZkMjZ4Zm04d1NRZlRtNWZmWW1FM2dKYllOeDZLMTFPSWRMX3Ric3JMVm8xQjlzNnF5cmRGdlE?oc=5",
+     "source": "Athlon Sports",
+     "published": "2026-12-23T21:19:12+00:00"
+    },
     {
      "title": "Adam Silver gets brutally honest on NBA Cup\u2019s growth over the years",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU0hyVjdtWTNia3RwVjZHT2tzUkZYZ3JpMHVPTkxrTnJUWFdvcDVaOWozOFJrbEstVzR4eFhSZ29iVlBpcUpSV3BObWt2SFg3YjNjYVdEb0M5SDY3eWx5VDdNdVRkaTMzXzQwR0lKWkhPbnR3dG9KQUdWWWhEalpCc3hVbnBwdEpxdFVWTWRR?oc=5",
@@ -117,12 +123,6 @@
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdnI5a3ZYOVdxNjNzemR4ZU50YmVEWlo3NXJFR3c5bFQ4N3JQZmtQLUxRYWtHajZVREpIMDNFRGpZTEFkUzVjUkZ4eEVHaHZVWWJ2LTBxYk1VLXRTemJ0ZndoUnhOMFVkZlUyanJjV3JVYjV2RTNGbG9LRDN3NV90YUloUzh0WkZ0SURWOHdhTU50b3QxSnV5bnJ5bktiZE9FMmVaenBPZWpnTnlWbUZEMA?oc=5",
      "source": "Air Alamo",
      "published": "2026-12-23T20:17:15+00:00"
-    },
-    {
-     "title": "San Antonio Spurs @ Brooklyn Nets: Live game updates, stats, play-by-play",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWm9iX1BYYzZkSE12XzR6UUZKVnR5MlQyZG9qcE5QZEFiLXFfM0hOaVliaGVfalV1anVBdXpUVkxVRnRGLXZ0aGlwYTZkaHZtanBVSFRYcjM4MjlYSEtrVWYwc2xyNGZKNU5pYkthdGFRdG5QdGNHOEFXR0VmNExReWpEX3c2c1dZUVYtWk5JdmsxQQ?oc=5",
-     "source": "Yahoo",
-     "published": "2026-12-23T20:10:12+00:00"
     }
    ]
   },
@@ -130,22 +130,22 @@
    "label": "Cowboys",
    "items": [
     {
-     "title": "Cowboys use final IR return on backup RB over All-Pro CB DaRon Bland",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZzd4dHFwM2hIWVlEVmdrdmlrZlJlVHZvTGxRUnJwbnZsYWVBUXljVndaakV3X0FNelZVcm9NOTQya3k5NEY5WVlmeTVGUlFLSktRNmJFekpZakt2bzFqaEQyelNrd0ZQUGE1ZUw1aXcyYzAtWk9nSkZXWHJJQi1lZ0dFMjVpOTBGT0Vn?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-23T20:45:37+00:00"
-    },
-    {
-     "title": "Cowboys Predicted to Hire Ex-Bills Head Coach Sean McDermott if Schottenheimer Gets Fired",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObUFONGFzNGdUbUNsbG1SZmE3TXIwTkktQjBmR3Z5cE05dTJKdDhTOGp4MmFoTXpFaW5LbG5uOXlhQUp1azJFVHA0SmVhUnZYN0Zyb28yNnY5Z3RYcWxiMThwT19MNWE0bEZwc0M1ZWhOSVRUQ0JsVTZpSWs4cjFramt1eXUtdVdtUlRsbTBpVGZiMVp4UFR2U1g5TGRvekRnX3V6VFh1cld0LW9kTHJ1ZExtdWVGUQ?oc=5",
+     "title": "Dallas Cowboys' Wednesday Injury Report Delivers Blow To Secondary As 2 Miss Practice",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYkhzcVlpY2V4aVdrRWlBWnF4WnNrbFhFTWJidVNfaWNLR2kwZV9qa2dfdzYtWHl2TlBacEZyYXU3S200RWFNbWF2b0YzWnUwdXdQanRHWUV6cGVRazFWRjBmWTZCNFU5aUYtMWx3a3p5aC05dGpzdjE0aVNsY0p4NHJEY1ExV3h6SFhWR2oyaTkyd0JXR3NxcGpqeHFCT0lOenNfbUtVQV9jRy1iVERxQU1R?oc=5",
      "source": "Sports Illustrated",
-     "published": "2026-12-23T20:33:00+00:00"
+     "published": "2026-12-23T21:23:54+00:00"
     },
     {
-     "title": "Cowboys Key Details on Brian Schottenheimer Contract Reveals Amid Rumors",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLWo2aE1Hc29peTlXRXNVVmFIbk0zMTVVSWw2T1Y0c1Z1LXI1a0U4QU51OHlBRml5R1Z5ZlVqRUE1ZFIxaVJSNDNXOHlIUmxWQkl3TWNOU2hvSVBaTmZfbk9yczYzUVFGb1dPYkdJbHcxZElkM3NnQS1odTlpaWdKUUU4Ymc1RTBzeU56aEt0ME5KUkpRa0tXMg?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-23T20:29:00+00:00"
+     "title": "Superman tackled a Dallas Cowboy in \u2018Mr. Irrelevant,\u2019 and he came to face the music",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOVpfRzUyQmk3OGhkaW5SUGc4RmtmZmw3VGl2TkFkWkJ2X2x0bUpIY2hiaDhXOGt3X2tUQVEzN3J0Vzd1Q29mM0FjeW5MWDZNSkVsbTdtYmlrU2FGcTNrR05vNEdhbXRZVmRyXzdwY3Yya0JSU0RsTk9mZHRJdEN4T3ZzX3h5eW1WSVR3ZkFXREpSc2p4R0tDclFPbGJGUVc2MU5LT29PVWdoa3EtSkwycC1NSDlnTUR6M2h5eVBaUWZrZ1N3bFJ6VGJkSnRCZw?oc=5",
+     "source": "Dallas Observer",
+     "published": "2026-12-23T21:20:47+00:00"
+    },
+    {
+     "title": "Quinnen Williams wants Cowboys to dig deep, finish strong",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTmVjaWJOUl9FN1ZmZGpDSzFBcWtFVlVpQ0dTc0hHQUxacWlFVVV2d3M3Q2drYUJMZHo1LXFYbUpOOFkyNEd1d0d3LS1qQTJoZzAwaUI0VlduNUhRVm9remxpWlRROW5Ud0M5eXpmTTlSTlRNTkZzaW5jZnBhU1BUakl3N2N4NXZWcVpMMnc1ODdzdk9MS0E?oc=5",
+     "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+     "published": "2026-12-23T21:13:56+00:00"
     }
    ]
   },
@@ -153,22 +153,22 @@
    "label": "Notre Dame",
    "items": [
     {
-     "title": "3 matchups to watch for when Notre Dame faces Iowa",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc3VnSkRCTlpxQjBHVkQ3Z2tLa3hrYXRtS2IyckYtSWdaOXNUQ1RCX09DVU1CdmVQOEc1MThNS2RXa0VubjA1VF9wTkNvZ2VqR0tpa0g4VUVxRDZSdXVwNEtZdmthbTdWdV9sUlJleEtVcFczcjduWDdCVHUyZ2txajRJV1lMMko3MUMxZktoSENkQWtrOV9CRnVCYW1LNkllODRPRldWYmhRZjA0ZDhZekFTQW1lNXZONmtYamxaQ0JtZUdOeWJLMzJIM2FIMnlwZmc?oc=5",
-     "source": "Duncan Banner",
-     "published": "2026-12-23T20:30:00+00:00"
+     "title": "BYU GameDay episode sets viewership record",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOa05EUmZkcHJfR052VXQzSXpaTTFOVmxlX3BDaEhWQ1NqR2Nsb0JIZU0zeFhtOVdHNVl1b1YzN0o2TTh2MWt6WVp6cW1ENnhtLXlTcnYwX3BLaHR1UkJMOFRWdkZpcmJ5T1U4ZHVJWW8ycnBVS2ZwWkdVWWMwNTBsdHMzVTUwTkU0SFhyY3B2YkdNNHNybEt3ZjViT2U3cnRON29pWDdrSElfZXZKSWhtSjR2SEFvVGpFNDVJRWxSMTZmSTRCQjg2VTBLWnBVczNyT1ZJa1U5MnBnbXJzWTlNTXM4Vk5MdnJwYnY2WkppR3FNNFJ6ZlE?oc=5",
+     "source": "BYU Cougars Wire",
+     "published": "2026-12-23T21:04:00+00:00"
     },
     {
-     "title": "Iowa Has a REAL Shot to Shock Notre Dame",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VdER3NHRCR2tmVTZ5QkhCdm8yTVQ2VUNHZWN3dTJ0OUF5NjFBOFdpVW9CeUlvTUpGQkM4Q2NqV3pHYzJBd29YMXJrS19yRGNmbmxvSHhPWUE1c1VDV1ltcFlORVpEN21TTUN3UC0zU05kcnAwbmNSNVpUOXQ5OWs?oc=5",
-     "source": "BVM Sports",
-     "published": "2026-12-23T20:27:07+00:00"
+     "title": "Five Texas recruits who make Notre Dame\u2019s Cotton Bowl appearance even more significant",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYWhzcWtHX2xEYXRaMm1ZblZQd0NobWY4RGlyUUNmeGliTEU1eTJhRlVQbFFmRnpqXzNQRGg2LThVUm1vb2hKdHhKcVN6Y1AxdFJicTJXdHFOR25abUtxdHdFTmgxRlZ5eVZnanhSM09NaU80M0lEd0dwbUFwSk56cjduU0xwbzdlUkZUUHlwRlNkcHhrZVhtRzd6REVKNWdhZHBjU3N0Q0xacjlwZndNTDF5YUZ0TGIxWVBPSV9EYkRMNVNiR0daY0lIZw?oc=5",
+     "source": "On3",
+     "published": "2026-12-23T21:00:27+00:00"
     },
     {
-     "title": "Notre Dame Predicted to Land Kansas State QB as CJ Carr Replacement",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWXhqUDZkMHpRd3B6NmR2bndjN0cxLTZ3NTFkdmJwalR6ak9MRkgwTnE1amJPX1F4LU9DbU9rUnpVMjdteHRWLVlBU05sSTJPMmhBb0NnOTBpV25KeFNJT09INDF2NTRpX0U2ckxoOTkzSGROWHNpaEhHblRDampWd2dmdGh2T1pNX1NkY0hiNmMycnduaGtxSF9lVkM3UDQ?oc=5",
+     "title": "Former Notre Dame QB helped Jordan Faison get on football roster",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS2pUendaVHhPWEQzdlRxWElibTR1cnY5eVdSOHlsTDZFM09xVlBuVmZ1TzZuSjdHVDVtbk5HbmlxbnZ0TURvN1BRUGJPc2hxa0wwaEpOSXM5SjE1M3JTZktLNW1RMmw2UnhJaHBNcjd3UUpGNVpMUk96dGd4VXhyY1hFeXRtV21iU1NhWW5HdXFiTXRnX2lreQ?oc=5",
      "source": "Yahoo Sports",
-     "published": "2026-12-23T19:21:10+00:00"
+     "published": "2026-12-23T20:53:51+00:00"
     }
    ]
   },
@@ -176,22 +176,22 @@
    "label": "Golf",
    "items": [
     {
-     "title": "Tiger Woods utilizing unique exemption for 2027 PGA Tour season with aim to secure Championship Series spot",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT3RPMzNBM2ZlLXBLTWtCc0RnY3JjdmRJd0ZmanNKRjlncTZiZ21qcnlyMWVVZ3BIeHlsbFFSZVQ4N0dQYXlHaVVQaEdKa0hoanJSOWxoMTQ3T0JjdGRDSFZoSnE3SGpGR0d5UmFUekRiSzZLSEV3NzZRLTNKMzNib0dzODFndw?oc=5",
-     "source": "CBS Sports",
-     "published": "2026-12-23T20:54:00+00:00"
+     "title": "Tiger Woods to Use Career Money List Exemption for 2027 PGA Tour Season",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYUJIcmNjUlp4RGdKcUV5SE14VU1SdGdIbGRhSGhNVlNtQTRyTV9SSUpSV2VRTk43SUE3UGJaUGttOFh4Yk8zb3JLMF9nbGp1MjVqVUJLcnp2TVlMMzN1VlVKcUlwTE5vQ3VublpyRWxkaF9YS3dxeUlydTgzX3k3cnlvSQ?oc=5",
+     "source": "On Tap Sports Net",
+     "published": "2026-12-23T21:31:26+00:00"
     },
     {
-     "title": "Tiger Woods opts to use PGA Tour money-list exemption for 2027 season",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeUhuTExwc1RWS2dnYndacVVrUUZZOXlKLWllZkJIZEdsX1FsZnhiSTZFUHo1dTVXLTFMT293LWthMHNZdzBaQ3FHZ3RVTzUtZlZNbnZmUlZXTTViTm43SnhPUTRxd2tFR3hLNW5RZHZIbm9kak5JQVVtVWhmYzB2Qmo3WkxzLXlTWEd4S2tORWtqbXMxM2dMZmJxbkxmY3lKOHNET2w1X2pvM2szMkpXemVXYVN3YURXY3lv?oc=5",
-     "source": "Golf Digest",
-     "published": "2026-12-23T20:48:28+00:00"
+     "title": "Tiger Woods takes a career money exemption on the PGA Tour and now has options",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOV9TMnVaR0hFMnlIRWFPTjRaS01CMk5hMERwTGNucnRyU0xmZkQzc3JFQmFoeGJueHpETVIwdF93TzZFaGZGN3BTcDNHTjliMVY5RGlwZnV1blpyQ0o4NUppNVg0cHRaeHluYjhmUENld3pCcWcwQzNPQnlTMUg5ZzNnbjJrb2lZei1FTk9rWng2eE03VnZXZklBMnljc0Qxc2tMZkE4QWZiekhlOEQ1UjZTckY3V3hWZk9YRFMtZDFoNnpySEVRZXJudC1vZFdP?oc=5",
+     "source": "The Washington Post",
+     "published": "2026-12-23T21:30:18+00:00"
     },
     {
-     "title": "Tiger Woods Secures 2027 PGA Tour Eligibility Through Career Earnings Exemption amid Comeback",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU0MwYkdXTUwtYnBpTHdRdnhTeVhaTDFvRUFGUng2WGUybFZBcUJzb1JDY1pvaldlM2Etd1ZxR3NuaG9XODVSQWtmVFBIR3lHY05iNklBbzBWRkZscENnMFVsSHpCcGhnM0RHd19HVzhZbEhvb2VsTWZSbnEza3lHWUVmTjlzbVRUTWM5bmNhdTdNZkQ4bnRVa2JNejkzWmM2ZDJNYUlYVDdTLVdWM1RPUmpsNXk2MUJWTDJQTUJOVzNRd2dyNGlvY3V5UjZjTWhTejNOVQ?oc=5",
-     "source": "Bleacher Report",
-     "published": "2026-12-23T20:21:49+00:00"
+     "title": "Tiger Woods Uses Career Money Exemption to Secure 2027 PGA Tour Eligibility Amid Return Uncertainty",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNnJCRU5Xa0tybmJ0YWxsblZUbEZMQnB2QkM4anZ5UEpmRThOMldVWnB4SFpDRTRMTlo4ekJqOTY5WDNOMTg1eHlBWTUtVEJVZGRJekFaWkxNLXRMUXh6Tk9XTkx2OHhDRFR5SkZEOTluRWF1RkVYY25PTEw2QWduNXhTVS1QbV9zWXJySGYzY0hSSDkyVV92UVdpdEVBbG12OWR5QUNNb1pkeXdqRlF5cHZ1SFctYk5odkVlZ21MZzVwUzIwQXdWQmQ0amVCc0liYThsR2d1S1QwTGRBbTN2aDBNNklQR2hxLWtkdFVuXy0?oc=5",
+     "source": "EssentiallySports",
+     "published": "2026-12-23T21:28:00+00:00"
     }
    ]
   }
@@ -235,6 +235,12 @@
    "label": "Collectibles",
    "items": [
     {
+     "title": "Blokees Teases DC-Legend Edition Absolute Batman",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV05JdjJmdmdDZWZTZERzRTNLTjRLOW55cE9oZEZTNVQzMGZEc2tJWGZKYUxhX0hnSDJkZDN2SzdoMVRqaXBJRkx4MzA3d0xNZDFOckg3Z2ppQmE5bkdLdFptX3gxQ3RNY1dzX1lQRElUTWtCNWFxSEFfQ1hGaEI2TW91Zm1weUZ1Y1NNbGNB?oc=5",
+     "source": "DCCollectors",
+     "published": "2026-12-23T21:02:19+00:00"
+    },
+    {
      "title": "Jada Toys Brings Mega Man's Guts Man to Life with New Deluxe Figure",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSFJvMHlZM3J1MWRHeTdEQ1Bzakl3XzJPSjhoQWZLcEZrVjZoZnYtMlYtU2VYM2pYcDN1TWtJTXAtSXd0NGo0M2ZDWXR1STFWTTdfVWJaSXRkcFljN0xfT0NXaGpabnAyYW5jX1FtelJQX0YxNEpDbWlrXzVpaUp0Z09lcmctRFBDZHJGVFFaektObWRQdmpvaTdBY2N5clQ5X29XbTBfY0Y?oc=5",
      "source": "Bleeding Cool News",
@@ -245,12 +251,6 @@
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX1N0NWR1ZDY2VW9POTd2WDBlTTlZT1NqX1pDQ2ptaERJY3ljYndqNDYzSkptOWdlMk93dnB4OWM3UFFwc2xHOGxTRnhNTEZLRXU0dEJBbFpreHJ1VEdEcEI3cVRsU2dsVTU5bmY0eG5uX3g4QWtGcEpwNThlZzEzVmFYcUtXTXVLQTJoWFlBYkxWRzlOSEl4NmpnUkN6SzZuSGNPQ2llY3BqX1g2aktXVTNrdWRQQlUzTFdGclpn?oc=5",
      "source": "ComicBook.com",
      "published": "2026-12-23T17:38:00+00:00"
-    },
-    {
-     "title": "DreamWorks Animation\u2019s Shrek Brings Ogre-The-Top Fun to UNO! Mobile",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOelV0NWZGbm4tSjMyVE9NMmhuYXQ1a2dqTV9BbUVxVXgtUmJfcE9heDJfRlRiNXhEY1ZVYVBpVVhzNm9DZWV3M3lxMGJDQWJGOHBZaW42bzlOaDFHaWI1OXA1b2dwSTZTSjExTWJQTklXaTNHNzNQd2ZEZGVSQUxNakkxQ2tOSWJ6enY0MEZXb1BGaDE3aWZ3dmdZM3Jfd0RFSGE5TGZOcFg2Rm9TUE5aQ2xnM19KTjEwaF9N?oc=5",
-     "source": "Action Figure Insider",
-     "published": "2026-12-23T15:43:40+00:00"
     }
    ]
   }
@@ -278,16 +278,16 @@
      "published": "2026-12-23T12:22:14+00:00"
     },
     {
+     "title": "What stores are open on Christmas Eve in San Antonio?",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQkc5OTVIMnFCaEVZckNaNFUxb0FBaFV2YmJuWHRleGNiZzdvRmJtb0M0QTJvSkI0czFLM1pfN2txNkI3QlgyVWVqanI2akx2ZE1FTFlBUDBIQzd3UUUtaVNaRmhvME83S2l4Zm5iYmItMWM5MlMxN0s1T21IejBrYkluZE1Xc1N4aEpUXw?oc=5",
+     "source": "MySA",
+     "published": "2026-12-23T12:14:11+00:00"
+    },
+    {
      "title": "H-E-B plans second $6.3 million renovation of San Antonio office tower",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc1I4d3ZkTWlMVUg0UWp2alRQWkphSmh3NjFNUHV4bEdHekxOVTFEMkxQTnJGZlNiaGNyVFBjdXlfbEVBQ1RCdkhiRWdJQk9SZTZjQ2lra25MMk5mTXFsVXJFaWtPbDJLb25tWHBWbVNXdEZrRFBPRHZXNXllRTM2UlVDekFudG1uRTNTem1OLW1RcHc4QjFPNTB3TzlWdFo1OFNhaEplclo1TkNObHZBOEhONWE?oc=5",
      "source": "San Antonio Express-News",
      "published": "2026-12-23T10:07:14+00:00"
-    },
-    {
-     "title": "Photos show off H-E-B\u2019s newly remodeled $13M Texas store",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xZUttUXVLUUtxQ3hmZUJQWXZERnE3cUNGR3FvaGJOVzlyaV9kT0tmYlM4V2g3Vy1XdkpPTm9KeDhJOV83SzFlekdaT2FwaTRObjYwLUIxeVpsaWhrOTVON0lmNmR4ZmVacjVrZUJQY1ozd2ExeUVV?oc=5",
-     "source": "MySA",
-     "published": "2026-12-23T01:12:57+00:00"
     }
    ]
   }
@@ -594,28 +594,28 @@
    "label": "Golf",
    "items": [
     {
-     "title": "Report: Tiger Woods using exemption to keep PGA Tour eligibility for 2027",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObVRqMi0xTF9UbWR3U2ZxLWVvWS1XZ3EyTW1vbUNRU1l2MF9hRnVuZXR6Wmp5WnhxWkRwQ2ZMbmFkMXBsWVVrUWVLdEhlbUkzMkVXYzY5M0t5Vll3b29QZXkxd3VUOFBMRTlNU0kyXzRzaVpteW9RQlRteHdHTnlWMEp6bUtURy1MQ2ZKUVgtdTctX1pNUm83Tmp0WW94ZVo3Tzd3Q0N0NE5pQWVZbkdr?oc=5",
-     "source": "Sportsnet.ca",
-     "published": "2026-12-23T19:59:00+00:00"
+     "title": "Tiger Woods to Use Career Money List Exemption for 2027 PGA Tour Season",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYUJIcmNjUlp4RGdKcUV5SE14VU1SdGdIbGRhSGhNVlNtQTRyTV9SSUpSV2VRTk43SUE3UGJaUGttOFh4Yk8zb3JLMF9nbGp1MjVqVUJLcnp2TVlMMzN1VlVKcUlwTE5vQ3VublpyRWxkaF9YS3dxeUlydTgzX3k3cnlvSQ?oc=5",
+     "source": "On Tap Sports Net",
+     "published": "2026-12-23T21:31:26+00:00"
     },
     {
-     "title": "Tiger Woods to use career-money list exemption in 2027 with eye to '28 Championship Series",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUUx5bVpESHhibVZMaVhyckdURThCZUNZd1otdVVrWHpOOFZfLWxhTjdCdTBCc0pEMDRwQ2JOT1pKaUVMbjRSX0R5Vlo0WE9xNy1xRjhUVTE4T0l6VXMxNjYwNV9zVW5ld1NhWFNJOEhXa1R5aDZTbTRXMDRvZk1pWEJ6c2RaVkJlV2N4Vk5SbWlVZDJHazhoNl9tSkZvb1h6X2RWWlRpb0hnbnZNQjJoZXhGLWJoSEN0bExZWXNBWHd5TC1LRzZnNTZzSk5OOW9mWVRfX0ln?oc=5",
-     "source": "Golfweek",
-     "published": "2026-12-23T19:33:00+00:00"
-    },
-    {
-     "title": "\u2018Asked Santa for a Baby\u2019: PGA Tour Pro Makes Major Announcement With Wife and Firstborn",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeWlFaTBMRXZqSnh1WWtxbXZ5TEVpQVA3VldmOGZmTmNlUWEyNEdaUWRLamE1YjRqcW9ldmNOY3kwNHNUY2NicS1ueUI1cnFka3JQbjNBUC1tNVdJX3hrY3JCVVNYVEVackdUMnpqRlpkZ3g3aXZWNUhkdnlObVFCamVHd3J4c3k5M1ZFQzRGSzNFbkZ1R2hpeTBmOWRUYjJSbkxySFJpenlPN1hSeW1Qek5Md0NKYmhvTnZrYzFWTTdpQk1BV0ltQQ?oc=5",
+     "title": "Tiger Woods Uses Career Money Exemption to Secure 2027 PGA Tour Eligibility Amid Return Uncertainty",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNnJCRU5Xa0tybmJ0YWxsblZUbEZMQnB2QkM4anZ5UEpmRThOMldVWnB4SFpDRTRMTlo4ekJqOTY5WDNOMTg1eHlBWTUtVEJVZGRJekFaWkxNLXRMUXh6Tk9XTkx2OHhDRFR5SkZEOTluRWF1RkVYY25PTEw2QWduNXhTVS1QbV9zWXJySGYzY0hSSDkyVV92UVdpdEVBbG12OWR5QUNNb1pkeXdqRlF5cHZ1SFctYk5odkVlZ21MZzVwUzIwQXdWQmQ0amVCc0liYThsR2d1S1QwTGRBbTN2aDBNNklQR2hxLWtkdFVuXy0?oc=5",
      "source": "EssentiallySports",
-     "published": "2026-12-23T19:33:00+00:00"
+     "published": "2026-12-23T21:28:00+00:00"
     },
     {
-     "title": "Tiger Woods Faces Exemption Deadline That Could End PGA Tour Future",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRE01MTBwd1J4Q2k4MkV6R05Ud2VhcFpIajZQUDBpMXZQZEtiYjRvU2tFWGZtOEdya3Npd3JFSDZtTEJ2bXljaW1USFVIX01MT3pjajhQX0pBLUFYbGRDdjA5cGtiN0V2Si1KeVprS3FaaUZLZHZfeTdCYkJ2aXBSNWlBRHcxeEFpY2tsazhGNUtOT2dv?oc=5",
+     "title": "Woods to use career money exemption to play on 2027 Tour",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTEV4NEctZ1pac3JkdTloQkpaNmZmUUxOZk0xUXppMWNhWHk3U2s2NnNUVlpONG5Oc2I3WlU3ME1Ud0Z5dGlySm1sMTZlNi1VQmoxRXBKT084TlB2eFJTVTZFX25NSmJqUGdNaTZlc2ZtYU1odHVENmhGaTRoZEtTYllEakZPb3ZzZWd4NmNRQjM?oc=5",
      "source": "Yahoo Sports",
-     "published": "2026-12-23T18:50:00+00:00"
+     "published": "2026-12-23T21:26:42+00:00"
+    },
+    {
+     "title": "Tiger Woods to use career money exemption on PGA Tour next year",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWjliQ0x3T2lGeW5FVVZlVk9pR1FDY3BUMGtDWFJuUWJJMGNfQldjUUdnRk84WTYzck1CamEyMjNpN2habWdpWkRVRnExNWJyaHhJYk1yeXFtNUw4VWg4aTFiNHpoazctYmxvclFud1MxVHpjaEcwWGxaVjlVT29WWlVDUHRYYXAxZDNNdGU0eFU0QXl5SlVJM2dGdFVSVzRVdF92cDI4Wl9YWGtYNkx4MHBta2Rfd0tQaVE?oc=5",
+     "source": "Irish Independent",
+     "published": "2026-12-23T21:19:56+00:00"
     }
    ]
   },
@@ -653,12 +653,11 @@
   {
    "label": "S&P 500",
    "symbol": "^GSPC",
-   "price": 7377.02,
-   "change": 27.859843750000437,
-   "change_pct": 0.379088809573804,
+   "price": 7378.44,
+   "change": 29.2798437499996,
+   "change_pct": 0.39841074527541664,
    "currency": "USD",
    "spark": [
-    7237.1699,
     7201.0898,
     7182.7798,
     7297.4902,
@@ -678,18 +677,17 @@
     7196.6001,
     7301.3301,
     7349.1602,
-    7377.02
+    7378.4399
    ]
   },
   {
    "label": "Dow Jones",
    "symbol": "^DJI",
-   "price": 50088.32,
-   "change": 288.4918749999997,
-   "change_pct": 0.5793029531665672,
+   "price": 50106.46,
+   "change": 306.6318749999991,
+   "change_pct": 0.6157287816944632,
    "currency": "USD",
    "spark": [
-    49595.3086,
     50018.6992,
     50182.9492,
     50774.9414,
@@ -709,18 +707,17 @@
     48973.7891,
     49574.6289,
     49799.8281,
-    50088.3203
+    50106.4609
    ]
   },
   {
    "label": "Nasdaq",
    "symbol": "^IXIC",
-   "price": 25028.656,
-   "change": 11.37670312499904,
-   "change_pct": 0.04547538119550892,
+   "price": 25028.963,
+   "change": 11.683703124999738,
+   "change_pct": 0.046702533022682416,
    "currency": "USD",
    "spark": [
-    24089.5605,
     23733.5391,
     23585.8008,
     24129.5,
@@ -740,15 +737,15 @@
     24420.1797,
     24888.1797,
     25017.2793,
-    25028.6562
+    25028.9629
    ]
   },
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 47112.79,
-   "change": -870.7295312499991,
-   "change_pct": -1.8146429018882686,
+   "price": 46902.36,
+   "change": -1081.1595312499994,
+   "change_pct": -2.253189307103406,
    "currency": "USD",
    "spark": [
     58867.9922,
@@ -772,15 +769,15 @@
     46406.3281,
     44984.3203,
     47983.5195,
-    47112.7891
+    46902.3594
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1521.71,
-   "change": -23.300253906249964,
-   "change_pct": -1.508097039960733,
+   "price": 1515.12,
+   "change": -29.89025390625011,
+   "change_pct": -1.9346314259519357,
    "currency": "USD",
    "spark": [
     1645.0164,
@@ -804,15 +801,15 @@
     1540.1575,
     1485.674,
     1545.0103,
-    1521.71
+    1515.12
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7728,
-   "change": -0.006617991638183551,
-   "change_pct": -0.8490940303127763,
+   "price": 0.7688,
+   "change": -0.010617991638183555,
+   "change_pct": -1.3622974773608474,
    "currency": "USD",
    "spark": [
     0.9261,
@@ -836,15 +833,15 @@
     0.7776,
     0.7538,
     0.7794,
-    0.7728
+    0.7688
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 59.29,
-   "change": -1.1172875976562509,
-   "change_pct": -1.8495907399417824,
+   "price": 58.7,
+   "change": -1.7072875976562472,
+   "change_pct": -2.8262940872758016,
    "currency": "USD",
    "spark": [
     70.4426,
@@ -868,7 +865,7 @@
     59.4429,
     58.0067,
     60.4073,
-    59.29
+    58.7
    ]
   }
  ]
