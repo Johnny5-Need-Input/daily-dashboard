@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-23T06:20:41+00:00",
+ "generated": "2026-12-23T07:35:15+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-23T06:20:41+00:00",
+  "updated": "2026-12-23T07:35:15+00:00",
   "state": {
    "regular": 2.9443,
    "midgrade": 3.4616,
@@ -61,22 +61,22 @@
    "label": "San Antonio",
    "items": [
     {
-     "title": "Grammy-award-winning Tejano group celebrates milestone ahead of San Antonio visit",
-     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTy13VTNPYXUtb3Bycmd0ckFhMGMwbWtpNVZjcVRQaGVVdE0wYWNBZUVyLUljNTBiT19ORzlsUHNZVkhIcEFnY2pnRFpJd1RxdDRUWXZWbUM1cXhjMFRwNFFYZDFleHE5M0NnRk1VNUlQbEI5aURDWmpRcFB1cjN5QU12WExlOWdEMG9qX2hIdVVJUXRMU1l3Y01nd0tsdXFNYnZHcTM5U1Z2OTBYS2laRzBYdDhBc1RLUmJvZ2lHMG1kR2dvUE5oeU9JQmduTDJqbGVqVnJ6bTdyZWczNFpjUnF0Y3dOMHJjY2M0b2xSVHRXMzExUGhzWDU0NkZfN2c?oc=5",
-     "source": "kens5.com",
-     "published": "2026-12-23T04:28:40+00:00"
+     "title": "San Antonio weather: Will it freeze on Christmas Eve and Christmas morning? Yes, near or below 32",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcmlPVUhwZ3NPZ0ZIbGhpWUxnRnVSYmxoSU96YlUwQ19OU2puWGhPTGEzNC0wd0txcGhCUzBMLUhhSjJaSy15MFY5MnVNNWU2di1INUJGRkNqc2V1aThTTEVmcGZPU1c4SThDQ1VXMXI5azFfRHkwelhkc0Itb0FGWnpZanhpSXBWZEtKV1ExdXBpVWJJdGNrbVpMNkltNkd6bDBITEFDcWhyUkszeXBMdm9B?oc=5",
+     "source": "Nacionale",
+     "published": "2026-12-23T06:14:17+00:00"
+    },
+    {
+     "title": "Day\u2019Ron Sharpe (hip) questionable vs. San Antonio",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDZTT2JQR0FuTjZXOE5oWC0zQVB3MjRVMkRZa0picmFIU2QtelR3cDI3VGhleVc4X29oRVloa2QtdEZ3YXpvWmRRUWE5d2xqbkt1eGMzcGxjckNuSlYzZzFSV2tyV1RsN1JURnowMjRhSUs4TEdqdjFVLXIxLVk5VXQxSUluNXZhb04weW16LWFuVnNnd3VzQ1FnOXVyS0NGM2ktal9SQkhCR044X044eXZSOA?oc=5",
+     "source": "NBC Sports",
+     "published": "2026-12-23T05:49:32+00:00"
     },
     {
      "title": "Wheelchair user dies after being struck while crossing major roadway",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcG1mZGltN1ZLdEFySjNMelExVVhrdDl6NVFJdGxWczk5OU1RQ3Bjc09POVdUSVJxUmZKblJqZ28xSjNxMjdGQi1zeVlkcTV6NUFZWGJDRU1Ncmg1eEpPeFZoMllldlVaSzZ1U3RfbmlLSmpIeGl1QVVjSFktYUFOOTFocXNrQVhSNk1MRnl6Qzh0dFFsMDIzVU1NS1c5d0VKTFVYcEU3UHhVblE?oc=5",
      "source": "WOAI",
      "published": "2026-12-23T04:25:44+00:00"
-    },
-    {
-     "title": "Couple accused of dine-and-dash at Crabby s Seafood in Live Oak, then ran waiter over.",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR0JZeXVQam9QdDZYZmt3cmtzZDBWaGtxSTFzbllNdUNrcUpYZHVocG5ZR2dQbEtlSURGd0VGc0gwTlNXRVhjRXo0UWRvTjlGMlFYZGlIQ1Y2R1ZsTGZJRHlIWUotTjJjUmo5WEpYb2FqNGJSQlFTS3oxelNJYzU4TmRrQTk5bnhJR2xzYlRlTzlnbXdYMi1SUklBYVktS1FwNHRlNXVENENab1NNTm5DRldTS2UybVRrV2MwaHpsNA?oc=5",
-     "source": "WOAI",
-     "published": "2026-12-23T04:24:49+00:00"
     }
    ]
   },
@@ -84,28 +84,34 @@
    "label": "Bruins",
    "items": [
     {
+     "title": "Bruins Postgame: Getting in Their Own Way, Hagens Benched",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZmFvS2E4YXRTV2FGNHhYX096ZjI0OElxYkp3dXI5YkxYNWNiWk9Vak9mdlprdkRYanJ6T1FzcjAxZWg0ZlJWM2dhN3ZtVDR4bkxIT3prN2lmWjlBb1VEdjNCUzVCaGcxVnJBY0dkeVRVc2FCNkJwVWE4WkdiOGp4dmV4b2xOSU5Ld0VTTDF4WFpBMFBZRk1mSzIwNTFCenRC?oc=5",
+     "source": "Boston Hockey Now",
+     "published": "2026-12-23T07:30:20+00:00"
+    },
+    {
      "title": "Boston Bruins - New York Islanders - Dec 22, 2026",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sVU9hSHlaMjQ5aGhpdlF3eHQxR2FPOWNqaWU5bUJvT19Mai1tWkRLZkJnTk12bWxtTWlXSTAyR3ppYVlsVWYtTldlSmV6cDBNWVUteHM2dEJTdXZILW0wMnlaZmZVOUZvOFBWckhZQzI?oc=5",
      "source": "NHL.com",
-     "published": "2026-12-23T05:52:10+00:00"
+     "published": "2026-12-23T07:01:08+00:00"
     },
     {
-     "title": "Schaefer scores twice again, Islanders top Bruins",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOenQ3M0t0bGhpVnZVaHBLdHdXcVBnNzBSTkZ4SVQ3UjFRbUdicVVIMGVyMFNtejc5aDI3MWx2dHotMGNXZloyYU5PZlNUcy1tM1ZFdmkxQmdRWXJ0a2x1U1lNUS03YUc2b2NnelNQMGd4UVAydmg5R1NIZTFrbHprb1BVbVo3UHFQSFVqeGNRNHYwNUVxWnZMVG1qM1o1S0U?oc=5",
-     "source": "NHL.com",
-     "published": "2026-12-23T05:03:45+00:00"
-    },
-    {
-     "title": "Bruins Losing Streak: Fourth Straight Loss to Islanders",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RMUE2a2hCaDdMVVB1elFjSWU2cV9Iei0zSE1CRGppd19lWGdqV21lUkN3VzFCUVlVREJEcnlqMWhVTGxZY2JBdmhzUUhpcEhrU3J4czdWWHI4X09EUnQ5Y3d4STZlbWhESlBOckpDMF9VSFd6?oc=5",
-     "source": "Inside The Rink",
-     "published": "2026-12-23T04:58:47+00:00"
+     "title": "New York Islanders 5, Boston Bruins 2: Three Up, Three Down",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWmZBdXRmSFV6Mk5RNmVtNHdvdmY2UGFoMHpPNGRiR1VnSU1VY0tFdW83SWhQZ2Q5RW81QUlCdVJ3RTlLZnA0MUVFM1dNSlpXWXBLUExpdkpnbTVqNzVLZ084aF8zRXlQZVV0YklqNDQ1TEdibmNSdHVQSDNyMzVvS2c3dFVSckxVdXdNamNiczVMMXZWTGF3S0xkS3FMSlZJc0huSzNn?oc=5",
+     "source": "Boston Sports Journal",
+     "published": "2026-12-23T06:53:55+00:00"
     }
    ]
   },
   {
    "label": "Spurs",
    "items": [
+    {
+     "title": "Spurs vs Nets Game Overview, Stats, Injuries, Records - NBA Game on December 23, 2026",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55SDFBOVpuVmNuWlA3bk5CMUt2UlVBZHAtbGJkaGhEM014aEhnb3FCYWxOYmd1Z1pfQjhMTGhhalhCWXV5QWx0REp0YmVyR09MbjB6MlN1d3dCVFNzbGlYWTA4b0czdVl4d0E?oc=5",
+     "source": "Covers.com",
+     "published": "2026-12-23T06:38:29+00:00"
+    },
     {
      "title": "Bogoljub Markovic vs San Antonio Spurs: stats and game log",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRnA2cTAtN2dTOVpScEdKMnd6dzdqT0ZpQ1BZd2w5ZUtZZVgzZXRVdmpfM0pTRmttb1FYS01SZ1g2cmFEM2lGT3hTbGZGZWtYRVNkY29nSTBnZ1VDcHUtcnd3TWdDVGNaWm1DQ2R5bWx6bVAybGJvTlQwQjFwR0JlTEV3eHJaZnFpb0laOTljSWdWWkQ3Y2VZUWVqSQ?oc=5",
@@ -117,12 +123,6 @@
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWlRhcFUxUS1UNjJsN1lDQzZWWTVUQ0Q1R2hnYmpScGltN1ptSGNmRTVqelVsRTZBa2pwRDU0M3l6cXN5VVBGenQyQ2UyZ0JtZjc4OWJOU2xuVGszY1JvN0ZwYVdIanVvdEZSWExDY0RZbm9YclpxUmVuUXhMenY0d2hzNjM5UjNKX0ZaUw?oc=5",
      "source": "mikemcguff.com",
      "published": "2026-12-23T05:08:00+00:00"
-    },
-    {
-     "title": "San Antonio Spurs show up in force to support Dylan Harper at his high school jersey retirement",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNTZLdl9aanY0SXBnRkFDSm14UUprVkQyd19GYU9tX3dzU2E4emFmeDFNVjNWWXNNRlRHOW5EX3RSY2FXT0txdk12OUNZQkhLa3hma1BMWW1QMHJ6aTZuWnV6elJLb0o5czRvRy16UVJPOUFuZFdqMmZ6dDlKSERpX1IwUENlRzlxeW9sT2gxSmtHcDBXYmVTY3c1MWo3RGxOa2JuNmRqOG9mRTk4aV81anBmN0plN0h3MktzTmhpQWdnX3hjTVJibzlQM1FCNkJ2eFBmeDRTT3oyMFk?oc=5",
-     "source": "Basketball Network",
-     "published": "2026-12-23T04:13:00+00:00"
     }
    ]
   },
@@ -130,16 +130,16 @@
    "label": "Cowboys",
    "items": [
     {
+     "title": "Dallas Cowboys Receive Ominous Coaching Forecast From NFL Agent",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcVY5cWtrd01QV29KdXdVOEw1RDJiWmozdk1saGVaQkRrWFF6ZGhfLUE1UDZrRDFwTDIycjQ2aTVKVGNJNlBMdTgyekFDdGlCMUlaT2pUbWJQcG1tb2RmN3R5YlpoQ0FNd2lIMmxMTXc2alozTGxyQzEwZEZVZ0QyTTRoc2hfWC1ITlBSTVBXNjNiQVpRNWJyWnFwNi0wQ1dxQmljUk1iRHN1a1Z6ZTAwY1JRdWFuemsybzFfekw3cnNzYXhjaDNjYnc4N2M0Z0dG?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2026-12-23T06:25:42+00:00"
+    },
+    {
      "title": "Dallas Cowboys Consider Retired Coach Bruce Arians After Disappointing 2026 Season",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOczBrVWZjQUluZ2ZjM3BDTEpvb2FhdlpSeUM2Yjc2OFRlRVRhM2REVVliSFBYWWN2cE9WcG1QMzVVRnF2QXQ1QXIya0FkTmw1R3IwSzQtc0lTNkVNQnZqX1ExSTR0MklPR0tUZ200UmpRZjAwcF9sbU01VjczVEpSanl0SEhWU1JheGV1aWZaUFlrU0dIQ1Bua0hST21obG5vNk53czUxekNRLTZHelkxZUg0cFRJYUtaSS1fdG55bw?oc=5",
      "source": "NDTV Sports",
      "published": "2026-12-23T06:08:01+00:00"
-    },
-    {
-     "title": "Cowboys\u2019 Brian Schottenheimer Gets Ominous Forecast From NFL Agent",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTHlBU3NjUkJPem5ESWY5OEJCR0xnYzE1MUFXaXgzNG9KNEpGS1R2a0ROcEg5cjMydTFRc0h1clpzeFdWb2FUZzBpUG5uLTBhTW1KX2lfaUFUODdVemNPMHRIR0YzQlJ0WUVJY0ZPUjRnWlU0YXdId2lTb3ZzN0RQMm1OLUs0Nnh3aHV4aVJtMlV3YXN6aGU0Tg?oc=5",
-     "source": "Dallas Hoops Journal",
-     "published": "2026-12-23T05:28:31+00:00"
     },
     {
      "title": "\u2018Dwarfing My Ability To Grow\u2019: Steve Smith Sr. Says George Pickens Should Leave Dallas Cowboys For No. 1 Role",
@@ -160,9 +160,9 @@
     },
     {
      "title": "Notre Dame backup receiver faces multiple misdemeanor charges following OWI arrest in Indiana",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOVZfZ0E0bk1xVllVeUE3b2o4TmtHYWgzRUVueE5Bd2xIZGJpYkg1UDhpZVJ4bE92RE9hSHNJMFEwbElZaHF4dXFZdG5HRUUxdEFKU2NucFdIYzFuZm5IaTlLdFdKajFlQlY2U3ZscEEwaDRUQ1dMOE82WjNUdUlmeWczclgzcGVYRENRbDliSDBXN3FJQmFoTjVlN3ZFdjA?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-23T03:16:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDlqMUlaUjVfNDRQQWxYdGRJVTNtY0U5c0d3c3hmbmxRMEV6WUl4MXJCcnoxOHFFdFZUTXY4ZVJnQ0dDOG1Bd2RrbC01MW92TzkzaW1FNHRYTE1MWV8yY3ROSXlYU1c4czJzQTZUQUFPVTNnQXZxM3FmWmxtTU5YVkhfRUt0NUx6ZnRPclhQcE9POUNIRnpmOVRoVFRkTS1Lb3NyQUpod3FjODItTVR5SVFmUzU5M2JLXzVDTHI4dk1UcDltQ25uelpmRVQ?oc=5",
+     "source": "FOX Sports",
+     "published": "2026-12-23T03:16:39+00:00"
     },
     {
      "title": "Notre Dame Will Beat Iowa Unless These Two Things Happen",
@@ -235,12 +235,6 @@
    "label": "Collectibles",
    "items": [
     {
-     "title": "21 Surprising Things Americans Couldn\u2019t Stop Buying In 2026",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1VTJkN2tFbDBIMEpuOU1JVUFMT3EtbUJlQVZoWG9sRmZZS01SSVBNa2VxeTByX2thejA1ejJOVE96QmtheWhnLVo1azU2ZlNyRllfQXBOS1JNTnZYcVFrSXNKV2haWEl6N1hXakJsYVo?oc=5",
-     "source": "PinkNews",
-     "published": "2026-12-22T22:42:30+00:00"
-    },
-    {
      "title": "Last-minute Stocking Stuffers - Custom Designer Toys in time for Christmas at 3D Retro",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzZ5NWdvMGdnRFJpa0p3NWZrdFF6ZjVBLVVnQ0dyUjdaWm1DeGdxTHRqb0U4WWlBYldMUXVxRHp6WXJUVW5hUUpmU2lwVzBVZmNrbmltRWZqSmtyVHRSQWRVbTlucXlZV3o1aldCYVJMelJiM1JJLXJwVmdSazNTRWhVd2lXUGc5N2VUM0tjUkdpaFBmeVhqTFBrY3liTzJjbXRaVmFwOUN6YVFhcTR1UGtjSXEySmJJNEE?oc=5",
      "source": "FOX5 Vegas",
@@ -251,6 +245,12 @@
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYTFaUnVmYUk3WWhnNDhlUXlfdmNOazVqUXhPYmNnUzczUUhCeFZya2d6M1V1M0NOUzhwcW9XWExyQUU3aUpJWmpZSzh3R1daX09xX1JFSExqLURpVEl4eVhHb1BBbUtjU3FtVWI4WHJEdDZZQUMzMUl4T19JTXpleXdBRU9WNWtoNkpTZVdjZ1JLYVRYNl9TaXp4bHhlRzZNY2dkYmpLMEY2cWNsWXB2VHU2MVlNTXk5M1pJd0Itd0FaaHFiSnBB?oc=5",
      "source": "ComicBook.com",
      "published": "2026-12-22T19:08:00+00:00"
+    },
+    {
+     "title": "Grand Theft Auto 6 Officially Expands With a Surprise New Release",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM2lNQmVZVmlkQnFLWEdOR19aQ0F1V09makRyQlZJam1oWWd5Y25JRVRUQ2dGenI0ZzIxeFZMeE5MWThoeHY0d3NCY1FxY0x4S3l0U2dnNG1ySWtsaWJMWW5rTFJNRzI2MWhKaWFtb2hkYkk4eVBDdzlWaFlvbEhHNGEyUmpSX0ZiUklKWmNISQ?oc=5",
+     "source": "Polygon.com",
+     "published": "2026-12-22T19:04:33+00:00"
     }
    ]
   }
@@ -594,6 +594,12 @@
    "label": "Golf",
    "items": [
     {
+     "title": "WTGL: Yana Wilson secures victory for New York over Motor City in feisty start to finals",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMmxNR2dCMVRUcDVESjRmOUdITHk4ZDVLQ0JZd2UzNmgtZGJvbUh4TzNGLUsya1Q5UUNkRlgyMHRzWmkwODdoYlZvN29nSFc4RC1BZ0FWR2JlOGlkdk14dEZ3QzI4NS1BWUJqOEI1dlVLVi1PMnlTU29YWVB6bWV2enlvXzlpZ2tnVEt0eVdRU1VKck5BVTdKRUp4WmYxYkFZWUJkVGRPWmNhUXpaVndQWXY5ektBUVg5bGwwMTVHbXlZckZ6X0tJdlgwdUc?oc=5",
+     "source": "Sky Sports",
+     "published": "2026-12-23T07:14:14+00:00"
+    },
+    {
      "title": "Clint Eastwood, famed actor, director and Pebble Beach icon, dies at 96",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPemxjOG5tWFhHUVNQVkdjWWdaY1ZxbWxsQ19PWWFOYmVOU1l0OUJuM1YwS0VIVnp3dFVZVHpKb0p4Q2t4eDRnWVdjcXZUeHJDOUtIcmwzdVJWWHU2cWVGOHludllTREttUVVKcEV1d2dFQjZxUndHOXlpQkdlcjNTMFg2SThrMks1Q2dhLUFXeU9JSjRZMTFlUHpMeW9ONThpZFAyeG9ISnNxMU9UaDV3?oc=5",
      "source": "Golf Channel",
@@ -610,12 +616,6 @@
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRmVCZ3RTRUwxS2VuOFgwMzk5SWp4UlJ2WFNqSXZrWWhNUW1jaEI0aEF4TjVVb0R2ODA5cHR2eTJoanllOS1meXZSZE45YWxkRWVxZmdCNHhDSmgxa2QyVG5KMFdEUEtkZElEWEhhSWNzdG9rYnZ4NGxIbjUwcTBWZWJIQkFGWDdVSG4wazZVb2o4TjcwZXJGSWZkU0lUM1dYN2pJamZHM0VLbmJlYUdPUw?oc=5",
      "source": "Golfmagic",
      "published": "2026-12-22T22:20:46+00:00"
-    },
-    {
-     "title": "Tiger Woods Faces Important Decision About His PGA Tour Future",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNclNNZ290YzlDb0RwaHB4ZmF1WHNKamJmeWctQkItVkZYVk4wRXdPY0dZc0FrakFMRFF3bDRCWHJYVi1Bd1BIVW9UNzJyZWxKdmhrV2dfZ2xBMjVuVnBmYlVZemJPSHVZWDNvUUhST3F2akJyX1l2VlJRdUk5azMtLTl1NmlYNUpGd3QwQjctaHh4bVVC?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-22T22:10:25+00:00"
     }
    ]
   },
@@ -743,12 +743,11 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 47133.67,
-   "change": 2149.3496874999983,
-   "change_pct": 4.777997472383168,
+   "price": 47223.92,
+   "change": -759.5995312500017,
+   "change_pct": -1.583042550172463,
    "currency": "USD",
    "spark": [
-    59621.582,
     58867.9922,
     52760.8906,
     45358.2891,
@@ -769,18 +768,18 @@
     47046.8398,
     46406.3281,
     44984.3203,
-    47133.6719
+    47983.5195,
+    47223.9219
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1521.96,
-   "change": 36.286049804687536,
-   "change_pct": 2.4423965837132187,
+   "price": 1520.97,
+   "change": -24.040253906249973,
+   "change_pct": -1.5559931622116416,
    "currency": "USD",
    "spark": [
-    1661.6531,
     1645.0164,
     1610.955,
     1412.3503,
@@ -801,18 +800,18 @@
     1563.3582,
     1540.1575,
     1485.674,
-    1521.96
+    1545.0103,
+    1520.97
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.766,
-   "change": 0.01221897935867311,
-   "change_pct": 1.6210250754625048,
+   "price": 0.7696,
+   "change": -0.009817991638183643,
+   "change_pct": -1.2596567879512446,
    "currency": "USD",
    "spark": [
-    0.9465,
     0.9261,
     0.8507,
     0.7342,
@@ -833,18 +832,18 @@
     0.7936,
     0.7776,
     0.7538,
-    0.766
+    0.7794,
+    0.7696
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 58.46,
-   "change": 0.4533128356933602,
-   "change_pct": 0.7814837527427321,
+   "price": 58.8,
+   "change": -1.6072875976562528,
+   "change_pct": -2.660751147049705,
    "currency": "USD",
    "spark": [
-    72.412,
     70.4426,
     68.7946,
     57.5825,
@@ -865,7 +864,8 @@
     60.282,
     59.4429,
     58.0067,
-    58.46
+    60.4073,
+    58.8
    ]
   }
  ]
