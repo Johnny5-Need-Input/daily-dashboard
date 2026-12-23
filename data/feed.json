@@ -1,29 +1,29 @@
 {
- "generated": "2026-12-23T07:35:15+00:00",
+ "generated": "2026-12-23T08:30:37+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-23T07:35:15+00:00",
+  "updated": "2026-12-23T08:30:37+00:00",
   "state": {
-   "regular": 2.9443,
-   "midgrade": 3.4616,
-   "premium": 3.8385,
-   "diesel": 4.4403,
-   "week_ago_regular": 2.943
+   "regular": 2.9567,
+   "midgrade": 3.4949,
+   "premium": 3.8734,
+   "diesel": 4.4226,
+   "week_ago_regular": 2.9382
   },
   "metro": {
    "name": "San Antonio",
-   "regular": 2.9912,
-   "midgrade": 3.479,
-   "premium": 3.8466,
-   "diesel": 4.3107,
-   "week_ago_regular": 2.9433
+   "regular": 3.0095,
+   "midgrade": 3.5176,
+   "premium": 3.8938,
+   "diesel": 4.292,
+   "week_ago_regular": 2.9692
   },
   "history": {
    "days": 7,
-   "avg_30": 2.939,
-   "avg_7": 2.939,
+   "avg_30": 2.942,
+   "avg_7": 2.942,
    "min": 2.881,
-   "max": 2.991,
+   "max": 3.01,
    "series": [
     {
      "d": "2026-12-17",
@@ -51,7 +51,7 @@
     },
     {
      "d": "2026-12-23",
-     "v": 2.991
+     "v": 3.01
     }
    ]
   }
@@ -60,6 +60,12 @@
   {
    "label": "San Antonio",
    "items": [
+    {
+     "title": "Driver escapes uninjured after car rolls over onto edge of North Side golf course",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZEtZcmZuYkE3SEtlVFl1dXQ4ZnByamp4LUdDZkVNX1g5bmw2NGhtbnBYaE01RUN2UFFiZVFOU0Q1LTZpQ0drX1FnMW1DRjZTbWpTR3JyZ2lFY2ZVQ05UTEpFUWI1U0Rsc2Uwby1GYzlMNnZ3WXNnaTNHSXE1NkpxaVN5WGk4ajRLY3Q4UjZ6bXR0QjNaRThCS1RZem5nZ04taHFvM0FaR1JuUkxSWDJpdUItVUsxZ3U0TDBnbHJscw?oc=5",
+     "source": "KABB",
+     "published": "2026-12-23T07:35:23+00:00"
+    },
     {
      "title": "San Antonio weather: Will it freeze on Christmas Eve and Christmas morning? Yes, near or below 32",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcmlPVUhwZ3NPZ0ZIbGhpWUxnRnVSYmxoSU96YlUwQ19OU2puWGhPTGEzNC0wd0txcGhCUzBMLUhhSjJaSy15MFY5MnVNNWU2di1INUJGRkNqc2V1aThTTEVmcGZPU1c4SThDQ1VXMXI5azFfRHkwelhkc0Itb0FGWnpZanhpSXBWZEtKV1ExdXBpVWJJdGNrbVpMNkltNkd6bDBITEFDcWhyUkszeXBMdm9B?oc=5",
@@ -71,18 +77,18 @@
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDZTT2JQR0FuTjZXOE5oWC0zQVB3MjRVMkRZa0picmFIU2QtelR3cDI3VGhleVc4X29oRVloa2QtdEZ3YXpvWmRRUWE5d2xqbkt1eGMzcGxjckNuSlYzZzFSV2tyV1RsN1JURnowMjRhSUs4TEdqdjFVLXIxLVk5VXQxSUluNXZhb04weW16LWFuVnNnd3VzQ1FnOXVyS0NGM2ktal9SQkhCR044X044eXZSOA?oc=5",
      "source": "NBC Sports",
      "published": "2026-12-23T05:49:32+00:00"
-    },
-    {
-     "title": "Wheelchair user dies after being struck while crossing major roadway",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcG1mZGltN1ZLdEFySjNMelExVVhrdDl6NVFJdGxWczk5OU1RQ3Bjc09POVdUSVJxUmZKblJqZ28xSjNxMjdGQi1zeVlkcTV6NUFZWGJDRU1Ncmg1eEpPeFZoMllldlVaSzZ1U3RfbmlLSmpIeGl1QVVjSFktYUFOOTFocXNrQVhSNk1MRnl6Qzh0dFFsMDIzVU1NS1c5d0VKTFVYcEU3UHhVblE?oc=5",
-     "source": "WOAI",
-     "published": "2026-12-23T04:25:44+00:00"
     }
    ]
   },
   {
    "label": "Bruins",
    "items": [
+    {
+     "title": "3 Stars: More of same for Bruins in loss to Isles",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWlh2ZW41alQ1anF2eE5raTVLYmE3dU5SNFp6UnhNWU9kWTZWbGpNNzlRQk91TjRRbDZKM3BZT1RqMVpiNHUzQllERy1MdlA3Q3kyMnA4cmtiTFMxZ1ExQUVpUzFlSV8xc01hYngyVE1mUjI3UkQ3TnpvOEg0eENGUkJHaE16ZzRM?oc=5",
+     "source": "98.5 The Sports Hub",
+     "published": "2026-12-23T08:10:47+00:00"
+    },
     {
      "title": "Bruins Postgame: Getting in Their Own Way, Hagens Benched",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZmFvS2E4YXRTV2FGNHhYX096ZjI0OElxYkp3dXI5YkxYNWNiWk9Vak9mdlprdkRYanJ6T1FzcjAxZWg0ZlJWM2dhN3ZtVDR4bkxIT3prN2lmWjlBb1VEdjNCUzVCaGcxVnJBY0dkeVRVc2FCNkJwVWE4WkdiOGp4dmV4b2xOSU5Ld0VTTDF4WFpBMFBZRk1mSzIwNTFCenRC?oc=5",
@@ -94,18 +100,18 @@
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sVU9hSHlaMjQ5aGhpdlF3eHQxR2FPOWNqaWU5bUJvT19Mai1tWkRLZkJnTk12bWxtTWlXSTAyR3ppYVlsVWYtTldlSmV6cDBNWVUteHM2dEJTdXZILW0wMnlaZmZVOUZvOFBWckhZQzI?oc=5",
      "source": "NHL.com",
      "published": "2026-12-23T07:01:08+00:00"
-    },
-    {
-     "title": "New York Islanders 5, Boston Bruins 2: Three Up, Three Down",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWmZBdXRmSFV6Mk5RNmVtNHdvdmY2UGFoMHpPNGRiR1VnSU1VY0tFdW83SWhQZ2Q5RW81QUlCdVJ3RTlLZnA0MUVFM1dNSlpXWXBLUExpdkpnbTVqNzVLZ084aF8zRXlQZVV0YklqNDQ1TEdibmNSdHVQSDNyMzVvS2c3dFVSckxVdXdNamNiczVMMXZWTGF3S0xkS3FMSlZJc0huSzNn?oc=5",
-     "source": "Boston Sports Journal",
-     "published": "2026-12-23T06:53:55+00:00"
     }
    ]
   },
   {
    "label": "Spurs",
    "items": [
+    {
+     "title": "Game Preview: San Antonio Spurs vs. Brooklyn Nets",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNW4tbFdnSlpJeWI5YXhBM2kyODV1a1MzTzkyZGZrejJVeEs1RVJUMVJrOUpKc1RFQmNUT0xTWE00cm1FSC1LM1BMTVdQMi1mdTZQV0VRRlpvdDBiSnF5Nkw3NXYwODB1TkFlQTcwMXV1ekZkS1E3clFzd09sNWVyUHU5b202Umh2VUNibWVKbk54LUVWODc3czdTUVdZQlM0UmJkUXM0MTRudw?oc=5",
+     "source": "Pounding The Rock",
+     "published": "2026-12-23T08:00:00+00:00"
+    },
     {
      "title": "Spurs vs Nets Game Overview, Stats, Injuries, Records - NBA Game on December 23, 2026",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55SDFBOVpuVmNuWlA3bk5CMUt2UlVBZHAtbGJkaGhEM014aEhnb3FCYWxOYmd1Z1pfQjhMTGhhalhCWXV5QWx0REp0YmVyR09MbjB6MlN1d3dCVFNzbGlYWTA4b0czdVl4d0E?oc=5",
@@ -117,12 +123,6 @@
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRnA2cTAtN2dTOVpScEdKMnd6dzdqT0ZpQ1BZd2w5ZUtZZVgzZXRVdmpfM0pTRmttb1FYS01SZ1g2cmFEM2lGT3hTbGZGZWtYRVNkY29nSTBnZ1VDcHUtcnd3TWdDVGNaWm1DQ2R5bWx6bVAybGJvTlQwQjFwR0JlTEV3eHJaZnFpb0laOTljSWdWWkQ3Y2VZUWVqSQ?oc=5",
      "source": "BasketNews.com",
      "published": "2026-12-23T05:39:11+00:00"
-    },
-    {
-     "title": "Nate Ryan hired as San Antonio Spurs TV Host and Reporter",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWlRhcFUxUS1UNjJsN1lDQzZWWTVUQ0Q1R2hnYmpScGltN1ptSGNmRTVqelVsRTZBa2pwRDU0M3l6cXN5VVBGenQyQ2UyZ0JtZjc4OWJOU2xuVGszY1JvN0ZwYVdIanVvdEZSWExDY0RZbm9YclpxUmVuUXhMenY0d2hzNjM5UjNKX0ZaUw?oc=5",
-     "source": "mikemcguff.com",
-     "published": "2026-12-23T05:08:00+00:00"
     }
    ]
   },
@@ -176,16 +176,16 @@
    "label": "Golf",
    "items": [
     {
+     "title": "Clint Eastwood, famed actor, director and Pebble Beach icon, dies at 96",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPemxjOG5tWFhHUVNQVkdjWWdaY1ZxbWxsQ19PWWFOYmVOU1l0OUJuM1YwS0VIVnp3dFVZVHpKb0p4Q2t4eDRnWVdjcXZUeHJDOUtIcmwzdVJWWHU2cWVGOHludllTREttUVVKcEV1d2dFQjZxUndHOXlpQkdlcjNTMFg2SThrMks1Q2dhLUFXeU9JSjRZMTFlUHpMeW9ONThpZFAyeG9ISnNxMU9UaDV3?oc=5",
+     "source": "Golf Channel",
+     "published": "2026-12-23T04:45:55+00:00"
+    },
+    {
      "title": "2026 Motor City GC vs. New York GC Leaderboard",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6VWh3Mk5ISVJRX0JjMng1eWRUOHlOekJMS2RFdHVuNUZYSV9TVHF2aF91MktNdy1McnF6UmhSbld0RHFnOTU1aV84U2s0aWh1b25HczhBVFZEd0tEdG1WR1hjMEc5S20tc3JWSFliZzQ3bWc?oc=5",
      "source": "ESPN",
      "published": "2026-12-23T03:40:15+00:00"
-    },
-    {
-     "title": "2027 PGA Tour full membership fantasy rankings: Nos. 1-50",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORlV2dndQN3RQbkIxMXRadXExeUFRckpqLTFwMzVGQlJEVG1JNXVDOUU1WDlZVGI0TmtYMm5ERTF1UkZfRk80RldDRjl4eWZrUk9WNkxVa25pazZtd3lSaTNtS0xMYXFtUm04WDNZeGlXV09EOVg0dks1czdJLXdpaDJqclpsMDZYc1ZnZ1RfUmRNRFN1OTBNTWd2Si1KTVhWZTFPMUExT3lXdGhBUkdfOUVLR2tnd1hmQ2xadDQ4WVBlUExUWUN6eGx3YzB4emVKNDc2TWxOSFRsdzU0WDdZc0Jjc3JlZFIt?oc=5",
-     "source": "PGA Tour",
-     "published": "2026-12-23T02:06:54+00:00"
     },
     {
      "title": "2027 PGA Tour full membership fantasy rankings: Nos. 201-217",
@@ -235,6 +235,12 @@
    "label": "Collectibles",
    "items": [
     {
+     "title": "21 Surprising Things Americans Couldn\u2019t Stop Buying In 2026",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1VTJkN2tFbDBIMEpuOU1JVUFMT3EtbUJlQVZoWG9sRmZZS01SSVBNa2VxeTByX2thejA1ejJOVE96QmtheWhnLVo1azU2ZlNyRllfQXBOS1JNTnZYcVFrSXNKV2haWEl6N1hXakJsYVo?oc=5",
+     "source": "PinkNews",
+     "published": "2026-12-22T22:42:30+00:00"
+    },
+    {
      "title": "Last-minute Stocking Stuffers - Custom Designer Toys in time for Christmas at 3D Retro",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzZ5NWdvMGdnRFJpa0p3NWZrdFF6ZjVBLVVnQ0dyUjdaWm1DeGdxTHRqb0U4WWlBYldMUXVxRHp6WXJUVW5hUUpmU2lwVzBVZmNrbmltRWZqSmtyVHRSQWRVbTlucXlZV3o1aldCYVJMelJiM1JJLXJwVmdSazNTRWhVd2lXUGc5N2VUM0tjUkdpaFBmeVhqTFBrY3liTzJjbXRaVmFwOUN6YVFhcTR1UGtjSXEySmJJNEE?oc=5",
      "source": "FOX5 Vegas",
@@ -245,12 +251,6 @@
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYTFaUnVmYUk3WWhnNDhlUXlfdmNOazVqUXhPYmNnUzczUUhCeFZya2d6M1V1M0NOUzhwcW9XWExyQUU3aUpJWmpZSzh3R1daX09xX1JFSExqLURpVEl4eVhHb1BBbUtjU3FtVWI4WHJEdDZZQUMzMUl4T19JTXpleXdBRU9WNWtoNkpTZVdjZ1JLYVRYNl9TaXp4bHhlRzZNY2dkYmpLMEY2cWNsWXB2VHU2MVlNTXk5M1pJd0Itd0FaaHFiSnBB?oc=5",
      "source": "ComicBook.com",
      "published": "2026-12-22T19:08:00+00:00"
-    },
-    {
-     "title": "Grand Theft Auto 6 Officially Expands With a Surprise New Release",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM2lNQmVZVmlkQnFLWEdOR19aQ0F1V09makRyQlZJam1oWWd5Y25JRVRUQ2dGenI0ZzIxeFZMeE5MWThoeHY0d3NCY1FxY0x4S3l0U2dnNG1ySWtsaWJMWW5rTFJNRzI2MWhKaWFtb2hkYkk4eVBDdzlWaFlvbEhHNGEyUmpSX0ZiUklKWmNISQ?oc=5",
-     "source": "Polygon.com",
-     "published": "2026-12-22T19:04:33+00:00"
     }
    ]
   }
@@ -653,9 +653,9 @@
   {
    "label": "S&P 500",
    "symbol": "^GSPC",
-   "price": 7318.07,
-   "change": 16.73992187499971,
-   "change_pct": 0.22927222431914163,
+   "price": 7349.16,
+   "change": 47.829921874999854,
+   "change_pct": 0.6550850511237631,
    "currency": "USD",
    "spark": [
     7237.1699,
@@ -683,9 +683,9 @@
   {
    "label": "Dow Jones",
    "symbol": "^DJI",
-   "price": 49781.23,
-   "change": 206.6010937500032,
-   "change_pct": 0.4167476354501899,
+   "price": 49799.8,
+   "change": 225.1710937500029,
+   "change_pct": 0.454206312216318,
    "currency": "USD",
    "spark": [
     49595.3086,
@@ -743,9 +743,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 47223.92,
-   "change": -759.5995312500017,
-   "change_pct": -1.583042550172463,
+   "price": 47211.2,
+   "change": -772.3195312500029,
+   "change_pct": -1.6095516518895994,
    "currency": "USD",
    "spark": [
     58867.9922,
@@ -769,15 +769,15 @@
     46406.3281,
     44984.3203,
     47983.5195,
-    47223.9219
+    47211.1992
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1520.97,
-   "change": -24.040253906249973,
-   "change_pct": -1.5559931622116416,
+   "price": 1519.08,
+   "change": -25.930253906250073,
+   "change_pct": -1.678322447420048,
    "currency": "USD",
    "spark": [
     1645.0164,
@@ -801,15 +801,15 @@
     1540.1575,
     1485.674,
     1545.0103,
-    1520.97
+    1519.08
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7696,
-   "change": -0.009817991638183643,
-   "change_pct": -1.2596567879512446,
+   "price": 0.7709,
+   "change": -0.008517991638183564,
+   "change_pct": -1.0928656676606114,
    "currency": "USD",
    "spark": [
     0.9261,
@@ -833,15 +833,15 @@
     0.7776,
     0.7538,
     0.7794,
-    0.7696
+    0.7709
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 58.8,
-   "change": -1.6072875976562528,
-   "change_pct": -2.660751147049705,
+   "price": 59.04,
+   "change": -1.3672875976562509,
+   "change_pct": -2.2634480905070475,
    "currency": "USD",
    "spark": [
     70.4426,
@@ -865,7 +865,7 @@
     59.4429,
     58.0067,
     60.4073,
-    58.8
+    59.04
    ]
   }
  ]
