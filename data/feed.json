@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-23T08:30:37+00:00",
+ "generated": "2026-12-23T09:21:00+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-23T08:30:37+00:00",
+  "updated": "2026-12-23T09:21:00+00:00",
   "state": {
    "regular": 2.9567,
    "midgrade": 3.4949,
@@ -61,6 +61,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "UT San Antonio researcher builds self-powered, smart warning system to catch local floods",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNGhfRlpMZzJGNy1sQlNsWDY5Zmh1cmxNUC0wRzQ2dGpmZ3R0Y3Z5RGtmUkZjdUNfUlBPaFZtd0tILXUxRTdJbDdxNjVvV3Z5eGNXTjNTaGpURjhTbmd1dVIzWXpYS2lSZ0s0NkZNd0ZYZzdwT2t3LU9QWWtoNXJ3TVVMV05BblBoT0ZuV3g1SGViNWtON2xRU2NJdGhSWGszX1ZkVk8zMFc4NzFoamQtOG54NFBGWERkNTd4ZkN3?oc=5",
+     "source": "UT San Antonio Today",
+     "published": "2026-12-23T09:09:44+00:00"
+    },
+    {
      "title": "Driver escapes uninjured after car rolls over onto edge of North Side golf course",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZEtZcmZuYkE3SEtlVFl1dXQ4ZnByamp4LUdDZkVNX1g5bmw2NGhtbnBYaE01RUN2UFFiZVFOU0Q1LTZpQ0drX1FnMW1DRjZTbWpTR3JyZ2lFY2ZVQ05UTEpFUWI1U0Rsc2Uwby1GYzlMNnZ3WXNnaTNHSXE1NkpxaVN5WGk4ajRLY3Q4UjZ6bXR0QjNaRThCS1RZem5nZ04taHFvM0FaR1JuUkxSWDJpdUItVUsxZ3U0TDBnbHJscw?oc=5",
      "source": "KABB",
@@ -71,12 +77,6 @@
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcmlPVUhwZ3NPZ0ZIbGhpWUxnRnVSYmxoSU96YlUwQ19OU2puWGhPTGEzNC0wd0txcGhCUzBMLUhhSjJaSy15MFY5MnVNNWU2di1INUJGRkNqc2V1aThTTEVmcGZPU1c4SThDQ1VXMXI5azFfRHkwelhkc0Itb0FGWnpZanhpSXBWZEtKV1ExdXBpVWJJdGNrbVpMNkltNkd6bDBITEFDcWhyUkszeXBMdm9B?oc=5",
      "source": "Nacionale",
      "published": "2026-12-23T06:14:17+00:00"
-    },
-    {
-     "title": "Day\u2019Ron Sharpe (hip) questionable vs. San Antonio",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDZTT2JQR0FuTjZXOE5oWC0zQVB3MjRVMkRZa0picmFIU2QtelR3cDI3VGhleVc4X29oRVloa2QtdEZ3YXpvWmRRUWE5d2xqbkt1eGMzcGxjckNuSlYzZzFSV2tyV1RsN1JURnowMjRhSUs4TEdqdjFVLXIxLVk5VXQxSUluNXZhb04weW16LWFuVnNnd3VzQ1FnOXVyS0NGM2ktal9SQkhCR044X044eXZSOA?oc=5",
-     "source": "NBC Sports",
-     "published": "2026-12-23T05:49:32+00:00"
     }
    ]
   },
@@ -84,22 +84,22 @@
    "label": "Bruins",
    "items": [
     {
+     "title": "Boston Bruins - New York Islanders - Dec 22, 2026",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sVU9hSHlaMjQ5aGhpdlF3eHQxR2FPOWNqaWU5bUJvT19Mai1tWkRLZkJnTk12bWxtTWlXSTAyR3ppYVlsVWYtTldlSmV6cDBNWVUteHM2dEJTdXZILW0wMnlaZmZVOUZvOFBWckhZQzI?oc=5",
+     "source": "NHL.com",
+     "published": "2026-12-23T08:32:52+00:00"
+    },
+    {
+     "title": "LQR Boston Bruins Game 37: A New Concern",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fcTRCNnJPX1Zkc2Y2VlgtSkNubFg4R0VVMmpsc2xZOW5JTi1iR0poSVhjQm5pdHpiT0lSY2w3cGwwUUV0SkNTcTZ0UHl4dnE3ZjBELU5fY1dMaTVBMV9sVVJ2V29ncEtIek1ob29WUzJUYjBmcEQ4b0VMY1R3dw?oc=5",
+     "source": "BVM Sports",
+     "published": "2026-12-23T08:15:46+00:00"
+    },
+    {
      "title": "3 Stars: More of same for Bruins in loss to Isles",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWlh2ZW41alQ1anF2eE5raTVLYmE3dU5SNFp6UnhNWU9kWTZWbGpNNzlRQk91TjRRbDZKM3BZT1RqMVpiNHUzQllERy1MdlA3Q3kyMnA4cmtiTFMxZ1ExQUVpUzFlSV8xc01hYngyVE1mUjI3UkQ3TnpvOEg0eENGUkJHaE16ZzRM?oc=5",
      "source": "98.5 The Sports Hub",
      "published": "2026-12-23T08:10:47+00:00"
-    },
-    {
-     "title": "Bruins Postgame: Getting in Their Own Way, Hagens Benched",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZmFvS2E4YXRTV2FGNHhYX096ZjI0OElxYkp3dXI5YkxYNWNiWk9Vak9mdlprdkRYanJ6T1FzcjAxZWg0ZlJWM2dhN3ZtVDR4bkxIT3prN2lmWjlBb1VEdjNCUzVCaGcxVnJBY0dkeVRVc2FCNkJwVWE4WkdiOGp4dmV4b2xOSU5Ld0VTTDF4WFpBMFBZRk1mSzIwNTFCenRC?oc=5",
-     "source": "Boston Hockey Now",
-     "published": "2026-12-23T07:30:20+00:00"
-    },
-    {
-     "title": "Boston Bruins - New York Islanders - Dec 22, 2026",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sVU9hSHlaMjQ5aGhpdlF3eHQxR2FPOWNqaWU5bUJvT19Mai1tWkRLZkJnTk12bWxtTWlXSTAyR3ppYVlsVWYtTldlSmV6cDBNWVUteHM2dEJTdXZILW0wMnlaZmZVOUZvOFBWckhZQzI?oc=5",
-     "source": "NHL.com",
-     "published": "2026-12-23T07:01:08+00:00"
     }
    ]
   },
@@ -119,10 +119,10 @@
      "published": "2026-12-23T06:38:29+00:00"
     },
     {
-     "title": "Bogoljub Markovic vs San Antonio Spurs: stats and game log",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRnA2cTAtN2dTOVpScEdKMnd6dzdqT0ZpQ1BZd2w5ZUtZZVgzZXRVdmpfM0pTRmttb1FYS01SZ1g2cmFEM2lGT3hTbGZGZWtYRVNkY29nSTBnZ1VDcHUtcnd3TWdDVGNaWm1DQ2R5bWx6bVAybGJvTlQwQjFwR0JlTEV3eHJaZnFpb0laOTljSWdWWkQ3Y2VZUWVqSQ?oc=5",
-     "source": "BasketNews.com",
-     "published": "2026-12-23T05:39:11+00:00"
+     "title": "Day\u2019Ron Sharpe (hip) questionable vs. San Antonio",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDZTT2JQR0FuTjZXOE5oWC0zQVB3MjRVMkRZa0picmFIU2QtelR3cDI3VGhleVc4X29oRVloa2QtdEZ3YXpvWmRRUWE5d2xqbkt1eGMzcGxjckNuSlYzZzFSV2tyV1RsN1JURnowMjRhSUs4TEdqdjFVLXIxLVk5VXQxSUluNXZhb04weW16LWFuVnNnd3VzQ1FnOXVyS0NGM2ktal9SQkhCR044X044eXZSOA?oc=5",
+     "source": "NBC Sports",
+     "published": "2026-12-23T05:49:32+00:00"
     }
    ]
   },
@@ -142,16 +142,22 @@
      "published": "2026-12-23T06:08:01+00:00"
     },
     {
-     "title": "\u2018Dwarfing My Ability To Grow\u2019: Steve Smith Sr. Says George Pickens Should Leave Dallas Cowboys For No. 1 Role",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN1M1ZmtPZm1VVHNtWWpuVzJMdG9tUU9taTNNeTh4WnFzZ2tXRVM0MmhWaVd6NS00RmtMZS0xV0drUzJGYXNTNlJRemJ0dUc1VG9kMjVFZnFvNnBnQUlZNllaOVBmMGFlSlFvVmFha1BUdmlJLS1xdWxRNHQ4MGREU2t2N3dnLVk?oc=5",
-     "source": "Dallas Hoops Journal",
-     "published": "2026-12-23T04:50:54+00:00"
+     "title": "Cowboys Told George Pickens Is 'Not Just A Guy Walking Out'",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTm1JdVB6Z1hCWWtzeXZTbjJ2X2stRkJPVnJVWHlieUVpX2hHbzlMSDBCMjZETmhBU0p3V08ydExDOVE2cnI3eEFCRUZaSXlmcF9sZWpmMm53dUJMTjZBN3VOQjRJWkp0ZHhaZGFUTV9RQ21wRFhUMGd2ZXpGSS15UU9mbHIxRDZHVkZQOVhwWjFhV2tmeG12VmxOYkJXQnlwODRMUV85TmRYTV84SzZTLUVmR25YSWJSdEZabGRXcUFMdXZTYXYtNw?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2026-12-23T05:25:43+00:00"
     }
    ]
   },
   {
    "label": "Notre Dame",
    "items": [
+    {
+     "title": "Iowa turns attention to Notre Dame after first College Football Playoff win",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRnlqQmppbU1kNlVyd2M0QmxBZlYyVjZUMkxfdlE0ZzlUdmc1T1luR0l2OHpCX0o1MmNRZXE4NFNtUUc2amxpbkw5MTczRlBVN1hXUkhUbW9FaDlPRUVtSGtxUnNvQjlvTVhqV01kWjh3ZTd2VmJIVzdCMmxpUzktOEZoWHpWZzBHcG5JUnoxYlpLTXdkOXdFbF9BTG9tZk9xZ2w2OG43N2jSAbwBQVVfeXFMTWZlZTlHaVdfZElIWjZNMjBwSEd1R0NSR2RQU01UZHRWVy14YVdFOG85V2tKUmYyOXY1OUsyb2p3ZF91WExHQjVQT01PWTlxYjc0WkZHSkZnNVcxOV9GMGY5cGhYT0pLT3JfdXBmbW1Cd3V0dmJKNG82OFVkdEpNY0x6dlRaWWxpd0hjZkZmNXE2UFBxUDE2Um85RENZeW01V1oybUhaZUFxUE1MT3UxVktJdmlfTXlpMTcySEM?oc=5",
+     "source": "KCRG",
+     "published": "2026-12-23T06:57:00+00:00"
+    },
     {
      "title": "Iowa star goes full Michael Jordan to announce 2027 return before Notre Dame clash",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSV9CUGxHdFpVcjZPVkpvcmk4VEZxSlhxZlJzZm41dEJxS3I1YncwX3RPeDhIc3ZERXY2cjYyX0tmVWx2Y005U0RMS2JFYm0yZzVJLWYyY3hMUHBzbnlycmFUWTFHclNRR25LaU9mNmJITzBIZ2JZNHhGSXNpSy13eG5pQWxLUm42dEZ6djJPaWJVWHU0bTh5Rw?oc=5",
@@ -163,12 +169,6 @@
      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDlqMUlaUjVfNDRQQWxYdGRJVTNtY0U5c0d3c3hmbmxRMEV6WUl4MXJCcnoxOHFFdFZUTXY4ZVJnQ0dDOG1Bd2RrbC01MW92TzkzaW1FNHRYTE1MWV8yY3ROSXlYU1c4czJzQTZUQUFPVTNnQXZxM3FmWmxtTU5YVkhfRUt0NUx6ZnRPclhQcE9POUNIRnpmOVRoVFRkTS1Lb3NyQUpod3FjODItTVR5SVFmUzU5M2JLXzVDTHI4dk1UcDltQ25uelpmRVQ?oc=5",
      "source": "FOX Sports",
      "published": "2026-12-23T03:16:39+00:00"
-    },
-    {
-     "title": "Notre Dame Will Beat Iowa Unless These Two Things Happen",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ0ZISTdwaEtTWWtPNVB2MHhpUVRzYUp1X0d1TDM2dFJfRktFenU5bFhobkZFNW9VQ3lVd3RXZmVOcDNrTDEtckJJUDJBWEQwR3R2NEFqVzdRX0Y4YmNMSmNsT2pNV3FVZlZXWVJUZVpRRVRodWVoMFJXU3ZXYXVLclRUcTRrZ3BXcTc5UXpxRGdNMFd2ZTItaHpwWFNyWkU?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2026-12-23T03:15:30+00:00"
     }
    ]
   },
@@ -188,10 +188,10 @@
      "published": "2026-12-23T03:40:15+00:00"
     },
     {
-     "title": "2027 PGA Tour full membership fantasy rankings: Nos. 201-217",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdUQzSk1vbGJXSUFYeUxmMGh2SDVFbnFRejRxU3ppU3djUFpuM2hCZVA1LUN1ZkoteHFGY0tCZk1LOFFuT0tGUU5mXzZ4UkJmZjM4MUU5aXROSlg3UDNlRW9IWDUyQWwzTTk1WnJYNHhreWxNSWRpYjBfWjFJWmJCa0VOWVdxM21lWGx4dHFjS285Y21pM1YxQmxJUmM1NEJmMWRMY19NcklmaXhUMGZxM2YzeXBOZHZPbWxabmYwQ2ZLQk9tazBPTW9rOFcwWDRMLWd0ZmZiZ2c1NkNRYlI1ZUxhNnpva20xTU1tRA?oc=5",
+     "title": "Clint Eastwood, longtime AT&T Pebble Beach Pro-Am supporter, dies at 96",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR2wxVW1LU3hoLS01UW9XUTFTQmpzaDlCU1ROWldoQ25rNmQ4V0Y2UHFRbm1BM2JBLUQ1UjdFaEd6NlNXVzRCZmlhU0EtbjRaci1ENEVxeUZIWThuanJabVlwYkJYRjU2R3NTbHRXZU95Q19jVExodkhQMjZVTF8tNVpudXNZOUk1N2tGLUJ6NlQ5MENoZGpDTWVzRUg3UWVrSVlJd1lhSWYxWmUxQmp4eThtOWlVVGpkSThvMWJtMks?oc=5",
      "source": "PGA Tour",
-     "published": "2026-12-23T01:43:24+00:00"
+     "published": "2026-12-23T02:48:53+00:00"
     }
    ]
   }
@@ -597,7 +597,7 @@
      "title": "WTGL: Yana Wilson secures victory for New York over Motor City in feisty start to finals",
      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMmxNR2dCMVRUcDVESjRmOUdITHk4ZDVLQ0JZd2UzNmgtZGJvbUh4TzNGLUsya1Q5UUNkRlgyMHRzWmkwODdoYlZvN29nSFc4RC1BZ0FWR2JlOGlkdk14dEZ3QzI4NS1BWUJqOEI1dlVLVi1PMnlTU29YWVB6bWV2enlvXzlpZ2tnVEt0eVdRU1VKck5BVTdKRUp4WmYxYkFZWUJkVGRPWmNhUXpaVndQWXY5ektBUVg5bGwwMTVHbXlZckZ6X0tJdlgwdUc?oc=5",
      "source": "Sky Sports",
-     "published": "2026-12-23T07:14:14+00:00"
+     "published": "2026-12-23T08:32:20+00:00"
     },
     {
      "title": "Clint Eastwood, famed actor, director and Pebble Beach icon, dies at 96",
@@ -642,9 +642,9 @@
     },
     {
      "title": "Haotong Li becomes internet's favorite golfer with Optum Golf Games antics",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX1hINmlId2taNDZpMnRfemhxUFNKQnBlMHhDZEQ2YzRIQUgyeWcyb3hQZG1ZdGZUZW10bmhuYzNyNGNLNmNFOEJxU0RzZnU0dnZsS2FENWdWSWx2WTgxRk5qZWY1eDVyMVZHLXBfOXlHN1UyRzdDeG5kd1Q3a253U0lNTWRiMU5o?oc=5",
-     "source": "AOL.com",
-     "published": "2026-12-17T10:21:01+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYWppcGlTSUo5RG5ubEpiRlZ6V3RPZ2g4WjFvTWlkUmtMYnV5czY0Q2tBTzJnT25PMjEwcjJpeFJxenU2c1BMTjRNQjVFM3JjVElGNUlmTE9YZmhFaXpFVnFRNmhzT3BMLXlUdzJ4SXBhZjEwQ0xqaEZZMGhoMWItejFmeVhhMlN4OWtmUzlTQWxMbERKQy1rUTdjcGtLX1VoR1BfaXpUb2d0MjdCZjBEd0pJOGFpVGdDdFNUSEM2cnNGNXNqTl9wNnh1cm9HWWUtNlE?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2026-12-17T11:21:28+00:00"
     }
    ]
   }
@@ -653,9 +653,9 @@
   {
    "label": "S&P 500",
    "symbol": "^GSPC",
-   "price": 7349.16,
-   "change": 47.829921874999854,
-   "change_pct": 0.6550850511237631,
+   "price": 7318.07,
+   "change": 16.73992187499971,
+   "change_pct": 0.22927222431914163,
    "currency": "USD",
    "spark": [
     7237.1699,
@@ -683,9 +683,9 @@
   {
    "label": "Dow Jones",
    "symbol": "^DJI",
-   "price": 49799.8,
-   "change": 225.1710937500029,
-   "change_pct": 0.454206312216318,
+   "price": 49781.23,
+   "change": 206.6010937500032,
+   "change_pct": 0.4167476354501899,
    "currency": "USD",
    "spark": [
     49595.3086,
@@ -743,9 +743,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 47211.2,
-   "change": -772.3195312500029,
-   "change_pct": -1.6095516518895994,
+   "price": 47276.5,
+   "change": -707.01953125,
+   "change_pct": -1.473463260212796,
    "currency": "USD",
    "spark": [
     58867.9922,
@@ -769,15 +769,15 @@
     46406.3281,
     44984.3203,
     47983.5195,
-    47211.1992
+    47276.5
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1519.08,
-   "change": -25.930253906250073,
-   "change_pct": -1.678322447420048,
+   "price": 1520.29,
+   "change": -24.720253906250036,
+   "change_pct": -1.6000058150908585,
    "currency": "USD",
    "spark": [
     1645.0164,
@@ -801,15 +801,15 @@
     1540.1575,
     1485.674,
     1545.0103,
-    1519.08
+    1520.29
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7709,
-   "change": -0.008517991638183564,
-   "change_pct": -1.0928656676606114,
+   "price": 0.7716,
+   "change": -0.007817991638183641,
+   "change_pct": -1.003055064427209,
    "currency": "USD",
    "spark": [
     0.9261,
@@ -833,15 +833,15 @@
     0.7776,
     0.7538,
     0.7794,
-    0.7709
+    0.7716
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 59.04,
-   "change": -1.3672875976562509,
-   "change_pct": -2.2634480905070475,
+   "price": 58.97,
+   "change": -1.4372875976562511,
+   "change_pct": -2.379328148665322,
    "currency": "USD",
    "spark": [
     70.4426,
@@ -865,7 +865,7 @@
     59.4429,
     58.0067,
     60.4073,
-    59.04
+    58.97
    ]
   }
  ]
