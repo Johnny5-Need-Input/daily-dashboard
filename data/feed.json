@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-23T10:09:57+00:00",
+ "generated": "2026-12-23T11:00:06+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-23T10:09:57+00:00",
+  "updated": "2026-12-23T11:00:06+00:00",
   "state": {
    "regular": 2.9567,
    "midgrade": 3.4949,
@@ -61,28 +61,34 @@
    "label": "San Antonio",
    "items": [
     {
-     "title": "H-E-B plans second $6.3 million renovation of San Antonio office tower",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc1I4d3ZkTWlMVUg0UWp2alRQWkphSmh3NjFNUHV4bEdHekxOVTFEMkxQTnJGZlNiaGNyVFBjdXlfbEVBQ1RCdkhiRWdJQk9SZTZjQ2lra25MMk5mTXFsVXJFaWtPbDJLb25tWHBWbVNXdEZrRFBPRHZXNXllRTM2UlVDekFudG1uRTNTem1OLW1RcHc4QjFPNTB3TzlWdFo1OFNhaEplclo1TkNObHZBOEhONWE?oc=5",
+     "title": "KENS 5 News at 4:30 AM",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWGJ2Ukx4OEp0djlxMkxvU1M1aWZCNWV2aFNSQ2FMMXFOQUJUUVJpcElaRnlVVkY2d19WZEVQclNDUklHOXd0elhXbi1ySjVtTTU5bFUyMndKWkx4QjR1UWV5THB0Q3FRMzJLWFN1TGFyZDlmSWNrQ0hhT1lmYkw1NlEta1hqbFdhN3didUxDRmpoTnowdlZiZjZzOTFPTHdSaGRMTDAzNE5tcDg?oc=5",
+     "source": "kens5.com",
+     "published": "2026-12-23T10:32:52+00:00"
+    },
+    {
+     "title": "Longtime Santa helpers get assist from tech-savvy donors this holiday season",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeU5kUEE0SWpPR0M1OWlrV1M0eHo1Tk5ybHctdGRJR3I4b0NPNzd0T1IyWkpEOVZlWlFQcjJiMkJZSzR5Z0NIcy1Gbk1SZlo1ZTA0MHc3b2I1dEZPNlFCdTBIM0pERTZTdkhUZHNqN05vRFVKZlU3THVqUUxBc2xwYjBNanJVYldyeG1GQnZhNXREdDBnZE5mT1ZaYWdvalMx?oc=5",
      "source": "San Antonio Express-News",
-     "published": "2026-12-23T10:07:14+00:00"
+     "published": "2026-12-23T10:16:53+00:00"
     },
     {
-     "title": "Severe Storms Turn Deadly in Texas Ahead of Christmas",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNFd3MHZHcndPTVVEWXFWVGtNeTNJZmF3a0d5YkJmWmdBb09kY3AycFU1QlpXdl9mVDZGUGo3YllDZkYyRXFTYjIyT3FNMjhwR3Z2QXFqZG9WajNkSk5udkcyektjNm93RU1RWjEyMmQyX3FQVjBKTGR4S0lLQmxBTjJ4dGtPSjRkaks2MHVISTJtYTBCMXF3TTZzN2RnOTNSTHNibUJhSWliekVuMTBYZkpnNHFkWm9GTmtoMkU1WFM0OWNvNUV6Wkt3?oc=5",
-     "source": "News Radio 1200 WOAI",
-     "published": "2026-12-23T09:37:43+00:00"
-    },
-    {
-     "title": "UT San Antonio researcher builds self-powered, smart warning system to catch local floods",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNGhfRlpMZzJGNy1sQlNsWDY5Zmh1cmxNUC0wRzQ2dGpmZ3R0Y3Z5RGtmUkZjdUNfUlBPaFZtd0tILXUxRTdJbDdxNjVvV3Z5eGNXTjNTaGpURjhTbmd1dVIzWXpYS2lSZ0s0NkZNd0ZYZzdwT2t3LU9QWWtoNXJ3TVVMV05BblBoT0ZuV3g1SGViNWtON2xRU2NJdGhSWGszX1ZkVk8zMFc4NzFoamQtOG54NFBGWERkNTd4ZkN3?oc=5",
-     "source": "UT San Antonio Today",
-     "published": "2026-12-23T09:08:55+00:00"
+     "title": "Why a crash at a San Antonio elementary school is spurring conspiracy theories",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSkc5bkNuVVFfTXg1YmdBZEpTWDN4aEZaNXZxSnFWUXhKUFpyM2dleU0ya3pILWJzYkNlSmlOV2R6Z1FyRDQzZHRqZVA4S0pmaGFLVnZ1WkRoZmdZbmppbEVKVWtJczd6RGE2emZkNGM3eE9RTjlWYm8yUjdHT2xpLUh4T3hLTWZmQkgyOFMxakEtX2tWazAwTXFyM3c4b0VES1E5VzRnV3JwR09hWXBudTdR?oc=5",
+     "source": "San Antonio Express-News",
+     "published": "2026-12-23T10:16:53+00:00"
     }
    ]
   },
   {
    "label": "Bruins",
    "items": [
+    {
+     "title": "Bruins\u2019 downward spiral continues after allowing another goal on the first shot",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMTBlZ1ZjT2k5bTAwQkdubWZsaWNWUE0wQlZBc2t1a1lGRjYyY1lJaVlwUDBrd3VNQnJYQ0M4V0NnZHZCZUFWRHlKdUFHVktabDRvNGFBUlY5MmNjVFZlWGpJX1k0dG56WlpySkI3ZnRGU2JvaWJqd19LZnNsRFl4VUl5TV9pTVFtRHI4blNR?oc=5",
+     "source": "The New York Times",
+     "published": "2026-12-23T10:42:02+00:00"
+    },
     {
      "title": "Bruins\u2019 fourth straight loss follows all-too-familiar pattern: \u2018We\u2019ve been chasing a lot of games lately\u2019",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kN0FxZWVyeFducFpXYUo4RzM2N2xvQmpiMmlKM2MzY19IWnJ5UG9pbkNxTXE4b0RMUHFDb0xJbUljVUVEcWJPUER1dWhUdW02YmM0ck15QWhRMXJUc29IdW1SbkY0LUdQYmVkcGUwM2Vpa0hDU25raHozbnE3QQ?oc=5",
@@ -94,18 +100,18 @@
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sVU9hSHlaMjQ5aGhpdlF3eHQxR2FPOWNqaWU5bUJvT19Mai1tWkRLZkJnTk12bWxtTWlXSTAyR3ppYVlsVWYtTldlSmV6cDBNWVUteHM2dEJTdXZILW0wMnlaZmZVOUZvOFBWckhZQzI?oc=5",
      "source": "NHL.com",
      "published": "2026-12-23T10:01:37+00:00"
-    },
-    {
-     "title": "NHL Highlights | Bruins vs. Islanders \u2013 December 22, 2026",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNVF2c3A2ckFhY25JUE1RZWxwOU1CNVdNN2pzME52S0xzS1pfWENNSXVVUV9nazdqUmZ0Um9IendybmNQRV9nMFlKbDdiOHVNcVBXQkc2NGNGWmYtT1k5akVrQzdKWWNSWXY1LTlOaFVzQ3lJcmhNWk53NGJ5SnUzLWR2MFJZY3VqX1diWmtB?oc=5",
-     "source": "BVM Sports",
-     "published": "2026-12-23T09:26:53+00:00"
     }
    ]
   },
   {
    "label": "Spurs",
    "items": [
+    {
+     "title": "The art of losing? Psychology behind Victor Wembanyama\u2019s pursuit of winning",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY3M2VHg2RUJOUWpMcWJfQ1dEN25sRUhtOEVxY3M3c1VTQVAwRkF3SktXZFA3OHVQWDVXUWdZNWZlZm01STVZdHhtdHE5dEhsakdpeUU1aU9CQ2p6U1hTN0NQaTRYVGNneGZDbXQ5SDhhYUx5akpmYnRUUnpleWpFY2RBbnRGaWVtZmpSeG50Y3ExM2J1RE5yNnV0S2t2UVQ0WnNF?oc=5",
+     "source": "The New York Times",
+     "published": "2026-12-23T10:32:14+00:00"
+    },
     {
      "title": "Spurs vs Nets Game Overview, Stats, Injuries, Records - NBA Game on December 23, 2026",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55SDFBOVpuVmNuWlA3bk5CMUt2UlVBZHAtbGJkaGhEM014aEhnb3FCYWxOYmd1Z1pfQjhMTGhhalhCWXV5QWx0REp0YmVyR09MbjB6MlN1d3dCVFNzbGlYWTA4b0czdVl4d0E?oc=5",
@@ -117,18 +123,18 @@
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNW4tbFdnSlpJeWI5YXhBM2kyODV1a1MzTzkyZGZrejJVeEs1RVJUMVJrOUpKc1RFQmNUT0xTWE00cm1FSC1LM1BMTVdQMi1mdTZQV0VRRlpvdDBiSnF5Nkw3NXYwODB1TkFlQTcwMXV1ekZkS1E3clFzd09sNWVyUHU5b202Umh2VUNibWVKbk54LUVWODc3czdTUVdZQlM0UmJkUXM0MTRudw?oc=5",
      "source": "Pounding The Rock",
      "published": "2026-12-23T08:00:00+00:00"
-    },
-    {
-     "title": "Bogoljub Markovic vs San Antonio Spurs: stats and game log",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRnA2cTAtN2dTOVpScEdKMnd6dzdqT0ZpQ1BZd2w5ZUtZZVgzZXRVdmpfM0pTRmttb1FYS01SZ1g2cmFEM2lGT3hTbGZGZWtYRVNkY29nSTBnZ1VDcHUtcnd3TWdDVGNaWm1DQ2R5bWx6bVAybGJvTlQwQjFwR0JlTEV3eHJaZnFpb0laOTljSWdWWkQ3Y2VZUWVqSQ?oc=5",
-     "source": "BasketNews.com",
-     "published": "2026-12-23T05:39:11+00:00"
     }
    ]
   },
   {
    "label": "Cowboys",
    "items": [
+    {
+     "title": "Cowboys snag impressive Georgia prospect in ClutchPoints\u2019 latest mock draft after another disappointing year",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYU5ucl93SmpITTAtUWZMT2xiSkR1Ny1GM05oUFVmbTU1WE1zVzFUYVFpeV9ERUFwTU9VZTMxZ29zNE55c2JmZ0lodmtVaXo4SnJfN042Q1pNaTZCNjFKNWVCSkRSRm9CNlEzbGZZX25QOUtUdjU2R2RMSHFIOE42UVVUVzRXd0RxRXA2dlhQWDI2TjRDQ2F6U3E2YXQ2T3ljNHZZRDlwTlVOWERwX3g2UlRlMl9CVmlCSmE0TkNBM2VHekdwQXRoalJFWlJwUTk3YjlDS1lwRXdwYU9YRjhsVmswcW5mSFhBT2xF?oc=5",
+     "source": "ClutchPoints",
+     "published": "2026-12-23T10:56:20+00:00"
+    },
     {
      "title": "\u201cI\u2019VE HEARD THAT FOR 31 YEARS!\u201d: Skip Bayless Has Had Enough of Jerry Jones as He Demands Cowboys Owner\u2019s Exit Instead of Brian Schottenheimer",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON0NoT0ZJMkl3dFJzOHlpanB3UEppQTFQUkl1NnBKY1BGRERSbURod2stUWlSWk44bTRRTTExSW9KdTdvLXNJS3dVWjVvb1B1WGNyUG1TNGlRUV9kdnlPNnBBcVlSU3RrdEJiQXhISm9wR2I4dGdxaVRyTDBDaUlGRQ?oc=5",
@@ -140,18 +146,18 @@
      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcVY5cWtrd01QV29KdXdVOEw1RDJiWmozdk1saGVaQkRrWFF6ZGhfLUE1UDZrRDFwTDIycjQ2aTVKVGNJNlBMdTgyekFDdGlCMUlaT2pUbWJQcG1tb2RmN3R5YlpoQ0FNd2lIMmxMTXc2alozTGxyQzEwZEZVZ0QyTTRoc2hfWC1ITlBSTVBXNjNiQVpRNWJyWnFwNi0wQ1dxQmljUk1iRHN1a1Z6ZTAwY1JRdWFuemsybzFfekw3cnNzYXhjaDNjYnc4N2M0Z0dG?oc=5",
      "source": "NewsBreak: Local News & Alerts",
      "published": "2026-12-23T06:25:42+00:00"
-    },
-    {
-     "title": "Dallas Cowboys Consider Retired Coach Bruce Arians After Disappointing 2026 Season",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOczBrVWZjQUluZ2ZjM3BDTEpvb2FhdlpSeUM2Yjc2OFRlRVRhM2REVVliSFBYWWN2cE9WcG1QMzVVRnF2QXQ1QXIya0FkTmw1R3IwSzQtc0lTNkVNQnZqX1ExSTR0MklPR0tUZ200UmpRZjAwcF9sbU01VjczVEpSanl0SEhWU1JheGV1aWZaUFlrU0dIQ1Bua0hST21obG5vNk53czUxekNRLTZHelkxZUg0cFRJYUtaSS1fdG55bw?oc=5",
-     "source": "NDTV Sports",
-     "published": "2026-12-23T06:08:01+00:00"
     }
    ]
   },
   {
    "label": "Notre Dame",
    "items": [
+    {
+     "title": "Leadership Will Be Key In Notre Dame's Matchup With Iowa",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVEJqbG5wTFpKM1QtRldSV0dtOFBaR0FlUnhqSGhSZmJYNnF2czk4TFJVRVhhV0VURllyS0ZHUmVMOGxES240QWVEMTJHTE5tcTFoWkJERkNSNXpONkx2dFBxdlpDT1E3SkJmQnVkLVNHT1FvV0xzV3FuTXlUMFZWQmg1aVAtOXF2amtoM05mU1lqQXRLaGMyMlVlek1CY0JNZHc?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-23T10:00:35+00:00"
+    },
     {
      "title": "2026 Postseason Notre Dame Fighting Irish Third Down Pct Stats & Leaders - NCAA College Football Downs Stats",
      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbWpIV3dTQk8zallaUF90U0FJS0dJemxla09lNmJXb0tfT0ZlUEJyRTlDaXZiMllGLWRxZUdDVHFSNG9nTURfZm9POHR2SUo2SnRSUkxHeFBJeW1yb0NjeFVwS1FRNlEtUEdHckdUV0t6Q3ZLM0JBQ2JEVzVGb0tNQXJNcm03aTNGeHk5ZjdqS2k3ZTBTUVBoUjR6TUxFdGlBekd1UzA0TklFSWVjOU4zZHZPOFJ6TVF4bERsWktIZ2hYRXVacEZoQUdVc2E5TEhGRENWQ0I0blNrSzUyZFhVdm5pZ2NUN01fMjBLREhVWDYwOFFV?oc=5",
@@ -163,12 +169,6 @@
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRnlqQmppbU1kNlVyd2M0QmxBZlYyVjZUMkxfdlE0ZzlUdmc1T1luR0l2OHpCX0o1MmNRZXE4NFNtUUc2amxpbkw5MTczRlBVN1hXUkhUbW9FaDlPRUVtSGtxUnNvQjlvTVhqV01kWjh3ZTd2VmJIVzdCMmxpUzktOEZoWHpWZzBHcG5JUnoxYlpLTXdkOXdFbF9BTG9tZk9xZ2w2OG43N2jSAbwBQVVfeXFMTWZlZTlHaVdfZElIWjZNMjBwSEd1R0NSR2RQU01UZHRWVy14YVdFOG85V2tKUmYyOXY1OUsyb2p3ZF91WExHQjVQT01PWTlxYjc0WkZHSkZnNVcxOV9GMGY5cGhYT0pLT3JfdXBmbW1Cd3V0dmJKNG82OFVkdEpNY0x6dlRaWWxpd0hjZkZmNXE2UFBxUDE2Um85RENZeW01V1oybUhaZUFxUE1MT3UxVktJdmlfTXlpMTcySEM?oc=5",
      "source": "KCRG",
      "published": "2026-12-23T06:57:00+00:00"
-    },
-    {
-     "title": "Iowa star goes full Michael Jordan to announce 2027 return before Notre Dame clash",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSV9CUGxHdFpVcjZPVkpvcmk4VEZxSlhxZlJzZm41dEJxS3I1YncwX3RPeDhIc3ZERXY2cjYyX0tmVWx2Y005U0RMS2JFYm0yZzVJLWYyY3hMUHBzbnlycmFUWTFHclNRR25LaU9mNmJITzBIZ2JZNHhGSXNpSy13eG5pQWxLUm42dEZ6djJPaWJVWHU0bTh5Rw?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-23T05:43:00+00:00"
     }
    ]
   },
@@ -176,22 +176,22 @@
    "label": "Golf",
    "items": [
     {
-     "title": "Henrik Stenson suggests a 'big' positive for the PGA Tour which came about because of LIV Golf",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM3lRcHZXUmthUkNqRkpaQ25BejJfcTBiSzNOTV9JOTdJckpaU3BxQ1R2OFRPUXlxMUpTUklzR29mSllRTUQwUmNyaGFpZmVmd1NTQnFZY21ZTmZNclNYSjh5YWxJRGVTYzhQT01la1B5RDhzVzdoOTVoQjlNbFhvWXhkVlhteHlEaWQ2OW42TmlyYmRWOHd4N2NaM2VlZ3lpczFCVEVRTE1qbFNtN012anVnbEs?oc=5",
-     "source": "www.hitc.com",
-     "published": "2026-12-23T10:00:00+00:00"
+     "title": "Tiger Woods given deadline for major PGA Tour commitment to keep career alive",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcU0wOWhtbzktaGdJckxaVXZob19UdnBwQ0RablJpOUVWZzdTMXpvQWRYWklySkE1Tk13RlE0cGdUdmhzaFR1NEt0V1Q1NlgySVF3QUNXX0VUTGtPZVhGSXFHR1lDM3V2MWdNRlp6M3lDOERkcmt0TFllVlhGRnU3NVBCcjJPaG8yNFZiQmlOSzhrdw?oc=5",
+     "source": "talkSPORT",
+     "published": "2026-12-23T10:39:10+00:00"
     },
     {
-     "title": "2027 PGA Tour full-membership fantasy rankings: Nos. 151-200",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVG1idjFER1lZQllIMnZCODJVdkVjVllEeVh6NjNDaXB3eGEtYy1rUXdyVWt4TFh0TjloRU1qN1gyUDRDQUlST0tUZk9EWVZMLXhZYWxtY2ZIOHJpeTBKRERBdG4zckxzZUtZak1PRk40ZHhjd1NGQWo4Vl9OVWhiVnlwU1g5Ymd6RDQxUl9DMjExMHdxdXpzUW9xNUVjOFV1WWloaUROV3luS2RWNkx0S0p3N1NuM2ZESThuTTN1Sld2MzVNWlZ2WkJCTV9mYkpSYnVhX19iR0lkRlhybVlISnNJTG1ocHBLQmE3dw?oc=5",
-     "source": "PGA Tour",
-     "published": "2026-12-23T07:43:25+00:00"
+     "title": "Padraig Harrington sends warning to golf organiser as he admits the sport is changing",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ1dWc2RyeDdfb3ZvUllLVWJuWDFGbE04bmhxdUd5c21qdGFlM2dTakZzSUZxS2FDa1o3UkdNaUxBZ01sZFhKQXlQV0MxZlhRdlZoQTlhY01oVkVxbk50QzJtTXFybUJzVkg0dXVRcXRNZHM5V0xPdUFHeHR6MklUYm92bzBoaWJocmZKQg?oc=5",
+     "source": "Irish Mirror",
+     "published": "2026-12-23T10:38:36+00:00"
     },
     {
-     "title": "2027 PGA Tour full-membership fantasy rankings: Nos. 101-150",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdmg2azQ2b3ZJaWRwSGRHRzRub3A2ZFRHTC1pWWZKUHNSemJqZXNkRHRKOTZQWmUzVTdvOUpYNGtjSmw2bmFKMHk3MXJ2M2U3YlBZd01jLWFmaFh2M3VJOG9UbG51MzFjM1QxV3p5NjRLNHEyaEF1RnppcFhzZElnNGFKaDRNSEhXQ0JBcTNWdHBkZE9QV05mc0VLekpqR1ZjWmlxMERuTFdDUmp5cnJnRUhUZVFmdndwMVkwbnlPb1RnYUw3Z1BmOXdOQ1ZWNzFaNzBBRlBSdklpMkV2Yk1PaWFGazE3bEFoREFKSw?oc=5",
-     "source": "PGA Tour",
-     "published": "2026-12-23T07:43:15+00:00"
+     "title": "Henrik Stenson suggests a \u2018big\u2019 positive for the PGA Tour which came about because of LIV Golf",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObmUzYU1qRlI1eFZhbzVlRWlIOERtRGp5VTZ2WGJjSFp2YU1DbEszMzJMZ0xHME50OXZFVTRaSFdKazZnRjF3UUk4UUdoYjRRcEdZeEd0VkRPVERDV3MyWkJqV0pMX0tyc2RfVUtDNE5sOWxSbFpDaDlMUGgzZ3hLZVJuRmZXR094OVBuQWZLdjBvcWky?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-23T10:30:00+00:00"
     }
    ]
   }
@@ -594,28 +594,28 @@
    "label": "Golf",
    "items": [
     {
-     "title": "Henrik Stenson suggests a 'big' positive for the PGA Tour which came about because of LIV Golf",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM3lRcHZXUmthUkNqRkpaQ25BejJfcTBiSzNOTV9JOTdJckpaU3BxQ1R2OFRPUXlxMUpTUklzR29mSllRTUQwUmNyaGFpZmVmd1NTQnFZY21ZTmZNclNYSjh5YWxJRGVTYzhQT01la1B5RDhzVzdoOTVoQjlNbFhvWXhkVlhteHlEaWQ2OW42TmlyYmRWOHd4N2NaM2VlZ3lpczFCVEVRTE1qbFNtN012anVnbEs?oc=5",
-     "source": "www.hitc.com",
-     "published": "2026-12-23T10:00:00+00:00"
-    },
-    {
-     "title": "Come on Bryson, step up and help the real LIV Golf victims",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNkZET0hfMzFhSVp4eUVLZENGcmdNMXVFUG8xRE10RWFtMGI0LTBuUUpIQ0hxdWVReVNJNWVqNHhzM1VoZjd3RDM1ZzBRc2NPY0U3enc2cnJ3Wm91ZG02NE5oclEzSmZ3ZHBaRnh5LUc5SGkxdXc4N09ZcWRXeTdWRS1XWmt2Q216ZURfWDdfNkxpQ3IyTGZpcktB?oc=5",
-     "source": "The Telegraph",
-     "published": "2026-12-23T09:00:00+00:00"
-    },
-    {
      "title": "WTGL: Yana Wilson secures victory for New York over Motor City in feisty start to finals",
      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMmxNR2dCMVRUcDVESjRmOUdITHk4ZDVLQ0JZd2UzNmgtZGJvbUh4TzNGLUsya1Q5UUNkRlgyMHRzWmkwODdoYlZvN29nSFc4RC1BZ0FWR2JlOGlkdk14dEZ3QzI4NS1BWUJqOEI1dlVLVi1PMnlTU29YWVB6bWV2enlvXzlpZ2tnVEt0eVdRU1VKck5BVTdKRUp4WmYxYkFZWUJkVGRPWmNhUXpaVndQWXY5ektBUVg5bGwwMTVHbXlZckZ6X0tJdlgwdUc?oc=5",
      "source": "Sky Sports",
-     "published": "2026-12-23T08:32:20+00:00"
+     "published": "2026-12-23T10:52:30+00:00"
     },
     {
-     "title": "Clint Eastwood, famed actor, director and Pebble Beach icon, dies at 96",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPemxjOG5tWFhHUVNQVkdjWWdaY1ZxbWxsQ19PWWFOYmVOU1l0OUJuM1YwS0VIVnp3dFVZVHpKb0p4Q2t4eDRnWVdjcXZUeHJDOUtIcmwzdVJWWHU2cWVGOHludllTREttUVVKcEV1d2dFQjZxUndHOXlpQkdlcjNTMFg2SThrMks1Q2dhLUFXeU9JSjRZMTFlUHpMeW9ONThpZFAyeG9ISnNxMU9UaDV3?oc=5",
-     "source": "Golf Channel",
-     "published": "2026-12-23T04:45:55+00:00"
+     "title": "Tiger Woods given deadline for major PGA Tour commitment to keep career alive",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcU0wOWhtbzktaGdJckxaVXZob19UdnBwQ0RablJpOUVWZzdTMXpvQWRYWklySkE1Tk13RlE0cGdUdmhzaFR1NEt0V1Q1NlgySVF3QUNXX0VUTGtPZVhGSXFHR1lDM3V2MWdNRlp6M3lDOERkcmt0TFllVlhGRnU3NVBCcjJPaG8yNFZiQmlOSzhrdw?oc=5",
+     "source": "talkSPORT",
+     "published": "2026-12-23T10:39:10+00:00"
+    },
+    {
+     "title": "Padraig Harrington sends warning to golf organiser as he admits the sport is changing",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ1dWc2RyeDdfb3ZvUllLVWJuWDFGbE04bmhxdUd5c21qdGFlM2dTakZzSUZxS2FDa1o3UkdNaUxBZ01sZFhKQXlQV0MxZlhRdlZoQTlhY01oVkVxbk50QzJtTXFybUJzVkg0dXVRcXRNZHM5V0xPdUFHeHR6MklUYm92bzBoaWJocmZKQg?oc=5",
+     "source": "Irish Mirror",
+     "published": "2026-12-23T10:38:36+00:00"
+    },
+    {
+     "title": "Henrik Stenson suggests a \u2018big\u2019 positive for the PGA Tour which came about because of LIV Golf",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObmUzYU1qRlI1eFZhbzVlRWlIOERtRGp5VTZ2WGJjSFp2YU1DbEszMzJMZ0xHME50OXZFVTRaSFdKazZnRjF3UUk4UUdoYjRRcEdZeEd0VkRPVERDV3MyWkJqV0pMX0tyc2RfVUtDNE5sOWxSbFpDaDlMUGgzZ3hLZVJuRmZXR094OVBuQWZLdjBvcWky?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-23T10:30:00+00:00"
     }
    ]
   },
@@ -642,9 +642,9 @@
     },
     {
      "title": "Haotong Li becomes internet's favorite golfer with Optum Golf Games antics",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYWppcGlTSUo5RG5ubEpiRlZ6V3RPZ2g4WjFvTWlkUmtMYnV5czY0Q2tBTzJnT25PMjEwcjJpeFJxenU2c1BMTjRNQjVFM3JjVElGNUlmTE9YZmhFaXpFVnFRNmhzT3BMLXlUdzJ4SXBhZjEwQ0xqaEZZMGhoMWItejFmeVhhMlN4OWtmUzlTQWxMbERKQy1rUTdjcGtLX1VoR1BfaXpUb2d0MjdCZjBEd0pJOGFpVGdDdFNUSEM2cnNGNXNqTl9wNnh1cm9HWWUtNlE?oc=5",
-     "source": "NewsBreak: Local News & Alerts",
-     "published": "2026-12-17T11:21:28+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX1hINmlId2taNDZpMnRfemhxUFNKQnBlMHhDZEQ2YzRIQUgyeWcyb3hQZG1ZdGZUZW10bmhuYzNyNGNLNmNFOEJxU0RzZnU0dnZsS2FENWdWSWx2WTgxRk5qZWY1eDVyMVZHLXBfOXlHN1UyRzdDeG5kd1Q3a253U0lNTWRiMU5o?oc=5",
+     "source": "AOL.com",
+     "published": "2026-12-17T10:21:01+00:00"
     }
    ]
   }
@@ -743,9 +743,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 47213.46,
-   "change": -770.0595312500009,
-   "change_pct": -1.6048417014272742,
+   "price": 47196.58,
+   "change": -786.9395312499983,
+   "change_pct": -1.6400204464732768,
    "currency": "USD",
    "spark": [
     58867.9922,
@@ -769,15 +769,15 @@
     46406.3281,
     44984.3203,
     47983.5195,
-    47213.4609
+    47196.5781
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1517.03,
-   "change": -27.980253906250027,
-   "change_pct": -1.8110076509529658,
+   "price": 1515.98,
+   "change": -29.030253906249982,
+   "change_pct": -1.8789683649576294,
    "currency": "USD",
    "spark": [
     1645.0164,
@@ -801,15 +801,15 @@
     1540.1575,
     1485.674,
     1545.0103,
-    1517.03
+    1515.98
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7708,
-   "change": -0.008617991638183553,
-   "change_pct": -1.1056957538368117,
+   "price": 0.7668,
+   "change": -0.012617991638183557,
+   "change_pct": -1.6188992008848828,
    "currency": "USD",
    "spark": [
     0.9261,
@@ -833,15 +833,15 @@
     0.7776,
     0.7538,
     0.7794,
-    0.7708
+    0.7668
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 59.05,
-   "change": -1.3572875976562528,
-   "change_pct": -2.24689379648444,
+   "price": 58.88,
+   "change": -1.5272875976562474,
+   "change_pct": -2.5283167948688114,
    "currency": "USD",
    "spark": [
     70.4426,
@@ -865,7 +865,7 @@
     59.4429,
     58.0067,
     60.4073,
-    59.05
+    58.88
    ]
   }
  ]
