@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-24T19:11:49+00:00",
+ "generated": "2026-12-24T19:56:03+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-24T19:11:49+00:00",
+  "updated": "2026-12-24T19:56:03+00:00",
   "state": {
    "regular": 2.9441,
    "midgrade": 3.4771,
@@ -65,28 +65,34 @@
    "label": "San Antonio",
    "items": [
     {
-     "title": "SAPD officer treated after North Side crash",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTElRaUI2bV9mUVRjSFQ4SGM4YmtvZlZWQzVYTEprbll1eFYzU21XRlNtSkhZWXFYTkpUcWZKd0tlMzR2cGpOZFdYQXVzQWRoOWlMdHRDdDg0aE5heUk5NHRYSld1ZzE5U3FKejBoSkp2Z3hmdE9Sdll5VWFJVXZyVDI0ZU5sbTlMMUdqRjBxZzVCRnBoNUhMVGl3ajNXNXJmS0lEOGcwRUdwRmVPNmx0a2k4el9XTlVOSWJFVFlxN3lYQ0YyN2wwMlMta2Y?oc=5",
+     "title": "Tesla delivers first Cybercab to an external customer",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcEt0Y1publJPZGFzNG1TdDk2dzloeExsZXB0b09FeWN3V08zbHlIaFE4ZEsxNnJaWDBVR3JpeWVtcGxLbzNrRlA0YmJLOEJDbGtVcU5ReXRfdDBLTHZjV0ZneGltVU84SGtpR012YnMwOGFjWFFhQk8zZ2kwT09SUVVnVnpJbjJkMkQtWGUtZmxLOFJUNUxIZmJmS2o?oc=5",
      "source": "WOAI",
-     "published": "2026-12-24T18:41:19+00:00"
+     "published": "2026-12-24T19:35:55+00:00"
     },
     {
-     "title": "KENS 5 News at 12:30 PM",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQVF3RFplQ19IUE5tLVltMVZEUm5BYlp4dnBSMHRIRXNhTVBBT082eFRGbjJKSWlCTEdsMlpTWG01QkdMeFJ4RTQ5b1pGSkM3dFpZcWE5OGZYdThuaHdZOUQ2UDBfSGZKV2VIVVFlcHoteEsxYVNSTUZ5RmtRY2lVVTRXUDYyYWVsQ2xOOURFbjF5V0VpLWxnOGZsUF9jTnVqci1LWjdralYyODRP?oc=5",
-     "source": "kens5.com",
-     "published": "2026-12-24T18:33:39+00:00"
+     "title": "Celebrity sightings top San Antonio's entertainment news of 2026",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVUNGa0tBLUY1RHJTTUtfTGNuOUpad1NIVjVoYXl3SlQwWU16OTNHMWtYb3pST0pwRW5WdlR1bW9fb0hLMjdnai1EY3JlRnNQSjdRSmxyRFZ6VWMtdkVvaU9NeDZpVDFIaHUxeXJWYjU1WEFSTDItTk5aRllYcjNsOElYckRjTTRqTlNOUw?oc=5",
+     "source": "CultureMap San Antonio",
+     "published": "2026-12-24T19:32:53+00:00"
     },
     {
-     "title": "Chinese hot pot restaurant brings Sichuan flavors to San Antonio",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZzF3bFBIN0E1UWVCUkhkaS1zV0NXZWJsNWo4alBNMEJsZi1fSGVkd3NhaENrVlJCMFVrWGNOekl5MHE3cVNlSHJ0YmlsUDFzcktnQXRBckRzR3J3WEpJRUYxVVVIbERiSjlYczNMMm1aejhxRmFKSEhyc1RZTWlURGRWRnh1TjZBNWhKTg?oc=5",
+     "title": "Lotto ticket bought at gas station worth $25M after Wednesday's drawing",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeU9iY0tfRWdLc2J5aGp3bjBNMGhJdnRqYVZGUl8zS0Z1X2xSNHFHNnhORm9PYnNKNzlHYnBJWHJ2MkhGQThGYTJGOXlDMkR4Qm5kRFljQWlRZExQdnlXbW1rVHluM2NBM1RRX0ZLYlRITmxTeFljckVyYTBpMXE5akFGZ0ZueUpXc0V6QzlzV0hxR0V3aWg4d2pn?oc=5",
      "source": "MySA",
-     "published": "2026-12-24T18:12:17+00:00"
+     "published": "2026-12-24T19:27:05+00:00"
     }
    ]
   },
   {
    "label": "Bruins",
    "items": [
+    {
+     "title": "Devils\u2019 Power Play Has Wasted Opportunities to Salvage Crucial Points",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX0dUdE9jVXNDUjlValR4dW0wS2d5VTFpRFZSa29wLVpKVzI2UlA5UGszUDVpWnhJM0p2ckRsZm9qR3pCRVVsUVIzdUJlSllCQVYya3g1dXRfelhnNGxJRlRodEtOdTJnVFNzYTI1U3BHR2NBMDFUQVpSLUZkTll5MEd6SXRzczlvVTU1RWJ4LWdieEpLcGc?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-24T18:49:59+00:00"
+    },
     {
      "title": "Defense still top concern for Bruins near halfway mark",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZXhUX0FRMklaRkNzcm1SYWNxd1gyeGtVaEF6OW1oRUd6dHY3MDAtTnJXcTF6U3RmeGt6VW9kQkEzOGpfN0JOTVRvbEZTQUFLQVB1MVlLY3IwcXo4NWZJSUozZ2FhYmpPRUVlSUNRZ25lQ3Flb0E0dGNGWmlaY1FtQ2tjVWtyZw?oc=5",
@@ -98,18 +104,18 @@
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS1BFSEludDRzbkV5VkVKbmZOcVpuQ2FXVTJBTXUxQjR4Tk9qWDFqM3ZmdDFRZlBRYWtFcW1mVjNKOU1zbzdKcnRSRGt6RkFsaFpUZzJDbEp2ZW5YNVBiVG5OZGl6by1SX1ZEUUVMbnJpWkp3eExYd2g2M2R1aWZzdko4TWY4OE9oOEE?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-24T17:53:49+00:00"
-    },
-    {
-     "title": "Watch NHL Mini: Boston Bruins vs New York Islanders",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVk82WlpzMEJhUjNSd2pFQU9iQTlmTFVScDQzSmtOeXZOaENQUmFQbXgtbGNNakQtWEtKdnFIbEp6TmJwMHdZSllvQ2dqZDQ3TjVNRVpDNGI5R295b3F1aDA4RkhEXzNvbEZSRHpWRENqcFRpa25QU09XNFVSNzU1NF9pSmg2WE5iY1Bn?oc=5",
-     "source": "Disney+",
-     "published": "2026-12-24T17:46:10+00:00"
     }
    ]
   },
   {
    "label": "Spurs",
    "items": [
+    {
+     "title": "What it's Like to Meet Wemby (and for Wemby to Meet You)",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY3M0MzNYcnZaT3JkbFEyaHBZS2JOZy03Yk1qSjlsUURaeXQ2dHZBY2VDZmRQTmt1ajRtazE1YURlc3lDcGltckFWeWZuWDV4Z2FibWU2UHhHZjFoWHFNR3k1UFlFTkM0V3NWSEQ3cUsxbHkxQzJtRDRDMG5WNkxNbDV1RnYxM0xzMkk4V2FsQk04dw?oc=5",
+     "source": "Sports Illustrated",
+     "published": "2026-12-24T19:52:06+00:00"
+    },
     {
      "title": "NBA on Christmas Preview: Knicks-Spurs Finals Rematch Leads Packed Slate",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9aS2k1M2o2ZGFOTzkwVTBBdWZfbWRSXy00ZE1VdE0wRTlQQndlQVN5cUpVZmFyUjF0ZkdWVkhCaVpMSVYxenBucnpCUGRoZEJxV0dlV0VSQ013eTdpQ3NlbV9GVnVlUkRVZFExa1Jac0Q0OGtMTTFNd014UDhpQQ?oc=5",
@@ -121,12 +127,6 @@
      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVG50dm5ZT3c2eEZkYjF2NUkwZVhuRXN2cmJOTF9HOWdRRlI1MEtGdUxkWmtRT0xqLW1lTWpFZWdGc05zcU1FYk1zUGdueGhtYlJnVTRPdE15aUk1SmIyU3o0YzNWMWhoalJQVFlzLU1nck0wWENiTDhWZHVGc2RNNGtWQmJMeVZRRmxWOVgyU3NRZHZDOHc0WGFDTmNQeS11VXBKUkFnbUZvUHdtOE94U192MFFHazNjRTFjUk1rR0xFXzlvTDg1cDJlc3JiVDA?oc=5",
      "source": "ClutchPoints",
      "published": "2026-12-24T18:38:46+00:00"
-    },
-    {
-     "title": "DeMar DeRozan Takes Drastic Step Amid Nuggets Trade Rumors",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQTdLS3VpR2huUllDSDdudGNDLVoyOWh4djRoOTJ4WHpZNWZUMzZOZkN5SkVUQTJYLUZkS0VsYUY2TUR5eUoweWpla0l3Nndvbm1YSFR3OWJLVG1lcW1lLWFfS0s1VVQ2djlQdm1jYTZtZFg1MFJ3NG56N040S3lPbDVnb3pVWGxGZTBqNG9R?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-24T18:17:21+00:00"
     }
    ]
   },
@@ -134,22 +134,22 @@
    "label": "Cowboys",
    "items": [
     {
-     "title": "Source: Belichick Would Consider Dallas If Cowboys Called",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVW9wT2E1di1aOHVrOWgyeXYyVXFaWS1zOXZrQkZsbGxtNnRDMkhEUF95MHVrRWR3NktLLXN3eE9kNUtTb3JmWVFLdUJvVmxfY0oweXlaNUVja2xQSDNmMzN0UDRWWFJ6bHU0T29XNU02UUU1WGh3V3kzOHh3ekF0WDVfRndDd2lGYzY0VjNrTkNQandNTHc?oc=5",
+     "title": "\u2018You Should Run The Ball In\u2019: Klayton Adams Details Dallas Cowboys\u2019 Red-Zone Recipe Against Jacksonville Jaguars",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWnkydFVNVEotWHgxQm13Q3hpRGt5ZTVJMUZqeDB2MUtuV0MyNl9uVFEwZ0NPRUIzY0dOalQ2eTVsWlkyLXNrc3VYUlpaWWFCbTIxUjB0UzJkalVJYzVFZlNCdjZsQ3NyeFlFM3RtN3dkeENJMGd4U3d0UjF6emZ0bjlUb05IUWpJUi1Z?oc=5",
      "source": "dallassportsjournal.com",
-     "published": "2026-12-24T19:07:10+00:00"
+     "published": "2026-12-24T19:52:21+00:00"
     },
     {
-     "title": "Liam Coen Explains Why Lamb, Pickens Are Hard To Double",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSUFtLUVCenA2YTJaT04welJFNlpiWEwtS0NCOFVlc3dpQXN0cDdyTDdNWDVvZUlYaTg2bUZjeC1HdTEzUzNPLUQ3MS11ZUVyRERNa09CUmJqOEJLMUE0RkFPd0tSNjZWbGJkRlRGbGw3Z0RLZzhlbkl0M2FURlBHV3dlM3N5Sk8tZ0RJR1hn?oc=5",
+     "title": "\u2018It\u2019s Layered\u2019: Christian Parker Explains Dallas Cowboys\u2019 Run Defense Gap Between Practice And Games",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN21sanhLRGpHU0xLZ1FBQ2JEeWJIOUxLckRLUE1GUTJrNk4zWmM0UFgtR21ZRTNPeHlZVExDTEhUMUhJcWppYWZHemNTaE5Pb3p1ZGltd3VrdlZhbWFoYk5wZGd5Y1IyUTlUT2tCMWxzWm92bVVsZWhuekJnemhxa2RVZTV6Q3pzLXUzRw?oc=5",
      "source": "dallassportsjournal.com",
-     "published": "2026-12-24T19:02:41+00:00"
+     "published": "2026-12-24T19:48:00+00:00"
     },
     {
-     "title": "Jaguars DC Details Dak Prescott\u2019s Control Of Cowboys Offense",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSGxKMWJPU1lYRUN6Qnpjd09oQ2ZBWTRaUXVQLXVvNmFtQ2tmcE9XOTRKbWdNQkp6QWs1Y1ZudEc1d0ZROGwzVDdTNHJKUUxYMUZPTnZmS3E3M3NKRllRWTZGcmNfelkzRlRSVEZUamNJSTdtVzlrLUdLXzBRSi00a2xfT1Nna1BVU2hJeUpodk5yUQ?oc=5",
-     "source": "Dallas Hoops Journal",
-     "published": "2026-12-24T19:02:23+00:00"
+     "title": "Nick Sorensen Sees No Link Between Aubrey Kickoffs, Misses",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU2d1MmIyTlFJeEVrY3lUUm5kVXUwU3BCNktzc0dfaEE1bUZNX0dJTTRXanNGXzdBQXZEYjJneERTM2tLSmplRXp0MDg5Yk9sc01aT014VkMxY0JFdXZ0TFNnZVVlcEJlTWRkNDFCZXRlcXZNS3NGWXM2eFlxdXJrTkFhQ3luc1NYMU5LQQ?oc=5",
+     "source": "dallassportsjournal.com",
+     "published": "2026-12-24T19:47:49+00:00"
     }
    ]
   },
@@ -157,22 +157,22 @@
    "label": "Notre Dame",
    "items": [
     {
+     "title": "Throwback Thursday: When the Notre Dame Celebrated Christmas in Hawaii",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVXRBLUJidXQ0ajBRWlUtVVp2aDhTY2kyVWNHdmtHV0xOLXZsbzJUa0VXdW9KRnU2VjQxRW5oMkhNTHg3bU5YSkVoTThkRjQ5bTJUcmJON1lFNUM4WjRJWGR2eDV0TjY1RWhaTXRhSjZrNUZ6MnJFMnNFdXJ2UnJxczRCTDRBLW5DOXZTOVdqWXZUTWtmQWhQYjJDQXR6dXIzSkpzdllreDJQU0FWbENrakExaWY1ZUVJS0k3NDlqLU5JcG43eU9EZlYzUElXQQ?oc=5",
+     "source": "One Foot Down",
+     "published": "2026-12-24T19:47:21+00:00"
+    },
+    {
+     "title": "Kirk Ferentz Breaks Silence Over CFP Committee Disrespect as Iowa HC Confronts Harsh Playoff Reality: \u201cDidn\u2019t Mean To\u2026\u201d",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTGp0TmtTUlkxRzV2cGtVUVozd1VsN3NjVTR2T1k4Ti1uVGZKS1pwNll0U2JkZnVHMGRfRjJlaVp6SV9JOVFXRzQ2REQ4amNBWWtTYkN5U3l0RTFaaHRmaUNLeExWc2RldEswUy1jNmI4QjZmU1Ixd0JFejItRnBUVlRacGxERUd2U3ZzM0h0Zkw0eTQ0b0dndmw2OEdKLUk?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-24T19:08:53+00:00"
+    },
+    {
      "title": "Everything Notre Dame Defensive Coordinator Chris Ash Said About Facing Iowa in Cotton Bowl",
      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQUkxV2s2Vm83dThXWjNVODVNYmdteWc4LW5XQzFiM2JsaVVyb0VsTDI4cEhVdkhBVGdtdVdWUjZvakZKWnhHT1lLaTRKb05sX0VWTW8xVzRNNXY4UF9lRVdMdXhjRnZpTUdNYm11cWhMV24wRE1KcUVaQ3ozMHVVeVBoWWhHZ3ZCeTF1QVVjVElSclRXSWp6Vl91WVhzZEJvQm8yVTNWRGJaOUxmMTBJMkhIMS1IUFd4cHdiSkJFYTE3TEFXUVhTaVkzMDh0LUJZbmZmT0stZ25nMmtJMkhPdmkxbWNiZ25DZDFMZWZMR1o?oc=5",
      "source": "247Sports",
      "published": "2026-12-24T19:03:27+00:00"
-    },
-    {
-     "title": "Notre Dame Won't Make This Mistake Twice",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQTlSaEtISXVQUlRHU1ZyZ2g3akYtQU1xZGg1YXoweWl3bGNyQ2UzdlZTZkprTFF4dFk0aW1DQ2ZITllJUmVaWWNvMXQ4Z0E5dFdZLTJuYWozcEtaYTBjbzBQVlpBTkpGYzhpTVJGaGpabVZGNnVsOUsxdkk2NFE3bEhCQVNRS24zdnQyemh3?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2026-12-24T19:02:05+00:00"
-    },
-    {
-     "title": "South Bend kindergartner has Notre Dame scores memorized \u2014 and a birthday wish for the playoff",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZjZkS0duVm9JbGZ0ZlBybzQ4X0VacFQwRWNyRFNYQVQySTFaUG0wY0M4eV85ckZqekk3WExNY2NGX1NlNmVWOW9RXzZmYngxakw5S2lHOC11ZEttQ3ViMjI3eGN1TTR6TGY1eVI5emIwOWhjY1pBaEcxbVdJYzNFRjk0cnVRV3hoNHVGYTA2WlVKVUtSNkk1b3hrNVBxQ0VrMWQ1Ui1KTnZocDduYm40eNIBxAFBVV95cUxNTWdQT1c4b2hBaVZKQ1NxTmlZZ1FPZWtpc1lxRkExTTRveHRtUmdXdXBpaUxhNGJESnBncjJpYkgtVlVyOVlBR2R2OTJwZjJxaWZrbHplZExrVjI3OU9lMzdlN0tXSzZMMUVuRHd1dWxwUzdFY3kzWEQ3V0xEcXFEb1NIS08wMU0zOVo0Q093bzhhanhyTnJaRVNST1ZyNWdlNlp5UU9EYTFrQzFIWWpkV2U2R3VKcWdtclFydWJBa21JaE81?oc=5",
-     "source": "WNDU",
-     "published": "2026-12-24T18:17:00+00:00"
     }
    ]
   },
@@ -239,6 +239,12 @@
    "label": "Collectibles",
    "items": [
     {
+     "title": "INART Reveals The Matrix Reloaded Trinity 1/6 Scale Collectible Figure",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50dGtNMkJlRG5uUGFSTUxxWDBwbVlvLVE0TXBlT2NWalB0OGZHRWotNFZfVFFXaWpkQVN4TzY2UUpOSnRSVEdqM2ZXRE9vV3Jw?oc=5",
+     "source": "\u73a9\u5177\u4eba TOY PEOPLE",
+     "published": "2026-12-24T19:25:33+00:00"
+    },
+    {
      "title": "Jada Toys Brings Mega Man's Loyal Robot Dog Rush to 1:12 Format",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNGN2dy1mR1VlRlNjdWdnNmEzY3lMVHZkczg4UzVTSW9pSW1TVV9XMzljZGhPQmhNT1BVUXdpbFlGemZYVkhKVURXcWRna0VIU2VZc21FYWZ1ZllaSC1mbU9NSXpLT2pkZDRiMGJadW5UdUVrZUNoYktLYjFGSlZkTWNnUHlJWm8tMFhRVEJwX09kaDBzLWl3Z0R6MEtyRmV5TXc?oc=5",
      "source": "Bleeding Cool News",
@@ -249,12 +255,6 @@
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc3l6OENfak04cEk1WFctR1NCZTZaeEx2T3h2V2NkRm1iOG9qc0c0RGlYaDgzV01NU1cwTFFrSl9HaW1fTnRQNm1SaUZ1VE9Rb1RZbnAxZ01qclNyWnAxcURHR0gzR01haUJ0MW5qVm1aY1poMTZkSGVxeTZrNlF2NnNKSkd6MWFjblROYlpobElkVUYwWGlZbWxWaUZwMEdhR1RKQWRncmg?oc=5",
      "source": "Bleeding Cool News",
      "published": "2026-12-24T17:22:08+00:00"
-    },
-    {
-     "title": "Jada Toys Debuts New Street Fighter Alpha 3 Chun-Li 1:12 Figure",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbkZYVGd5SGFGSE16ZHI2dTNtN0VQeUZHYVB3YlR2RzdnWFR4UU9LY00zRkxjbUpxZTFHb0MteGJKTEc4NmFTX0tXQTl3MF9IMWZLRERyOU9rMTZEaF9Iejg3U0VTVnRQaEJKWk94eks5TDFKUWZvRDhBUlozUUMzR3B5N3REMGFkSkpJaW1xQmZiNG9SdFBxVjZscGFlT3pBc3NV?oc=5",
-     "source": "Bleeding Cool News",
-     "published": "2026-12-24T16:23:08+00:00"
     }
    ]
   }
@@ -645,10 +645,10 @@
      "published": "2026-12-17T12:56:40+00:00"
     },
     {
-     "title": "Rory McIlroy almost made incredible hole-in-one with putter",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmg4WWNNSUs0VDNiZHE2TXFKZVBad2hMMGVfY25lUXBRaG1nODhwOGM3S0FqQWRHVWtDWUQ0eUJPX3d6LVlzVTFPektUcHo1MFpyS2EwVXNlbnVhNTJwdV93ZjM4aU8yNHQ3cXQ5Q3hMYzN5a1NTNzdHekN0MDR5VGxpaS1DVHYxY1lGV1NObUdWYTg?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-17T12:51:53+00:00"
+     "title": "Haotong Li becomes internet's favorite golfer with Optum Golf Games antics",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX1hINmlId2taNDZpMnRfemhxUFNKQnBlMHhDZEQ2YzRIQUgyeWcyb3hQZG1ZdGZUZW10bmhuYzNyNGNLNmNFOEJxU0RzZnU0dnZsS2FENWdWSWx2WTgxRk5qZWY1eDVyMVZHLXBfOXlHN1UyRzdDeG5kd1Q3a253U0lNTWRiMU5o?oc=5",
+     "source": "AOL.com",
+     "published": "2026-12-17T10:21:01+00:00"
     }
    ]
   }
@@ -750,9 +750,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 48378.78,
-   "change": 1379.9948437499988,
-   "change_pct": 2.936235137061802,
+   "price": 48356.25,
+   "change": 1357.46484375,
+   "change_pct": 2.8882977277753774,
    "currency": "USD",
    "spark": [
     52760.8906,
@@ -776,15 +776,15 @@
     44984.3203,
     47983.5195,
     46998.7852,
-    48378.7812
+    48356.25
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1536.96,
-   "change": 12.847817382812536,
-   "change_pct": 0.8429705850622108,
+   "price": 1533.19,
+   "change": 9.077817382812555,
+   "change_pct": 0.5956134650944285,
    "currency": "USD",
    "spark": [
     1610.955,
@@ -808,15 +808,15 @@
     1485.674,
     1545.0103,
     1524.1122,
-    1536.96
+    1533.1899
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.8001,
-   "change": 0.02552500495910648,
-   "change_pct": 3.2953561788757315,
+   "price": 0.7965,
+   "change": 0.02192500495910643,
+   "change_pct": 2.8305851724465887,
    "currency": "USD",
    "spark": [
     0.8507,
@@ -840,15 +840,15 @@
     0.7538,
     0.7794,
     0.7746,
-    0.8001
+    0.7965
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 59.89,
-   "change": 0.7449232482910162,
-   "change_pct": 1.2594847943442593,
+   "price": 59.8,
+   "change": 0.6549232482910128,
+   "change_pct": 1.1073165921153174,
    "currency": "USD",
    "spark": [
     68.7946,
@@ -872,7 +872,7 @@
     58.0067,
     60.4073,
     59.1451,
-    59.89
+    59.8
    ]
   }
  ]
