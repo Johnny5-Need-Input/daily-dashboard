@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-24T05:25:12+00:00",
+ "generated": "2026-12-24T06:21:22+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-24T05:25:12+00:00",
+  "updated": "2026-12-24T06:21:22+00:00",
   "state": {
    "regular": 2.9567,
    "midgrade": 3.4949,
@@ -19,9 +19,9 @@
    "week_ago_regular": 2.9692
   },
   "history": {
-   "days": 7,
-   "avg_30": 2.942,
-   "avg_7": 2.942,
+   "days": 8,
+   "avg_30": 2.95,
+   "avg_7": 2.949,
    "min": 2.881,
    "max": 3.01,
    "series": [
@@ -52,6 +52,10 @@
     {
      "d": "2026-12-23",
      "v": 3.01
+    },
+    {
+     "d": "2026-12-24",
+     "v": 3.01
     }
    ]
   }
@@ -61,22 +65,22 @@
    "label": "San Antonio",
    "items": [
     {
-     "title": "San Antonio among 15 US cities recognized globally for climate leadership, environmental action",
-     "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPdDlwMV85ZjZlU1pMaHBvdlZwRkhZcVpSTUVLT1lKd0FCb3NtSl9ndVZsTEtxOXo1M09HZWMzdmktU1I5R1FaTnRUWjBtUTFmTzBkdnV4Vi1ndzhTelZ2VmNYY1pzZDQ5cHVESjVleWZrWXlHckZOX0J3TUNMWnpmS2NtSGRXYUstcGxNb25DWDlCZEZtQ1QtV2tnNXhfQVhFR3RrN0lpellBMnBhUlFuNEJjcWQ2a3FzcW14OVJhaXY0WG5xSm9KVXRRalM0N0tRSllWZlQySm5wUlZPSi1tMkxoUnpSTlNYdmFnOWRCX1A1Uk91dlFLVWZqMGcydW4xaDloMHFhQzN0YnhxRF9DQ1FNOGdWTTdNaVE?oc=5",
-     "source": "kens5.com",
-     "published": "2026-12-24T04:48:32+00:00"
+     "title": "Viral video blasts San Antonio Zoo\u2019s \u2018ultra-exclusive\u2019 pricing of The Ralston venue",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY3p3akNrR2EyYTkzaWxIRG55bjBJb1BiVkM1Rk9faDIwRVF3Rk9JSUd1ci1XZHpGdXlmZ3NOMlYzQU5BX0RqdXo4d3BPaGRGLUJHNmpEU0Fxa0thZlFtbDBKeTVXNUMtVUxxempqU2NmNkNjWk1JdDhvREdPN044N2s3Y0YwOUxrUXl6VkhJbVc0YjhtU0pMWUk2anBKNmpZRnNZUjZBMzk0QzdZQUdTQ2syaHktdGUxcFp2alRoY2hOdw?oc=5",
+     "source": "KSAT",
+     "published": "2026-12-24T06:15:27+00:00"
     },
     {
-     "title": "Spurs Fight Off Sluggish Start To Sink Nets 94-90",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcjVwWWxyTDJNSVFpU0NBaEFRZGdfMl9RY0ZibVhwVnVVbjBoQlZuLWdmZzNHN3dxbGttUll4RDY2VVF6MWJNUzNRcXAyQWFjZWZHTGVGVF9zU21WY2Y4QWJNUEZiVWRITVVNNnhkdTlmNUJ0VFFhWVNUOWZwVzhXX2daSk5LcGV4T3pIRlhETGZlS1VmaVFoMnFMU2pzczNDNFdPNHpLTnRRTnVUUkcyZ3lCUHhNT2ZadEdEaUhWZGUwbnln?oc=5",
-     "source": "News Radio 1200 WOAI",
-     "published": "2026-12-24T04:42:00+00:00"
+     "title": "U.S. measles cases hit new high as Metro Health launches vaccination push in San Antonio",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOM2ljMXdEUUVkOU42RjJpVlNfb0tyOHFXcjYzMHJEVWs2NU5WWEVTcG1SaF9XMWc3NWstdmJXeDBTUDdxdG5fcVo1Y0VrZS1sNHIweVB4Z2k0a2FfMDRyWkNtc3FyUkJSd0RPYmpjUG4wMWVaa2RXdXR2TVNsbDR6cnV0V05UQ2REMTg1dmcwWWMwa0NxNmhNek9QUWh1cGoxRWxtSEVKLUxtSmJNWlRGd0NPWVVMdGFZVGc4WmVzcFctRFdqdlJQSG9RT0JCcVk?oc=5",
+     "source": "KSAT",
+     "published": "2026-12-24T05:52:36+00:00"
     },
     {
-     "title": "Victor Wembanyama, Post\u2011Game vs Brooklyn Nets | 12/23/26",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYk05UGxqa1NZazRBMzkwRURqRDFoeDhxbXUtaF9zenl6NW0tdk5PRzA3TkpuR3liZkFINzhiQTFfS0FlUThPYW15enNkNkVyOHBRTmJpN0IzOFVJci1MVUFxdFRWYm9LcU4wUkFvQ1BYcDY2Q01TbFQwc1RfUlhYMU9WSHZ0d1ZnblVxa25nVQ?oc=5",
-     "source": "NBA.com",
-     "published": "2026-12-24T04:32:36+00:00"
+     "title": "Christmas Eve travelers can expect heavy rain and snow across the eastern US",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTmcwUUFrZ2YybWlyUHYwTHdnR2F5bTd5bVpRM3dZOE9maVZUbV9KQ3pjU2QzcW1CQTNHX0tjUWNaLU0zMzRGRWFKMko5VDV5aW9vX1VmcWFoOUNGbjgtdzNZMkFhaFloMmxIaWdOTlp4bUY3UUNxcXF2TEFHY2YzWGF1UTJUTV92RUNpZGcycUg2XzE4cW9nSFZaNHktOVJBWGM1bkNYcw?oc=5",
+     "source": "MySA",
+     "published": "2026-12-24T05:26:54+00:00"
     }
    ]
   },
@@ -107,28 +111,34 @@
    "label": "Spurs",
    "items": [
     {
+     "title": "3 takeaways as Wemby leads Spurs over Nets in first of two games in NYC",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMzNiV05LRkNjUURtb01JbXBNRDNHOThMb1p6SWdQUXBaUE5vNjZoU3hZMU9qb2h6VzMxTS0tN18yRVIwY0Z4RVo5ekJxV2VjTTFkb3cwVmNRVW1tbWNyM3ZzT3BIdkdJWFlmZ21tWmNVTG1zQjZBSnpQUEtkb25xREhNUjcwczJYQUduaUhSbmFEOHhPanVVSVVVakRyOXdRRlV1V2VJZWx1bndBS3BpOQ?oc=5",
+     "source": "San Antonio Express-News",
+     "published": "2026-12-24T05:48:45+00:00"
+    },
+    {
+     "title": "Boston Celtics win 10th straight NBA game as San Antonio Spurs roll on",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV0xPaFNybUlEZDNicEpiaXZSVDh0YnpaLVRweFBlLVBnS0NzVnoycmhiUmlrY3VsakthMnRER2hUc3poQldPd2hwSTI1UDlNQ2pvbWJZRHhlYjEtc25sYlphbFY1VFNOYmFuZEdLMEpXblI3ZTl4ZzNJOTY5Sy1HcUpiRV9JVVhCcElLZktqdWZNS1A0NUo0ZnJXdHZjSmpXOGI2VGdhQTkxQ2R0V2NHdGJCYU9mcjA?oc=5",
+     "source": "The Straits Times",
+     "published": "2026-12-24T05:12:00+00:00"
+    },
+    {
      "title": "'Finish the Day': How Spurs Rallied Past Nets Ahead of Christmas Day Showdown",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPckwyQll6cjVwVVNLMTNLc25ORmFJOTRXUk9uRHNHeEZQalZSMVVKTHYwUXE5QUNxVE1NdEpMWVdCalVmYUZzRXpNbGtkR3F2UXNHVW1xUllIUUZXTFQ3SzFEREtZUEVDUzhRRkRfS3dneW5KM1JGbDk1SDIwZXV3MkhGcEJlSnVkNjlRN2JMNk5QU3NVci0xS2JzbGFIQjlWZ3VfaFQ1U1ZvR0hwbFoxQlBRQlFLSUV0REZ2eWRJdXAzMU52MVIyYQ?oc=5",
      "source": "Sports Illustrated",
      "published": "2026-12-24T05:05:27+00:00"
-    },
-    {
-     "title": "The one and only Spurs takeaway that matters after beating the Nets ugly: they won",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzVteTNPRkhRVkJtRmhjT0UyaEZhOWRVNVJDME9hUzJMMGQtdVM0cEVVWDMzNW1sdHpZX28yWW43Z3B4TUxCbnV0alZRYjUxRElVSmhnWEtTdUx1U1hwc0E4OTFIeFJndWFrQkVlV2dlNlpqeUFvNm4ySDl0eFZreTYtOTFEZDF3NzdfUVZxMDRCMU5FUDJMUE1oT0VUcFFzdzl0cw?oc=5",
-     "source": "Air Alamo",
-     "published": "2026-12-24T04:42:00+00:00"
-    },
-    {
-     "title": "Victor Wembanyama, Spurs endure tough start, rally past Nets",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbW9kZVBCc2pHSkNOSnN1eENLOXI3OEFpLTlEYm1BUTRoYVdVMktEejc2WTBfQVZhbldGX0hVX2JsZjQwUC04bTNpbkpkSTNwTUJXaGVCRTVrblVFemdZVXNtRWVxTTVZV2Rnb1RjWUkwX0oyd3QwaVRZSFg2Q2QxbWYteWI4eWhxWFQyYnZlcTh1TmVLTzZOWnJBeHpMa2VKS1NlZnNXWDF3djNZbkw0Q0k1azBOUWVx?oc=5",
-     "source": "Reuters",
-     "published": "2026-12-24T04:32:30+00:00"
     }
    ]
   },
   {
    "label": "Cowboys",
    "items": [
+    {
+     "title": "Even Cowboys\u2019 HC Brian Schottenheimer has no idea what George Pickens\u2019 cryptic posts mean",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYjl1Uk53RXo0WEMxMU5Hck55aXMyWjV0WmhxeFducW1lUG83blp2U0pDS24zQU10YUg0Z1k0WU5La280cm5ONlBrdEhsS0ZXcVNjQzRTeTJpbjRlX0w5Rnh1bktiQmVZYU4xNnZrbkN6OURxNEFJNG52bGFDazhONEcxY1JCX3NGcy1qY0ZFQ01JLTA?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-24T05:45:00+00:00"
+    },
     {
      "title": "Cowboys looking for answers as hobbled Jaguars visit",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd2gwSl9VZnVEc2FXZW5GbTBDZUZaeEJDcDE1M2ZkaUZvNGVQRkVwZVRDRTd3U2lqUzBtcTNmY3BUWm4tQ1V1Um0yeWtPRk1hOG9pTVNrQ2lQR0NmaTVHQlRKMHFNcTktZ0Fobm1wb2sxcUM0TGxKM3U2T3ozdFpDM3JJOWkwelhtelg3YkFkNFRjQmM?oc=5",
@@ -140,12 +150,6 @@
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPV2I2bElSUzB5NG5YVk11SWdRdHM0a3V0VjlyekpJLWE3X3BLS2VtNjdXc0xybnF4aS1OT1VxMzdkT3R4a042QXppTTFweVJzOU02UUFUU0NaTXlaR2F0dW9vMDN5MWFUMng0c3NHRGk4N0hCdXBRZlF4YnU2X0FIbjFFV08wanQ2QU9EN29VTnMwMlR2UkZVRGQwTFp1MUhWa1lKRXFQbUZlZE5fVTlreFdJbGFMMFJ2Y3NRN1hQcWZGLTRybTlDY1pZcDBhaUxDSm1r?oc=5",
      "source": "Cowboys Wire",
      "published": "2026-12-24T03:56:00+00:00"
-    },
-    {
-     "title": "Cowboys\u2019 Brian Schottenheimer Makes Admission on \u2018Real\u2019 Firing Talk",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU2owUmVlZVI2N0NkY3JOamR4TDgtS1E3b050NGVSaVdoVHNXT3BLc2RXN2V1SUdDTTVESXZ0MmZMajJTdGRNN1U0bWYzUmRXUHJORk9JUzNyOHR1UHJOWGlIOU9sLUdrTnNzSUN0eGFlVGVRR3F1Z3k2ZDQxeFVLTGN2cHlUUUZ1ODVRNG9McG5LeHZIZ1VfbTg3dnU5QQ?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-24T03:45:00+00:00"
     }
    ]
   },
@@ -185,7 +189,7 @@
      "title": "Tiger Woods Returns to PGA Tour Next Year Using Special Exemption",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTmt1NldoOEFiM2dwZTRrb19rRno5Uk9DU05aLW45Tld1NHphdEhUSXIyR1U3anREU2FocXpJMUZaSDNOMFJzb3Z3RHVnQWJFY1k5R1hYcm5TNUdlcUNGQks1M1FISFA0MkRBS3V0OFBOUG9jNUtvbHNleDFwdVoxek1zLVg?oc=5",
      "source": "\uc870\uc120\uc77c\ubcf4",
-     "published": "2026-12-24T04:18:45+00:00"
+     "published": "2026-12-24T04:19:00+00:00"
     },
     {
      "title": "Puerto Rico Open 2027: Dates, Tickets and the Grand Reserve Golf Guide, February 18 to 21",
@@ -600,12 +604,6 @@
      "published": "2026-12-24T04:07:32+00:00"
     },
     {
-     "title": "TGL season-opening doubleheader: How to watch Boston Common battle Motor City; Jupiter Links vs. Los Angeles Golf Club",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWGhHQnlUZTNpUmJmVTFOMVFHOEgtM0o2T3RxZ05wTkE0cVVCTl92dUlzY0U3S2FuQ1gtN1JIZjk3N0ZzX2tQU3pvQTZqZmRDNFlvQnhHb2tQUlBIMHdmUHZGRXRMSzVWd2xjcnVCdFR4Q2wyX3RMdlg0RmpwdzZKOUp5S1ZIOUpHVnZQN2FmdF9rZnpqRm54d3M0QUZ6cDlrNWFYOUVPeTBvc3A0SnpfR3EzZ1BQTG9xWVYyS3A0VWZfY0xjaXdCbWNGbDZuVjBvM3R6eHdYQ3piaGRvV1Rpb01TVGYzckJ1aHpzeU5tRV8wQWc?oc=5",
-     "source": "PGA Tour",
-     "published": "2026-12-24T03:15:43+00:00"
-    },
-    {
      "title": "Tiger Woods to use money-list exemption for 2027, hinting at more starts",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLTJjMjdIX3U4R0VQd0VBTDRjVndCd0VHQk5CZThkWEJVM05WZmpiLS1yVWZXekFPcjlwVWVMc0Zjenp6OENRLW9QZlNVRmoxM2RjcjAzR3ZlUk14STdGYTkyRzFoMExMb1JYUGxQWjBqdVZOUXJiQ1pLUTFUWHBNQVFCOXVMNkVjNExJRXBwYw?oc=5",
      "source": "Yahoo Sports",
@@ -616,6 +614,12 @@
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMXFnMFo3UFRjNjYzNEszQ3ZPblBuWnp5LXZwbFVsb1lpYUlsZGhQekg4a0wwaE5DTDR0dy15cWE3ZVJRQUIxOVEwUUE2eVJqTXY4WlZrRDVDeHNJRG5fWlRPblZ6cHFDckVNcnVXNkNiYTg1Y0NQMXE3bVJhRFliWkpwWnBYT2Y5bnhoNWxkaVlOSDVZTFJoNnZKNjg1VmR3UTBOZnJ30gGiAUFVX3lxTFBlVlpCZmZmaXJaUU11ZkxqdlktbjJoMVVSUFFTMXBiWmZGVnlvNjc4SXFkUzFmRG1EVnRsVEp0aUFEeVoxdXg3bHM0V0RyT3drMVBGYmROc3Y5U3h1YXY0a05KV2xJUHZaRHJTRnpiVXVmbE5VRWotRWJLRmkxbV9oRlQ1N1dkWTBQbVZ0TnV1U0xudGNMUWNtSjFzSWhDV0NIQQ?oc=5",
      "source": "Geo Super",
      "published": "2026-12-24T02:30:32+00:00"
+    },
+    {
+     "title": "Tiger Woods uses career earnings exemption to expand PGA Tour options",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NQTdGRFBLLUVrS1F5VXJLVGx6YTlrR2hGR2xyUVZGRU5sN0R3bDhCYzVINFZNTVgwQXhFdnpadFFtbGFUUDlwUnVYODZ4SFhYaGFqTjk0NjhWQkQ1YkJQRmtBejVPNEtFOWMwSnpBRW5vWmtzY0JYLXdDbExoNjDSAZMBQVVfeXFMTzhHenFoSDBuaER1c0NpczlvdTMtbGRQLVZFNHFZcjFJX0RHWC1PZk12NjA4RDN3WkpJVkpZZk9TYmVZYXdSWThpYy1BUE9jdElBa2hIZHM4NWF3Y2o4cHUxZEFSZTJjSmZXcmJpWHVpSmpZbVFpcFNsbjVGNEVudmFMWFZJakttQzZuTGE0LU4tZFg4?oc=5",
+     "source": "Chosunbiz",
+     "published": "2026-12-24T00:43:00+00:00"
     }
    ]
   },
@@ -629,6 +633,12 @@
      "published": "2026-12-17T19:11:31+00:00"
     },
     {
+     "title": "Rory McIlroy hits ridiculous shot with putter from 150 yards at Golf Channel Games",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOazJiQVRudnVGUW1Od0NPQnNxQVJmVVQ0YlNpZk1QQUZzOHhRQVFpT0RkaElzU0poU3N4Q0hTb01OeThsdW54aWFtV1ZjcHhuQ1FPTE1wNF9QYlFsTjFTNEI1OVZad1lSano4M0s1ejItVVUzRW5zWUgtT0pHYUFGaG5Law?oc=5",
+     "source": "AOL.com",
+     "published": "2026-12-17T13:48:28+00:00"
+    },
+    {
      "title": "Rory McIlroy nearly aces Par 3 using his putter with mind-boggling shot during Golf Channel Games",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WTGhsZmJLeFI2MExmS1VnZWZTcmw1MFFyaWJLOUFMUG4xTUI3N1ZCWGxOaXplWVU0eXlZdDVkNHRoenB2YXFMUHVqcWVrTjU3eW9xSW1lMVFQMG9XUUhFZzdkWGxqMC1IYXFQVmUxTTU1MElaQ0NZd05uR2Y?oc=5",
      "source": "AOL.com",
@@ -639,12 +649,6 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX1hINmlId2taNDZpMnRfemhxUFNKQnBlMHhDZEQ2YzRIQUgyeWcyb3hQZG1ZdGZUZW10bmhuYzNyNGNLNmNFOEJxU0RzZnU0dnZsS2FENWdWSWx2WTgxRk5qZWY1eDVyMVZHLXBfOXlHN1UyRzdDeG5kd1Q3a253U0lNTWRiMU5o?oc=5",
      "source": "AOL.com",
      "published": "2026-12-17T10:21:01+00:00"
-    },
-    {
-     "title": "Donald Trump gladhands with Scottie Scheffler before Optum Golf Games at president's club",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYzdZY3BKTlYzU2RWOUUwS0dnTWFoa0VQNW80MFo2LWFSQnEtYlBHWjVBM1EtQXlrQ256Q1RsSFBRazNZem1pb0pEenJXUTRPQzRkTUI1RTdMNXRZeDFKSWtoSks0QUdzbzZDX25RSVVjNEtPc2ZQWUxIYXpfeGRlQUVYYWJzTmJSbnFIWQ?oc=5",
-     "source": "AOL.com",
-     "published": "2026-12-17T02:42:00+00:00"
     }
    ]
   }
@@ -746,9 +750,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 47328.79,
-   "change": -654.7295312499991,
-   "change_pct": -1.3644883444274998,
+   "price": 47905.85,
+   "change": -77.66953125000146,
+   "change_pct": -0.16186709938902666,
    "currency": "USD",
    "spark": [
     58867.9922,
@@ -772,15 +776,15 @@
     46406.3281,
     44984.3203,
     47983.5195,
-    47328.7891
+    47905.8516
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1537.3,
-   "change": -7.7102539062500455,
-   "change_pct": -0.4990422482152599,
+   "price": 1550.07,
+   "change": 5.059746093749936,
+   "change_pct": 0.3274894830605414,
    "currency": "USD",
    "spark": [
     1645.0164,
@@ -804,15 +808,15 @@
     1540.1575,
     1485.674,
     1545.0103,
-    1537.3
+    1550.0699
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7838,
-   "change": 0.0043820083618164585,
-   "change_pct": 0.5622154490694188,
+   "price": 0.7887,
+   "change": 0.009282008361816363,
+   "change_pct": 1.1908896717032929,
    "currency": "USD",
    "spark": [
     0.9261,
@@ -836,15 +840,15 @@
     0.7776,
     0.7538,
     0.7794,
-    0.7838
+    0.7887
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 59.34,
-   "change": -1.0672875976562466,
-   "change_pct": -1.7668192698287226,
+   "price": 59.74,
+   "change": -0.667287597656248,
+   "change_pct": -1.104647508924301,
    "currency": "USD",
    "spark": [
     70.4426,
@@ -868,7 +872,7 @@
     59.4429,
     58.0067,
     60.4073,
-    59.34
+    59.74
    ]
   }
  ]
