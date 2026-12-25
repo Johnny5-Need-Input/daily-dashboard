@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-25T09:21:39+00:00",
+ "generated": "2026-12-25T10:07:37+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-25T09:21:40+00:00",
+  "updated": "2026-12-25T10:07:38+00:00",
   "state": {
    "regular": 2.933,
    "midgrade": 3.4589,
@@ -69,6 +69,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUG9ZRUVVX1o4U3NPN0ExRk0wVDNWd0pDQXAxVWhOSkZZQWZLRnI2dk5WbnYtYmJDT1dGOE5ybkptZDZFa1FUQ3E1TmE0Nk51ckpNUkJHb3ZMYldzX25xZ1NvUXNieEswLVROYmxFVlBObmNNTmhkMUhURVJkTnRDNzV3Nko0bGNJYklUZTRva3d3bjNmTXNFZkM4cEhtWlZRcTF3VWw5TEVVOXlIOUJJ?oc=5",
+     "source": "MySA",
+     "published": "2026-12-25T09:08:21+00:00"
+    },
+    {
      "title": "Viral video helps San Antonio family find SMU tuba player who played for their son",
      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUVM3S0xnODNGYXhNNEpYWnZITnR0RVhQVWdvOHBQQkNiWWNLWFltcFVTa0dtYkJfeUZ0MWY5SUVUMHhtY1Q1OE9iOUR3VXIwRWR6Uml4cmhLbEFia184THUxUzBvVDZ5UTFLdGZYRmhscHhhSDBjMkE5OG52NXJzYnNsY2J2b0o0VzFpMk1RV3NsX2tvOVVBWi0xb1hraUs2VDRXSzh5Zm5neXZXRS1rbkxzYWxpS0RLS2J1SEZCU00ySnFYbGZybzJ5R01Ea2IzTjJ3T2tObTV4MFFsWkdKMDRKMWlPRVRJWVpDQjFxaHBuQnFhSjNuQmsyQ29NWm8?oc=5",
      "source": "WFAA",
@@ -79,12 +85,6 @@
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc0o2dW5wMDNmRUNtZnV0dVZqVG16a0psNUNGWG9rdFhCc0J0STYxQTlVZUNMTXNTRDM4VzlxaVJxT05OVDdnMS02NC1mWUtKX3lmZ20yRVFVRmlJV21KT05Icmx2OW5NaU05dWluNEhlaXl1cmxjNUVFdU9OUUhyOXl5UVNPODE3UHdNNmU2d2ZZaUh3TzRVMmZvMDMyQUVvdGNQMEc3UVpkYXFKQ0xxM0x3UU80RkZ3VXdOMjY0dw?oc=5",
      "source": "KSAT",
      "published": "2026-12-25T05:15:49+00:00"
-    },
-    {
-     "title": "Crash at Loop 410 and Highway 151",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRmMwMUxQb1E1QWRCcEZVeWpGRnI5c0F2NXNsaXVUTmhVWGNic1JFcWtwLVVaeGpXdDNMWnZncjVjcXFyTlBqQnpEREdUNkJ3U1BIODloSElEVHpaNGU1dTZ3OTFUcjhYTzJOd1pfTmgwcS1JRFBTSkt2Q19CU3cySA?oc=5",
-     "source": "KABB",
-     "published": "2026-12-25T04:54:34+00:00"
     }
    ]
   },
@@ -93,27 +93,33 @@
    "items": [
     {
      "title": "Watch Boston Bruins vs New York Islanders",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8xV0hRSzlEbUl3dHRubHhZS3FvZjJfMENHZkFvQlVpS0VmMkE3d1RSM3YzTmVvUVdHQjZqSXVqZXpmdk1ZMWNUTml0RFRyWl9TWnBUaEN1b0JkRE92RU1DWV82d0R1TUJIbHlxN2g2eXJXZjJWSk1LRlpvd18?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLYVE2MUY1QzdLVGh4Mk9sNzZKREE5X2FOSmtDNExaYVhpcDYyS0tuX2NfeGVfNWx0WElLdldpZGhVSXJtU0h1RGJKZ2JZMjMtSm1RZlJlV1dVVFJ1NUxqSmk4enJBZGM5N2dsSzdvdXJDaWxJUTlQWnluU2w?oc=5",
      "source": "Fubo",
-     "published": "2026-12-25T09:14:37+00:00"
+     "published": "2026-12-25T09:38:43+00:00"
     },
     {
-     "title": "Game Preview: Islanders at Bruins",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV0Z5MEp5QXp0aUhVOXZta0o5RjRrUHVGRHBrYnRsaGlQLTl4MmhCSjk0Vks5VmZUalNPVU5uemkwbThpaUhCaEtiM2Foc05YeGkxMHBiTzFoaWxDeDZRbjVfZHIwWVA1OEJTdENqcDZiNHpJQzVVUjdyMVhOOW1zT0ZmaEhPdw?oc=5",
-     "source": "NHL.com",
-     "published": "2026-12-25T05:29:16+00:00"
+     "title": "Bruins bring losing streak into home matchup against the Islanders",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPclc3cy1WcUpPZHZiOG1uYWFzbzBGREV6ME50Mk9sNEZfUnRtZ1ZuVGFDOHpzLVhpSTZQdklDN1pGM2sxZENQaGhjVnpwVUpFcTg0SnAzVmdhXzFNRWdVRk5VOUxzU2lvaXgxSjlPM2hoUUNTUkFUTmlyc1BxWmF2RTFhLW05aEg2QWp4SjZiUllrQWg2bHNGVXRQRGxFMWJXdDRYR0JXaDk?oc=5",
+     "source": "FOX Sports",
+     "published": "2026-12-25T09:10:58+00:00"
     },
     {
-     "title": "Bruins Place Kalle V\u00e4is\u00e4nen On Unconditional Waivers",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZkpETWNBWUdfdjljTF9FMnlvNG5VbGZ4US0tNGVxZE13ZzBSWDF6bjRyeVh1QXhVVzJoeFlQcG54MWQ5TjNqZlVGdHpfTVVvb19RSGVhOVRkR0ViaXN5Nm5QcjlJUXBjVFU5M2w1MlNRd2stOFpvMkVVdnJ4MC02LUtlcm5NMGlfMVpSdl9MdUNtNDF6UFpjMnRGN2lRUQ?oc=5",
-     "source": "Pro Hockey Rumors",
-     "published": "2026-12-25T00:50:48+00:00"
+     "title": "Bruins bring losing streak into home matchup against the Islanders",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdVVvUUhhbWNJNmNqVDU2UEUyN3hueFpRVWptMmV5YURDY3VLQ1prdUZKeFFpTUc5ZnlUTjhJVzduZzNUaXZ2RUQyQllxLXlkV2J2U0lFZTFDeFZ0X21aSHBiaGh0Q2hadDNtTTdpYkhiSFpNOUhZSzdWcGRVRllxSENDY2xUWnFvWThSWE1NQzh0R0V5cGlsV0U5TzU4c0RZQzMtRGJHOEV6VkFWeDMtT2I3NF9SOEZ3QWhkLXQ3X09EM3BxdFJMb3BUNG9HajVOWjNLdWZlSkY4c3Q2VnVhcG42cmlseVNGczQ1Vjd6ZlF1cXgtREl4bkJCd1VxaVBDZDFv?oc=5",
+     "source": "Corsicana Daily Sun",
+     "published": "2026-12-25T09:10:50+00:00"
     }
    ]
   },
   {
    "label": "Spurs",
    "items": [
+    {
+     "title": "NBA Christmas Day bets: Handicapping the five-game slate",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU2NqeExjTGlqeFRJM0ZLY1hfWTF6RERtY1U5UWV6MGx2ZDZDNkNpbVN1bHRNaVVaODM2QU9YeW9pMExCUmMySDljQnlBcmdpbUtHS0VZcWJSS3ZvbmJ0ZVoxdVdzbXJhaXUxSlJGUDZyS09xakZGUU9GbXdMU2NQLXJwbnVWYWdRMlZqa0xTNnVaa3BxX25tdXk0LWFJR2ZFNXZRS2VKT0dTMnM?oc=5",
+     "source": "Las Vegas Sun",
+     "published": "2026-12-25T10:00:00+00:00"
+    },
     {
      "title": "San Antonio Spurs vs New York Knicks Dec 25, 2026 Game Summary",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrRjV6WVgyNGFvMzRrczRsQk1Demo0Wm5QQTE0clNVLXNUWkZSZ1d6SXRBQV9wZnhleXViZDNpbEptemhsS18wTUJTOUVNTTg4YkhHMmZkMGtwdw?oc=5",
@@ -125,12 +131,6 @@
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZkN1Ujlzb1BEWVlsaDF4WGg3YmVZTW5PQUZYcVVnc3ZMM09GQTFjd0FUdWM3aDI4OXBLemVhTUxrRkVFWVFBX3Nxb1lSWmhqeXFRNHoxQVdmQUlPWVh5LVRfc2xScjNvWFVmckZGVlh0eXp2b2VGWEY5UXZQdm85MG1nZ2pLMjUxRzlaU1QtaEs2SDZwaXdrRjROamliSFdGOHo4aWYtMmQzdUM1?oc=5",
      "source": "Pounding The Rock",
      "published": "2026-12-25T08:00:00+00:00"
-    },
-    {
-     "title": "Spurs soaring, Knicks stumbling ahead of NBA Finals rematch on Christmas",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd1p3VU1XZUVzUEduY2k0QkNsSzlWVFFGYVVoR3Y1VUx3azdDc3AtM21oODRZX3VQbXhOeUwxOHgwM0lmRjlrTDBVd3RYNWtjUFdTd0ZrSU9sdEs3dndFZ2NQM2E0LS1FZlRGVWhwcWdBUHNXaU9MUTFNLXFCRTBOZFowZkhWazE4cklWbW5WR09LcmY2QkJlMDVSMG5OWnR3Xzd6MnZBQ3VFYXVGdktZ0gGvAUFVX3lxTE93WndVTVdlRXNQR25jaTRCQ2xLOVZUUUZhVWhHdjVVTHdrN0NzcC0zbWg4NFlfdVBteE55TDE4eDAzSWZGOWtMMFV3dFg1a2NQV1N3RmtJT2x0Szd2d0VnY1AzYTQtLUVmVEZVaHBxZ0FQc1dpT0xRMU0tcUJFME5kWjBmSFZrMThySVZtblZHT0tyZjZCQmUwNVIwbk5adHdfN3oydkFDdUVhdUZ2S1k?oc=5",
-     "source": "Inquirer.net",
-     "published": "2026-12-25T07:44:13+00:00"
     }
    ]
   },
@@ -138,16 +138,16 @@
    "label": "Cowboys",
    "items": [
     {
+     "title": "\u201cThis Is Terrifying To Listen To\u201d: Cowboys Analyst Fears Jerry Jones Could Bring Back Brian Schottenheimer for 2027 After Latest Comments",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ1Z2NkhFX2J4ZUZyLTJlbElGUTd0V2Q4YjVhYWhqbkl3XzlxZ00tSTFRR2YxMVh2c1ZLdWJEcjlIRWhEb3ZZWkJpcGtxSnlILXp1RnZIb05TbzNNX051VFRuY0Y3TGNFbHRQSFlmMW1HYWVRVXVFdTh3X0xZRXdEWndqTk1FX0Q1YUxrQnFwZ2xnRzAyTXRZ?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-25T09:36:29+00:00"
+    },
+    {
      "title": "\u2018Stop Talking,\u2019 \u2018I Will Not Let Jerry Jones Ruin My Christmas\u2019 \u2014 Cowboys Reporters Push Back as Jerry Jones Says He Gets a \u2018Bum Rap\u2019 For Being Cheap",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM3d5ZlFYLWg0a0ZwNFZFWmRNS0RfMzQ5NVBuYUhHRUJUUXlrWlZRNHQ0SjQ5cUl2allTUnVRNVdkOGtYWG9pd2hMM055X196LUhERWVwR2tLbnMwdjJGa2dTdVVsckUzQkg5Ym9UU2R5QU5rYWtET3pyVDFnaVFYS3M4enlmQQ?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-25T08:29:51+00:00"
-    },
-    {
-     "title": "Dallas Cowboys 2026 NFL Regular Season Players Stats",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVHJMMFB1alpCN3VqdGNzRlVNaFhzVFl3UjJsWFlzNjRTWkZab250MDFvM0hENEFiNFVKNkN3SXQ3NzdxTkRNNmVVQnhZal9qS1ZSd1BWMWlLLWxyWVVsdkhfc3pnMWFkeUc0VkxSQVZldV9uc3ZfN0pQQnVYZTdpRldBRUhmeDE1Z0dyZTRZSXZ2ZlRZM2tqVGo1dXAwdHNCa3pxS3dDQWFZVlY5N0NhT2ppUQ?oc=5",
-     "source": "ESPN",
-     "published": "2026-12-25T07:07:51+00:00"
     },
     {
      "title": "Mailbag: Christmas wish list for final 3 games?",
@@ -161,22 +161,22 @@
    "label": "Notre Dame",
    "items": [
     {
-     "title": "Miami vs. Notre Dame: College Football\u2019s Hate-Hate Rivalry",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLWJUeDlROGFLdWpta0JqSEtTT3dtSHJFdHdxTmo4bHRYc3VwbjQzeGN1VjA4UENBNFBYZmRDTjVza0Q4NlA1R053dENVTWg2UEVNLWpRSzliYWpRR0NoYkpuQjJxb19HTDVRaHlINEtKa1hTYUkxaGllTmRsWEVVeHROeFJBQQ?oc=5",
-     "source": "NGSC Sports -",
-     "published": "2026-12-25T07:14:46+00:00"
+     "title": "Irish Breakdown's 2026 Naughty Or Nice List",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWUFSV0YzOUg5YmdWVEhQVzF4eUlLdG5odUxFVEtsSDE1ZXd4ejdycGl1LW9BYXpTcjBTN2RCeVVZR3liREU4WU5RZ2xHM2RVeldhVVk4eUVIMjBXa2duNnBCZG5YUURDY2lvRU9BSTdRNnJFLWxuZ0FVSjYyQVNkMGpXbExYSDhoZjhobU5WOTc3VkpvSkh2MjZ0Nm0?oc=5",
+     "source": "roundtable.io",
+     "published": "2026-12-25T10:01:29+00:00"
+    },
+    {
+     "title": "O\u2019Malley\u2019s Monday Musings",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZnZ6U1IzdnJfVWxEVFNjaDZtMmRidGRTcUk2OUo1b193dWQxNUhyc1RsWXN3ckFORHo5MWE4Y0NRZUFsMzBxRHlPMUY2Z3FLNThLSVhaY1ltdVlvRm9uY3oxMDdQQjE0ank1bG5VR0RZZV9OTkI1VkxjV2Fkc0d4SGtfUlZidlUtTW5iNnd3bjJ0dEhiWHlRWXY4WVJmZTl0RGQ2M09LNVFkZkpkMjZ1aE9pZnNEeHJyVzM3a2hjV090MktOY0M5TFB4UWhweGhJMXVz?oc=5",
+     "source": "247Sports",
+     "published": "2026-12-25T09:30:07+00:00"
     },
     {
      "title": "Cooper Flanagan (TE) Game Logs - Notre Dame",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ISFdaeGtaakd5c3BvMTEtRWZ5SkxGZnVsbDhvbDhHWjAtTTFLdGppWFpORTBRZTRFWUJhQ3J6ajNpM0JjRGlmdTJFSHJqeG84MHhRcnhJUkZKR0xrNnR5Sk5SOUhrNzRvaFBtNFZyMWRFVkhP?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-25T07:03:39+00:00"
-    },
-    {
-     "title": "Notre Dame WR Receives Court Ruling Before CFP",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNVpweERDRGc4SUJGaVVRQVRGZk11U1VUOHlMa0pKWXc2MFZqVUxmX3VvVGJmUDY5YS1reldmRU4yZXB1OVdrU0Etcm1tbjZwaVNYOW5IV2tqWERnNHJrUTh0MnVzTHJVeDhEZHk2WHF0cEJIa05FRGZhM1AwSzNVUUpDc0VCcFhud0IzMnFXdHFuUGZxcG1rRDJn?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-25T05:59:00+00:00"
     }
    ]
   },
@@ -184,22 +184,22 @@
    "label": "Golf",
    "items": [
     {
+     "title": "Scottie Scheffler can soon equal a Rory McIlroy record on the PGA Tour",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZkNFVXNaYTA5WmVoSW9Kc0Jod1RDb29zclBjSkpMUDA2YUlOZy0yR0pNSEZmSDRVVlNDdUhibkhqa2lya09MeVVBZDR0Wnd2djB4M2FOYXNjUEF2LTlaQmhZRXRvaUV5MDFtN3N2R2UwMGQwa2QzOVFubjF3dDljcjBJa0hWeFBLbmg0ZmI0dHFfWlRKcVc2TkpnaGpKejM0OEFCU1lkUHF3OXBpWlE?oc=5",
+     "source": "The Golfing Gazette",
+     "published": "2026-12-25T10:00:00+00:00"
+    },
+    {
+     "title": "TGL season-opening doubleheader: How to watch Boston Common battle Motor City; Jupiter Links vs. Los Angeles Golf Club",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWGhHQnlUZTNpUmJmVTFOMVFHOEgtM0o2T3RxZ05wTkE0cVVCTl92dUlzY0U3S2FuQ1gtN1JIZjk3N0ZzX2tQU3pvQTZqZmRDNFlvQnhHb2tQUlBIMHdmUHZGRXRMSzVWd2xjcnVCdFR4Q2wyX3RMdlg0RmpwdzZKOUp5S1ZIOUpHVnZQN2FmdF9rZnpqRm54d3M0QUZ6cDlrNWFYOUVPeTBvc3A0SnpfR3EzZ1BQTG9xWVYyS3A0VWZfY0xjaXdCbWNGbDZuVjBvM3R6eHdYQ3piaGRvV1Rpb01TVGYzckJ1aHpzeU5tRV8wQWc?oc=5",
+     "source": "PGA Tour",
+     "published": "2026-12-25T09:31:24+00:00"
+    },
+    {
      "title": "Sanford International 2027 Golf Leaderboard - PGA Tour - Past Results",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWmFza0RRNnE2NkVRdlJYTkI1cVBKLWVBeDZoM29taU1PTi1lQTkwMjJaN0pweWx3Tkc3cUJvdUw2TFRheWtVTC12NFZYdkIyc183bU5sZi1BNW02emQzVU91RnZQTGd1Y29JOVpVTHFWdnFNdDRIaWppdGJPRkotUG9VbkFkRTNENUxseHR0Ukh6dk9yUGtpNFUyemlFVFRKeUdzdA?oc=5",
      "source": "PGA Tour",
      "published": "2026-12-25T04:33:57+00:00"
-    },
-    {
-     "title": "Tiger Woods to play on the PGA Tour in 2027",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONm9Ma0F5d3hTOGxiUjVJUk00MXFYNU1udDJ6ZGtId2dzSC0zckdDeUZiZFJsV2twU1YwSlNkMDNWRGtPNC1GNktPUkRZTEJPUTNXRi1EQzJiTV9reXJRakVLemE0RnM0ZU95YjlzbGFUb21LemY2YVpSb3ZQbWxsZnBPVlZ5ZjZIdVpuZVVHOVhiUUpQUUY3dXF3SkhVdm8?oc=5",
-     "source": "Tennis World USA",
-     "published": "2026-12-25T02:01:09+00:00"
-    },
-    {
-     "title": "Tiger Woods' 2025 PGA Tour filing reveals $27.9 million compensation and details of his boardroom role",
-     "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQVUJvQW9jSXF4N1ZUSk1wMG1SS2RwT2ZldHVtdF9hOXpJQUdqVTZmSmxBS29KZjV1czJFWHlGX0RoWVphVnNtMkZ1TTl2bWxfVUNzR2l3OGVURlA0Tm5wZUxUY1Zvd3QtUGo4Rk5KT1ZRNWFrbWJwZ3NBeTNXbEhtUk1HZ0h4bzJIVlBBc2dMbm5QaUdFWmw4UEZ1WEdJVXN1SEoxUHVydUNhNHB2OFlMNEkzeEp6b2hfdzNDVjV0amtXLTV0bW11NDVqR1BKaFktdnhJcXVoN0lZaGd1eHhGbG9XTTBHV1VaRXY2Z1JxanB5SXQyaHJXUlE5YjhqNk9UVUNuMF9iSGJCR09lSEFqN0tFLWs0RjB5TFHSAZ8CQVVfeXFMTnE1UHhfbDhZS2RSTHB1TGdRb2xFcnR2R3RoZ2JYM0ZzNkhvaWp5YU1zNmFqTEszTEs2NVhvbVZxcGtWd2VLdFRnbi14Rkxkb1QzWGM5LXdCNzI0ZW90UUI4V3hvalVxRF9UMWdma0I3NXljVWQ3bUx4emtCcjBaSC16aWt2ZDY4allVNGhvSlVEQWRSdk0zaHZhNko1WXNnRk9hWWZJZ2tZUUZXZ0oyazlzWHo2VUo4S3lkVUlFNFFWRGFoejNfdzJ6ZVQxU3R1NG9CdkdJSU1lQy1hcU5BRE81MDJOejRNWU9pMUhFUzhzbHFSdXM2U3lpMi1IaW5EcDNVak9OYml3R1d2aHg0OHJSX0lveU9fVjdsb1prSGs?oc=5",
-     "source": "The Times of India",
-     "published": "2026-12-24T23:40:00+00:00"
     }
    ]
   }
@@ -608,6 +608,18 @@
    "label": "Golf",
    "items": [
     {
+     "title": "Scottie Scheffler can soon equal a Rory McIlroy record on the PGA Tour",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZkNFVXNaYTA5WmVoSW9Kc0Jod1RDb29zclBjSkpMUDA2YUlOZy0yR0pNSEZmSDRVVlNDdUhibkhqa2lya09MeVVBZDR0Wnd2djB4M2FOYXNjUEF2LTlaQmhZRXRvaUV5MDFtN3N2R2UwMGQwa2QzOVFubjF3dDljcjBJa0hWeFBLbmg0ZmI0dHFfWlRKcVc2TkpnaGpKejM0OEFCU1lkUHF3OXBpWlE?oc=5",
+     "source": "The Golfing Gazette",
+     "published": "2026-12-25T10:00:00+00:00"
+    },
+    {
+     "title": "TGL season-opening doubleheader: How to watch Boston Common battle Motor City; Jupiter Links vs. Los Angeles Golf Club",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWGhHQnlUZTNpUmJmVTFOMVFHOEgtM0o2T3RxZ05wTkE0cVVCTl92dUlzY0U3S2FuQ1gtN1JIZjk3N0ZzX2tQU3pvQTZqZmRDNFlvQnhHb2tQUlBIMHdmUHZGRXRMSzVWd2xjcnVCdFR4Q2wyX3RMdlg0RmpwdzZKOUp5S1ZIOUpHVnZQN2FmdF9rZnpqRm54d3M0QUZ6cDlrNWFYOUVPeTBvc3A0SnpfR3EzZ1BQTG9xWVYyS3A0VWZfY0xjaXdCbWNGbDZuVjBvM3R6eHdYQ3piaGRvV1Rpb01TVGYzckJ1aHpzeU5tRV8wQWc?oc=5",
+     "source": "PGA Tour",
+     "published": "2026-12-25T09:31:24+00:00"
+    },
+    {
      "title": "Sanford International 2027 Golf Leaderboard - PGA Tour - Past Results",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWmFza0RRNnE2NkVRdlJYTkI1cVBKLWVBeDZoM29taU1PTi1lQTkwMjJaN0pweWx3Tkc3cUJvdUw2TFRheWtVTC12NFZYdkIyc183bU5sZi1BNW02emQzVU91RnZQTGd1Y29JOVpVTHFWdnFNdDRIaWppdGJPRkotUG9VbkFkRTNENUxseHR0Ukh6dk9yUGtpNFUyemlFVFRKeUdzdA?oc=5",
      "source": "PGA Tour",
@@ -618,18 +630,6 @@
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONm9Ma0F5d3hTOGxiUjVJUk00MXFYNU1udDJ6ZGtId2dzSC0zckdDeUZiZFJsV2twU1YwSlNkMDNWRGtPNC1GNktPUkRZTEJPUTNXRi1EQzJiTV9reXJRakVLemE0RnM0ZU95YjlzbGFUb21LemY2YVpSb3ZQbWxsZnBPVlZ5ZjZIdVpuZVVHOVhiUUpQUUY3dXF3SkhVdm8?oc=5",
      "source": "Tennis World USA",
      "published": "2026-12-25T02:01:09+00:00"
-    },
-    {
-     "title": "Tiger Woods' 2025 PGA Tour filing reveals $27.9 million compensation and details of his boardroom role",
-     "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQVUJvQW9jSXF4N1ZUSk1wMG1SS2RwT2ZldHVtdF9hOXpJQUdqVTZmSmxBS29KZjV1czJFWHlGX0RoWVphVnNtMkZ1TTl2bWxfVUNzR2l3OGVURlA0Tm5wZUxUY1Zvd3QtUGo4Rk5KT1ZRNWFrbWJwZ3NBeTNXbEhtUk1HZ0h4bzJIVlBBc2dMbm5QaUdFWmw4UEZ1WEdJVXN1SEoxUHVydUNhNHB2OFlMNEkzeEp6b2hfdzNDVjV0amtXLTV0bW11NDVqR1BKaFktdnhJcXVoN0lZaGd1eHhGbG9XTTBHV1VaRXY2Z1JxanB5SXQyaHJXUlE5YjhqNk9UVUNuMF9iSGJCR09lSEFqN0tFLWs0RjB5TFHSAZ8CQVVfeXFMTnE1UHhfbDhZS2RSTHB1TGdRb2xFcnR2R3RoZ2JYM0ZzNkhvaWp5YU1zNmFqTEszTEs2NVhvbVZxcGtWd2VLdFRnbi14Rkxkb1QzWGM5LXdCNzI0ZW90UUI4V3hvalVxRF9UMWdma0I3NXljVWQ3bUx4emtCcjBaSC16aWt2ZDY4allVNGhvSlVEQWRSdk0zaHZhNko1WXNnRk9hWWZJZ2tZUUZXZ0oyazlzWHo2VUo4S3lkVUlFNFFWRGFoejNfdzJ6ZVQxU3R1NG9CdkdJSU1lQy1hcU5BRE81MDJOejRNWU9pMUhFUzhzbHFSdXM2U3lpMi1IaW5EcDNVak9OYml3R1d2aHg0OHJSX0lveU9fVjdsb1prSGs?oc=5",
-     "source": "The Times of India",
-     "published": "2026-12-24T23:40:00+00:00"
-    },
-    {
-     "title": "Best PGA Tour stats of 2026: Scheffler's historic season, record-breaking scoring, a 68-foot putt for the ages",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLUloT0daQm4wTjBRUTltOXV0NEZObkNZX0ZZOXJKaHRaZGpSMm1IbHNhcTd3NllGNmNVYm1aMEtoNHBZeFppbG5WU2w5c1RpRTVlak1IVVV3UHl3RVdURzl6QVk1Y0lwVzluNlpBNmlGZldsTHMtcHVYeFYteDRuWDN5ZExySHdlWVllWlBwYmpHUThpZEhPdXJqTWdiWXdhWWdkTzAwajFGbzJhOW5N?oc=5",
-     "source": "Golfweek",
-     "published": "2026-12-24T22:18:00+00:00"
     }
    ]
   },
@@ -643,12 +643,6 @@
      "published": "2026-12-17T19:11:31+00:00"
     },
     {
-     "title": "Rory McIlroy's driving display brutally laughed at by Scottie Scheffler",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSF9VbzNhQ2VfeUV4T3NVdG85eXh5bndPRGJPeHNEbnVaVTBrS3N4akJJX1JvUjdHanBXZjJGSG9mclFnWlBzTzVqSm82bjNYZDlxeWNTZVZGRUNxSWQ2VWFXSXJZSy1RU252ek00TGRmOVBFSXF4NEFsQVowS3Z5Ry0yMUJlMXA0dkpwcdIBkgFBVV95cUxPSlRseXoyRVFtM1dTeGg2ekhHektFQkIwTnhOdElaWHpGLTVnWjRQaV9RWHVDMThmSWtaU0FSTjA2SklWdnZkNGFGWkdmZDVsR1RwRDNyWm95QzIxZzBGSVFaeGRMV1NCd25iT21aYWNJZlZWSV9xcXRLYzJFWGtSQ0lYV1NpdjB3RXRPRWJsREM3UQ?oc=5",
-     "source": "Irish Star",
-     "published": "2026-12-17T16:20:00+00:00"
-    },
-    {
      "title": "Rory McIlroy nearly aces Par 3 using his putter with mind-boggling shot during Golf Channel Games",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WTGhsZmJLeFI2MExmS1VnZWZTcmw1MFFyaWJLOUFMUG4xTUI3N1ZCWGxOaXplWVU0eXlZdDVkNHRoenB2YXFMUHVqcWVrTjU3eW9xSW1lMVFQMG9XUUhFZzdkWGxqMC1IYXFQVmUxTTU1MElaQ0NZd05uR2Y?oc=5",
      "source": "AOL.com",
@@ -659,6 +653,12 @@
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmg4WWNNSUs0VDNiZHE2TXFKZVBad2hMMGVfY25lUXBRaG1nODhwOGM3S0FqQWRHVWtDWUQ0eUJPX3d6LVlzVTFPektUcHo1MFpyS2EwVXNlbnVhNTJwdV93ZjM4aU8yNHQ3cXQ5Q3hMYzN5a1NTNzdHekN0MDR5VGxpaS1DVHYxY1lGV1NObUdWYTg?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-17T12:51:53+00:00"
+    },
+    {
+     "title": "Haotong Li becomes internet's favorite golfer with Optum Golf Games antics",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX1hINmlId2taNDZpMnRfemhxUFNKQnBlMHhDZEQ2YzRIQUgyeWcyb3hQZG1ZdGZUZW10bmhuYzNyNGNLNmNFOEJxU0RzZnU0dnZsS2FENWdWSWx2WTgxRk5qZWY1eDVyMVZHLXBfOXlHN1UyRzdDeG5kd1Q3a253U0lNTWRiMU5o?oc=5",
+     "source": "AOL.com",
+     "published": "2026-12-17T10:21:01+00:00"
     }
    ]
   }
@@ -760,9 +760,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 49987.64,
-   "change": 800.1439062499994,
-   "change_pct": 1.6267221749302858,
+   "price": 50270.21,
+   "change": 1082.7139062499991,
+   "change_pct": 2.2011974429159324,
    "currency": "USD",
    "spark": [
     45358.2891,
@@ -786,15 +786,15 @@
     47983.5195,
     46998.7852,
     49187.4961,
-    49987.6406
+    50270.2109
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1592.35,
-   "change": 32.35427246093741,
-   "change_pct": 2.0739975045942716,
+   "price": 1595.33,
+   "change": 35.33427246093743,
+   "change_pct": 2.2650236687941603,
    "currency": "USD",
    "spark": [
     1412.3503,
@@ -818,15 +818,15 @@
     1545.0103,
     1524.1122,
     1559.9957,
-    1592.35
+    1595.33
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.8177,
-   "change": 0.005501003456115705,
-   "change_pct": 0.6772974947671556,
+   "price": 0.823,
+   "change": 0.010801003456115676,
+   "change_pct": 1.3298469343198804,
    "currency": "USD",
    "spark": [
     0.7342,
@@ -850,15 +850,15 @@
     0.7794,
     0.7746,
     0.8122,
-    0.8177
+    0.823
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 61.81,
-   "change": 0.5523706054687523,
-   "change_pct": 0.901717240657806,
+   "price": 62.04,
+   "change": 0.7823706054687491,
+   "change_pct": 1.2771806764343954,
    "currency": "USD",
    "spark": [
     57.5825,
@@ -882,7 +882,7 @@
     60.4073,
     59.1451,
     61.2576,
-    61.81
+    62.04
    ]
   }
  ]
