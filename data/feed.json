@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-25T02:49:36+00:00",
+ "generated": "2026-12-25T03:34:15+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-25T02:49:36+00:00",
+  "updated": "2026-12-25T03:34:15+00:00",
   "state": {
    "regular": 2.9441,
    "midgrade": 3.4771,
@@ -65,6 +65,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Is it legal to drive with Christmas lights on your car in Texas?",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdERvd0hwMkl0ZEdscDByem1CUGVZam1rSUhVWlA3YzRiempOMzdnQV94QmZyZFpWT2FIU2l2SW51S3lianA1NUVpUmI3aTJyWGNGTDZlZlNWQ09mS1lmeHdtcXJBX25MVmloVGstT2h5cnNTQ0Nudk54QkswemJfZTk0Ry12YkFhcERFanItYzlZdw?oc=5",
+     "source": "MySA",
+     "published": "2026-12-25T03:09:55+00:00"
+    },
+    {
      "title": "Draft findings from San Antonio\u2019s study to lower speed limits could come in early 2027",
      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNT2lBSEpmVFROTnlLaV9YNDVhVjQ5ZnVoV283cXhMOHVaV1JYWmZrb0ZtOUF1alBMa2xZX3FVZjg2RmRUWUdzY2pxUDN4bnQ0MmM5M3Y5bU9QVDU0YS1NaFNaYy1paE5aMmxTTWFzdXczT0FzWDJxREV3aWFKblVmbmZSRk9EQVlFUVVTaTRZNGdYdTNmdjVIaHZiZ0R4QjNETVozUXBpZ1hEREl6VHZMcjhQRk9PdEFYVHNxTUZiZmRCYUZnNnVfQ25MTTA5d3BJM0JBUGxxZ1BnUnU5YnJHV0JiNmNZNVphY1c2ZnNTR1Q3VmVMdjR3eWFBVmtHanZqS0l3cVA5SGl3VC1zMm1VR1FXX1NiR1E1UVE?oc=5",
      "source": "kens5.com",
@@ -75,12 +81,6 @@
      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNemlVVzlzUWowa3hhWW1ySk5LcnJlUHFoMjJUUjRvUEhjWkdDRDQxeHVVSzY4aVFhMEdWdzdPdndfV084cGlMWlN5R3hESzQ5S2l0emdFbWNoQ0VNY2I4U2xyMFQ4amlDRGZTZEl5S2tTa2VMVHV5UFF4LVpPT24tT2Foa2pHZHdzRlNuTXh2M0tmay1lLVhpd2RKZUJXQ01meDBnUnl5Ty00N1dHWmJmdTFBbVNCcmxYcV9jNVMxcWFlZHZXcTVPOVEyQkNXRVQyQU9JX294SXR4ZXFMRU1VU05IdDE?oc=5",
      "source": "kens5.com",
      "published": "2026-12-25T01:13:27+00:00"
-    },
-    {
-     "title": "Gabriel Iglesias brings \u2018Lone Star Fluffy' home to San Antonio",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSVdmbGF5c0tYZVA5cUU5YXFjNl9RdnFVSUtqRjlPdmU3NUQtN1hIdHBIa1JGMjFBeklGckNXbTZTanZqWGRLeDItY2UydlZIMTFkUnF4YWlfN2diT1NEbGtyZ01RWmdrTWRMNzlOZXhiR0ptNXlPdm9obUlMQlU0MDBQQjNhUEp3WmJ0WFlnLTRyUXJjekhPSnVHS0F6UEJTUk1LTnZVS0xlODJLRlQ0TkdPbEY?oc=5",
-     "source": "Yahoo",
-     "published": "2026-12-25T01:11:00+00:00"
     }
    ]
   },
@@ -89,15 +89,15 @@
    "items": [
     {
      "title": "Bruins Place Kalle V\u00e4is\u00e4nen On Unconditional Waivers",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVnNETjRxQWNUZFNfejhiYWdSc25zemZkakpzaUZKeDl1OGVWN2ZxeEw1VzZuckw5X0oyVHZuR1RqYWU4YTBOZ0xRMFY2RFJfQWg2RDUtQW5tVGxPNlE0OXUyZVNCX2pFNzdUbUFXOWxkeHRIZXdxX2prQjBjbU8wX0dqUUhsbVROZDRtcHZreF9ObEtsUkJKR2pjUkU4VGd4VnFuTXE0UVBMZGVi?oc=5",
-     "source": "Yardbarker",
-     "published": "2026-12-25T00:51:35+00:00"
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZkpETWNBWUdfdjljTF9FMnlvNG5VbGZ4US0tNGVxZE13ZzBSWDF6bjRyeVh1QXhVVzJoeFlQcG54MWQ5TjNqZlVGdHpfTVVvb19RSGVhOVRkR0ViaXN5Nm5QcjlJUXBjVFU5M2w1MlNRd2stOFpvMkVVdnJ4MC02LUtlcm5NMGlfMVpSdl9MdUNtNDF6UFpjMnRGN2lRUQ?oc=5",
+     "source": "Pro Hockey Rumors",
+     "published": "2026-12-25T00:50:48+00:00"
     },
     {
      "title": "NHL On Tap: Canadiens' six-game point streak on line against Maple Leafs",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51dUUtQUlWbWdSanRSVzlzOW9EWWhhUzJRQVFsUnZ6RnBiZVVWVHpQRjJjUWJueEV6TGRfNHk5S3BZRmVXQ0FYeTNEWEhTYmdieHRTWEFHampCeThHQVdYSWsxcG1OWTRzNm1PUUx3Z1dHMmN1c2c?oc=5",
      "source": "NHL.com",
-     "published": "2026-12-24T23:20:09+00:00"
+     "published": "2026-12-24T23:19:56+00:00"
     },
     {
      "title": "Bruins Have One Alarming Trend To Break Following Christmas",
@@ -111,22 +111,22 @@
    "label": "Spurs",
    "items": [
     {
-     "title": "Knicks-Spurs rematch is still a must-watch \u2014 for different reasons now",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSENVSi1EMER1XzM2cWJ0M2d2LVNRVnp4dFFNN1FqdENyN1ROZjMzRldRZUVpVW8wODVRc0UwWnJIcW1KVUJtRmd2TnBfcXJmQzZoSmpBclJMM3R4bTNkVGItWUxuVnRJcC1va1lpZDJMcGEtYURPRXpqb3NoZFRmeDlzbXIxa1VTeEVtRk9WTGd1bkxNQVZTOS1qZ2xSdHIxWmhFRQ?oc=5",
-     "source": "New York Post",
-     "published": "2026-12-25T02:20:00+00:00"
+     "title": "San Antonio Spurs Release Injury Report vs. New York Knicks (Dec. 25)",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdXY0Tm5xZVkyU3dzZUxIZGpVR0NKclpQLUJtQXhsdFlGcGR5d201X2FqUkJpbEwyZDIwbndKalhzcEpPQjBxdGgxVVZaV01YTFFhWWMtbUJPTkEzYUlvMElpQjQ1UkRCZ3BzVGlfV1FlUU1OX0VscWVldnQwMEE3M0xDbnFkakE3cXpr?oc=5",
+     "source": "Heavy.com",
+     "published": "2026-12-25T02:59:00+00:00"
     },
     {
-     "title": "Knicks\u2019 Karl-Anthony Towns posts instant reaction to signing massive contract extension",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQVJKSWF0RzBKWUZUcHNQUUg4aUFDeU5CSmdmZktwdVo0bS1MaWI0Q0cydjNtTGVjMDRYRWtpQi05ekg1SFRxMjVCNVdwcG5XNEFYTEx6MEViS0Q0SE5pcFZUU0xjS0pRbm5RQnE3MTZqaUNqaGZLUXBPeVUzRW42V1hXRHJBRVR6VVBnUg?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-25T01:45:14+00:00"
+     "title": "Victor Wembanyama, Spurs endure tough start, rally past Nets",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMWdkLVFycFlUU0xKdHpTNlJhYUZRMVlweWIwSnNFRWxMcnhCRzZ1ZHFPSXRvR09fRGw4b1M2aTQ4ODBSNk9zci1WUjNoSW1jSTN4b2c0bHBPd0pnSEdZcHc5ZUpLRlNJT0JrZFVYd19za0x2YWoyVXZHNUNCQzBuS1lKTU9OUE9ZaXh5R2xmMmROZWNEcFE?oc=5",
+     "source": "Field Level Media",
+     "published": "2026-12-25T02:26:06+00:00"
     },
     {
-     "title": "Trade season is here, but don\u2019t expect the Spurs to be very active",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV1NtNlFOWjlheDF4b29lVkRWTG84dC1iVjBqM2NrMl9rNU44Q2V0VU5SVWt1bjhKd3lNazBxeWZ6YS15MkN6LXRFMUtuODdGMjdDQzk1VXpSZW1RR1ZoeG1FeEt4TUJyNW1rS1IwNUgxYThEdGg3UF9jOW5QMUs1MFM5ei1fLXRGcTcyazRsZHJKb2hqZ0tkVFdBRHMwQTJfc1VuaTRJRnBMTmlzUVhvTkUwSWhpSDA2b0E?oc=5",
-     "source": "Pounding The Rock",
-     "published": "2026-12-25T01:34:00+00:00"
+     "title": "San Antonio Spurs vs New York Knicks Dec 25, 2026 Game Summary",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrRjV6WVgyNGFvMzRrczRsQk1Demo0Wm5QQTE0clNVLXNUWkZSZ1d6SXRBQV9wZnhleXViZDNpbEptemhsS18wTUJTOUVNTTg4YkhHMmZkMGtwdw?oc=5",
+     "source": "NBA.com",
+     "published": "2026-12-25T02:24:55+00:00"
     }
    ]
   },
@@ -134,10 +134,10 @@
    "label": "Cowboys",
    "items": [
     {
-     "title": "\"I Don't Think So\": Cowboys Coach Disagrees With Jerry Jones Over Brandon Aubrey's Struggles After Playoff Elimination",
-     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQckFhQm05VUtwbEd4WVR0WktkR2VOU2g1NzJZXzdWMDVHaFRTVEkxZ2VXZXVJODE2YzAydHM3WjRZNDZUNHF2b0d3Rlh2VVE2aGVpWjZTLUtlUmZBZVBrTEJNcEtFUmpOemxWMXZ2Sk1fblQ0X2Q5TzVLZkhuNVR3bEdESlBQMzBvQl90WGxWMHdoVEtWbVliUzIzMGg4R1p5NU1rbm9wTUNsSWY4c2NodzhWVjJ5OWdudHV6Zk05VHNCSjhxNjRFLW0xdkdzcFV2ZEhpOEg0UUREQTdGM0F3cmVwWWIwM1RfbmlkaENVUmtTQXlqUEtZ?oc=5",
-     "source": "EssentiallySports",
-     "published": "2026-12-25T01:30:00+00:00"
+     "title": "Dallas cowboys hitting touchdowns #blowThisUp #viraltiktok #fyp\u30b7 Dallas cowboys fans",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZzQ4c1ZhY1JzUUNsLWJTNEJEY1VWWjJMNUVoOHNMS2VXRVlhNUlpaVBIbEFFNlhXbjN1NHFWVlIzaVZsU2VvSkQ2VGhlUEdWTFhtbURvVHVfSENPblVXVkZZT00tSXFOdHYyTE5WSzdTOTVpbjNKYmNQTnFNYTF2Y0NEMXFVTG4tT3FoX25aSlJvS2NUQXI3eFVOMUc1MUs2aFRJc0tBNEJQY3lmUkJtT1l5bHdRSVh3aWJfOVd0Si1NbXZKYXQyUGhXZFZOY2d4alRjb1FxX0p0QTRXUXc?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2026-12-25T02:40:23+00:00"
     },
     {
      "title": "Report: New Mexico Found Cowboys\u2019 Jaguars Plan At The Star",
@@ -157,22 +157,22 @@
    "label": "Notre Dame",
    "items": [
     {
-     "title": "Iowa HC Kirk Ferentz shares honest, surprising thoughts on Notre Dame before Cotton Bowl",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNN01MQ0xpNXh3VHlFOWN4NkNJMms3WkRKei1iQWZFYk9SVjdnbFRkN1ZERV9TMzJibWlNY3ppVkVUVDM5MXpncWU5cHVOMURTcUJDX2FJR3JaaHUzekViWDluRFhtZkFEX0Z4ZXZtUHpFRnZ3WWJzekRuc1NhVmJpajlwdFNkX29lbzhHd3FIeWxPNkJ4RUFZYmMtUm1PZ2ZyUkdqVVlHOTREMDNlaDZpVU9EVHdBX0YwTmhRUjJIbzgtTjA5UTBNZDZFaU9OQ2c1eGozTW1lSWdQVDA?oc=5",
-     "source": "Lyndy's Sports Annuals",
-     "published": "2026-12-25T00:39:00+00:00"
+     "title": "Notre Dame's Marcus Freeman shares first thoughts on Iowa",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObndaU1ZUMlBUaU16RjFfVXN0VVB0b1ZaVy1hRmZHSGh5dzVBUHBSdEhHWXZGZG5HMlJBbm04VmpHRU5FMHJKQW05a3NCQkhBcEYtaTJhVDl2dll0Ums0MDhWZGZ2Y2VRb2dZR2ZnQjFqZ3hHZGdoWm1GNEhSN3pjQVE2MGhDX05ncHpPWjBNLTkxWTVaNlQ1NUNZUTluNFI5S0tPTFF0Q1BDVDVZNEdONVBSVURUbDBXelZTbHRTTkxyUkVsOGpKNUw2eWFSUXVEcHlPQzE2ZzJZY1loclhINEdB?oc=5",
+     "source": "Hawkeyes Wire",
+     "published": "2026-12-25T03:24:00+00:00"
     },
     {
-     "title": "Notre Dame Opponent Preview \u2013 A Look At The Iowa Defense",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNkVQTXVfWFlRS1g3NU96cVFQVXZMNVg5RjFTcnMtalZXTUM2M3FPYzlHQ1VmSVNvbmNTeDA2VHVWSVFRNXpEeHJFdWx3WEdyUUUwY1hDUmpLNmJjcmhSQ2dBQnZUbURnSFJrb1ZIVG5UdXQ2QzJtQ0tlQzB3cVlmSklPakp6Yi02aG84b3R1enBNUQ?oc=5",
-     "source": "BVM Sports",
-     "published": "2026-12-25T00:26:29+00:00"
+     "title": "Everything Notre Dame Coach Marcus Freeman Said About Facing Iowa in Cotton Bowl",
+     "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPZE8tcWJvblNSdXgtWG5IVkZiQWozbWZPTlRpaEhQVFFkTFAxNEtLTC1BOE5LWTlacXNxdzgtejlVTURjOGRBTlRUVklfazlUb25fOW90T0tGNE9wdVRVbHlfMlZxZE44SVZ2NW5VUnhIaGpkQWtHalJxaGxrMjg4QmZJejMweXhaVU9Wc0hiYVBlaDVpRWhwUHdvZVFKS2tRb0ZsQjY4OFBWS25vY3BGb291LWs0bjZlZm94MzdwdHkzYnNkOUpjODE4blc5NVBlcWhHZUVWdTZ0eW5Sclh3RlNnblp4NGhfekxaS2p0a1kzVnJXZmFudkYydFd5RWhrOEdhampRTURNWWVQR3dfc0lzLU93WHBWblRMa3FhWFY4aGJY?oc=5",
+     "source": "247Sports",
+     "published": "2026-12-25T03:22:30+00:00"
     },
     {
-     "title": "Greg McElroy Says Georgia, Notre Dame Are CFP Teams to Beat",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUVRYeDY0amJPT1gtSHBkYzFaY1BuejBGakNsNDFSVVhxYklJT0hFUV9WdS1CbVFMc2wxd3JRWUs2bTFvR3VNNjRMREhIelg5NzF0VF81THR2YWtOZXhKclM2Wk1SQWNpZjVvcWlqZUtlRzhCekl2bl9RV1pyZnRMSWM3aUYxcnpvTmVZUThKQWdaLTI4R3lj?oc=5",
-     "source": "BVM Sports",
-     "published": "2026-12-25T00:09:40+00:00"
+     "title": "Notre Dame WR Receives Court Ruling Before CFP",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLUFMZ2ZwTU5sMHQ5Y3BySDZ3bDUzRW5ON1BsVHg4SnJDN1VZZ3lpM09ncmlVakljcUFIckI4R1VfbmR5bkRmYWRCNWlVSkVWb2Q1d1c3Znk3NXptX3ZNR3p1SkpUcjRLTUFCWWx2TFpkdWNnSElJYmdVU0M5TFFWdHJ6ZDlONTZ4amZ5dnNjYjVaRjBDcGo2bHotNlh6eXFaVTBacjRjWFN0NUVEQy1aU1NiZXI1MlNSSlE?oc=5",
+     "source": "Heavy.com",
+     "published": "2026-12-25T03:04:00+00:00"
     }
    ]
   },
@@ -633,12 +633,6 @@
      "published": "2026-12-17T19:11:31+00:00"
     },
     {
-     "title": "Rory McIlroy's driving display brutally laughed at by Scottie Scheffler",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSF9VbzNhQ2VfeUV4T3NVdG85eXh5bndPRGJPeHNEbnVaVTBrS3N4akJJX1JvUjdHanBXZjJGSG9mclFnWlBzTzVqSm82bjNYZDlxeWNTZVZGRUNxSWQ2VWFXSXJZSy1RU252ek00TGRmOVBFSXF4NEFsQVowS3Z5Ry0yMUJlMXA0dkpwcdIBkgFBVV95cUxPSlRseXoyRVFtM1dTeGg2ekhHektFQkIwTnhOdElaWHpGLTVnWjRQaV9RWHVDMThmSWtaU0FSTjA2SklWdnZkNGFGWkdmZDVsR1RwRDNyWm95QzIxZzBGSVFaeGRMV1NCd25iT21aYWNJZlZWSV9xcXRLYzJFWGtSQ0lYV1NpdjB3RXRPRWJsREM3UQ?oc=5",
-     "source": "Irish Star",
-     "published": "2026-12-17T16:20:00+00:00"
-    },
-    {
      "title": "Rory McIlroy nearly aces Par 3 using his putter with mind-boggling shot during Golf Channel Games",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WTGhsZmJLeFI2MExmS1VnZWZTcmw1MFFyaWJLOUFMUG4xTUI3N1ZCWGxOaXplWVU0eXlZdDVkNHRoenB2YXFMUHVqcWVrTjU3eW9xSW1lMVFQMG9XUUhFZzdkWGxqMC1IYXFQVmUxTTU1MElaQ0NZd05uR2Y?oc=5",
      "source": "AOL.com",
@@ -649,6 +643,12 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX1hINmlId2taNDZpMnRfemhxUFNKQnBlMHhDZEQ2YzRIQUgyeWcyb3hQZG1ZdGZUZW10bmhuYzNyNGNLNmNFOEJxU0RzZnU0dnZsS2FENWdWSWx2WTgxRk5qZWY1eDVyMVZHLXBfOXlHN1UyRzdDeG5kd1Q3a253U0lNTWRiMU5o?oc=5",
      "source": "AOL.com",
      "published": "2026-12-17T10:21:01+00:00"
+    },
+    {
+     "title": "Donald Trump gladhands with Scottie Scheffler before Optum Golf Games at president's club",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYzdZY3BKTlYzU2RWOUUwS0dnTWFoa0VQNW80MFo2LWFSQnEtYlBHWjVBM1EtQXlrQ256Q1RsSFBRazNZem1pb0pEenJXUTRPQzRkTUI1RTdMNXRZeDFKSWtoSks0QUdzbzZDX25RSVVjNEtPc2ZQWUxIYXpfeGRlQUVYYWJzTmJSbnFIWQ?oc=5",
+     "source": "AOL.com",
+     "published": "2026-12-16T08:00:00+00:00"
     }
    ]
   }
@@ -750,9 +750,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 49369.69,
-   "change": 2370.9048437500023,
-   "change_pct": 5.044608782690449,
+   "price": 49213.82,
+   "change": 2215.0348437499997,
+   "change_pct": 4.712961912496241,
    "currency": "USD",
    "spark": [
     52760.8906,
@@ -776,15 +776,15 @@
     44984.3203,
     47983.5195,
     46998.7852,
-    49369.6914
+    49213.8203
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1563.4,
-   "change": 39.28781738281259,
-   "change_pct": 2.5777510232447596,
+   "price": 1560.48,
+   "change": 36.36781738281252,
+   "change_pct": 2.386164076214005,
    "currency": "USD",
    "spark": [
     1610.955,
@@ -808,15 +808,15 @@
     1485.674,
     1545.0103,
     1524.1122,
-    1563.4
+    1560.48
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.8135,
-   "change": 0.038925004959106446,
-   "change_pct": 5.025337147250849,
+   "price": 0.8083,
+   "change": 0.033725004959106464,
+   "change_pct": 4.354001249075431,
    "currency": "USD",
    "spark": [
     0.8507,
@@ -840,15 +840,15 @@
     0.7538,
     0.7794,
     0.7746,
-    0.8135
+    0.8083
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 61.43,
-   "change": 2.2849232482910153,
-   "change_pct": 3.863251810261609,
+   "price": 61.19,
+   "change": 2.0449232482910134,
+   "change_pct": 3.4574699376511093,
    "currency": "USD",
    "spark": [
     68.7946,
@@ -872,7 +872,7 @@
     58.0067,
     60.4073,
     59.1451,
-    61.43
+    61.19
    ]
   }
  ]
