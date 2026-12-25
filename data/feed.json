@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-25T12:22:44+00:00",
+ "generated": "2026-12-25T13:28:30+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-25T12:22:44+00:00",
+  "updated": "2026-12-25T13:28:30+00:00",
   "state": {
    "regular": 2.933,
    "midgrade": 3.4589,
@@ -69,22 +69,22 @@
    "label": "San Antonio",
    "items": [
     {
-     "title": "KENS 5 News at 6 AM",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMmRCQmFzRWJPMFlfVDJlQ0dXYlFSLUFDTmhlWUxidkVaQ0FhVUZ1RFlaMkg5dkhOMFlFYzd4Z0tOdEU3SFFGUnJCYmpyNFh2eWR2cmVhcmQ0TXJJU2E4UkgzQm5NeklzNTB5OVR3SHd6Wi1MQUJVZVAzZlpNZW9McXE1Z1FNUV9yZzZldG1hUXlTT01ManRHNVkwLXdhRTBNLUF3LTRxNHc?oc=5",
+     "title": "Your latest headlines",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOUhPazhTSWkycWpNbkxaWWFZOHFmN0pCRUttQlRIT0lyUnFZWU0zbEtzc3J6NWhNeHV5ekJzVUJMWmpCMDJYaDhzTlQ4cUdMRmZzLThXdUMweG9xTG5CbEJURWtrelNzMUF0SUNOTW1sazNCV0ozZFRpRHBaLWU5eDZBaFJyMnpqank1MHowcjFISXhwSWJnb2p2SnJvalU?oc=5",
+     "source": "Spectrum News",
+     "published": "2026-12-25T13:04:00+00:00"
+    },
+    {
+     "title": "De\u2019Aaron Fox delivers holiday assists with $35,000 grocery surprise and gifts for San Antonio families",
+     "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNLU5pREw1Ym9GWnhBYjB0QzNlMzRsUERnNEFCbzQ3WGNNbko0dUtJVUkyWEozV3ZLeDBJeWVVNFNXVEVzTU5uNkx5cXhLZUtnQmsxT2R1NTNSSE11Q3JQQWg5YWNiNmpMdmZRSnU4NURFYVBHaTRZQk1lM291YTQtMmQ0NDNUdzMybWxGVVYwVE10eTVhRlBlcmtoWEhmdVpFa2g5bmNtQVRYa2NvMElCRVlpbFllYXEtLTJaYW03T1VHVzUyTF95XzA3My00LXBORktYUEE1ek80R3RodzhMcWFkZnd5NnljTnNybXhNQllLVmZ3TkFEckdOU1FQWWJjb0lRZ3RaVkVnZFl6WklhUFNHZ2tucWtPUjJKSUcyb04tTHV6MUtnbTZPbExkYTN2RUE?oc=5",
      "source": "kens5.com",
-     "published": "2026-12-25T12:03:47+00:00"
+     "published": "2026-12-25T12:59:33+00:00"
     },
     {
-     "title": "What stores are open on Christmas Day in San Antonio?",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXlIVW9fSTBRZzZBM3hHUFk2UVNjOHFFeWg0Y2VoanBvNGZSY21zQ1BDUi1kM0J4c3RESndvTU5yZ0RoZk9weVl2RFdRWlBuTk5YbTR3X1Fmd1VqNmhLX2IzM000WEIxNDZsZlk0V2hseHpSS2hNaXQyZzVLQkFDdU9DUURTWVVlZEt1aVo3anljT3QtbEpGekZR?oc=5",
-     "source": "MySA",
-     "published": "2026-12-25T11:38:24+00:00"
-    },
-    {
-     "title": "Fire at abandoned house spreads to neighboring home on the Southwest Side",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSy1XSGJRR0YzRnc3aFBIMm5KMjFzb2NrSVNMaDJ5RGdNSFYyYTBwQmxNTUNYUnRScmhLcllJVjlpOG5UT2d5YWlySFc1Q2dzTXhubXdwbkdXa1BDbXVYLVJvcFJQdkpKdERvYlgtbUhfT3MzZHRrR1RQZF9HaS05eUtDSnZRdzdMSjhMU29oRFJBTDEtRy1iZ0ZOZTFwa3JmWVVnUUs5YXZwenBxV29R?oc=5",
-     "source": "KABB",
-     "published": "2026-12-25T11:31:11+00:00"
+     "title": "Your latest forecast",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNTZyN2lLWWYyZ0cyZFlrRFJVOEE4Z0xCOEo1VFFwV1hFV1NWSFJ0MzJpWk1ScmZDN0w4ZWQtaWRSVmplWVFWTFpuUUFicXIzUXBXZHZMRGIxSnQ5c2hhNm1hS0d6YmMtdHc1ZWlua1NveUxhTi1nU2RpRmM1UE9CWlhDLWVTX2pCd0xYUGx3?oc=5",
+     "source": "Spectrum News",
+     "published": "2026-12-25T12:42:00+00:00"
     }
    ]
   },
@@ -92,22 +92,22 @@
    "label": "Bruins",
    "items": [
     {
-     "title": "Bill Guerin is the Minnesota Star Tribune\u2019s Sportsperson of the Year",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOHhmbWpaLXlyTFdpMmp1bmJoUzVGS3IwSlJwS056THRpc0lUQmF3bC1oWUpJY1FOZ1BVWllyTHNMOFJrZnBTS2ZkdkVfZ1duZ2lWMDk3UG0zVHFBV2pnRTFRVXF5c1hIcEZBQXFIdFI0ZV8tUXhxNzRvc2k4NjBHVWtFbnVOZzQyb0VXd3RmQzdqVkx6ZzRfb1FXOVQxTzcxUVpxOUVLalVBdm5fb2E4VnE0aXV5cnVrRXJxRXUzbFlJNnFTNEVGSWNyWU41X1o4?oc=5",
-     "source": "Star Tribune",
-     "published": "2026-12-25T11:53:24+00:00"
+     "title": "Mat Barzal Knee Injury: Why He Called Gabriel Landeskog",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sSEwtSzg3Y2hCOTc4Mk1RWVM2MlIwMGQ3UGtEaU1LUUQxWktuaGlVTFZyMEpMX1FpUUxYb0VEN1ZWb0E2R2VUb1hYajFMQUttRnhwdGNsNXUzZV9qbjNGekFEcG0ybUJpQ2ViQmtqalZpd05rWWc?oc=5",
+     "source": "Inside The Rink",
+     "published": "2026-12-25T13:00:00+00:00"
     },
     {
-     "title": "Boston Bruins Prospect Set to Compete in 2027 World Juniors; Full Tournament Schedule",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTmxhUEdBbGc0ckozeFA4YzNWTEozTmlIZno4UmxXem5lcmU3WjBVakxTZS1tNDRHbThuMWswbXhEOEN1NFdjX2h2YldpUDRiMlRISHU5OFpET1dab2ZzTXVCY3FVRTBIdmlhZDI5MXc5N2lsTFhaa2sxbWxMLXpoS0lNV1VIeVZrWjNJWUVuZEpWcFBMT1paWTNQVVRPc19rUUR1WVVjbTh3VkYxNm1IV2RCU1cwaFdRYUs4?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2026-12-25T11:00:01+00:00"
+     "title": "Bruins\u2019 Biggest Second-Half Question Goes Beyond Making the Playoffs",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZFA5ZjNLLVFaU1FDZUxHT3ZnbnBXOGlWQWlaMElfRlgwWW1ucTZnQWI0bTZvV3lUYlU3WUFRbms4bVg0d2w5cFh4RFhWSDAyekFWZG90VEMxNUU1TnRsckVuaUpWQ2tkTGNSY1JFSkh3ejNnM2dnNHY5RWxydkU1cXM4TXhVaEVxTGZHUnYtVDE?oc=5",
+     "source": "Heavy.com",
+     "published": "2026-12-25T12:56:21+00:00"
     },
     {
-     "title": "1 draft-eligible prospect Bruins fans must watch at 2027 World Juniors",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb19MYWNuUmlkMGZ3bEVCNjRFVGNEMWNobjJpaVJtMDQ1UzQ5N0pEZXRfNjJKVTNsOG1sUlI5b0RtWW1OV0FUMTJFX25JVERDUlppaXAtODZPT1dyUzJtQXh4MW1scVJQWkM3QUF0d0pSa1RsUXVpdlhSMzJyYzBKcHFBNTlzX2h0TVFnU0JBWEZfc3piTlpYaWl6Tk0?oc=5",
-     "source": "Causeway Crowd",
-     "published": "2026-12-25T11:00:00+00:00"
+     "title": "Islanders vs. Bruins (27 Dec, 2026) Pregame",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00S0ZpaUdyU2t2bDQ5YWZsNnFlNm1LRWJGT3hVUnFmNVJkMTM2aVN4RmZ6bThDVHZTRmhLalpFQkJPaWRjQUNzYW8wdXJlbTVuWGNxMGtoaFR5YUZrNUpBeFB1TGI?oc=5",
+     "source": "ESPN",
+     "published": "2026-12-25T11:03:50+00:00"
     }
    ]
   },
@@ -115,22 +115,22 @@
    "label": "Spurs",
    "items": [
     {
-     "title": "The Spurs owe the Knicks a Christmas Day beating for more than one reason",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNFNPbUpWTHhvUjNjdEtlNEtCS1VIVC02X3o5V0dUWFB4LVF6U0VtZUkxdVlrNGx4NzhwUm9tTFlUd1VHaERzc0hlT0RSV1BoU0xRcm11MDlzY1RPUmxJaWwzbXpWYk92NTZGWTJoTVFjbDZqWElVaktNTWNYWk1meU92ZU9SSGdUWktNS2tTX09Xa252ZE1qX0VR?oc=5",
-     "source": "Air Alamo",
-     "published": "2026-12-25T12:00:00+00:00"
+     "title": "NBA on Christmas Day: How to watch Knicks-Spurs \u2018Dunk the Halls\u2019 animated alt-cast for FREE",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS0p2SGpJVVRSUmUtOUZXVTktYXc4SVdWdktuQ3lJellWOWVKVjRxWnhFOS1lTVplQ1RHWlJjd0l1eWYwR0hfU3dSMlZ3dFlPSkpIYU8zdHY4T0hnQjI3RTVGZzRYdks3ZnVNT29FTENQVVBHQkRQT1VoWUc4eHcwSWN6NVVhN1RYR3JVbndrS1NiYzFJTzZvZWFINVZZM0VrUHRWZEVzdG1RUGpkakhkNU14bDZyNlo0ckdvZXFCTXhxLTE4WmpyYnZ4cWlocnN2eHNOOVRyMEJucFZyWmc?oc=5",
+     "source": "SILive.com",
+     "published": "2026-12-25T13:15:00+00:00"
     },
     {
-     "title": "Spurs Land Major De\u2019Aaron Fox Trade News Before Christmas Day Game",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSm1vRS1hSWFTVFhMRnpTaG44ZG5vNWxIMVdVNzNQWjB2UFFzMmNZa2NPdWV6S3lSVV9qOUJCc2hoR0JudTJadzd3MGFKbWktX1U4d0dGamt2NVFoaEhwVnF4WFdrNmFUWjI4d2h0am9HSVdmN2Nra3Iwdm92TzFqV1lOa29Eem1R?oc=5",
-     "source": "Heavy.com",
-     "published": "2026-12-25T11:49:03+00:00"
+     "title": "Victor Wembanyama drops low to join viral street dribble trend in New York",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ2pkUWJwUHoyVGJSZVJrWGQtejh2WUNhbk1DMHNiVkZIX3Rzb3ExaTRPcHVBTEhCQ1d0UElUQnhkN3d3c2ZUb1FpRTByaHh0M3RidWdhZF9hOXVLN24zYm9tR1lyT0taR2tYTzE2aXB4bEZhTVJHTVZhVUhmWGs5cGxSQUFJR1lSandxTUQ5Q1YwdFQtN05xLU9TaGlRNGg1N3c?oc=5",
+     "source": "Larry Brown Sports",
+     "published": "2026-12-25T13:00:49+00:00"
     },
     {
-     "title": "Christmas Day Preview: Knicks vs. Spurs, December 25, 2026",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ25jbUV6cVRVcWdPMTVDM1VrcDlIWnVDSnprTk15c0RBTVZuX2RyS1B2MVlMalBIUjBfNS1XY211eVNnMlU5QzRDeFQ5anAyM0o1X3NDN3ViQ3M1XzFKYkE0Umx2LTFyb291Z0x5R3hRVDI4R2dDcGxQMW9qcXBWbVJzTjEzRWJZelRIdmU5Y3R5bEstSUlvemYwUTJtWGFVUnAyNm8ydEFubHhDYkY5ZkxoYlhTVVE?oc=5",
-     "source": "Posting and Toasting",
-     "published": "2026-12-25T11:45:17+00:00"
+     "title": "\u2018Tis the Season: Where to Stream NBA Christmas Day Games",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVkQ5aEdmOHh2WGlWNktiVGhSS3cyVUFOQ0pCajF3WHVSUFZmUTJMZDlIQnhvQUgwbGR4MkVVWWNiZVREMjA3UlpPblM5SE9BN2U4WmRFUUFEOTVQYXRVYWhIaXNoNXpLclQzUnU2VmxCeW4yeXRWR01zenBUODZvSlVUZmpJNXYxNGQyTXhlS0t6V2dVTE9CckRxUldXckl5dWRUSV90dGpnbDJMRXNEcnpTdnAyRjZ3OG5mSFo4dUsydw?oc=5",
+     "source": "Rolling Stone",
+     "published": "2026-12-25T13:00:00+00:00"
     }
    ]
   },
@@ -138,22 +138,22 @@
    "label": "Cowboys",
    "items": [
     {
+     "title": "Bills rooting guide: Why Cowboys could be Buffalo's best friend in Week 16",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMDktS2Y5aUs4THM3T2YySGV4RldSYnhxUmV6UHZEYzJGSG9BS01EN2V6N2xuOUdBUVhTZzNCdHd3enFKenZ3WVJUOEk3VTdXUHRTYy1aamJNZzRGLWhXbDhMektOcWZaYUJiVWlfSnhBOWl1R1pFVnY1NlhyOTdMbkVyUG1YQmpvZklRa01hcXBILVBNRnJhUFVrdW9ldDh3aVgzZmc5TXhwUUV5X2Y2SnNKTnY3RGRVdDRyYmp2ME04Nmc5ZXM4WXVkVmdCOWN6NTh0WTBBVUtOeUQtSURB?oc=5",
+     "source": "Democrat and Chronicle",
+     "published": "2026-12-25T13:01:00+00:00"
+    },
+    {
+     "title": "Dak Prescott is everything the Cowboys' miserable record suggests he isn't",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXVBLXBxS0d4VmQtWUNfaUpreDZsMzgyNjhOc3BUbXV1Ti1fMWtBT0hUekpaNXhEVHU3SUl3ZmhlVU1pNjk4Q3l1Q1p3THNQOUF5OWtoZHBNdnhodHF3Nmh0R25LczFXNC1LR2RKLXBzVXNYNE56ZjQ5QWZLaUhZUGRvalVxdXBSLVpURGhDNXpnMk5OeThhQnVUdzVYdw?oc=5",
+     "source": "The Landry Hat",
+     "published": "2026-12-25T13:00:00+00:00"
+    },
+    {
      "title": "New Dallas Cowboys 2027 NFL Mock Draft Lands Perfect Christmas Gift For Defense",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTXpkVzRSZGk3TEJlZVM4X3BEaTZ3WVhVTEJ4bllUa1dpOF92V3RSNHl2dTYyejVwT013TkdEbWM1UmxLMzZaUGdVOE82eVF5YzRCQ0pVcV81RmdFN2JxU3J1Z3dKNTZhZ3BRNndveTJBTGhGaURtaG1VV1NmUFJWZ0JZemwyQ0x0NzB1NGtNZXNqMUF5NGdkOU1pTkNkNlJsUUZIZEo4MW8?oc=5",
      "source": "Sports Illustrated",
      "published": "2026-12-25T12:02:43+00:00"
-    },
-    {
-     "title": "Dallas Cowboys news: CeeDee Lamb, Jerry Jones sound off",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPejFVSTZtUS04dE84aFE3T2ZoOWZiUnZGWS1pTjN6TnBfNFpQRUJxVmJkMW1TaGRRMXMwZGItLTZEeXE4T1pCYmZLbXdLQ214OVllTDJ4UlUzRFdESVItZlFTSlgwS3FLdjRsWjZuV2N0Ty11TTRMRG5hREtXWmdILThQblNiRHJJWXh2M2pKQi0zYmprUkplM0NYemlCcDR6T1J4bEVJNTJDdw?oc=5",
-     "source": "Blogging The Boys",
-     "published": "2026-12-25T12:00:00+00:00"
-    },
-    {
-     "title": "Six things to watch for the Dallas Cowboys in the final three games",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeTZIc0NhazFXbkxIYW5oelBhQ2tQNU5CeHhmZDgzbXJuak56al9NZENGZHRlZ0NoeUkyTnpDN1BlYVRwbU1CV21oS3E4clZjMTBuZEhOVnUzeFBpOGdPV1g2dWdCeU1KeW5HdTdlLURiZUk5V3V1cGdrR0hlcWh0X09MajVRajFGa1F5RTd1Tl9KbU1uSjFJSU53Z09PMG9zajlEUkZpLVpYRVgwYU81SWw3Mndud21XSldWU3hIZGZBMWdnNm04cTVHRi1WTTBvVDVlMDln?oc=5",
-     "source": "NewsBreak: Local News & Alerts",
-     "published": "2026-12-25T11:13:03+00:00"
     }
    ]
   },
@@ -161,28 +161,34 @@
    "label": "Notre Dame",
    "items": [
     {
-     "title": "A Position Group Breakdown Of Notre Dame's Offense Ahead Of The Cotton Bowl",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbHFVbWpva2VldUlJUU5maDRyM3BlQjdQdU9FSTg2Yy03S3h1YWg2cDJzTGZlZjJWNDIwZzZNV3pSZUpDSW1US1FMVTR3eERHdnZNNjFaS3dxblRjcl85cjZJYl81QW5tTDJPYzJsdVBwYll1RV90SjNpS2Z4b3N1Z0hkUWFoSlRhUU52UHVVaXZTZmZoVFV3UFJPMXVORG9pa3NqNTVmOEsxVHZGeTFkbDZVV0RCenM3aVNrYlhtck1HV1JSRXNPcVUxOVFJZw?oc=5",
-     "source": "247Sports",
-     "published": "2026-12-25T12:03:51+00:00"
+     "title": "Why Rivals\u2019 rankings director is higher than the industry on Notre Dame DL signee Brayden Parks",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaUwtSEJ4MmNWTktGYUlhSGhNSGVaZDZBYkJRdjJrNXFwSnFlTmd1YmxCek0zYmtKRFRIbzl6TDVyek1yZUlPdW45M1hpR3IwRER0Z3hpTnNLWVpWVXVJWHo2blprMEdFRmxxQW1xbUNNTWJ1ajQ5N29kYlBpQXdvR2tqVDhPOF9QcGs0aVFPU3lWNjlXSS1qUmh6dWR1bk00SVFRZjljM1Z2QUFIdzk2WEZuMS1RaWFDYWUzNExFajMzT2tqZmc?oc=5",
+     "source": "On3",
+     "published": "2026-12-25T13:08:52+00:00"
     },
     {
-     "title": "Everything Notre Dame Offensive Coordinator Mike Denbrock Said About Facing Iowa in Cotton Bowl",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdURKejdSZnhiUGJSbkZCckxMQlhubFB5Q1RxTFQwZHlybkNXYmkxa1p1LXllLUk0aDFpUWRpa281NTA1aXJEQzF2eUlDaU5oaFMxNzRmSzRCZmRvdTUzeE9YUXFucHdqTE9JY1owOXdnb2NBV2c5VW93eGVyUjBkdXM4aHlYeTNTWEFmOU9iYWZsRkpnaXBIdmNjUVlTYmRuTjRSUmhUaVk5TU93MGhVTHJPdEtJc0otemFjNG1DRlhaQnRldkNhdVBUS1ZuUDBTUTdlUDAwOWp5TTVuSXJFb3B6QWd2UGlMVk5YME1hR1dUaDNaN1E?oc=5",
-     "source": "247Sports",
-     "published": "2026-12-25T11:03:52+00:00"
+     "title": "Nolan James Jr. Is Focused On Notre Dame's Matchup In The Cotton Bowl",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNelpiaDg1U0hmR3lyY2ZkaEYxanJCM2pWcHdrUlpaVUxpNHg1N19hWk1CeWZRbFVVRjJDTG0tYkJ4TVNsazV1Mi13MmNoOTcwWFNIZWlUek1maUxUMzU2RGExTzMwd1U3dlNlelctN1Y2QWdoVEJJTHhWN3hhMWFqdDR3VElzS3NGU2dQU3NvSGU4QWV1b2ZPUG41dzNqQkRrT2FDeUJZVmNTTkUzSGRhS1RNUEdEamtDYlN5dVlR?oc=5",
+     "source": "roundtable.io",
+     "published": "2026-12-25T13:02:01+00:00"
     },
     {
-     "title": "Watch: Iowa Coordinators Phil Parker and Tim Lester Talk Notre Dame",
-     "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQUDR6c052dDNpb3hTRmdvQlFTLThGNTdNV2NGODZXbGFjZmZEU1FKa2ZWbWNVdm9HSXBxRjFNWmMya0xOUEdaSF9sZVowY1k4QWwzVmpSVlRCdFIyR19QUEUyTGJhN3JrMkNldFpkYXJQa2kxdDNJOG51cmRrYml5WlpkSENtZG9jU19wWklZbG01VHpJV2drU3FYRkFqNnVPX3BBcjYwblNCRE0yMVNDNjhpVk1zN3RiY0hla2NXYVVmbGpRRUF0dUhnYTBtTDE2SFhBVU0wbkFHZnhzaEZDN0t1RXYyMlRmc2d6aWd4VWNBUFI5TDQ3VENLdkFMWWQxQmJDbi1tUVdEYWM5aFdERTdJck1EdjNzb0NEekJEWGJVWXFzaHFHdjM1bE5lMFZY?oc=5",
-     "source": "247Sports",
-     "published": "2026-12-25T10:43:52+00:00"
+     "title": "'Less is More' for Iowa Football's CFP Preparation for Notre Dame",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWjJJaDU5WjYtem1KZGd2VXBKanRwcUhlaE1FTUJMRDI4RXpPcjNNekhOMDQ4MHFDamtDVnlBc0NnemlfbVB6MTczRUZkcVlaWjlMT0pPVDR1aEVkX1FyU21pbGhFTWhUb1R6QTZEMzE5WnctNnM1Mk1yU0RhWm1kRl9XUXNoMVNveUdIZW12OFVtTjg?oc=5",
+     "source": "Sports Illustrated",
+     "published": "2026-12-25T13:00:00+00:00"
     }
    ]
   },
   {
    "label": "Golf",
    "items": [
+    {
+     "title": "TGL season-opening doubleheader: How to watch Boston Common battle Motor City; Jupiter Links vs. Los Angeles Golf Club",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWGhHQnlUZTNpUmJmVTFOMVFHOEgtM0o2T3RxZ05wTkE0cVVCTl92dUlzY0U3S2FuQ1gtN1JIZjk3N0ZzX2tQU3pvQTZqZmRDNFlvQnhHb2tQUlBIMHdmUHZGRXRMSzVWd2xjcnVCdFR4Q2wyX3RMdlg0RmpwdzZKOUp5S1ZIOUpHVnZQN2FmdF9rZnpqRm54d3M0QUZ6cDlrNWFYOUVPeTBvc3A0SnpfR3EzZ1BQTG9xWVYyS3A0VWZfY0xjaXdCbWNGbDZuVjBvM3R6eHdYQ3piaGRvV1Rpb01TVGYzckJ1aHpzeU5tRV8wQWc?oc=5",
+     "source": "PGA Tour",
+     "published": "2026-12-25T12:32:18+00:00"
+    },
     {
      "title": "Looking back at Scottie Scheffler\u2019s worst ever tournament on the PGA Tour of his entire career",
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOV95Nmp2VHdidnR4WEtWbFRuV3N4VG13blU5bi0wMVQ2Sk1sMHVfdWE2Z3cycVF2d3ZaRmZHUTEzTUFkNjZteml4Q1hQU3p0QmQtdFRXNGpZSTF6eERYNV8tU2xtdm0yd0RsU3RJTXpUY0xTeFl6cUFEeXFkRVpIc19XdDlRVDRPaGpKZUFyTDVHUzhxLXJyNzZkcl8weGZxeXpqbjkwT2Q2SGdWUGlKTU13YS1XZHRDNDc5RVBsNm5zSGRqVllndnliWEwzbHJmWENv?oc=5",
@@ -194,12 +200,6 @@
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZkNFVXNaYTA5WmVoSW9Kc0Jod1RDb29zclBjSkpMUDA2YUlOZy0yR0pNSEZmSDRVVlNDdUhibkhqa2lya09MeVVBZDR0Wnd2djB4M2FOYXNjUEF2LTlaQmhZRXRvaUV5MDFtN3N2R2UwMGQwa2QzOVFubjF3dDljcjBJa0hWeFBLbmg0ZmI0dHFfWlRKcVc2TkpnaGpKejM0OEFCU1lkUHF3OXBpWlE?oc=5",
      "source": "The Golfing Gazette",
      "published": "2026-12-25T10:00:00+00:00"
-    },
-    {
-     "title": "TGL season-opening doubleheader: How to watch Boston Common battle Motor City; Jupiter Links vs. Los Angeles Golf Club",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWGhHQnlUZTNpUmJmVTFOMVFHOEgtM0o2T3RxZ05wTkE0cVVCTl92dUlzY0U3S2FuQ1gtN1JIZjk3N0ZzX2tQU3pvQTZqZmRDNFlvQnhHb2tQUlBIMHdmUHZGRXRMSzVWd2xjcnVCdFR4Q2wyX3RMdlg0RmpwdzZKOUp5S1ZIOUpHVnZQN2FmdF9rZnpqRm54d3M0QUZ6cDlrNWFYOUVPeTBvc3A0SnpfR3EzZ1BQTG9xWVYyS3A0VWZfY0xjaXdCbWNGbDZuVjBvM3R6eHdYQ3piaGRvV1Rpb01TVGYzckJ1aHpzeU5tRV8wQWc?oc=5",
-     "source": "PGA Tour",
-     "published": "2026-12-25T09:31:24+00:00"
     }
    ]
   }
@@ -249,6 +249,12 @@
    "label": "Collectibles",
    "items": [
     {
+     "title": "Cast a Spell with Hasbro's New Harry Potter (HBO) Hermione 5\" Figure",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZGVBT1RQWUVwYXVSbFBuZFBtRmVoQVpaZFQyNC0zRi1LRGlMV2l3M0V4dEtRenJOSmQ5Y0J5VVRaSWhLWEQzcGNWYnVhclJzbmI0a0pCempWOVhEYnNaamh6eWp1UnBwcEpac254MnZ1dkhRNmtCTUMybW9DQnBDUlFmWTh2UnVXVEJkUzNQaVFwZEczZ2FwbGhrNUhOc3NXRkVQYmNB?oc=5",
+     "source": "Bleeding Cool News",
+     "published": "2026-12-25T13:22:09+00:00"
+    },
+    {
      "title": "Toys of the Week Featuring Silent Hill f, Rebuild of Evangelion, Hatsune Miku & More!",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPam5jaFhyMGZBUXFRUkZrR2M5a3JudHVjYWI1NWVweDdGcTFDMU8xZ0x3LWF5X2FCaURVMEM4RVY3ME9NNlAxUWN2djFnMG4xU2JaOGlPNEF6cUJrQzROejZHN1cxbHBoVmdJdmhUd3FlSHFYNlVLVkdwbXNqb3hPVk9EMm9SeUM4TGZjdDRCU214Nmx4dXpOMkl3VXhMdjZjX3JXQUdrYlpURTNPYmY1SWVRaGtlZw?oc=5",
      "source": "Playasia Blog",
@@ -259,12 +265,6 @@
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WcXdlaUQ0S2Q4ZjFJZmpRdUwwV2lEV1YyMnFvTjV0T2NqX3Y0dS1kTG9DalV1UVdVcTdfcnJpSkUzN1FEc3U5Rmx1WF92UmpwM3JwVXV4RDU4MGJIRFY0RW9WTHc?oc=5",
      "source": "cwibc.co.id",
      "published": "2026-12-24T22:47:00+00:00"
-    },
-    {
-     "title": "MAFEX Debuts New John Wick: Ballerina 1/12 Figure with Daniel Pine",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTDF0NVM2djRORGlLV0szdTdUWXpKalJKVHQ1LVlyQ25QTkdIOGdNc2Z0ajZma0JWbmhIQnF1aXQzZlRPS2treDU1TTRhRzVIZE80cXpJdnNQdEhJeWU5UFZYUURaQ0dmWTNDV0NRMXN4M1YxdGpNSE54UVBXZmkwQ1d6bkkxaGtxR2ExTExQTGhGSGh4Rl8ybmc4YlNEWHU2UTJPeU9DRQ?oc=5",
-     "source": "Bleeding Cool News",
-     "published": "2026-12-24T20:22:09+00:00"
     }
    ]
   }
@@ -286,6 +286,12 @@
      "published": "2026-12-25T11:00:00+00:00"
     },
     {
+     "title": "San Antonio freezes Christmas morning but warmer weather is coming",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeW9UQVN1dFVmdWVaWkhQakVRT1N2ZTdvajNMZC1Fd0pReWdCTUJ3NDJBMF91N05YOWxVc2ozX0xOZW9LVVR5emtLTFRVUURQWGFhY2FRMks4RXFuakhueGdTd0YydkZEdzNHVGJWeU9XRUt2UmluZHNjeGNGcFUxMXkwdUxJdm1EY0VFcy1nSzVhcXVqZ0VNVHY2U1JQVHMzbE81d3FtWHBzOVZTWkVMSElweFdzWW12SnFOejc5YkRTRVBqOVE?oc=5",
+     "source": "San Antonio Express-News",
+     "published": "2026-12-25T10:07:04+00:00"
+    },
+    {
      "title": "Luke Bryan surprises customers at H-E-B west of San Antonio",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTElmWVIxUWMxTWstRmFQRXNIQVE1MVZkMTVwOHl5UnJvMjE0Y1ZheGJUeUk5VjRDRm9GZFVpLTZnS2IxcnA0ZmU3NXdYXy1WUkEtU1Rsa244WGx0bHA0bzh1RF9ZTWx5MXR5UGhkcVZCME4xYTFkeE4tcW9QTkdQWVJaRms1alJ1NHI5eA?oc=5",
      "source": "MySA",
@@ -296,12 +302,6 @@
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaHk4c3NUaUJvLWNKb1FyMjRxT2ZOYzZYcmRpUExvTS1MS3dSdnNYSlNqSEhWbjFaY3pBMUE3a3NFTExQVEtoRTNyd0dyeF9GOXVRdHVyQmotWmdzUzJRM195clM2WXgwaDhIVWpmalROcFlpc0JJYTloWjJSRVNzNjNHaw?oc=5",
      "source": "MySA",
      "published": "2026-12-24T21:50:32+00:00"
-    },
-    {
-     "title": "Celebrity sightings top San Antonio's entertainment news of 2026",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY3R2eThHcXFWdVQ3S2V3azR2aGUyNU5Jb0tSSHdhWjlrSlczM0ZINEMtMGtWdC16aXJ5Y1JyQkpvamxab3hsVUV3aEdnZkdobWp4QmY0Z0Mxc3JaLXN0ZmhPZTZ5NnZsTHhnaXZ5MVlfSHNodW14aW5YdGdaNWpDTlA3TWNoSHdxR1E?oc=5",
-     "source": "AOL.co.uk",
-     "published": "2026-12-24T20:15:18+00:00"
     }
    ]
   }
@@ -608,6 +608,12 @@
    "label": "Golf",
    "items": [
     {
+     "title": "TGL season-opening doubleheader: How to watch Boston Common battle Motor City; Jupiter Links vs. Los Angeles Golf Club",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWGhHQnlUZTNpUmJmVTFOMVFHOEgtM0o2T3RxZ05wTkE0cVVCTl92dUlzY0U3S2FuQ1gtN1JIZjk3N0ZzX2tQU3pvQTZqZmRDNFlvQnhHb2tQUlBIMHdmUHZGRXRMSzVWd2xjcnVCdFR4Q2wyX3RMdlg0RmpwdzZKOUp5S1ZIOUpHVnZQN2FmdF9rZnpqRm54d3M0QUZ6cDlrNWFYOUVPeTBvc3A0SnpfR3EzZ1BQTG9xWVYyS3A0VWZfY0xjaXdCbWNGbDZuVjBvM3R6eHdYQ3piaGRvV1Rpb01TVGYzckJ1aHpzeU5tRV8wQWc?oc=5",
+     "source": "PGA Tour",
+     "published": "2026-12-25T12:32:18+00:00"
+    },
+    {
      "title": "Looking back at Scottie Scheffler\u2019s worst ever tournament on the PGA Tour of his entire career",
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOV95Nmp2VHdidnR4WEtWbFRuV3N4VG13blU5bi0wMVQ2Sk1sMHVfdWE2Z3cycVF2d3ZaRmZHUTEzTUFkNjZteml4Q1hQU3p0QmQtdFRXNGpZSTF6eERYNV8tU2xtdm0yd0RsU3RJTXpUY0xTeFl6cUFEeXFkRVpIc19XdDlRVDRPaGpKZUFyTDVHUzhxLXJyNzZkcl8weGZxeXpqbjkwT2Q2SGdWUGlKTU13YS1XZHRDNDc5RVBsNm5zSGRqVllndnliWEwzbHJmWENv?oc=5",
      "source": "The Golfing Gazette",
@@ -618,12 +624,6 @@
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZkNFVXNaYTA5WmVoSW9Kc0Jod1RDb29zclBjSkpMUDA2YUlOZy0yR0pNSEZmSDRVVlNDdUhibkhqa2lya09MeVVBZDR0Wnd2djB4M2FOYXNjUEF2LTlaQmhZRXRvaUV5MDFtN3N2R2UwMGQwa2QzOVFubjF3dDljcjBJa0hWeFBLbmg0ZmI0dHFfWlRKcVc2TkpnaGpKejM0OEFCU1lkUHF3OXBpWlE?oc=5",
      "source": "The Golfing Gazette",
      "published": "2026-12-25T10:00:00+00:00"
-    },
-    {
-     "title": "TGL season-opening doubleheader: How to watch Boston Common battle Motor City; Jupiter Links vs. Los Angeles Golf Club",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWGhHQnlUZTNpUmJmVTFOMVFHOEgtM0o2T3RxZ05wTkE0cVVCTl92dUlzY0U3S2FuQ1gtN1JIZjk3N0ZzX2tQU3pvQTZqZmRDNFlvQnhHb2tQUlBIMHdmUHZGRXRMSzVWd2xjcnVCdFR4Q2wyX3RMdlg0RmpwdzZKOUp5S1ZIOUpHVnZQN2FmdF9rZnpqRm54d3M0QUZ6cDlrNWFYOUVPeTBvc3A0SnpfR3EzZ1BQTG9xWVYyS3A0VWZfY0xjaXdCbWNGbDZuVjBvM3R6eHdYQ3piaGRvV1Rpb01TVGYzckJ1aHpzeU5tRV8wQWc?oc=5",
-     "source": "PGA Tour",
-     "published": "2026-12-25T09:31:24+00:00"
     },
     {
      "title": "Sanford International 2027 Golf Leaderboard - PGA Tour - Past Results",
@@ -760,9 +760,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 50222.2,
-   "change": 1034.703906249997,
-   "change_pct": 2.103591336053944,
+   "price": 49554.34,
+   "change": 366.8439062499965,
+   "change_pct": 0.7458072383900214,
    "currency": "USD",
    "spark": [
     45358.2891,
@@ -786,15 +786,15 @@
     47983.5195,
     46998.7852,
     49187.4961,
-    50222.1992
+    49554.3398
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1609.4,
-   "change": 49.40427246093759,
-   "change_pct": 3.1669492158721635,
+   "price": 1585.35,
+   "change": 25.35427246093741,
+   "change_pct": 1.625278326943529,
    "currency": "USD",
    "spark": [
     1412.3503,
@@ -818,15 +818,15 @@
     1545.0103,
     1524.1122,
     1559.9957,
-    1609.4
+    1585.35
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.8284,
-   "change": 0.016201003456115748,
-   "change_pct": 1.994708627449084,
+   "price": 0.8156,
+   "change": 0.0034010034561157143,
+   "change_pct": 0.41874016966135874,
    "currency": "USD",
    "spark": [
     0.7342,
@@ -850,15 +850,15 @@
     0.7794,
     0.7746,
     0.8122,
-    0.8284
+    0.8156
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 62.23,
-   "change": 0.9723706054687469,
-   "change_pct": 1.587346123380274,
+   "price": 61.39,
+   "change": 0.13237060546875057,
+   "change_pct": 0.21608835793532666,
    "currency": "USD",
    "spark": [
     57.5825,
@@ -882,7 +882,7 @@
     60.4073,
     59.1451,
     61.2576,
-    62.23
+    61.39
    ]
   }
  ]
