@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-25T05:28:03+00:00",
+ "generated": "2026-12-25T06:23:03+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-25T05:28:03+00:00",
+  "updated": "2026-12-25T06:23:03+00:00",
   "state": {
    "regular": 2.9441,
    "midgrade": 3.4771,
@@ -19,9 +19,9 @@
    "week_ago_regular": 2.9585
   },
   "history": {
-   "days": 8,
-   "avg_30": 2.948,
-   "avg_7": 2.946,
+   "days": 9,
+   "avg_30": 2.952,
+   "avg_7": 2.954,
    "min": 2.881,
    "max": 3.01,
    "series": [
@@ -56,6 +56,10 @@
     {
      "d": "2026-12-24",
      "v": 2.988
+    },
+    {
+     "d": "2026-12-25",
+     "v": 2.988
     }
    ]
   }
@@ -65,28 +69,34 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Viral video helps San Antonio family find SMU tuba player who played for their son",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUVM3S0xnODNGYXhNNEpYWnZITnR0RVhQVWdvOHBQQkNiWWNLWFltcFVTa0dtYkJfeUZ0MWY5SUVUMHhtY1Q1OE9iOUR3VXIwRWR6Uml4cmhLbEFia184THUxUzBvVDZ5UTFLdGZYRmhscHhhSDBjMkE5OG52NXJzYnNsY2J2b0o0VzFpMk1RV3NsX2tvOVVBWi0xb1hraUs2VDRXSzh5Zm5neXZXRS1rbkxzYWxpS0RLS2J1SEZCU00ySnFYbGZybzJ5R01Ea2IzTjJ3T2tObTV4MFFsWkdKMDRKMWlPRVRJWVpDQjFxaHBuQnFhSjNuQmsyQ29NWm8?oc=5",
+     "source": "WFAA",
+     "published": "2026-12-25T05:33:37+00:00"
+    },
+    {
      "title": "Man wanted for murder in South Texas arrested in San Antonio, Harlingen PD says",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc0o2dW5wMDNmRUNtZnV0dVZqVG16a0psNUNGWG9rdFhCc0J0STYxQTlVZUNMTXNTRDM4VzlxaVJxT05OVDdnMS02NC1mWUtKX3lmZ20yRVFVRmlJV21KT05Icmx2OW5NaU05dWluNEhlaXl1cmxjNUVFdU9OUUhyOXl5UVNPODE3UHdNNmU2d2ZZaUh3TzRVMmZvMDMyQUVvdGNQMEc3UVpkYXFKQ0xxM0x3UU80RkZ3VXdOMjY0dw?oc=5",
      "source": "KSAT",
      "published": "2026-12-25T05:15:49+00:00"
     },
     {
-     "title": "20-year-old shot in the leg at the Solara Apartment Complex",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ2tiaHdTMkxzQzRYZFBnZlFKb1dSMk1uUVBMYlJZczRmLWFSRVpDZlJqV2hnczhMek5Vb0h2bUZRZUZ2TzV3YVFvVkpVc0pQNkZzd052eC1hM0tDXzdQYlVfdG0xVVVWUW5sanlKNnp2R0c1RS1MaEhiWVlPZ3RqNkxqYTkzbHJabWJZaTZIUVNWV3Z3R3hKNEoxWkc?oc=5",
+     "title": "Crash at Loop 410 and Highway 151",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRmMwMUxQb1E1QWRCcEZVeWpGRnI5c0F2NXNsaXVUTmhVWGNic1JFcWtwLVVaeGpXdDNMWnZncjVjcXFyTlBqQnpEREdUNkJ3U1BIODloSElEVHpaNGU1dTZ3OTFUcjhYTzJOd1pfTmgwcS1JRFBTSkt2Q19CU3cySA?oc=5",
      "source": "KABB",
-     "published": "2026-12-25T04:36:11+00:00"
-    },
-    {
-     "title": "CPS Energy's Energy Angels program lets San Antonio residents help neighbors pay utility bills",
-     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQUlMtM29XOF9YNHZZdjM0Mzl5LXJKb2hhb3Nyb21QcldqTmZjWkl2MnU2aFdnREVtWkVRM19pOFc1eEdUUlpGOERMVmVXZnBlV0RZLWNwcFhoQmFNaDN1ekNBMjFncS1odFZUbXdvWE1xdFhTNm1xMFByWkIzRDBKU05UQWFWeEVfVTVVVWRKTE5xU1F4alltajV1MkNySkZoTTd5VWNFQlBuN1hGSjVSSFdGQVdEUEFWc0V0WUN5cXZHYkhqd1pHQnA1REkySnRuTTNScXRGWk9FSWExX1hSN3JsZDBXX0dLcmozM21FZWFGYVF4aE56a2RLV2dXY1VTQmhkRnRB?oc=5",
-     "source": "kens5.com",
-     "published": "2026-12-25T04:26:41+00:00"
+     "published": "2026-12-25T04:54:34+00:00"
     }
    ]
   },
   {
    "label": "Bruins",
    "items": [
+    {
+     "title": "Game Preview: Islanders at Bruins",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV0Z5MEp5QXp0aUhVOXZta0o5RjRrUHVGRHBrYnRsaGlQLTl4MmhCSjk0Vks5VmZUalNPVU5uemkwbThpaUhCaEtiM2Foc05YeGkxMHBiTzFoaWxDeDZRbjVfZHIwWVA1OEJTdENqcDZiNHpJQzVVUjdyMVhOOW1zT0ZmaEhPdw?oc=5",
+     "source": "NHL.com",
+     "published": "2026-12-25T05:29:16+00:00"
+    },
     {
      "title": "Bruins Place Kalle V\u00e4is\u00e4nen On Unconditional Waivers",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZkpETWNBWUdfdjljTF9FMnlvNG5VbGZ4US0tNGVxZE13ZzBSWDF6bjRyeVh1QXhVVzJoeFlQcG54MWQ5TjNqZlVGdHpfTVVvb19RSGVhOVRkR0ViaXN5Nm5QcjlJUXBjVFU5M2w1MlNRd2stOFpvMkVVdnJ4MC02LUtlcm5NMGlfMVpSdl9MdUNtNDF6UFpjMnRGN2lRUQ?oc=5",
@@ -98,12 +108,6 @@
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVjdzc0hWUzdqMnZlanVzZG5sZXJnV2YzZmd2ZGtwcnJ1MHczSTBHNzlScHJkTFRrUW5SVDhVeXhhMF9GU2hGeWVVT09zblBIZFhyRF9HVmNmXzE5ckZmdmFHZ3g1dkxGUkpjRFJwSVJwdjVRYU51OExqRXZqY0hIUUN1bXl3US1WZEY5WQ?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-25T00:00:00+00:00"
-    },
-    {
-     "title": "Bruins Have One Alarming Trend To Break Following Christmas",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQandoOU9MMlh2TlJYNUlSQWhCbDRYVjYwbmxHcjNrMjdUbktybUcydXJwNmdMaDBOaXY4NUJ3ZGRxcDY4YU1fNkRVRzB6RzFWanQtNklxNmlhSnF0SkRySmpHVktSbHQyRW9UT2lBZHZ5d1NxRFIxY2k1TVRXYTZ3UEdBNmI0SHAtcVhOWA?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-24T22:56:16+00:00"
     }
    ]
   },
@@ -134,22 +138,22 @@
    "label": "Cowboys",
    "items": [
     {
+     "title": "Dallas Cowboys fans react as Jerry Jones' latest comments suggest he could keep Brian Schottenheimer",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaVVBRzdqNGpMcktKX0NVaWtDM25rNF8wTzBncjViY21jVmtqcTYwaG5VVHFndm95WFhGWWU3UUdoXzhTVkNjbldZTV9UYTk1T1pQUkstRTBicHFkS2FEay13UW9HdVF0ZkZXZlBUUXRQam9LU09HU3k5Z1FjVUUtVks0NkVmdw?oc=5",
+     "source": "Yahoo",
+     "published": "2026-12-25T06:04:00+00:00"
+    },
+    {
+     "title": "Brian Schottenheimer\u2019s Coaching Staff Risks Jerry Jones\u2019 Fury After Cowboys Game Plan Leak Ahead of Jaguars Game",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUjZkb1B0ckg4RDFnZUtlTzlyMHdNNUpjeWliZ1h1SEtHbU4tWmt3WjNzUVZIZnNnNWVJMnRTeXluSDFJN3prZjQ2MldVZEdwTXcwZjJ4Qkl3UmN5c1dFbEdOMHRtUUhENm5ISzB0bVNEUkd1RW5kS2ZFVXpGQV9rRXlRVmlybG5WYmt4TUIzTlJ1cDdLYi16LTBR?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-25T04:50:00+00:00"
+    },
+    {
      "title": "Cowboys reportedly leave game plan vs. Jaguars on bench ahead of Frisco Bowl at practice facility",
      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQc0VFUVd6bGFFNkJ6Z3pvdTNBaXloTWFaLUxURjJiYWtJSmtJYkk4Vkh0SmhLMkNZTzBGV0o2dnptMUpTNmpHRlcyNXRsYVNaNHpfTmdQa3ROVDVjellJX3NLbDVCRjNfbzB4X3I3MWc2NTZQWGdtUkJSdVlRajlsZUpBakNLbWNUeURuaXowc3NIeVZqTFI0QWg2aldNaXNFYlNmcXl1bXQtVkdLcGhEQmNCWWJLTVVVYWNRWmljN2duZFozTC1LUFB3aTlGMUNMSk5oM1VGbHRTSi1XTFE2MWE0SDY4NHFpMmJwaWpGZVhQcjdL?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-25T03:30:00+00:00"
-    },
-    {
-     "title": "Dak Prescott and Cowboys will have their hands full with Jaguars for 1 reason",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdG94M0FsZmY1bWoyYmMtVE1WSDNJSHBTbk1aeGpFTDlYTlhManFxWm9uOGNhTUpoeHVOMW03d2xIRVJ0WDJSMXVnVGgzN2VONHU2R2NMa0lwOXFwVFo0UVZiTkx3SThkN09KdW5jLTRjbnVFbE41UkNkTzV0c2xocC1NdzNPY1M1V0dvTw?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-25T03:23:00+00:00"
-    },
-    {
-     "title": "\u2018I Hate It,\u2019 \u2018What\u2019re We Doing Here?\u2019 \u2018It Gets to a Point\u2019 \u2014 Cowboys WR CeeDee Lamb Keeps Firing Away at NFL After Saying He Paid Over $200,000 in Fines",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWmhHQWM4WjRROVZHb3NWZTFOTkNVMWhkMU9wTzkwVHM1WGxLeGtVTHo3dEV2Y2dtZ3JlbFF6NnZEYklKWHIzNE02MzRPQ2pKeE5RZ1hQRnpXSG4wM2d5Y1E3MEpMSzJDWGkxUVhwbnVtQm5LaE10SkNOOGJuQkZna0wtZkMteFI3S0E?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-25T03:17:00+00:00"
     }
    ]
   },
@@ -180,6 +184,12 @@
    "label": "Golf",
    "items": [
     {
+     "title": "Sanford International 2027 Golf Leaderboard - PGA Tour - Past Results",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWmFza0RRNnE2NkVRdlJYTkI1cVBKLWVBeDZoM29taU1PTi1lQTkwMjJaN0pweWx3Tkc3cUJvdUw2TFRheWtVTC12NFZYdkIyc183bU5sZi1BNW02emQzVU91RnZQTGd1Y29JOVpVTHFWdnFNdDRIaWppdGJPRkotUG9VbkFkRTNENUxseHR0Ukh6dk9yUGtpNFUyemlFVFRKeUdzdA?oc=5",
+     "source": "PGA Tour",
+     "published": "2026-12-25T04:33:57+00:00"
+    },
+    {
      "title": "Tiger Woods to play on the PGA Tour in 2027",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONm9Ma0F5d3hTOGxiUjVJUk00MXFYNU1udDJ6ZGtId2dzSC0zckdDeUZiZFJsV2twU1YwSlNkMDNWRGtPNC1GNktPUkRZTEJPUTNXRi1EQzJiTV9reXJRakVLemE0RnM0ZU95YjlzbGFUb21LemY2YVpSb3ZQbWxsZnBPVlZ5ZjZIdVpuZVVHOVhiUUpQUUY3dXF3SkhVdm8?oc=5",
      "source": "Tennis World USA",
@@ -190,12 +200,6 @@
      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQVUJvQW9jSXF4N1ZUSk1wMG1SS2RwT2ZldHVtdF9hOXpJQUdqVTZmSmxBS29KZjV1czJFWHlGX0RoWVphVnNtMkZ1TTl2bWxfVUNzR2l3OGVURlA0Tm5wZUxUY1Zvd3QtUGo4Rk5KT1ZRNWFrbWJwZ3NBeTNXbEhtUk1HZ0h4bzJIVlBBc2dMbm5QaUdFWmw4UEZ1WEdJVXN1SEoxUHVydUNhNHB2OFlMNEkzeEp6b2hfdzNDVjV0amtXLTV0bW11NDVqR1BKaFktdnhJcXVoN0lZaGd1eHhGbG9XTTBHV1VaRXY2Z1JxanB5SXQyaHJXUlE5YjhqNk9UVUNuMF9iSGJCR09lSEFqN0tFLWs0RjB5TFHSAZ8CQVVfeXFMTnE1UHhfbDhZS2RSTHB1TGdRb2xFcnR2R3RoZ2JYM0ZzNkhvaWp5YU1zNmFqTEszTEs2NVhvbVZxcGtWd2VLdFRnbi14Rkxkb1QzWGM5LXdCNzI0ZW90UUI4V3hvalVxRF9UMWdma0I3NXljVWQ3bUx4emtCcjBaSC16aWt2ZDY4allVNGhvSlVEQWRSdk0zaHZhNko1WXNnRk9hWWZJZ2tZUUZXZ0oyazlzWHo2VUo4S3lkVUlFNFFWRGFoejNfdzJ6ZVQxU3R1NG9CdkdJSU1lQy1hcU5BRE81MDJOejRNWU9pMUhFUzhzbHFSdXM2U3lpMi1IaW5EcDNVak9OYml3R1d2aHg0OHJSX0lveU9fVjdsb1prSGs?oc=5",
      "source": "The Times of India",
      "published": "2026-12-24T23:40:00+00:00"
-    },
-    {
-     "title": "Best PGA Tour stats of 2026: Scheffler's historic season, record-breaking scoring, a 68-foot putt for the ages",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLUloT0daQm4wTjBRUTltOXV0NEZObkNZX0ZZOXJKaHRaZGpSMm1IbHNhcTd3NllGNmNVYm1aMEtoNHBZeFppbG5WU2w5c1RpRTVlak1IVVV3UHl3RVdURzl6QVk1Y0lwVzluNlpBNmlGZldsTHMtcHVYeFYteDRuWDN5ZExySHdlWVllWlBwYmpHUThpZEhPdXJqTWdiWXdhWWdkTzAwajFGbzJhOW5N?oc=5",
-     "source": "Golfweek",
-     "published": "2026-12-24T22:18:00+00:00"
     }
    ]
   }
@@ -639,22 +643,22 @@
      "published": "2026-12-17T19:11:31+00:00"
     },
     {
-     "title": "Rory McIlroy's driving display brutally laughed at by Scottie Scheffler",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSF9VbzNhQ2VfeUV4T3NVdG85eXh5bndPRGJPeHNEbnVaVTBrS3N4akJJX1JvUjdHanBXZjJGSG9mclFnWlBzTzVqSm82bjNYZDlxeWNTZVZGRUNxSWQ2VWFXSXJZSy1RU252ek00TGRmOVBFSXF4NEFsQVowS3Z5Ry0yMUJlMXA0dkpwcdIBkgFBVV95cUxPSlRseXoyRVFtM1dTeGg2ekhHektFQkIwTnhOdElaWHpGLTVnWjRQaV9RWHVDMThmSWtaU0FSTjA2SklWdnZkNGFGWkdmZDVsR1RwRDNyWm95QzIxZzBGSVFaeGRMV1NCd25iT21aYWNJZlZWSV9xcXRLYzJFWGtSQ0lYV1NpdjB3RXRPRWJsREM3UQ?oc=5",
-     "source": "Irish Star",
-     "published": "2026-12-17T16:20:00+00:00"
-    },
-    {
      "title": "Rory McIlroy nearly aces Par 3 using his putter with mind-boggling shot during Golf Channel Games",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WTGhsZmJLeFI2MExmS1VnZWZTcmw1MFFyaWJLOUFMUG4xTUI3N1ZCWGxOaXplWVU0eXlZdDVkNHRoenB2YXFMUHVqcWVrTjU3eW9xSW1lMVFQMG9XUUhFZzdkWGxqMC1IYXFQVmUxTTU1MElaQ0NZd05uR2Y?oc=5",
      "source": "AOL.com",
      "published": "2026-12-17T12:56:40+00:00"
     },
     {
+     "title": "Rory McIlroy almost made incredible hole-in-one with putter",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmg4WWNNSUs0VDNiZHE2TXFKZVBad2hMMGVfY25lUXBRaG1nODhwOGM3S0FqQWRHVWtDWUQ0eUJPX3d6LVlzVTFPektUcHo1MFpyS2EwVXNlbnVhNTJwdV93ZjM4aU8yNHQ3cXQ5Q3hMYzN5a1NTNzdHekN0MDR5VGxpaS1DVHYxY1lGV1NObUdWYTg?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-17T12:51:53+00:00"
+    },
+    {
      "title": "Haotong Li becomes internet's favorite golfer with Optum Golf Games antics",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYWppcGlTSUo5RG5ubEpiRlZ6V3RPZ2g4WjFvTWlkUmtMYnV5czY0Q2tBTzJnT25PMjEwcjJpeFJxenU2c1BMTjRNQjVFM3JjVElGNUlmTE9YZmhFaXpFVnFRNmhzT3BMLXlUdzJ4SXBhZjEwQ0xqaEZZMGhoMWItejFmeVhhMlN4OWtmUzlTQWxMbERKQy1rUTdjcGtLX1VoR1BfaXpUb2d0MjdCZjBEd0pJOGFpVGdDdFNUSEM2cnNGNXNqTl9wNnh1cm9HWWUtNlE?oc=5",
-     "source": "NewsBreak: Local News & Alerts",
-     "published": "2026-12-17T11:21:28+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX1hINmlId2taNDZpMnRfemhxUFNKQnBlMHhDZEQ2YzRIQUgyeWcyb3hQZG1ZdGZUZW10bmhuYzNyNGNLNmNFOEJxU0RzZnU0dnZsS2FENWdWSWx2WTgxRk5qZWY1eDVyMVZHLXBfOXlHN1UyRzdDeG5kd1Q3a253U0lNTWRiMU5o?oc=5",
+     "source": "AOL.com",
+     "published": "2026-12-17T10:21:01+00:00"
     }
    ]
   }
@@ -756,9 +760,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 49664.46,
-   "change": 2665.674843749999,
-   "change_pct": 5.67179520680762,
+   "price": 49691.16,
+   "change": 2692.3748437500035,
+   "change_pct": 5.728605185855459,
    "currency": "USD",
    "spark": [
     52760.8906,
@@ -782,15 +786,15 @@
     44984.3203,
     47983.5195,
     46998.7852,
-    49664.4609
+    49691.1602
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1571.88,
-   "change": 47.76781738281261,
-   "change_pct": 3.1341405132518707,
+   "price": 1571.86,
+   "change": 47.7478173828124,
+   "change_pct": 3.1328282738886326,
    "currency": "USD",
    "spark": [
     1610.955,
@@ -814,15 +818,15 @@
     1485.674,
     1545.0103,
     1524.1122,
-    1571.88
+    1571.86
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.8158,
-   "change": 0.041225004959106415,
-   "change_pct": 5.322274179136127,
+   "price": 0.818,
+   "change": 0.043425004959106395,
+   "change_pct": 5.606300905287264,
    "currency": "USD",
    "spark": [
     0.8507,
@@ -846,15 +850,15 @@
     0.7538,
     0.7794,
     0.7746,
-    0.8158
+    0.818
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 61.59,
-   "change": 2.444923248291019,
-   "change_pct": 4.133773058668613,
+   "price": 61.65,
+   "change": 2.504923248291014,
+   "change_pct": 4.235218526821229,
    "currency": "USD",
    "spark": [
     68.7946,
@@ -878,7 +882,7 @@
     58.0067,
     60.4073,
     59.1451,
-    61.59
+    61.65
    ]
   }
  ]
