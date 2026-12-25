@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-25T07:43:21+00:00",
+ "generated": "2026-12-25T08:36:43+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-25T07:43:21+00:00",
+  "updated": "2026-12-25T08:36:43+00:00",
   "state": {
-   "regular": 2.9441,
-   "midgrade": 3.4771,
-   "premium": 3.8587,
-   "diesel": 4.3931,
-   "week_ago_regular": 2.9473
+   "regular": 2.933,
+   "midgrade": 3.4589,
+   "premium": 3.8372,
+   "diesel": 4.3706,
+   "week_ago_regular": 2.9417
   },
   "metro": {
    "name": "San Antonio",
-   "regular": 2.9883,
-   "midgrade": 3.4966,
-   "premium": 3.8625,
-   "diesel": 4.2606,
-   "week_ago_regular": 2.9585
+   "regular": 2.965,
+   "midgrade": 3.4673,
+   "premium": 3.8325,
+   "diesel": 4.2357,
+   "week_ago_regular": 2.9322
   },
   "history": {
    "days": 9,
-   "avg_30": 2.952,
-   "avg_7": 2.954,
+   "avg_30": 2.95,
+   "avg_7": 2.951,
    "min": 2.881,
    "max": 3.01,
    "series": [
@@ -59,7 +59,7 @@
     },
     {
      "d": "2026-12-25",
-     "v": 2.988
+     "v": 2.965
     }
    ]
   }
@@ -115,22 +115,22 @@
    "label": "Spurs",
    "items": [
     {
+     "title": "Game Preview: San Antonio Spurs vs. New York Knicks",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZkN1Ujlzb1BEWVlsaDF4WGg3YmVZTW5PQUZYcVVnc3ZMM09GQTFjd0FUdWM3aDI4OXBLemVhTUxrRkVFWVFBX3Nxb1lSWmhqeXFRNHoxQVdmQUlPWVh5LVRfc2xScjNvWFVmckZGVlh0eXp2b2VGWEY5UXZQdm85MG1nZ2pLMjUxRzlaU1QtaEs2SDZwaXdrRjROamliSFdGOHo4aWYtMmQzdUM1?oc=5",
+     "source": "Pounding The Rock",
+     "published": "2026-12-25T08:00:00+00:00"
+    },
+    {
      "title": "Where to watch Knicks vs. Spurs today: Channel, time, TV schedule, live stream for 2026 NBA Christmas game",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMjY2WEJqU0U5ZFlLMHI0MHlhMXRqMkNzZk1hYnczUFlCdHpEbmhDaE5STTVOUGE3YVRuT3RDZjNwa2MyX0h0YXM1cFprT3BnSHZiLS16RkRtTkIySTRhUS1SdkFNNThtWi1WN2NaM1RDOGdLMHdaYmExMWptQS1pRll6d1VGTGs?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-25T07:30:00+00:00"
     },
     {
-     "title": "Watch Victor Wembanyama, Carter Bryant show out in front of amazed Spurs fans outside New York hotel",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVG50dm5ZT3c2eEZkYjF2NUkwZVhuRXN2cmJOTF9HOWdRRlI1MEtGdUxkWmtRT0xqLW1lTWpFZWdGc05zcU1FYk1zUGdueGhtYlJnVTRPdE15aUk1SmIyU3o0YzNWMWhoalJQVFlzLU1nck0wWENiTDhWZHVGc2RNNGtWQmJMeVZRRmxWOVgyU3NRZHZDOHc0WGFDTmNQeS11VXBKUkFnbUZvUHdtOE94U192MFFHazNjRTFjUk1rR0xFXzlvTDg1cDJlc3JiVDA?oc=5",
-     "source": "ClutchPoints",
-     "published": "2026-12-25T06:25:51+00:00"
-    },
-    {
-     "title": "San Antonio Spurs vs New York Knicks Dec 25, 2026 Game Summary",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrRjV6WVgyNGFvMzRrczRsQk1Demo0Wm5QQTE0clNVLXNUWkZSZ1d6SXRBQV9wZnhleXViZDNpbEptemhsS18wTUJTOUVNTTg4YkhHMmZkMGtwdw?oc=5",
+     "title": "San Antonio Spurs vs New York Knicks Dec 25, 2026 Box Scores",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rR0Uycy1jTWVudklleDZHWkVJMXN3WnZkV1FqcUNlVXI1UTN0eExrSTZJY2FQaW9rdC1wVXNPUHhFdE1JQWlPZ0xsMHVwNG5nWC1rYlJqc1hWYUlPSzR1LTJjQlZwRTQ?oc=5",
      "source": "NBA.com",
-     "published": "2026-12-25T05:25:42+00:00"
+     "published": "2026-12-25T06:56:07+00:00"
     }
    ]
   },
@@ -161,6 +161,12 @@
    "label": "Notre Dame",
    "items": [
     {
+     "title": "Miami vs. Notre Dame: College Football\u2019s Hate-Hate Rivalry",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLWJUeDlROGFLdWpta0JqSEtTT3dtSHJFdHdxTmo4bHRYc3VwbjQzeGN1VjA4UENBNFBYZmRDTjVza0Q4NlA1R053dENVTWg2UEVNLWpRSzliYWpRR0NoYkpuQjJxb19HTDVRaHlINEtKa1hTYUkxaGllTmRsWEVVeHROeFJBQQ?oc=5",
+     "source": "NGSC Sports -",
+     "published": "2026-12-25T07:14:46+00:00"
+    },
+    {
      "title": "Notre Dame WR Receives Court Ruling Before CFP",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNVpweERDRGc4SUJGaVVRQVRGZk11U1VUOHlMa0pKWXc2MFZqVUxmX3VvVGJmUDY5YS1reldmRU4yZXB1OVdrU0Etcm1tbjZwaVNYOW5IV2tqWERnNHJrUTh0MnVzTHJVeDhEZHk2WHF0cEJIa05FRGZhM1AwSzNVUUpDc0VCcFhud0IzMnFXdHFuUGZxcG1rRDJn?oc=5",
      "source": "Yahoo Sports",
@@ -171,12 +177,6 @@
      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOYnVDOHpBYzZ0aXM1Mk54QlNqRHViR3BHQkpsb1FnM0dpd2ZhZW5PRk1qNWxCcFlZMUlOQlg0MGdGRXU2NEhZNFcyRVN1SUZWcUtienJHWGR5UjR3MG0tVXdvN21TdG92ZFJhRk9PTTE4alp5dUZLc0tDV3BxbkRBc054SVhTdFRFaXBMNkVoUUpuUC1EQ1QwZ0JPVjVLMU9YM2xNZHVZdGpUWDl1cG1PSXA2bE9IWEVGdFVueGFqdHBERklCTFZ6c2FhRVVqblhrYmFHSWNwamhuRVFLTF9YemlJVVlYRWx5YU94TnRMTFlDOFZEeGdVeE1pUC1IVWp4SHNjZDFlUjJ0dTFXclFvdk1Uc01aVVcyalRnM1dEZW1yUlFPUWJwTlpKRzdwUVk?oc=5",
      "source": "Fighting Irish Wire",
      "published": "2026-12-25T03:30:00+00:00"
-    },
-    {
-     "title": "Notre Dame's Marcus Freeman shares first thoughts on Iowa",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObndaU1ZUMlBUaU16RjFfVXN0VVB0b1ZaVy1hRmZHSGh5dzVBUHBSdEhHWXZGZG5HMlJBbm04VmpHRU5FMHJKQW05a3NCQkhBcEYtaTJhVDl2dll0Ums0MDhWZGZ2Y2VRb2dZR2ZnQjFqZ3hHZGdoWm1GNEhSN3pjQVE2MGhDX05ncHpPWjBNLTkxWTVaNlQ1NUNZUTluNFI5S0tPTFF0Q1BDVDVZNEdONVBSVURUbDBXelZTbHRTTkxyUkVsOGpKNUw2eWFSUXVEcHlPQzE2ZzJZY1loclhINEdB?oc=5",
-     "source": "Hawkeyes Wire",
-     "published": "2026-12-25T03:24:00+00:00"
     }
    ]
   },
@@ -698,9 +698,9 @@
   {
    "label": "Dow Jones",
    "symbol": "^DJI",
-   "price": 50539.15,
-   "change": 432.68906250000146,
-   "change_pct": 0.8635394605891517,
+   "price": 50539.1,
+   "change": 432.63906249999854,
+   "change_pct": 0.8634396730586268,
    "currency": "USD",
    "spark": [
     50182.9492,
@@ -760,9 +760,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 49461.84,
-   "change": 274.3439062499965,
-   "change_pct": 0.557751314942124,
+   "price": 49792.08,
+   "change": 604.5839062500017,
+   "change_pct": 1.229141457206282,
    "currency": "USD",
    "spark": [
     45358.2891,
@@ -786,15 +786,15 @@
     47983.5195,
     46998.7852,
     49187.4961,
-    49461.8398
+    49792.0781
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1565.76,
-   "change": 5.764272460937491,
-   "change_pct": 0.369505656918099,
+   "price": 1582.37,
+   "change": 22.37427246093739,
+   "change_pct": 1.4342521627436404,
    "currency": "USD",
    "spark": [
     1412.3503,
@@ -818,15 +818,15 @@
     1545.0103,
     1524.1122,
     1559.9957,
-    1565.76
+    1582.37
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.8132,
-   "change": 0.0010010034561157566,
-   "change_pct": 0.12324608382616623,
+   "price": 0.8182,
+   "change": 0.006001003456115761,
+   "change_pct": 0.7388587626494953,
    "currency": "USD",
    "spark": [
     0.7342,
@@ -850,15 +850,15 @@
     0.7794,
     0.7746,
     0.8122,
-    0.8132
+    0.8182
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 61.33,
-   "change": 0.0723706054687483,
-   "change_pct": 0.11814137468925487,
+   "price": 61.78,
+   "change": 0.5223706054687511,
+   "change_pct": 0.85274374903477,
    "currency": "USD",
    "spark": [
     57.5825,
@@ -882,7 +882,7 @@
     60.4073,
     59.1451,
     61.2576,
-    61.33
+    61.78
    ]
   }
  ]
