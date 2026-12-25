@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-25T11:39:09+00:00",
+ "generated": "2026-12-25T12:22:44+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-25T11:39:09+00:00",
+  "updated": "2026-12-25T12:22:44+00:00",
   "state": {
    "regular": 2.933,
    "midgrade": 3.4589,
@@ -69,28 +69,34 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "KENS 5 News at 6 AM",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMmRCQmFzRWJPMFlfVDJlQ0dXYlFSLUFDTmhlWUxidkVaQ0FhVUZ1RFlaMkg5dkhOMFlFYzd4Z0tOdEU3SFFGUnJCYmpyNFh2eWR2cmVhcmQ0TXJJU2E4UkgzQm5NeklzNTB5OVR3SHd6Wi1MQUJVZVAzZlpNZW9McXE1Z1FNUV9yZzZldG1hUXlTT01ManRHNVkwLXdhRTBNLUF3LTRxNHc?oc=5",
+     "source": "kens5.com",
+     "published": "2026-12-25T12:03:47+00:00"
+    },
+    {
+     "title": "What stores are open on Christmas Day in San Antonio?",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXlIVW9fSTBRZzZBM3hHUFk2UVNjOHFFeWg0Y2VoanBvNGZSY21zQ1BDUi1kM0J4c3RESndvTU5yZ0RoZk9weVl2RFdRWlBuTk5YbTR3X1Fmd1VqNmhLX2IzM000WEIxNDZsZlk0V2hseHpSS2hNaXQyZzVLQkFDdU9DUURTWVVlZEt1aVo3anljT3QtbEpGekZR?oc=5",
+     "source": "MySA",
+     "published": "2026-12-25T11:38:24+00:00"
+    },
+    {
      "title": "Fire at abandoned house spreads to neighboring home on the Southwest Side",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNek85M2o1VTlTdk5JN1NkQ1hQRHJzS1h3bjNTcUdycTg2N1A1TzRBNGtZdm5fWkZoT0JqTHpKNFU5TkowU3Mxak9VbVUwejZXXzZIQlBlb0dtUzNZdUZyQTFBd0dVMUY3WHEwUlpYUVZIbHJKV0tfcjZCcV9PSFUwSmFUVF9EemI3STBVVkhCSFRXMURIWFZmTlAtdTR1bmJxMjYwM252VGZEWUNTREt6TndR?oc=5",
-     "source": "WOAI",
-     "published": "2026-12-25T11:14:57+00:00"
-    },
-    {
-     "title": "Is H-E-B open on Christmas Day?",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUzVNQ2I4eWNCN3F0Q0MtTjRJUU1GeWo5djVwQ1JRbFlHR2NJZi1BR2lORFZyemRtZUtfcTJhTFlkX2Y5UzFKb0FiSlU5LTAyYllSdHd0dml1ZlRqOVE3ZV80b0sybU9raGM0STNhdHdkU2pHSkJnSTBrMFUxS1BZM3hzbnBhQklhTnc?oc=5",
-     "source": "MySA",
-     "published": "2026-12-25T11:09:48+00:00"
-    },
-    {
-     "title": "San Antonio takes on New York in a big NBA showdown",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSk1GcThaczlaRnNDTDRjLTg3OGF2Y0FuOTBuYTFuc1Q0aFRtTDExTlVyZjZURmNMeDEwZ2NUb1ZsLThFbzNLTXk3UVJQcHJXT0E0YlA4eEExSmEyVGhOVzlQUzZINW1qaElhVFRjcnBqUm5JcXJfd2VIc3QzZXlGdUF3OUdVXzIyUXRyMHp0d08?oc=5",
-     "source": "MySA",
-     "published": "2026-12-25T11:08:06+00:00"
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSy1XSGJRR0YzRnc3aFBIMm5KMjFzb2NrSVNMaDJ5RGdNSFYyYTBwQmxNTUNYUnRScmhLcllJVjlpOG5UT2d5YWlySFc1Q2dzTXhubXdwbkdXa1BDbXVYLVJvcFJQdkpKdERvYlgtbUhfT3MzZHRrR1RQZF9HaS05eUtDSnZRdzdMSjhMU29oRFJBTDEtRy1iZ0ZOZTFwa3JmWVVnUUs5YXZwenBxV29R?oc=5",
+     "source": "KABB",
+     "published": "2026-12-25T11:31:11+00:00"
     }
    ]
   },
   {
    "label": "Bruins",
    "items": [
+    {
+     "title": "Bill Guerin is the Minnesota Star Tribune\u2019s Sportsperson of the Year",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOHhmbWpaLXlyTFdpMmp1bmJoUzVGS3IwSlJwS056THRpc0lUQmF3bC1oWUpJY1FOZ1BVWllyTHNMOFJrZnBTS2ZkdkVfZ1duZ2lWMDk3UG0zVHFBV2pnRTFRVXF5c1hIcEZBQXFIdFI0ZV8tUXhxNzRvc2k4NjBHVWtFbnVOZzQyb0VXd3RmQzdqVkx6ZzRfb1FXOVQxTzcxUVpxOUVLalVBdm5fb2E4VnE0aXV5cnVrRXJxRXUzbFlJNnFTNEVGSWNyWU41X1o4?oc=5",
+     "source": "Star Tribune",
+     "published": "2026-12-25T11:53:24+00:00"
+    },
     {
      "title": "Boston Bruins Prospect Set to Compete in 2027 World Juniors; Full Tournament Schedule",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTmxhUEdBbGc0ckozeFA4YzNWTEozTmlIZno4UmxXem5lcmU3WjBVakxTZS1tNDRHbThuMWswbXhEOEN1NFdjX2h2YldpUDRiMlRISHU5OFpET1dab2ZzTXVCY3FVRTBIdmlhZDI5MXc5N2lsTFhaa2sxbWxMLXpoS0lNV1VIeVZrWjNJWUVuZEpWcFBMT1paWTNQVVRPc19rUUR1WVVjbTh3VkYxNm1IV2RCU1cwaFdRYUs4?oc=5",
@@ -102,12 +108,6 @@
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb19MYWNuUmlkMGZ3bEVCNjRFVGNEMWNobjJpaVJtMDQ1UzQ5N0pEZXRfNjJKVTNsOG1sUlI5b0RtWW1OV0FUMTJFX25JVERDUlppaXAtODZPT1dyUzJtQXh4MW1scVJQWkM3QUF0d0pSa1RsUXVpdlhSMzJyYzBKcHFBNTlzX2h0TVFnU0JBWEZfc3piTlpYaWl6Tk0?oc=5",
      "source": "Causeway Crowd",
      "published": "2026-12-25T11:00:00+00:00"
-    },
-    {
-     "title": "Bruins year in review: The good, the bad and the ugly",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaU1WdEhTNlJhSndVazgtX09kSGJkTzlTT3ZTTkdxSmI0VzN2SDJNYzlieTFMS0ZONl9OdzJwdVd3MHdWQ240THBjd2dIQXVRTHgtSEwzRjNib2FIb3I5YVFvOUJ3ZVUtZ2c2c2pkZW5kVF9qanJOR1loT0dReHRyYTNDUnlYTXhfT0hZQnp1dUU3MHktVC0w?oc=5",
-     "source": "Boston Herald",
-     "published": "2026-12-25T10:31:08+00:00"
     }
    ]
   },
@@ -115,22 +115,22 @@
    "label": "Spurs",
    "items": [
     {
-     "title": "Stars, title-contenders filling the NBA\u2019s Christmas slate of games this year",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUGEtWWZlMERoeGwxc1g1OE9EZjRWODM0dDBnNFFrLTkweGM1bUNyLTJMelBwZFRBYzdJbFg0a1NvbVVuS2VuaFJNVEtocXNfb2VORU4ySkx2Z2dFcDFGQjJLSjdZNWlUVnREU3dxM2RBYU1IOVdMajh3QmdLdVNpUjZvc0Vwek10MGlfSkM1R3NTWXNOeU10cGoyNGtwRGpQaEJldzFrQjB1SVZBaVVxOU8wOA?oc=5",
-     "source": "Trentonian",
-     "published": "2026-12-25T11:05:20+00:00"
+     "title": "The Spurs owe the Knicks a Christmas Day beating for more than one reason",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNFNPbUpWTHhvUjNjdEtlNEtCS1VIVC02X3o5V0dUWFB4LVF6U0VtZUkxdVlrNGx4NzhwUm9tTFlUd1VHaERzc0hlT0RSV1BoU0xRcm11MDlzY1RPUmxJaWwzbXpWYk92NTZGWTJoTVFjbDZqWElVaktNTWNYWk1meU92ZU9SSGdUWktNS2tTX09Xa252ZE1qX0VR?oc=5",
+     "source": "Air Alamo",
+     "published": "2026-12-25T12:00:00+00:00"
     },
     {
-     "title": "'Spurs Sisters' say God worked through San Antonio Spurs to help their efforts",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU2ZVa1FhSG9oSl9MUVBTZUMweVhzcWtPcHlMbk0zemJsSTlXSlBSVkFpVGhtQ0pDempDX3dGLWVNMjdHeVRvMFRZTS1GNlZaVGVqQXVNYUMtUDYtQURoWVdHOHRTQjZZRm5lcTdHYnJiUmpTQmtEdEdPUElWb0dGZ0kyNDUtRWxjRThOZ0lSa2ZLQUgtNzFTSm9MM2Y5SXNWNlAxN0dCWmU?oc=5",
-     "source": "Yahoo",
-     "published": "2026-12-25T11:00:00+00:00"
+     "title": "Spurs Land Major De\u2019Aaron Fox Trade News Before Christmas Day Game",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSm1vRS1hSWFTVFhMRnpTaG44ZG5vNWxIMVdVNzNQWjB2UFFzMmNZa2NPdWV6S3lSVV9qOUJCc2hoR0JudTJadzd3MGFKbWktX1U4d0dGamt2NVFoaEhwVnF4WFdrNmFUWjI4d2h0am9HSVdmN2Nra3Iwdm92TzFqV1lOa29Eem1R?oc=5",
+     "source": "Heavy.com",
+     "published": "2026-12-25T11:49:03+00:00"
     },
     {
-     "title": "Victor Wembanyama returns to the Garden a Knicks villain \u2014 and better than ever",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTTllb2U3aWFxZklxbTQxX2I1WWVNZ3NyMWtlemNXa2JXY0VkSHZ0Tmh0UE1kNDFvZjZxcXRtR1JDdjRfY2pHZzNGTDRsX3JFaHFzdkRjN1ZDVDJiNkFwVWF3alR6YlU2alpmMmVnaTBtZXoxajFSRzhVd3JyTHRBYS1TVnlBY0tiMHdnaE1nSFRKeGlLRDNMbVNKSENIUXlENmJ6czRGaWFLM0xnMHNzSXZiMEJOdw?oc=5",
-     "source": "New York Post",
-     "published": "2026-12-25T11:00:00+00:00"
+     "title": "Christmas Day Preview: Knicks vs. Spurs, December 25, 2026",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ25jbUV6cVRVcWdPMTVDM1VrcDlIWnVDSnprTk15c0RBTVZuX2RyS1B2MVlMalBIUjBfNS1XY211eVNnMlU5QzRDeFQ5anAyM0o1X3NDN3ViQ3M1XzFKYkE0Umx2LTFyb291Z0x5R3hRVDI4R2dDcGxQMW9qcXBWbVJzTjEzRWJZelRIdmU5Y3R5bEstSUlvemYwUTJtWGFVUnAyNm8ydEFubHhDYkY5ZkxoYlhTVVE?oc=5",
+     "source": "Posting and Toasting",
+     "published": "2026-12-25T11:45:17+00:00"
     }
    ]
   },
@@ -138,28 +138,34 @@
    "label": "Cowboys",
    "items": [
     {
+     "title": "New Dallas Cowboys 2027 NFL Mock Draft Lands Perfect Christmas Gift For Defense",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTXpkVzRSZGk3TEJlZVM4X3BEaTZ3WVhVTEJ4bllUa1dpOF92V3RSNHl2dTYyejVwT013TkdEbWM1UmxLMzZaUGdVOE82eVF5YzRCQ0pVcV81RmdFN2JxU3J1Z3dKNTZhZ3BRNndveTJBTGhGaURtaG1VV1NmUFJWZ0JZemwyQ0x0NzB1NGtNZXNqMUF5NGdkOU1pTkNkNlJsUUZIZEo4MW8?oc=5",
+     "source": "Sports Illustrated",
+     "published": "2026-12-25T12:02:43+00:00"
+    },
+    {
+     "title": "Dallas Cowboys news: CeeDee Lamb, Jerry Jones sound off",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPejFVSTZtUS04dE84aFE3T2ZoOWZiUnZGWS1pTjN6TnBfNFpQRUJxVmJkMW1TaGRRMXMwZGItLTZEeXE4T1pCYmZLbXdLQ214OVllTDJ4UlUzRFdESVItZlFTSlgwS3FLdjRsWjZuV2N0Ty11TTRMRG5hREtXWmdILThQblNiRHJJWXh2M2pKQi0zYmprUkplM0NYemlCcDR6T1J4bEVJNTJDdw?oc=5",
+     "source": "Blogging The Boys",
+     "published": "2026-12-25T12:00:00+00:00"
+    },
+    {
      "title": "Six things to watch for the Dallas Cowboys in the final three games",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNVJjTDlRbUxwcllCbU1lVVBQTkNqTlJOS21FdERrU1dmd0lHdldwSXFVWFltdVF6TzZiLXVMc3VOdnZvT3Q2SWY2RFhMYkJOeUdTTW5sdlBEQUNHcHoxTFl6QmhkTFFhXy1rYzV4YlBXYndjVnZtZVNobzR2Mmt0MFRBTQ?oc=5",
-     "source": "Fort Worth Star-Telegram",
-     "published": "2026-12-25T11:00:00+00:00"
-    },
-    {
-     "title": "How to watch Jacksonville Jaguars vs Dallas Cowboys: TV/live stream info, kickoff time for Sunday",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMm5sS2Y3RzVja1YzaUpTUjBvTUt3MWJZckFVM1B3Y1VNQTQzNnNqOWdnSWgtemo5RkJkUHIzOXdoZUtzN2h4RFRwM0tRZVhuWU1OaFE4Q3g5blBUQmNBX1Y0YklJa2xnVVpsNm5Ydk1wMk1OWW84RUVnUmtELTBmVG5rWnAxMHVaMHFmSXJ3ZGRpY1YxekNWaEVhWEZoN0poZVU3Ql9qbm5lMnBrVE4zcV9qdUlua0l0TWs3V0c2el9iWjhYSFdfdXdn?oc=5",
-     "source": "NBC Sports",
-     "published": "2026-12-25T10:33:18+00:00"
-    },
-    {
-     "title": "\u201cThis Is Terrifying To Listen To\u201d: Cowboys Analyst Fears Jerry Jones Could Bring Back Brian Schottenheimer for 2027 After Latest Comments",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ1Z2NkhFX2J4ZUZyLTJlbElGUTd0V2Q4YjVhYWhqbkl3XzlxZ00tSTFRR2YxMVh2c1ZLdWJEcjlIRWhEb3ZZWkJpcGtxSnlILXp1RnZIb05TbzNNX051VFRuY0Y3TGNFbHRQSFlmMW1HYWVRVXVFdTh3X0xZRXdEWndqTk1FX0Q1YUxrQnFwZ2xnRzAyTXRZ?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-25T09:36:29+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeTZIc0NhazFXbkxIYW5oelBhQ2tQNU5CeHhmZDgzbXJuak56al9NZENGZHRlZ0NoeUkyTnpDN1BlYVRwbU1CV21oS3E4clZjMTBuZEhOVnUzeFBpOGdPV1g2dWdCeU1KeW5HdTdlLURiZUk5V3V1cGdrR0hlcWh0X09MajVRajFGa1F5RTd1Tl9KbU1uSjFJSU53Z09PMG9zajlEUkZpLVpYRVgwYU81SWw3Mndud21XSldWU3hIZGZBMWdnNm04cTVHRi1WTTBvVDVlMDln?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2026-12-25T11:13:03+00:00"
     }
    ]
   },
   {
    "label": "Notre Dame",
    "items": [
+    {
+     "title": "A Position Group Breakdown Of Notre Dame's Offense Ahead Of The Cotton Bowl",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbHFVbWpva2VldUlJUU5maDRyM3BlQjdQdU9FSTg2Yy03S3h1YWg2cDJzTGZlZjJWNDIwZzZNV3pSZUpDSW1US1FMVTR3eERHdnZNNjFaS3dxblRjcl85cjZJYl81QW5tTDJPYzJsdVBwYll1RV90SjNpS2Z4b3N1Z0hkUWFoSlRhUU52UHVVaXZTZmZoVFV3UFJPMXVORG9pa3NqNTVmOEsxVHZGeTFkbDZVV0RCenM3aVNrYlhtck1HV1JSRXNPcVUxOVFJZw?oc=5",
+     "source": "247Sports",
+     "published": "2026-12-25T12:03:51+00:00"
+    },
     {
      "title": "Everything Notre Dame Offensive Coordinator Mike Denbrock Said About Facing Iowa in Cotton Bowl",
      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdURKejdSZnhiUGJSbkZCckxMQlhubFB5Q1RxTFQwZHlybkNXYmkxa1p1LXllLUk0aDFpUWRpa281NTA1aXJEQzF2eUlDaU5oaFMxNzRmSzRCZmRvdTUzeE9YUXFucHdqTE9JY1owOXdnb2NBV2c5VW93eGVyUjBkdXM4aHlYeTNTWEFmOU9iYWZsRkpnaXBIdmNjUVlTYmRuTjRSUmhUaVk5TU93MGhVTHJPdEtJc0otemFjNG1DRlhaQnRldkNhdVBUS1ZuUDBTUTdlUDAwOWp5TTVuSXJFb3B6QWd2UGlMVk5YME1hR1dUaDNaN1E?oc=5",
@@ -171,18 +177,18 @@
      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQUDR6c052dDNpb3hTRmdvQlFTLThGNTdNV2NGODZXbGFjZmZEU1FKa2ZWbWNVdm9HSXBxRjFNWmMya0xOUEdaSF9sZVowY1k4QWwzVmpSVlRCdFIyR19QUEUyTGJhN3JrMkNldFpkYXJQa2kxdDNJOG51cmRrYml5WlpkSENtZG9jU19wWklZbG01VHpJV2drU3FYRkFqNnVPX3BBcjYwblNCRE0yMVNDNjhpVk1zN3RiY0hla2NXYVVmbGpRRUF0dUhnYTBtTDE2SFhBVU0wbkFHZnhzaEZDN0t1RXYyMlRmc2d6aWd4VWNBUFI5TDQ3VENLdkFMWWQxQmJDbi1tUVdEYWM5aFdERTdJck1EdjNzb0NEekJEWGJVWXFzaHFHdjM1bE5lMFZY?oc=5",
      "source": "247Sports",
      "published": "2026-12-25T10:43:52+00:00"
-    },
-    {
-     "title": "Cotton Bowl 2026: Notre Dame vs. Iowa College Football Playoff Quarterfinal Preview, Time and TV",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPXzI3NU12dlpuQ2ctam1hZVg4OE9nN0RYVU11RVg4cXA2VVgyNXhRaTNOc2lKcjBKdmVGME42c196aldlYngycll6N2JCcGlnWGU5THpZdkZBNUhpTWVVamhmejBqMkxaNnZVUzU3RUkxWGVFeTBGeVVoZW4xNzE5cHpmeGhGU0xpZ2c3b0g2YnVJQkh4TDUxZTlxamlQTjhvQ1hEc0ZZcE1xT2Y1bGNjdmgyMGcwblREOFYzNVp3?oc=5",
-     "source": "RallyFuel",
-     "published": "2026-12-25T10:22:35+00:00"
     }
    ]
   },
   {
    "label": "Golf",
    "items": [
+    {
+     "title": "Looking back at Scottie Scheffler\u2019s worst ever tournament on the PGA Tour of his entire career",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOV95Nmp2VHdidnR4WEtWbFRuV3N4VG13blU5bi0wMVQ2Sk1sMHVfdWE2Z3cycVF2d3ZaRmZHUTEzTUFkNjZteml4Q1hQU3p0QmQtdFRXNGpZSTF6eERYNV8tU2xtdm0yd0RsU3RJTXpUY0xTeFl6cUFEeXFkRVpIc19XdDlRVDRPaGpKZUFyTDVHUzhxLXJyNzZkcl8weGZxeXpqbjkwT2Q2SGdWUGlKTU13YS1XZHRDNDc5RVBsNm5zSGRqVllndnliWEwzbHJmWENv?oc=5",
+     "source": "The Golfing Gazette",
+     "published": "2026-12-25T12:00:00+00:00"
+    },
     {
      "title": "Scottie Scheffler can soon equal a Rory McIlroy record on the PGA Tour",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZkNFVXNaYTA5WmVoSW9Kc0Jod1RDb29zclBjSkpMUDA2YUlOZy0yR0pNSEZmSDRVVlNDdUhibkhqa2lya09MeVVBZDR0Wnd2djB4M2FOYXNjUEF2LTlaQmhZRXRvaUV5MDFtN3N2R2UwMGQwa2QzOVFubjF3dDljcjBJa0hWeFBLbmg0ZmI0dHFfWlRKcVc2TkpnaGpKejM0OEFCU1lkUHF3OXBpWlE?oc=5",
@@ -194,12 +200,6 @@
      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWGhHQnlUZTNpUmJmVTFOMVFHOEgtM0o2T3RxZ05wTkE0cVVCTl92dUlzY0U3S2FuQ1gtN1JIZjk3N0ZzX2tQU3pvQTZqZmRDNFlvQnhHb2tQUlBIMHdmUHZGRXRMSzVWd2xjcnVCdFR4Q2wyX3RMdlg0RmpwdzZKOUp5S1ZIOUpHVnZQN2FmdF9rZnpqRm54d3M0QUZ6cDlrNWFYOUVPeTBvc3A0SnpfR3EzZ1BQTG9xWVYyS3A0VWZfY0xjaXdCbWNGbDZuVjBvM3R6eHdYQ3piaGRvV1Rpb01TVGYzckJ1aHpzeU5tRV8wQWc?oc=5",
      "source": "PGA Tour",
      "published": "2026-12-25T09:31:24+00:00"
-    },
-    {
-     "title": "Sanford International 2027 Golf Leaderboard - PGA Tour - Past Results",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWmFza0RRNnE2NkVRdlJYTkI1cVBKLWVBeDZoM29taU1PTi1lQTkwMjJaN0pweWx3Tkc3cUJvdUw2TFRheWtVTC12NFZYdkIyc183bU5sZi1BNW02emQzVU91RnZQTGd1Y29JOVpVTHFWdnFNdDRIaWppdGJPRkotUG9VbkFkRTNENUxseHR0Ukh6dk9yUGtpNFUyemlFVFRKeUdzdA?oc=5",
-     "source": "PGA Tour",
-     "published": "2026-12-25T04:33:57+00:00"
     }
    ]
   }
@@ -608,6 +608,12 @@
    "label": "Golf",
    "items": [
     {
+     "title": "Looking back at Scottie Scheffler\u2019s worst ever tournament on the PGA Tour of his entire career",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOV95Nmp2VHdidnR4WEtWbFRuV3N4VG13blU5bi0wMVQ2Sk1sMHVfdWE2Z3cycVF2d3ZaRmZHUTEzTUFkNjZteml4Q1hQU3p0QmQtdFRXNGpZSTF6eERYNV8tU2xtdm0yd0RsU3RJTXpUY0xTeFl6cUFEeXFkRVpIc19XdDlRVDRPaGpKZUFyTDVHUzhxLXJyNzZkcl8weGZxeXpqbjkwT2Q2SGdWUGlKTU13YS1XZHRDNDc5RVBsNm5zSGRqVllndnliWEwzbHJmWENv?oc=5",
+     "source": "The Golfing Gazette",
+     "published": "2026-12-25T12:00:00+00:00"
+    },
+    {
      "title": "Scottie Scheffler can soon equal a Rory McIlroy record on the PGA Tour",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZkNFVXNaYTA5WmVoSW9Kc0Jod1RDb29zclBjSkpMUDA2YUlOZy0yR0pNSEZmSDRVVlNDdUhibkhqa2lya09MeVVBZDR0Wnd2djB4M2FOYXNjUEF2LTlaQmhZRXRvaUV5MDFtN3N2R2UwMGQwa2QzOVFubjF3dDljcjBJa0hWeFBLbmg0ZmI0dHFfWlRKcVc2TkpnaGpKejM0OEFCU1lkUHF3OXBpWlE?oc=5",
      "source": "The Golfing Gazette",
@@ -624,12 +630,6 @@
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWmFza0RRNnE2NkVRdlJYTkI1cVBKLWVBeDZoM29taU1PTi1lQTkwMjJaN0pweWx3Tkc3cUJvdUw2TFRheWtVTC12NFZYdkIyc183bU5sZi1BNW02emQzVU91RnZQTGd1Y29JOVpVTHFWdnFNdDRIaWppdGJPRkotUG9VbkFkRTNENUxseHR0Ukh6dk9yUGtpNFUyemlFVFRKeUdzdA?oc=5",
      "source": "PGA Tour",
      "published": "2026-12-25T04:33:57+00:00"
-    },
-    {
-     "title": "Tiger Woods to play on the PGA Tour in 2027",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONm9Ma0F5d3hTOGxiUjVJUk00MXFYNU1udDJ6ZGtId2dzSC0zckdDeUZiZFJsV2twU1YwSlNkMDNWRGtPNC1GNktPUkRZTEJPUTNXRi1EQzJiTV9reXJRakVLemE0RnM0ZU95YjlzbGFUb21LemY2YVpSb3ZQbWxsZnBPVlZ5ZjZIdVpuZVVHOVhiUUpQUUY3dXF3SkhVdm8?oc=5",
-     "source": "Tennis World USA",
-     "published": "2026-12-25T02:01:09+00:00"
     }
    ]
   },
@@ -760,9 +760,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 50204.25,
-   "change": 1016.75390625,
-   "change_pct": 2.0670983217200063,
+   "price": 50222.2,
+   "change": 1034.703906249997,
+   "change_pct": 2.103591336053944,
    "currency": "USD",
    "spark": [
     45358.2891,
@@ -786,15 +786,15 @@
     47983.5195,
     46998.7852,
     49187.4961,
-    50204.25
+    50222.1992
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1606.91,
-   "change": 46.91427246093758,
-   "change_pct": 3.0073333941078273,
+   "price": 1609.4,
+   "change": 49.40427246093759,
+   "change_pct": 3.1669492158721635,
    "currency": "USD",
    "spark": [
     1412.3503,
@@ -818,15 +818,15 @@
     1545.0103,
     1524.1122,
     1559.9957,
-    1606.91
+    1609.4
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.8262,
-   "change": 0.014001003456115768,
-   "change_pct": 1.723839048766822,
+   "price": 0.8284,
+   "change": 0.016201003456115748,
+   "change_pct": 1.994708627449084,
    "currency": "USD",
    "spark": [
     0.7342,
@@ -850,15 +850,15 @@
     0.7794,
     0.7746,
     0.8122,
-    0.8262
+    0.8284
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 62.29,
-   "change": 1.0323706054687491,
-   "change_pct": 1.6852931066263455,
+   "price": 62.23,
+   "change": 0.9723706054687469,
+   "change_pct": 1.587346123380274,
    "currency": "USD",
    "spark": [
     57.5825,
@@ -882,7 +882,7 @@
     60.4073,
     59.1451,
     61.2576,
-    62.29
+    62.23
    ]
   }
  ]
