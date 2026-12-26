@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-26T21:34:21+00:00",
+ "generated": "2026-12-26T22:05:06+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-26T21:34:21+00:00",
+  "updated": "2026-12-26T22:05:07+00:00",
   "state": {
    "regular": 2.9257,
    "midgrade": 3.4366,
@@ -73,6 +73,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Nor'easter threatens East Coast travel with flooding, high winds, and mountain snow",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdkxpbDFPZElCckFIT2prLXJKTVlFR0ZVd0lvLVVmemxXU0FTTGtjb19VZ0NQZWRkN3ZoXzJ4djVPOFhYVmlDYWNWdVFtSnBaZVEwMkF2R0ZST2x6OFdtaVRzWjkzbEU0dkJjOW1ZRTk0blFDdUVxdDhKdkZxQmhmaTJacS1aZTdGWl8xQzFYc0Jsck5aRFkzVjZzUFdVTDVleFQ0ZG5YZEtOSDFIMkVVa1pJcXhfcWt6RjdqazJGTXlQZw?oc=5",
+     "source": "KABB",
+     "published": "2026-12-26T21:58:52+00:00"
+    },
+    {
      "title": "S.A. council members are leaning on once-rare tactic to bypass Mayor Jones",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdG5INHgtSHhsLWN5MU9vVWJWTVVLMVltUkdmT2VVdXpwa0JLMHNZcDdRZEpWeHZsUzRwWGlLbGV0aUhERzF0OXZ5Slpxd0RjX2VzX1NvX0NSakxpYmxiYS1QRDB5QjlGY2s2M0UtM3RmelFfLVpMc21veUJGT19vUGNGNllaMFZTQWJ2U043c3F2bHIyTEVFd2RNaVU2eDFoV2d6X2pn?oc=5",
      "source": "San Antonio Express-News",
@@ -83,12 +89,6 @@
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQlNjamtXLXNUWjllN1JOc1l4cjJ6S2Z4SXgxMGc3ZER6b3lVT3M0Qm9GTzgtWUU0ZHFnUGJMR01QZWdvUUMwQW1jRGVaVzFzMXZCcUtJUHBUcnhaM25kZkFyRVZpNlk4NS1aV2QzbVF3d1pST2tDbGNTZVRaQkhwTWlGWVBvODY3VmY3MDFyUnIzUWFNOXpEdVljVkVNbTdlOU9sOC13?oc=5",
      "source": "MySA",
      "published": "2026-12-26T20:49:03+00:00"
-    },
-    {
-     "title": "Israeli fire kills at least 10 people in Gaza, and other Mideast news",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObHI4b2JpUTFFbS1pLVBfdEhSbGd2VjdXZG9zc2NDcmJ4cFpOdzRfOUQzbUZ4ako4alVmZmdFZzFIbTMzOXJDSnRZak1BRXBvOTlEUnNjbDVhVU1FUzZ5U2JOVGFXNDNEa0M4dTRoSUN0TTBBOWY2NEl5dXhtbk16UktWank4TGR4RWI1WkMzYmw1V2pGZVhMWmRaMnNvRVNlZWFzNXpaelVMcDYy?oc=5",
-     "source": "MySA",
-     "published": "2026-12-26T20:37:30+00:00"
     }
    ]
   },
@@ -97,21 +97,21 @@
    "items": [
     {
      "title": "Islanders at Bruins Gameday: Rematch",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSG9lbzZ4VEY2SFpCdlRzM05Velk1emo1SzFJX2NWN2JTLUtoZ3RObVg5a3FYcEpHaDlvVkVnZURtYU1lNGhBRFhvQmJRSV9ocjlaTndvRjNWUXBpQ2gzNkVNM3FFWXJEN1FjaHAybkdNT1ZhaTg0WHZaN1NxM1Blbmctc3Nfa0xwZFBEdHBhMzltQ0p3NkxJLXFSbFgya0tT?oc=5",
-     "source": "Lighthouse Hockey",
-     "published": "2026-12-26T21:22:20+00:00"
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOakNFWE5TM1RSd2RGNjlHUDhMYmtpQThhXzkzQjdBRE51MjZfeVUzcWhleEIwNkNRU2dBLTZsWktZdmxWcFQxOE4zUHFkRlVuQmp0cDd4eGI2eFgtTF8wb0JTNHktUFp0dlpsM1laSDdnMVlkZWFTY21UMy12UDVLWkhYa3YtV1RZbnI0LUtR?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-26T21:40:24+00:00"
+    },
+    {
+     "title": "Pierre LeBrun Names Surprising Trade Fit for Detroit Red Wings",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdWxvNG50dktYelJrVWZxUHNLT3c2SFQ0aUpZTWVGT2FPUlNRVGFTbkhTUTFybXN4MlZDcklvUVV0LW5hVnRXNFBicC10N0g5eXZSdGtEY19WVHNRRGhkZHRXMU9KazROTjlLWXJwc0RlYjVqVHduOS1MNWRvQk5aendTTjdfWDF2OXFReHk1bG5EeE0?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-26T21:40:00+00:00"
     },
     {
      "title": "Two Bruins defensemen making progress after injuries",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZGJTd0toSzI0NEVMdm9SQ2gtSE9NRUVUSHFjcmpSeGY5T1gwNVQ4eEpYTEFKNksyLTFCelFka18zSDR3OGVkTllpZUtoTTNOZlVyQk13RFJCcDhOSHNWZGt1eVZEd1pxZnNyaThoNjVmTEtsRlc0eDNyVGhCOXp1YkNIN25MdFdLVXQ0SGIwVmktYzU1YnZNVA?oc=5",
      "source": "Boston Herald",
      "published": "2026-12-26T21:19:49+00:00"
-    },
-    {
-     "title": "Public Skate: Bruins vs. Islanders, Part II",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMUlkbnpDaUJuSTg3TmdUbmM3ZW5OUUZlcWRWQ0psSHJoSnpQR3ZZZFc3a3JORTBteFpKSDhtZTZKd2R6SHBTczdza0hHeEpObG5TVVpDSFVRdmY1c0dpT204MEl2UkxZOW42UWY4M2NoYlNyR3huTC1fdEdFZnVySG5qS0hFTDhVYlNTbE5n?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-26T21:00:00+00:00"
     }
    ]
   },
@@ -142,6 +142,12 @@
    "label": "Cowboys",
    "items": [
     {
+     "title": "Dallas Cowboys game plan vs. Jaguars not left behind at The Star, Schottenheimer says",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdVkwaHBaLURkb0hIYm02Snc1elc5a3MxNnVic3B3Y0pQS1dTMzE0eHR2T1ZHTTI5Z2xuMjRNTFNKWFdYUVhIdGZfMVNJLTEwSXZQNFlTR3d1d0JVVDMzenpqNGc3NTE1YlRJNVRNQ0cyRGE3eFFQVzVIWTRkNUJaNC16WTFEU18wT3dmNXZ5cEtCWmlrRXNJb0FPVEpSdTdSUHRaaC1XV0ZOM3NFeWNQQncwcUFzYTN2T2JxeTN2S2hYOHJLdUNaTUxn?oc=5",
+     "source": "WFAA",
+     "published": "2026-12-26T21:53:53+00:00"
+    },
+    {
      "title": "Lawrence set to return vs. Dallas as Jags play rare Sunday night road game",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNE1jUXFpZnlOeV9CVXB2aENwVFNENlZwdFlEWmxHWm1PSHhyX1dSMEJxcm45b3d4N01EWm1LWTFRVEIzRlljQzVXX0hzczZ4NF9kallsWnNzc2JadXFHR0NMRnpLdmNyWVBMaHZENmxlRUtneFZvVkZscy1lTVFTMkNZVnd2NEJXbkF1b3UxakNuUXotSHFUbGlOVFNLQV9wNkFCY1dRbEliNU04N0ptNFllM3o?oc=5",
      "source": "Orlando Sentinel",
@@ -152,12 +158,6 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVDdISWNyT05Pc3JxXzZNaTdQa1NRSXNwUjAyT3c0UHoteUNSWjVxR216Ql9yWmlEQU9ZR2VzXzRPLUg1QzcwTGpQZjhFeU5wNEhkeFJOc1Bnd2tPU2J3WEVKU2tVTE1HOGdSWUFad010Nk5DenV1bkJKS3hEUmt5c0xfTGNFUjg?oc=5",
      "source": "Athlon Sports",
      "published": "2026-12-26T20:58:19+00:00"
-    },
-    {
-     "title": "Dallas Cowboys Place Fan-Favorite WR on Injured Reserve, Activate Tyler Goodson",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcXV1LXdMTlY4SEtVTk1MeGZzc0hMVTRhX1YwUzlQRjhZeGM3eVpxNExyYW01T1NLN0VIX3FKMDVyRTEyWklXWk03Y2hUWV9FOFZ0c1EtVVVidHJGSDJ6NXJ3RFl4dVIzdzgzOGE2cnFGZ1kxY2NtcnNYSlJWam9jaTdBc2VQeVdPRGpSSWE5aW9VYmtVb2xUbDktQmVtb0xLZm1aTEVudngzLU5Wd0tkNQ?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2026-12-26T20:49:35+00:00"
     }
    ]
   },
@@ -165,22 +165,22 @@
    "label": "Notre Dame",
    "items": [
     {
+     "title": "Notre Dame shares another peek at its Cotton Bowl uniforms",
+     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONG12c1J4ZkZlcGYwZDNMQkhOYWc5SFdlSlViYnQ4Q1dkX01jN0ltMl9ERjNrTm5JUEM5R3ZnQ0VEMTRSdGk5S3d0UTBpM1Y3YkhmSndNWW9yWnl2TEMybk9hNE1MYXFFUDlrNlJmb3J4ejZwN0p6SnFZN3o1X2p4RktKckt5V0xzTGlRaHdrNlg2bmF3TmRvWTBVdXY1Q201NFA2aGZCSjFCakpDQnRmanczYkNpRk43SVlpTXA5amY0b21FZHgyODFmdlFqNGUxXzc0VUdBRk1OUDFfLUUzQ25CNnlRQ2E5ZVlGdXd2NGZ5VUdaaF83RXZmVVhwNF9NcnlERno4eTNOcGU0X2JJ?oc=5",
+     "source": "Fighting Irish Wire",
+     "published": "2026-12-26T21:59:00+00:00"
+    },
+    {
+     "title": "Joey Fleming's Notre Dame praise adds pressure to Alabama's recruiting push",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUU1OWlFpdTFvM24xZ05LLV9VNmR4Q1EweDN2ZlRtRzVQeGRHSEF0QWx1d1Y2VXEtdFdhemFtQ1RPd2k4b1cyanVfM21mVzJfdjZFaWR0SkZCam9tUnRiTXpEM2JaMG9yMjlxR0toamZOc0lZZUxxNG1UTXBUcmlQcWo4MG9kbGZ4aC12aDlYQ0pmTVQzQ2lPWG4xNUVnZw?oc=5",
+     "source": "Slap the Sign",
+     "published": "2026-12-26T21:40:30+00:00"
+    },
+    {
      "title": "Brauntae Johnson Ready to Shine in College Football Playoff: \u2018He\u2019s still the Same Dude\u2019",
      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOOUNFYTFlREhBaFNvcUVrbG9PZzdOLTdKUk9sZXBuV01wX2xLdmlzX01LRXZJTmdfbGotVlMyRTVmblpIaUdPUUpaZmRFT1JTbUJSdHd1c1dFNWgxeUlmV1J2bHZSb0ZHNzI3RUNscUtfZ2FxRmozNEloMDlURHdDLXltcnBCdHk4ZFlaanNsbHRQeDhIUVZVT2hsWWtsSFMyaU5pTDB6UDBNdFRGSTl0ZFNNZ0pFWDMyVjhOUXlXYjJyM2dTQ2ZZYWVCSW1ld1l6cm9GM3A5YkttR3ZoVFdpMGdxcGJDUXRQNXBoUFNCYkJLc2pSR0NSWEJYY1pvRTZSNXJZUF94TzdYUk5xandSOXdqY1NLY3c0QTF0bEdMdDQ2LUM1eGNJRDZ6UGs?oc=5",
      "source": "247Sports",
      "published": "2026-12-26T20:33:51+00:00"
-    },
-    {
-     "title": "Everything Notre Dame Offensive Coordinator Mike Denbrock Said About Facing Iowa in Cotton Bowl",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdURKejdSZnhiUGJSbkZCckxMQlhubFB5Q1RxTFQwZHlybkNXYmkxa1p1LXllLUk0aDFpUWRpa281NTA1aXJEQzF2eUlDaU5oaFMxNzRmSzRCZmRvdTUzeE9YUXFucHdqTE9JY1owOXdnb2NBV2c5VW93eGVyUjBkdXM4aHlYeTNTWEFmOU9iYWZsRkpnaXBIdmNjUVlTYmRuTjRSUmhUaVk5TU93MGhVTHJPdEtJc0otemFjNG1DRlhaQnRldkNhdVBUS1ZuUDBTUTdlUDAwOWp5TTVuSXJFb3B6QWd2UGlMVk5YME1hR1dUaDNaN1E?oc=5",
-     "source": "247Sports",
-     "published": "2026-12-26T20:28:52+00:00"
-    },
-    {
-     "title": "Everything Notre Dame Quarterback CJ Carr Said About Facing Iowa in Cotton Bowl",
-     "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPeVlyUVNtdWZhX0UyUTI4Y2U4SHdib0lzek9TN0h5bFVHbkgtYWctQjhNQjZubGNxOWx6YWNDWmVRcm5iUU5BZENvVXh0Z1FXZWVwbExPM1lCYXpkTE8ycVcydUdOOUxId0FmVjBHSWlpWTEwYkwwYThUcnAxUEZFd3J2VHBJSWlBQVZLTWVYWndoVVAyRzVXeFc4eU92NktZVkNURURBRzRNR3U1TzcwcTNqNVktUEJrdF81ZDF3YUQyUkViT0N2bGI5ZmxhSENVOHNDNkZZcTFQMU1oekpVYzU1blRJbDk5ZHlrNUVYX3oya1BQWDRQRFVTNTNlNWcxYVZ1WEJyZGFkbnA1TDh4UHVqWUhRYXBUaF9OQkxKbEdPZkNvWDBZMmxfYjhveDlJOXJPY2xBNFlWTWRINFNPV3lySlFaSlh1SWc?oc=5",
-     "source": "247Sports",
-     "published": "2026-12-26T20:18:51+00:00"
     }
    ]
   },
@@ -624,6 +624,12 @@
      "published": "2026-12-26T21:00:00+00:00"
     },
     {
+     "title": "Tiger Woods warned he'll be 'abused' if he competes on PGA Tour Champions",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUVJycjJmeW1vUktpOGw0U0k0NFRlRmNCVjZOWVBQNkpPVU5ZV1VpNlVrNl9ZWHp1LThUWHREMzJ4NW9XNlRlMXlTeGMtcHVQRHNVSk1qQTFmMXAzY0JjalZIZk9oZ1hsRi00d1g2NE4zZWNKLVhmbV94VS1vdzNUWtIBhgFBVV95cUxPR19zRzRCWGRJeVZCSzB5MXFWUGN5WGhqWjhoOXZPVG1wTWowNGlpS3BEUVV6REIwcFNsZEdJbFlSaUkxUUtoeVowNFJMa3o1N2R4N3VqUFJ6eXNpaUFSejk3al9Pa2RDRVZiYVRsRlVtYXhIWkFXTC10Q2daUEliZkppNHlTdw?oc=5",
+     "source": "The Mirror US - News, Sports, Celebrities and Showbiz",
+     "published": "2026-12-26T20:27:00+00:00"
+    },
+    {
      "title": "\u2018It\u2019s Hard to Simulate\u2019: Defending Champ Reveals How Tiger Woods\u2019 TGL Prepares Stars for PGA Tour Pressure",
      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQzNHUF8xdUUzcHc0dmhaOXpNMC10ZUFHZGtsRElVVV9Na0ZZYVJHSEF5RXV0cjF5cTZudENoM2lMS2g1N3JtX3JRaVQzVTJVZGNJdWl6YWNNN2c4SUNHODJMOUl1eFY3cEh4Y1ZBaENiNmpkNnI0bHFCdGh0VFlvdUUyUnlkMlRhWFl3d0VZekNkZU5DQUVORHBjWXBiRkdVN2lkc2pHWEs0OEgycHc2TkhSQWRwd1d2VEIyZk02cmRQcGk2NkExNGhjRGg3YmxSaEc0WDI2LWg4c2FOVzRqaw?oc=5",
      "source": "EssentiallySports",
@@ -631,15 +637,9 @@
     },
     {
      "title": "PGA Tour Pro Reveals How Nelly Korda\u2019s Father Discouraged Him From Taking Up One Hobby",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlbE9sbG8yYmFZSkRiaDZXdHdsSkhSLVBnWDd5ajRQUnlmTTF3QjU0cTZNT2w4VXk1bmY1eEp3ZFJpTG5Nd05jX1B5cV9xZjRzVHNQeTR5eWlLMGdBSTVua2RhY3dnczBreGdsdURVVVN1M2lma2RwSjBnZTc?oc=5",
-     "source": "AOL.co.uk",
-     "published": "2026-12-26T19:01:01+00:00"
-    },
-    {
-     "title": "Golf.com\u2019s 2026 Holiday Reads Hit The Mark On Tour Life",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM3Z5czFCOWxtREg4R19Wc0dXTm1aX0ppVHphd3paZlVIYXZnVEJmZEwyZjctOHBfamtHZ1hibGxVMTNlR0FyNFJLaFF2UE03ckR0eEFWLW8xX2l4V2hvY254ZWU1UFZxYVJNOXlsaWN5V29hVVlFZ0VqcWRLUGFqTU1wVGRHMXNC?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-26T18:43:03+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWVYtTzZNZEhrUWxFUm51S1VCeEQ5TFhxaTByOWliR2xacTBIaXM1UGVkS3VwN3JMN0NzVWZIUlJzV3FaTkdnTFh2czU1bk1ucHVpS2Q3ZEEtdEJOT1ozZEcxVTZMdEhiMmJOdUVuVkNnU0hhekNSM193akRQNW00WnZSUFFfNHcyVG9FVXotSVlsWGFLeElMR1hjZUVnWVBNQ0xOMjBSQUpISzJvV1NtdWxoX3U1LV9GQUYyWXdSdGV0WVh6UE5QNmZPX0FZQ1lHSURxZVdxQ0NqVUFIMTNRcGVXX1NsMEpDZklJ?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2026-12-26T19:01:57+00:00"
     }
    ]
   },
@@ -665,10 +665,10 @@
      "published": "2026-12-17T12:51:53+00:00"
     },
     {
-     "title": "Haotong Li becomes internet's favorite golfer with Optum Golf Games antics",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX1hINmlId2taNDZpMnRfemhxUFNKQnBlMHhDZEQ2YzRIQUgyeWcyb3hQZG1ZdGZUZW10bmhuYzNyNGNLNmNFOEJxU0RzZnU0dnZsS2FENWdWSWx2WTgxRk5qZWY1eDVyMVZHLXBfOXlHN1UyRzdDeG5kd1Q3a253U0lNTWRiMU5o?oc=5",
-     "source": "AOL.com",
-     "published": "2026-12-17T08:00:00+00:00"
+     "title": "Donald Trump\u2019s Coin Flip Backfires in Front of Golf Champion",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPR2pWcGxXNEFfdzFjdHFkY0Z4bnNnQU9oNG5pbHVYcXFhM0xLYnBqUDRMS0ZLUEEwODUxSGlkN3MyZTlkOW1sQnkyazUySjhkME5QMjBiNTJLVWo5ZUNRR1ZyTndxQmE5MmVMSkk5a1dIc1R4b05qU0c3NGgxY0hudkZCclo?oc=5",
+     "source": "AOL.co.uk",
+     "published": "2026-12-17T10:31:44+00:00"
     }
    ]
   }
@@ -770,9 +770,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 49150.86,
-   "change": -705.2689062499994,
-   "change_pct": -1.4146082371862336,
+   "price": 49296.31,
+   "change": -559.8189062500023,
+   "change_pct": -1.1228687796894377,
    "currency": "USD",
    "spark": [
     43018.3359,
@@ -796,15 +796,15 @@
     46998.7852,
     49187.4961,
     49856.1289,
-    49150.8594
+    49296.3086
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1569.1,
-   "change": -18.72470703125009,
-   "change_pct": -1.1792678970375519,
+   "price": 1576.1,
+   "change": -11.724707031250091,
+   "change_pct": -0.7384131875093274,
    "currency": "USD",
    "spark": [
     1327.8859,
@@ -828,15 +828,15 @@
     1524.1122,
     1559.9957,
     1587.8247,
-    1569.1
+    1576.1
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.8009,
-   "change": -0.01795302066802984,
-   "change_pct": -2.192459478672199,
+   "price": 0.8044,
+   "change": -0.014453020668029781,
+   "change_pct": -1.7650323444174192,
    "currency": "USD",
    "spark": [
     0.7364,
@@ -860,15 +860,15 @@
     0.7746,
     0.8122,
     0.8189,
-    0.8009
+    0.8044
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 59.72,
-   "change": -1.6412709045410168,
-   "change_pct": -2.674766803794403,
+   "price": 59.99,
+   "change": -1.3712709045410136,
+   "change_pct": -2.2347498419227385,
    "currency": "USD",
    "spark": [
     56.5435,
@@ -892,7 +892,7 @@
     59.1451,
     61.2576,
     61.3613,
-    59.72
+    59.99
    ]
   }
  ]
