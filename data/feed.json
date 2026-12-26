@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-26T05:15:26+00:00",
+ "generated": "2026-12-26T05:55:25+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-26T05:15:26+00:00",
+  "updated": "2026-12-26T05:55:25+00:00",
   "state": {
    "regular": 2.933,
    "midgrade": 3.4589,
@@ -92,22 +92,22 @@
    "label": "Bruins",
    "items": [
     {
+     "title": "Boston Bruins @ New Jersey Devils: Live game updates, stats, play-by-play",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52YkgyeWJyT3lEUmZEMGVxQmZVNVVFWndHMW4xV3lZcmdXbVhCTzkwcTVoVGowT29XQWxjb0xfTTR5SjBCVXQxbW9nWXh2RzBMbDdMY1c0aVdCWVdnRkgzNTFPM1MtdS1vNXJ3QlNwcEx0aEV1Tl9DeVNPem8?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-26T04:46:31+00:00"
+    },
+    {
      "title": "Bruins waive former 4th-round pick for contract termination",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMFlzdW04bldXeTFIb01fcnFCUm5hODRnWWtYYmM5elVaTEhzNTdURXRDRWF0NkZUMjhiRFhkU1pKMGFfVkVlRVQ2N0RkcDVWYzh6TmhXUnUtN0ppekVaRXFRT0JhMVdaODlGRW1CejFmQTZoVGhyaF9OY0R5U1lrVS1zTDVUSEl1NmdLTDBtVzhUUGF0dzVVV212VFlnQ3hhMmE5RWRLZWpzYi1HZ1VN?oc=5",
      "source": "ClutchPoints",
      "published": "2026-12-26T04:22:01+00:00"
     },
     {
-     "title": "Boston Bruins @ New Jersey Devils: Live game updates, stats, play-by-play",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52YkgyeWJyT3lEUmZEMGVxQmZVNVVFWndHMW4xV3lZcmdXbVhCTzkwcTVoVGowT29XQWxjb0xfTTR5SjBCVXQxbW9nWXh2RzBMbDdMY1c0aVdCWVdnRkgzNTFPM1MtdS1vNXJ3QlNwcEx0aEV1Tl9DeVNPem8?oc=5",
+     "title": "New York Islanders @ Boston Bruins: Live game updates, stats, play-by-play",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAyczBFS3ZQTTMwelR0VWpES1MtMUZpY0hvZTJjWGZTUllHY24xTHkxckJUVmVXOFJOVFI3SE5ibnNMQVAwcVJGZmdhMlhTa1NfODBUZVpxb3NETU5idFlaTTg1X1doNGY1MGhkeDNja1lJWUcwbGF2TmVwU01FZw?oc=5",
      "source": "Yahoo Sports",
-     "published": "2026-12-26T03:16:31+00:00"
-    },
-    {
-     "title": "NHL On Tap: Canadiens' six-game point streak on line against Maple Leafs",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51dUUtQUlWbWdSanRSVzlzOW9EWWhhUzJRQVFsUnZ6RnBiZVVWVHpQRjJjUWJueEV6TGRfNHk5S3BZRmVXQ0FYeTNEWEhTYmdieHRTWEFHampCeThHQVdYSWsxcG1OWTRzNm1PUUx3Z1dHMmN1c2c?oc=5",
-     "source": "NHL.com",
-     "published": "2026-12-26T03:12:41+00:00"
+     "published": "2026-12-26T03:16:28+00:00"
     }
    ]
   },
@@ -115,28 +115,34 @@
    "label": "Spurs",
    "items": [
     {
+     "title": "NBA roundup: Victor Wembanyama, Spurs edge Knicks in Finals rematch",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWhCT093dFpCcWFjVmxpN2JuUEJHcTJBa205WmdjOE1LNmdfNFp6eVpqODV4djhraU1oN3R4UmU0U0twNW5SQVBvUWx5WVlzU2l4b29RX1VtcFpiM2tBR1VxT3FHbHZqdld5NTNwcHZCTlQwUjBJVDFkcDg0NDFVYXh6VC1UaE9HQ3k4MVFUV1pUZ1JYMjdzWm1WNE90cEtBb3doOVpOQUYyZENnbVVN?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-26T05:23:43+00:00"
+    },
+    {
+     "title": "What we learned on NBA Christmas: Victor Wembanyama, Spurs show Knicks they\u2019ve grown up - The Athletic",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcWJQMHJSeW15YzhpNWtONXVyaVV1WTZOTGNwUFh4Zm9vMzExXzAxQnR5MExOU0QtNHM4QlhWTjdXOFRaU3ZsX2dVN2lYZFIxRzRRamxSOTV2dzE4REx1YW9DdVpJcG9Va0xlNW9ZY241enBTQ0tjQ1QxTE5MbjIzaHlnLUZJZDZua3NaLVM5bUZ3dVI3X3c?oc=5",
+     "source": "The New York Times",
+     "published": "2026-12-26T04:56:09+00:00"
+    },
+    {
      "title": "Spurs\u2019 Victor Wembanyama Shares Concerning Update After Injury Scare",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVm5scVd0Y2J3QS1hMzZySGxoRzdxODRDU2lJS3dLblhRTXJoZHlOamZvYjFLRjRCWXk2RUdHSFo0M2lJMXN0NlREdHZKd3ljTDhaeGJrZWoyemdUWVBsMW1ZeTFyYXdqdVhpbFNLUGN6SjZyTHRyUmhvQUxzaHN2ZGlfY1FCMi1wZWI2UXVyLV9qY05LQU5zTm13?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-26T04:33:00+00:00"
-    },
-    {
-     "title": "Watch Dunk the Halls: San Antonio Spurs vs. New York Knicks",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORVdMaUtEYUlsUjVWNTVxMVpqNXlnNExVb0p0NzlMNnFYNF9Ca2J4R20tSUlrYmFtRlVMYlVhMk1yZV9YWC10X2QzcFFYb0Fxd1JwZDg2eW1YMy02MnpnTGh4WGhyRDJIY0pBSEdtXy1mY2JtS2ViVjhaSjRZbjZQeC1peU5OOGdmR1RV?oc=5",
-     "source": "Disney+",
-     "published": "2026-12-26T04:08:44+00:00"
-    },
-    {
-     "title": "Mitch Johnson hopes Spurs fans weren\u2019t \u2018too disappointed\u2019 by \u2018ugly\u2019 Christmas win over Knicks",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNelNxTlpZdFphczVrTFlEeWVDV0lzalZ4WkF4YmxYWE1KUGU0NVJqR1g4YnZpTGpoQ0REaEFFd2RHMFNLbjJyN1dqZldHQVhFWi12SnNWU0s4NkZTY3NBTnpab19HQXE4dzN0NE1VbzFLaXlLTzdBVlNmWTNJNjIzajlUZHZJMGhHWDA3XzZ4MVY0ZnZKNGRNMGxhbUVDS2ladmgwVUZwYklyY0ozMk1CNlZHaTl3UE05U0VnM3ltS09HUGdoelFLN25pTGtvWHZz?oc=5",
-     "source": "ClutchPoints",
-     "published": "2026-12-26T04:05:08+00:00"
     }
    ]
   },
   {
    "label": "Cowboys",
    "items": [
+    {
+     "title": "Jaxon Smith-Njigba Ties Michael Irvin\u2019s 100-Yard Game Record",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeVVnNTNQRjNyWjFDMml0cHV2N0NrTGxWRTVGUXhKVXgtanBsRC1lNHVPLTZpbzFnS1RiUkw2V3JlYmFzbzlJY0R0VVBVSjZIX092MEJNUk9xbmNZMWVldUs5SUM4MkttTG5MV0h6dXBVOGFYT2F4Zzh0MGpybHRDRUEtd044VlBBbDJSa1JQcjFkZ0I2M2FZNnpsemJENmRUZzdEcldsRXlSWHNsa0Rv?oc=5",
+     "source": "dallassportsjournal.com",
+     "published": "2026-12-26T05:51:28+00:00"
+    },
     {
      "title": "Dallas Cowboys NFL Game Day Food Tasting | Best Stadium Food and Flavors Ranked 1-10!",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTlhMMXhfTXhDZ2lTR1JURy13UHZhSzI4MFQwa3dhSjZOaDk0dXZIU19uc2tLV3JnbUtvWjdsaTFsNGdraHJHWlVQUGNRR3Vua3RIOW81QUlKT3p2akY5UXpUVmtyMXgzMjNoOUotRmRaN2JKUHUyYUpTSDczME1RU1hWTmdLcnE1bXc?oc=5",
@@ -148,18 +154,18 @@
      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9TREIwZEEyaHJqMDhTODlrX1o3QlBXS1RoRkpyTm1HLVFaMVZDX0llVEZkcUVMdllJMzRBazFlWFVLN2JhQXBwVE53akJrNm0ySE5adnlnTkJaTDFIeHdCWHVTN2VYZnZSeGF2NEF3cjNGOGp2V25neg?oc=5",
      "source": "Dallas Hoops Journal",
      "published": "2026-12-26T04:20:30+00:00"
-    },
-    {
-     "title": "Cowboys Can End Jaguars\u2019 AFC No. 1 Seed Hopes On Sunday Night",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KQ3B0MDBaRDE2bjZ3dS1wSXVZTXBkSk5icjZkTE43NTYtczE1cUdnZGY1NGh2S0tRdnVsTGtxVFRqSG1WWGpJUHotamt0OUZuOFU3WTF4Q09kLWVHLWRkOEpvSlFObFhBNmVERHQ4Wkc5UQ?oc=5",
-     "source": "Dallas Hoops Journal",
-     "published": "2026-12-26T04:10:10+00:00"
     }
    ]
   },
   {
    "label": "Notre Dame",
    "items": [
+    {
+     "title": "Iowa All-22 Previews: The Strengths of Notre Dame Star QB CJ Carr",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVHRTRzNrZ2xYa1FXekFVOFhjQ1N0dXdIaHk3UG1wVG55MkFKNE9qVFBSaFk2WXMwYUs2bUxQQ1JJQWpGQUQ4QVJsNENnQktsZzF6c1RqTXJyOTlzaVFVd2VxQmx2OUtRYzg2MGNQaV9iblo4dDg1YWZ5VmNZU2kyM3hEZFJyRUUxWTJrOUNmdmZfSmVVVklUV0x6aWgxamdDR2FwWUdHbl9kSzRCX3c5aUlTWXFMV0o0d2c2MTE3cmlYbnh0?oc=5",
+     "source": "247Sports",
+     "published": "2026-12-26T05:15:03+00:00"
+    },
     {
      "title": "Notre Dame Athlete Who Never Missed a Game For Marcus Freeman, Ruled Out For Cotton Bowl",
      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPS2tFcVNid0FvMlcySHZwaDVFVFYyMG5FZzZ6R0UtaHhxbXd6dzVXb0ozbVM2UUpRSi0xV1BEa29xa080NjhnZ2VsR1ItZlBvc3lTU1RncTRWSU12d0Q2U2VSVmhHa0g4cTNMUDZURjQ0UnVGZmp1OEsycHplMFdNeTdmUHVUWHd1RTN4eXhEZHgzX2w5T3FhbjBkTmVkWDcyQmQ0X2RFeUdyeFBJazVxaVVuQnBIRkoxc3N4ZXhxZkdVNi1uY2o4SEd1emt3WGgwZnMxRnhaRk1BMHlqYVBzZDFHcw?oc=5",
@@ -171,12 +177,6 @@
      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN1NFOXU4cU9BbFItWFVwVDZFQ0I3aVcxY0JQc1ZxY0JqTlRBWVNTdTBSU3o0MXMxa2pIdlRaSVJVc3FQYThiMnc0WnBCY2p6YWg2bkVHOFN0VE5yRW02VkJzaUdSRExfZHVRYmRDejJFUE5MQmZxNVhhUFVUejRvQWVaSDRIY3lmUkRmZmRHS056Y1FfWEN3SnNFQy1LWmRXRDlWNWwzQVJSTlVfSHNpUEVTcUVSYlV4QTJwY2JNZVZ1TW1hWHlRLVJCb3JuSENKM2xIQkxn?oc=5",
      "source": "Times Republican",
      "published": "2026-12-26T03:38:34+00:00"
-    },
-    {
-     "title": "Notre Dame vs Iowa Preview \u2013 How The Irish Defense Stacks Up",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcWs1MGFjNVdCRHVnR1I3bnpSZWg2SzRQSWF3cVNjLVhDcVVlVVFlcEhUcEs4RFJWQUp5a2k2NWE1d0dzcl9kTWlPS2o4RlVfNGVDMjFteEVQNlRIUFZPMFktcS1najBWbGVqTmlTN25YeWtmX2VqWk4xSUkxeFY4ZjlzWXFSNmpIaHNtcGxMNEVyaVVpSDQ4?oc=5",
-     "source": "BVM Sports",
-     "published": "2026-12-25T22:21:14+00:00"
     }
    ]
   },
@@ -649,16 +649,16 @@
      "published": "2026-12-17T16:20:00+00:00"
     },
     {
+     "title": "Rory McIlroy nearly aces Par 3 using his putter with mind-boggling shot during Golf Channel Games",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WTGhsZmJLeFI2MExmS1VnZWZTcmw1MFFyaWJLOUFMUG4xTUI3N1ZCWGxOaXplWVU0eXlZdDVkNHRoenB2YXFMUHVqcWVrTjU3eW9xSW1lMVFQMG9XUUhFZzdkWGxqMC1IYXFQVmUxTTU1MElaQ0NZd05uR2Y?oc=5",
+     "source": "AOL.com",
+     "published": "2026-12-17T12:56:40+00:00"
+    },
+    {
      "title": "Rory McIlroy almost made incredible hole-in-one with putter",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmg4WWNNSUs0VDNiZHE2TXFKZVBad2hMMGVfY25lUXBRaG1nODhwOGM3S0FqQWRHVWtDWUQ0eUJPX3d6LVlzVTFPektUcHo1MFpyS2EwVXNlbnVhNTJwdV93ZjM4aU8yNHQ3cXQ5Q3hMYzN5a1NTNzdHekN0MDR5VGxpaS1DVHYxY1lGV1NObUdWYTg?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-17T12:51:53+00:00"
-    },
-    {
-     "title": "Haotong Li becomes internet's favorite golfer with Optum Golf Games antics",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYWppcGlTSUo5RG5ubEpiRlZ6V3RPZ2g4WjFvTWlkUmtMYnV5czY0Q2tBTzJnT25PMjEwcjJpeFJxenU2c1BMTjRNQjVFM3JjVElGNUlmTE9YZmhFaXpFVnFRNmhzT3BMLXlUdzJ4SXBhZjEwQ0xqaEZZMGhoMWItejFmeVhhMlN4OWtmUzlTQWxMbERKQy1rUTdjcGtLX1VoR1BfaXpUb2d0MjdCZjBEd0pJOGFpVGdDdFNUSEM2cnNGNXNqTl9wNnh1cm9HWWUtNlE?oc=5",
-     "source": "NewsBreak: Local News & Alerts",
-     "published": "2026-12-17T11:21:28+00:00"
     }
    ]
   }
@@ -760,9 +760,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 48937.15,
-   "change": -250.34609374999854,
-   "change_pct": -0.5089628739646471,
+   "price": 48940.88,
+   "change": -246.61609375000262,
+   "change_pct": -0.5013796459164321,
    "currency": "USD",
    "spark": [
     45358.2891,
@@ -786,15 +786,15 @@
     47983.5195,
     46998.7852,
     49187.4961,
-    48937.1484
+    48940.8789
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1558.07,
-   "change": -1.9257275390625637,
-   "change_pct": -0.1234444111010774,
+   "price": 1559.06,
+   "change": -0.9357275390625546,
+   "change_pct": -0.059982698833328935,
    "currency": "USD",
    "spark": [
     1412.3503,
@@ -818,15 +818,15 @@
     1545.0103,
     1524.1122,
     1559.9957,
-    1558.0699
+    1559.0601
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.8003,
-   "change": -0.011898996543884266,
-   "change_pct": -1.4650346275380244,
+   "price": 0.8018,
+   "change": -0.01039899654388432,
+   "change_pct": -1.2803508238910324,
    "currency": "USD",
    "spark": [
     0.7342,
@@ -850,15 +850,15 @@
     0.7794,
     0.7746,
     0.8122,
-    0.8003
+    0.8018
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 59.76,
-   "change": -1.497629394531252,
-   "change_pct": -2.4448046869161937,
+   "price": 59.83,
+   "change": -1.4276293945312517,
+   "change_pct": -2.330533206462447,
    "currency": "USD",
    "spark": [
     57.5825,
@@ -882,7 +882,7 @@
     60.4073,
     59.1451,
     61.2576,
-    59.76
+    59.83
    ]
   }
  ]
