@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-26T14:07:32+00:00",
+ "generated": "2026-12-26T14:51:20+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-26T14:07:32+00:00",
+  "updated": "2026-12-26T14:51:20+00:00",
   "state": {
    "regular": 2.9257,
    "midgrade": 3.4366,
@@ -73,22 +73,22 @@
    "label": "San Antonio",
    "items": [
     {
-     "title": "KENS 5 News - Saturday Morning",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeXVIU0lmYUQ2QjY1cUQwbmhHWWdBVUxuUGVvVG1jZDg1Tjc5bTgzQ3k5N0NaX2VqRUdGVUpQb3lrdy0yREMteXowUWl6M0RsZmhiOXNTTzJvQ1BfdXhpbC1tMGF3S2dVd2dWeGEzVFV5VVNxdVRVRU9mMTdWR1psRUtUTGl3UThKZWRhQThQZU9BQmdfbW1UTzRKSVEtNW02cUJVczRyTFFaWGJYRjFuSjlQdWc?oc=5",
+     "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObHI4b2JpUTFFbS1pLVBfdEhSbGd2VjdXZG9zc2NDcmJ4cFpOdzRfOUQzbUZ4ako4alVmZmdFZzFIbTMzOXJDSnRZak1BRXBvOTlEUnNjbDVhVU1FUzZ5U2JOVGFXNDNEa0M4dTRoSUN0TTBBOWY2NEl5dXhtbk16UktWank4TGR4RWI1WkMzYmw1V2pGZVhMWmRaMnNvRVNlZWFzNXpaelVMcDYy?oc=5",
+     "source": "MySA",
+     "published": "2026-12-26T14:42:12+00:00"
+    },
+    {
+     "title": "Fire damages home, roof partially collapses near downtown San Antonio",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTTVHOVF6VGlHTzJWN25CczN4Slp4U1ladTRPVy1WLXJpNUdGX0dpN1EwU2VLWC1KUXpuVUUwVTh4bnotV3lDM2dUMDkweFBISHpiNEpGeWJ0Z1VBNlkzYl9zVVVabk5qUmwzSVZlZjBCdXNtY2E3MDZJeVhfSXdCWXM5NjE4bEFCb2FDaF8zX0plOHBPZnQtUHNuTVRra0twdzQxSkNhSWpMRnRfcWpfSGhnb0haTmdNX21WX25fbHpiT1I5WHBDTGxxeHRJV21YLWllR3FOZnpKeDRSNmFsTkRn?oc=5",
      "source": "kens5.com",
-     "published": "2026-12-26T14:04:20+00:00"
+     "published": "2026-12-26T14:37:25+00:00"
     },
     {
-     "title": "Fire damages home, partially collapses roof near downtown",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSDBJYjdTR2p4Q1ZKRmI3Y1BPV3RlaE1QRk9RRE14R1lYd3I2X1FSb196aEJpVV82Z1RyQWxLOHNGXzhKel9rZldfWjdudFJMVXZCM29qZnNLX1lzTUt0c250Sm5ZY082Y01hcGk4Zlh1ZWpIczdDWkpidTJWUERLWkVLWGxKcDQ5RjFoNWc2TjRPRnJKdmE2U3VkbWsyTUZXUm5KR2VXUUdZajB1LTYtTVVNSmlCUm1VVlhaVDhrZF9QcnpzRkRsNFpQcVpobEk2b0lKODFjQWR1ZEJOTlYyYk95ME1LZw?oc=5",
-     "source": "WOAI",
-     "published": "2026-12-26T13:55:40+00:00"
-    },
-    {
-     "title": "Mother finds pregnant daughter hospitalized after suspected drunken-driving crash",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcUZtS0xwak5Db2hHV0hMaDNZZHZ6ZnVodVdrVVJfYkh1amUxWlVEaUdDU0xuR0pHT1NodzgtSHJIcGd5NG5zLWh6R0hQWGROMnJ1U0hSQnNVYUlFYTBmejFRakswTHItaVZ2dWp3OEs1QlpLRGJ2dXhJR3RVYlo2ZlVkbEE2M0xRaU5BZGctWW5uRmZWZ0Fza3pBdjFLNFdla2dKNkQ5cGktWllQVlh1OE1JMkVNYUd5TlRaOQ?oc=5",
-     "source": "WOAI",
-     "published": "2026-12-26T13:29:51+00:00"
+     "title": "Fire damages home near Woodlawn Lake in San Antonio",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYjdlWlhQUkhJZ3NtVjdEYUVvekdKZ09EVzhIbDVmdEF2SzFlT2JMMFNweEtmVDNSdV9md0pMZ21sR1NZZWJxLTNBUWFzQUhSdHdVUHcwSXlNNWphM2NfS3RVbHg5dVRFX1hlZzJPYjJNVGxzMW96OTBuREM0Q0NBeVJXelJLaC1WNFJyV3Q3UTRLUHJHdm5DTjJJeERsajdSSUtIQTNRaXE5bHQ5MW5KQ201SUY3TE5PMHdUUzE3aXdFOEJXbkIyNG1uRQ?oc=5",
+     "source": "kens5.com",
+     "published": "2026-12-26T14:37:25+00:00"
     }
    ]
   },
@@ -96,22 +96,22 @@
    "label": "Bruins",
    "items": [
     {
-     "title": "Daily Bean: Bruins Gameday; Christmas Wish Lists; World Juniors Start Today",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcTY1WGIxbkVoYW1aYmRVeXBGUkJ3NUNuVjJQYWVDTzk1YktlbzJPQ2Zjby1OSER5aktOc3B3di1hOW5ERnUtVGx2ck9faC1LSjc3cjN5RzYyNmQ5ZVlXbDFOb3ltazN4VE4tMUY4NHV4WGhEdG53RHB3V2VaeG1JSmZrVWJXcWFtOVRBUnJrQ3huby1ybjFMYVJnTQ?oc=5",
-     "source": "Boston Hockey Now",
-     "published": "2026-12-26T14:00:23+00:00"
+     "title": "Islanders at Bruins preview: Boston looks to halt skid in return from holiday break",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV21qeW42Mmg2TG02cl9oblpLTHhsQ0tqcm95alB5MGhjNG52emhqbjM0Vi1taVZxNEZJbldUblEtN3VPbTZ4ZE9RMUg4bE1HaWI2amQwZEg1UVIwSmhVT3B0UFdjN1ZlU3gxOWpFc1V1bUg1dWZoYlo5eTFfQUIyVDU3bFp6b0VIdWdF?oc=5",
+     "source": "The Boston Globe",
+     "published": "2026-12-26T14:49:40+00:00"
     },
     {
-     "title": "NHL Game Preview: Pittsburgh Penguins at Carolina Hurricanes with Line Combinations 12/26/2026",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQldnV3FwRlI3MlpSU0c0Sl9NWWFnT0M3UmQ4VGYzUHVaMEpYX1RIdmFxNTFRMHRLbE51SC1pLXRVX2RSQVBqbGdjOGk1b252cW1Dbkh4QTJ2cXVmTzBtNExZR1N5S2Z2SkJmbnlKT3ZpTVpZWS1XbFJFTzh2amxja0U2dlRLanJsSU9PUi1aYW1nV2dsWFVldERZME5rODFEaGRnLXVJNlY1SG9OQk9tZTFZdDdZbThSSHk3Tw?oc=5",
+     "title": "Game Preview: Islanders at Bruins",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV0Z5MEp5QXp0aUhVOXZta0o5RjRrUHVGRHBrYnRsaGlQLTl4MmhCSjk0Vks5VmZUalNPVU5uemkwbThpaUhCaEtiM2Foc05YeGkxMHBiTzFoaWxDeDZRbjVfZHIwWVA1OEJTdENqcDZiNHpJQzVVUjdyMVhOOW1zT0ZmaEhPdw?oc=5",
+     "source": "NHL.com",
+     "published": "2026-12-26T14:18:11+00:00"
+    },
+    {
+     "title": "Conor Garland\u2019s Struggles With The Columbus Blue Jackets",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZHJwNngwRlNoMy1Rc3RGNWc2WUxxWWJ2MVdJU2lvN2lDZV9HZlJNRWJzUU9qNkJabkZReF9ReXZnbGd2LUd2Q0UzTnZUY0dwVDktSHlUbTBxNjdxdWlyQnB2SGRaN0c0QWI5Zi1DTUVuY3VGa1YwUEF4NjRSXzJGY3ZkLUk5LVpuN1E?oc=5",
      "source": "Inside The Rink",
-     "published": "2026-12-26T13:30:17+00:00"
-    },
-    {
-     "title": "Blockbuster Trade Proposal For William Nylander",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcW00ZmpCdWljZlRVQWxPR21GWGxNcXo0Z1dLaE9jNmFzVDhnTUlyWDRhUnpWY2lhcXdoekZ0OTc5MENpbmt5cE5uNmEtUXVJSUVORmttR21wc3lHTHVXeDRIaTdJRFpOcnFyOGFUU3RRYWU1bzNVNXRhWTN6QnpyZGFRTGJ1WkVTOHhWQmhwb1o1VnNMSXVuY08tZjQ?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-26T13:22:36+00:00"
+     "published": "2026-12-26T14:15:00+00:00"
     }
    ]
   },
@@ -131,10 +131,10 @@
      "published": "2026-12-26T14:02:44+00:00"
     },
     {
-     "title": "Spurs 'Blockbuster Trade' Involving De'Aaron Fox and Tyler Herro: 'Rumor' Or 'Report'?",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObGFXY0dvVndmajRLS3E0SGdZdGQ4NzdnVE55WFMzMUhQLVNzbGY3ZVdydmFpWUtEN2JGQ0NkajFsaUVzd0dHZ2xNcW5aZ0tZdWczS3JMUHM4YzFOLTU5V1ZBdHFGX0JaNm5PcThkWlBhVFZ2UDdzMkRtMUtJRkV1c1hyNlVpaGZXeVFUSXZsem5vYVU5d0prWUZfSjh4TmFtZ0FMcU5lRC1zTHhmNjZudmVrS0xMd1RYd0dKcG53?oc=5",
-     "source": "roundtable.io",
-     "published": "2026-12-26T12:50:51+00:00"
+     "title": "Video: Karl-Anthony Towns\u2019 Dangerous Closeouts On Victor Wembanyama Draw Criticism",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX0NrbXI3LWF1cU5oU3VUS2EtaGxTNXRiMGNvLVNQTkxyQVAtdXZUU3lNSzY1M2hHQVpIYktxdGxFNGMxV3psZWhOUUdiS1pEVU9NcFBpdkZXTUFkSmdJa1V4ZklrZy1VSXpOTEZiTUZMSnFWTFNybmZwWWkxbnZtbW5zV04tcXd6WXdWOVR5YXVrb2plV2c2NG1FWk5qNms1alhFOE9UbjhyQWMyWmRNcXBvYXdMOEpKbW1Uc1JWMEo?oc=5",
+     "source": "Fadeaway World",
+     "published": "2026-12-26T13:03:33+00:00"
     }
    ]
   },
@@ -142,28 +142,34 @@
    "label": "Cowboys",
    "items": [
     {
-     "title": "Cowboys\u2019 Ominous D\u00e9j\u00e0 Vu: Mike Pettine on the Move",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBdmo0eVVkMUV5a01VVXp1cjlsUDhMSjBPZzNjZDc4a2h5X3I0N2NvekZQVUxOcUY5clUtaElvNG96Ul95ZHZfV3lvRHZJWGdGZ2JvaHZVbkpCQnV6X0pMSDNrTlUxTjNDeXI4LTFjZnZ2QzVnaWNtYnhRMzB4ZTg?oc=5",
-     "source": "Inside The Star",
-     "published": "2026-12-26T14:00:30+00:00"
+     "title": "Dallas Cowboys vs. Jacksonville Jaguars Fantasy Football Matchup Breakdown For Week 16",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTXRGT2p4cVZmbHlScGRRS014eEZha2RhU25QVmc1MUo0RFZKalJtMUZ2Rk9QSlRXM001OXJiN29qdFZYVVBSd21LaWRmTGNtWkc0bnBpS0UtRXlsOGJLOEVtZ3piclQydWpmREUwV3BTV1oyNHUzUjRrYmpTZkNiQnBadk1UdVlBNEkzSHJJWWNOVkhSbWx5WENlR3hSRWFUa2d2TmVJY0k0Q040?oc=5",
+     "source": "FantasyLife",
+     "published": "2026-12-26T14:43:26+00:00"
     },
     {
-     "title": "Dallas Cowboys Get NFL Draft Christmas Gift, Nearing Guaranteed Top -18 Pick",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUlFTYlUtcXhySS1Rc0dNRHNmNXNQd1RvZXpmQ1NWZi1QbTFJY0FHbDNQbC00M1I5MWdkSDBQS08zSGNzeFBiVXBQVDdqTENPSjFOUWY3SGhRSFdQRzRKdjhUYzB4NXpoM05CV28zSFpuX3BXTVhJMnZDcUVMZFpiUWNzaTBKR2lIc1ZGZWdzQ29HdEUxZGVSRkRsVkhTS1ppOEZMSXh5akZvUQ?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2026-12-26T14:00:02+00:00"
+     "title": "Jaguars Media Give Final Analysis Before Week 16 Against Cowboys: \"Control the Ball, Chains and Clock\"",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR0ZTSFBSVGs3V0s2NXZzV05weUZMZDkyYmNjdlRseXdxNVdkc1BPMmtEWkw2bXZhLXZFUC1iWUFxc1FqR3JQblNtRkJPaG41bTNXcF9fbE1nNDU1M2VqM0hUS0hVMTdmNnNlQ3h5cC0zYkliUlZzTHFUQ0xNX185QkVsemR5M1pLSXdrOG84Zk5DR2lNTjNtRmlsNUtrblBUQzlwUktINk9RU0tIcDN0ZUJfUjNucVJsejNuOVJwZWV3OVhfcFE?oc=5",
+     "source": "Jacksonville Jaguars",
+     "published": "2026-12-26T14:32:05+00:00"
     },
     {
-     "title": "How the Cowboys win, or lose, versus the Jaguars on Sunday",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR01tc2xyOE1iU3VWZjVRS1VPMW1BVHdNZFdTSG9fbXFCcWhrd0EtdVRjdDE5U3puVVBCTW1uQ2dia2NaYzh4UnZJblZzeFUtblE1Y0VrMVdiSHdQVjkzUk5oSmxCVGNWdzQ0Skt0bm1EMUd1OEwxZ21ETnUtdDdab2NVYmwxaXNzSGZNRUJRSGFBMUZGVDRNbWFXckNXWnFUemU4NXBxSk0zb2pTVHdaRFNtaW1Odw?oc=5",
-     "source": "Blogging The Boys",
-     "published": "2026-12-26T14:00:00+00:00"
+     "title": "Cowboys final record does matter, despite 1st-round pick going to Jets",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaW9DYzh5Y0dTb2ZfVGJsYjZDcjBPWTYwQU9aNDZrS3BFVDFVM01EcVhuYXUzTUtrTGdVSC1pSWFIR01HcW5ST3hQa2UzQkdST0ZLUDNUczN5OE9kNC0tNjN6S1hzNUVMZmZZZDhER1JGeXlCZUV3ZW9NZ2ZITjJ2UEE0bnZRclpWV0dsYUd3?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-26T14:01:10+00:00"
     }
    ]
   },
   {
    "label": "Notre Dame",
    "items": [
+    {
+     "title": "Notre Dame\u2019s Former 5-Star Reveals Injury Adversity",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWmtzYzJzME50ZGkwWHBKeTZ6RDB4WVNIeDVKaTlneUZ6ZGd0al9XWFpYZ3dFT3BNcnA3X0xWczdzU1ctRURCS21YQnFBOXM1VDlUU2ktRkNGYnpIVlR5Wk92R1lPMkpMbjFCdllvZjVoOEVFSGJnQkNBTEx0WnVRVXlfZlJHY3E0Ym4wTE1rODdOczdvMGVPd244OEhWRExQdE9FSnZqSmh4UlFWeHJzSEwzMjA?oc=5",
+     "source": "Heavy.com",
+     "published": "2026-12-26T14:20:39+00:00"
+    },
     {
      "title": "Marcus Freeman's portal policy could help Notre Dame avoid an unnecessary CFP distraction",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVQ2dUpQZVdaZmxhbVhUUEEzU196YkItbGVVeHhvSlR6TEYzY2NxY2Y3bXdnZGpsVVNvZzNqWGpfQnMyVTFNemNGbUZXZl94Z2trbEhjM1hVNTdPT0oxWFpWSVY0bU5CUmstb1AyUWtBanJDb2hZR3RXcXdJVXVtNms0VG5ndW9tN0pJYm5wVUZyZ2NhV3gw?oc=5",
@@ -175,12 +181,6 @@
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT09NeG5acVFjSzczMV9CUVFQZFM2RkRxU0xNZDM3SmdRUlA3TEF3WEMtYVRaTnJSYnNsU0hxYmNzREJDYTYtMkFsMjBDVVZDRHpXM21MSEJSLVRMajRLb3BaTml2UUJTRngwZWh5RVp3UW02ZUhDTXdSZTg3UHdiRkkxZEJYRWh5WXJNWFJFTWZLQQ?oc=5",
      "source": "Irish Sports Daily",
      "published": "2026-12-26T13:53:12+00:00"
-    },
-    {
-     "title": "Transfer portal crackdown in the Protect College Sports Act could reshape the NFL Draft for years to come",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNd0VnaHhmQk8yQ3l4Wno1bHpzTFJhTlpLY1Z2Zjc3SlhySWdpR1BHSGVSS1JFRHRMMDQ1WlVyUE9CY1ZMakYwX0o4N3FwWnRiYUtuazFrYVhUNlpma1ZVTHQ3cXVQMFBYQ19fMWRVb09kWDluQlc3SzdVV0gyb1kwNTZUREplWTNXMGpLTEZjX1hOcDhNSU5BMUYyR2tqTDktR3R4V3pwX2FBdE1oOXg3ZHZ4cE41UmZDNndxcnk0ZWtOeF82TjRDRmJnN2NSeVAxWTVjSkl3YzlQdkpad1REVWl6anozaFk?oc=5",
-     "source": "A to Z Sports",
-     "published": "2026-12-26T13:45:50+00:00"
     }
    ]
   },
@@ -188,22 +188,22 @@
    "label": "Golf",
    "items": [
     {
+     "title": "You'll never guess how players made more on the PGA Tour in 2026 than Jack Nicklaus did his entire career",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa0I2ZjR3M1I3OHdMUjVCLTBPUXBkS2JfVThEUTBMM20zR1lSVk14S1RzS2tUSUFFZXVhZFlfeC1YNzUwM2hUZVdpTWE5VUU1WmhuaUJIV2U0a0RpRjEtc2JmUktBY3RQSlp2OHozbnYtQ2kyX0F2dFp5eHhNMzk4LXdJeEdsRmNwcmhiT19STkpJR184UGVXZmVkbE01M3FDTmc?oc=5",
+     "source": "Golf Digest",
+     "published": "2026-12-26T14:33:42+00:00"
+    },
+    {
+     "title": "Phil Mickelson\u2019s Turbulent 2026 Included Just 1 Tournament and an Uncertain Golf Future",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbWlYaWhRNUwxN0M1TmZtREhzdHQyQ3FsSGVkRks1OWtOVmtMNHZrNHZsZ0R0X05vaG9XQ2lINU1QcHhOc3JmMmxZRnV3WTlCMUVvM2ZFcW5heWF0el92T1FiVXZpN20xUTF6Y1RZb3g0ZTJqdHBNUURkYkxnYXhReXBlcHFDN3c5WHRV?oc=5",
+     "source": "Heavy.com",
+     "published": "2026-12-26T14:23:00+00:00"
+    },
+    {
      "title": "Tax Filing Reveals Tiger Woods\u2019 Massive PGA Tour Payout",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaVZfLXA3bW1rbFhHVlV0V1Q4SmVjRnRBcWwzMG9ha0lKV094M29SYU9fMmo3RTBKcC12d05mdmdPaXJpYUJHbjR6eE1JZUtKUW8xT0tMWmdPNlQ3TTRFUjVuN1c5RDVWVnpFTzNjZ0p4R2hLY1dmeHJWSTIySHNjUkNqNWNQZw?oc=5",
      "source": "Heavy.com",
      "published": "2026-12-26T13:46:36+00:00"
-    },
-    {
-     "title": "PGA Tour money 2026: 11 golfers cleared $11 million and other fun facts",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOHNfRDJncVZDS21DUEdOZUJFYjNYUXUxOENIanhHNHI0YkdyNTYzUjVkUDcwc0I3QjFhUXRmVzREaUNQYmNsMTZrTFRJLXJpMEFJMTNxU0RwbTVQakZ6RVJ3ZjNHeDZRVXpiZ1gxeVk2bUpMT1JrNnBpU1dMeXJjZ3ZnRUVnZWxsZ01HNTRfanYyTFRKMUhPQ2NhTGRVa1FEQnNyMEVDSy1nT2FOOWNoc3hmdVFoNVpZLTl1WmVQWU54WEt6YlNEdG03SG9fRTB4d1lrQWJR?oc=5",
-     "source": "Golfweek",
-     "published": "2026-12-26T13:01:00+00:00"
-    },
-    {
-     "title": "5 Big PGA Tour Controversies in 2026",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZHBlVW9hdjFMaUVTbTR5cGlJMWFVWDRkY3laU2xCZlNDTUVERXlzQ0t0cFJjb25zd2xZN21rdTc5SS1BckZRcW5mY0RmcU1MUWZDSkpNWTRlZ2NkZDNzVkxtRi1RNlA3OTNBZkd6ZkQxeVI0bU9GQWRsandXNHRNQVlLTkwtOE9KUFd1NnE3UVhHMmpudHhKMkJPNndYZ1dhVTQ5TzMxU2t6X3RNYk5J?oc=5",
-     "source": "Women's Golf Journal",
-     "published": "2026-12-26T12:12:00+00:00"
     }
    ]
   }
@@ -253,6 +253,12 @@
    "label": "Collectibles",
    "items": [
     {
+     "title": "G.I. Joe\u2019s Firefly Inspired This Unusual Collectible, and Almost Nobody Has One",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaHF0clJ0d1NkQXllNTIzZWhqdUREa0tncXVjMXV6dEpTUVg3d253R18yRExTT3prektQamFvNjRDTVB5NUVCX25naEVLcDBseU5WT19vRTVFRXpLRzJ0eFl0cV9EbnJOanhFNlY4alB0bzRERjlVelJCSzRnamRSZzBJeVZzLXBUZE92RnRGdmtjbXA4b2VYSnY4bU9tZ3hOczVsaXVsSF9FdzVPdFIteUVLNDNCbXly?oc=5",
+     "source": "ComicBook.com",
+     "published": "2026-12-26T14:41:00+00:00"
+    },
+    {
      "title": "John Wick Expands Franchise With New Figures and Animated Prequel",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05SGFTTFVhVVZnQ1FlYm1BaTlmMXRYR1pKejNaYlh4bGdUU2ZONFBDZDBJamJoT1k5LUtCT284b29kN1haWmZ4Y1pSZ013azdiTnpvdjR5S3g1WlhTXzJuek11ajNGOUNk?oc=5",
      "source": "Demokratis.co.id",
@@ -263,12 +269,6 @@
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6Mk04dzY3V2JHd0RINnhaSDNhMlBDR0lhek9VTVA3NEV6UGlFLVpKNEZWX2s4MjMyZ0l3S2o3TzNQRkI3SXBjUHBPamlrZndRaS1PX1BUSUk4V2RINEZwSm1mbnBUcDFHN2RYVDln?oc=5",
      "source": "BeritaJejaring.co.id",
      "published": "2026-12-26T13:57:28+00:00"
-    },
-    {
-     "title": "Take Flight with Sentinel's Marvel Fighting Armor Ironheart Figure",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQmhTalhoUHZFbXI1VWsyd1ZZZU9IazI3Z1NldVBVajk1NVJDUE5wM0duRkw1aEI5aEtBa0k1dkhkZEZGcUtGU3g5aGU0LXNpQm5HQVU2bmozRDZiaFp6bmNfYjZyNEFpMFdHc01LSXlkMVhRcWwxS3dERmsyRkM1bXdhbC1zY0dtRm0xNklTNDFibXhJdzJlckZsR2NjUVZLQXV5d1NTQQ?oc=5",
-     "source": "Bleeding Cool News",
-     "published": "2026-12-25T18:22:08+00:00"
     }
    ]
   }
@@ -612,6 +612,12 @@
    "label": "Golf",
    "items": [
     {
+     "title": "You'll never guess how players made more on the PGA Tour in 2026 than Jack Nicklaus did his entire career",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa0I2ZjR3M1I3OHdMUjVCLTBPUXBkS2JfVThEUTBMM20zR1lSVk14S1RzS2tUSUFFZXVhZFlfeC1YNzUwM2hUZVdpTWE5VUU1WmhuaUJIV2U0a0RpRjEtc2JmUktBY3RQSlp2OHozbnYtQ2kyX0F2dFp5eHhNMzk4LXdJeEdsRmNwcmhiT19STkpJR184UGVXZmVkbE01M3FDTmc?oc=5",
+     "source": "Golf Digest",
+     "published": "2026-12-26T14:33:42+00:00"
+    },
+    {
      "title": "Tax Filing Reveals Tiger Woods\u2019 Massive PGA Tour Payout",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaVZfLXA3bW1rbFhHVlV0V1Q4SmVjRnRBcWwzMG9ha0lKV094M29SYU9fMmo3RTBKcC12d05mdmdPaXJpYUJHbjR6eE1JZUtKUW8xT0tMWmdPNlQ3TTRFUjVuN1c5RDVWVnpFTzNjZ0p4R2hLY1dmeHJWSTIySHNjUkNqNWNQZw?oc=5",
      "source": "Heavy.com",
@@ -624,16 +630,10 @@
      "published": "2026-12-26T13:01:00+00:00"
     },
     {
-     "title": "Tiger Woods, nagusar ti career money exemption tapno makapagtalinaed iti PGA Tour status iti 2027",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaW5FM3hUUWJGdWpHOGkxaVhPVGktb1k2V2hSSXNDejR0RjZWcy15TnRjX2x1RmVGS2tGV3RBSW9JeldxTDU5RlJ3WnYwTXl6dXBONlY0RHFyWDNBR0c1eHYwVTQwOV91MEFra0MwLU5Ic2FROFhxNElsTWh1SVA5VExtQ2xSZWVtQUthS2JscmcwSU5tR3pkbXhwaVVSdUpZNEplT1NVN2I1dm1McHB6RThBMzNqbk9zVlp1SjNCbDRNeTZr?oc=5",
-     "source": "Bombo Radyo Vigan",
-     "published": "2026-12-26T07:44:54+00:00"
-    },
-    {
-     "title": "PGA Tour Golf on Sky Sports Golf HD: full details and when it's on",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOckpDWUpjTFdXRE5kVU94U0FqVS1NTVc2ZHdrT01UdkhLODFERlpDaHhtQkp2X1U3TFZBblFpSk9zNWZWOFVHTmp1WnZoNFJweERlTVk0NDdZOU1aQldqSEpMZEZsUmVQYzJreng2T3llTnZmWHROLURoSTNQM2kwNHowc1hIV0R0RWZ3U1Z3?oc=5",
-     "source": "TVGuide.co.uk",
-     "published": "2026-12-26T06:50:44+00:00"
+     "title": "5 Big PGA Tour Controversies in 2026",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZHBlVW9hdjFMaUVTbTR5cGlJMWFVWDRkY3laU2xCZlNDTUVERXlzQ0t0cFJjb25zd2xZN21rdTc5SS1BckZRcW5mY0RmcU1MUWZDSkpNWTRlZ2NkZDNzVkxtRi1RNlA3OTNBZkd6ZkQxeVI0bU9GQWRsandXNHRNQVlLTkwtOE9KUFd1NnE3UVhHMmpudHhKMkJPNndYZ1dhVTQ5TzMxU2t6X3RNYk5J?oc=5",
+     "source": "Women's Golf Journal",
+     "published": "2026-12-26T12:12:00+00:00"
     }
    ]
   },
@@ -764,9 +764,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 49404.98,
-   "change": -451.1489062499968,
-   "change_pct": -0.9049015961474708,
+   "price": 49347.83,
+   "change": -508.29890624999825,
+   "change_pct": -1.0195314345520265,
    "currency": "USD",
    "spark": [
     43018.3359,
@@ -790,15 +790,15 @@
     46998.7852,
     49187.4961,
     49856.1289,
-    49404.9805
+    49347.8281
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1576.52,
-   "change": -11.304707031250018,
-   "change_pct": -0.7119619049376292,
+   "price": 1576.11,
+   "change": -11.7147070312501,
+   "change_pct": -0.7377833950671447,
    "currency": "USD",
    "spark": [
     1327.8859,
@@ -822,15 +822,15 @@
     1524.1122,
     1559.9957,
     1587.8247,
-    1576.52
+    1576.11
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.806,
-   "change": -0.012853020668029735,
-   "change_pct": -1.5696370830438036,
+   "price": 0.8047,
+   "change": -0.014153020668029814,
+   "change_pct": -1.7283957329098714,
    "currency": "USD",
    "spark": [
     0.7364,
@@ -854,15 +854,15 @@
     0.7746,
     0.8122,
     0.8189,
-    0.806
+    0.8047
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 60.19,
-   "change": -1.171270904541018,
-   "change_pct": -1.9088113516474419,
+   "price": 60.12,
+   "change": -1.2412709045410182,
+   "change_pct": -2.0228898232437986,
    "currency": "USD",
    "spark": [
     56.5435,
@@ -886,7 +886,7 @@
     59.1451,
     61.2576,
     61.3613,
-    60.19
+    60.12
    ]
   }
  ]
