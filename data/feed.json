@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-26T08:27:49+00:00",
+ "generated": "2026-12-26T09:12:11+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-26T08:27:50+00:00",
+  "updated": "2026-12-26T09:12:11+00:00",
   "state": {
-   "regular": 2.933,
-   "midgrade": 3.4589,
-   "premium": 3.8372,
-   "diesel": 4.3706,
-   "week_ago_regular": 2.9417
+   "regular": 2.9257,
+   "midgrade": 3.4366,
+   "premium": 3.8176,
+   "diesel": 4.3368,
+   "week_ago_regular": 2.931
   },
   "metro": {
    "name": "San Antonio",
-   "regular": 2.965,
-   "midgrade": 3.4673,
-   "premium": 3.8325,
-   "diesel": 4.2357,
-   "week_ago_regular": 2.9322
+   "regular": 2.9493,
+   "midgrade": 3.4473,
+   "premium": 3.8147,
+   "diesel": 4.2114,
+   "week_ago_regular": 2.9052
   },
   "history": {
    "days": 10,
-   "avg_30": 2.951,
-   "avg_7": 2.96,
+   "avg_30": 2.95,
+   "avg_7": 2.957,
    "min": 2.881,
    "max": 3.01,
    "series": [
@@ -63,7 +63,7 @@
     },
     {
      "d": "2026-12-26",
-     "v": 2.965
+     "v": 2.949
     }
    ]
   }
@@ -73,22 +73,22 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Kwanzaa marks 60 years as Detroit and other cities plan public celebrations",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONU5PekJDM1lhM0oyRFpiSnJXd0xFUncta0d6eS03UkJVcUEtNHVYaDBZRll0d1FQeWZPSkFuY2MwYWRVWElqVlZjVU5EUHR3VzlyeU4wSmpJMVRJWUV1LVp1eFpLTWZpTkhGVGo3YXN1eEdNQVBNQVlRTmhnM1RGRGRpdUJ1QnM5S1ZRYWRhbzdxNkkzbG56WXFFNmNscjlQVFE?oc=5",
+     "source": "MySA",
+     "published": "2026-12-26T08:47:31+00:00"
+    },
+    {
+     "title": "New York Knicks Best Plays vs. San Antonio Spurs",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTXM0TG1EcnNFUk4wMXdSbXg2SV9fbFNOeGx0dzY2aDVLX2o3bEJ3Um1oNXlWekhWWjVPUnM5d2luWFNmbk9VcjJ1MmdkTVZwSHgzaXRPQW4wdDF2TlBmRE9FS182VDlPdDN1Mm55TXdlN0s0cTkzeDI3QjZYYlJVNkM4SGVmQnJUV3c?oc=5",
+     "source": "NBA.com",
+     "published": "2026-12-26T08:39:25+00:00"
+    },
+    {
      "title": "Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcHFZWkhRVG1mY3luanZRb0FPQTU1U2lIV0x5a2djMUd4NTNJUm1aY1dPdmlxVDZGRkJ2NkZPUFFvVWxPWTV5bmszdjJra18zWVVUTENWSGJJV2NDY2xDY3k5N0QtOGdmN09VZ1FkYnUyc0J1alF5MHlBSEk5THRnWkl6TVVmTVIxNGhHYmh0MUhrdTRLM2RKZE9hM0xsbXRueHJabzNQd0xjNXV1UHY4?oc=5",
      "source": "MySA",
      "published": "2026-12-26T08:09:03+00:00"
-    },
-    {
-     "title": "Official Best of SABCS Italy 2027 \u2013 Back from San Antonio",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjYUdONERDNVQ5U25ReF9DOTg1cVNJUlcyV2FNZURWeUpMUWZVQ1Y4dlF1OG5ieGdlakRqN3ExOFlTb3BkcVk3MFoxc2c4WlNiTTdYLWtnNmNadkpo?oc=5",
-     "source": "Oncodaily",
-     "published": "2026-12-26T06:30:55+00:00"
-    },
-    {
-     "title": "KENS 5 News at 10 PM",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdDdaOHRseUl5S3RMcUN3RVA1UUZwUm9BQU5xTk1ncTZQRVZLWk9JWS1PMmF4SGRHM2NRakQ0LW9SaS0tc0trZWR1ME5zSzJoRGVsVWNaWGVwSXdVOFZCLWZubHVmWnhCa2R0eGlubWFPVk1zdzkwNUE0bV9JblhVby02dTdOQVdJMG02b1ZBQktnV1dwMlpCWC16WFdZZGtsUFBqb2h5NkNrdw?oc=5",
-     "source": "kens5.com",
-     "published": "2026-12-26T04:33:56+00:00"
     }
    ]
   },
@@ -111,7 +111,7 @@
      "title": "Boston Bruins @ New Jersey Devils: Live game updates, stats, play-by-play",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52YkgyeWJyT3lEUmZEMGVxQmZVNVVFWndHMW4xV3lZcmdXbVhCTzkwcTVoVGowT29XQWxjb0xfTTR5SjBCVXQxbW9nWXh2RzBMbDdMY1c0aVdCWVdnRkgzNTFPM1MtdS1vNXJ3QlNwcEx0aEV1Tl9DeVNPem8?oc=5",
      "source": "Yahoo Sports",
-     "published": "2026-12-26T06:16:31+00:00"
+     "published": "2026-12-26T07:46:31+00:00"
     }
    ]
   },
@@ -119,28 +119,34 @@
    "label": "Spurs",
    "items": [
     {
+     "title": "Wemby powers Spurs past Knicks",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ySmhLQWlXUjFKT1B2dDFFelZLdHdlRzU2YVZ5QkhPc3BBLXh4RFN1RG5SLVVucGxFMHZXZHQ1Mmd3V0dIaWdPUG14S2dqdXIwZnZidWxlSlFfOFd1NzlPVWlCVU5xLVpkMjlGTTRlNnVkdjAyOHc?oc=5",
+     "source": "Egyptian Gazette",
+     "published": "2026-12-26T09:03:20+00:00"
+    },
+    {
+     "title": "Finals rematch goes Wemby, Spurs\u2019 way",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMGE0S2tjNnlzRzVLcTlVSDhHeUFFdjA3U0pTQURYazRPRmRiR3hNc011bzFjSDdTYUR3V3NsTmtROXBGZm1YQXlBcEpHYWpzNGhsOHZVeEc1c2MxZ2dYSVY4bEhfclBXcldTcHBiNkpPWTk4dE1BQUxoQUpQZFRjRjBZaWlTZw?oc=5",
+     "source": "Northwest Arkansas Democrat-Gazette",
+     "published": "2026-12-26T07:55:00+00:00"
+    },
+    {
      "title": "Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcllJcTFfekNadVRRUVUyYjRUUlVzOUM4OTJCVFc0X0hIbGhEeFd1Wjhzc0hGX0VJMmI3NGtKVzhVNVNIM2xTVjBlbzYzbWxwMkR3Tjc5SE1TSmJpbk9FMWUxbkVodXF6NU5ZdXpQdkVCeFRvb1hxMkliUk9RMWlyWVF6SmNlTEdQQ2l3MmcwWGNac1JsUFZuSy1ReHJFT1VvSkhyUUpBTEFfWW5U0gGyAUFVX3lxTE5wMjk2S3YyaVFlZTRack9zWVNKd3BrS0tocTVRT0ROOEVkQVpadnhITDFuSHlabkt1dFhzNXdFTVZVcVhrVlNTQk5Da1dwZlVBQnpyenpmakVfdVVYdjdYU0hhMUNjcG1DR1VvajQxYm9yTEdpSmhBWW11N3E1WnllSGRxRVBUQnpDbzc5WDJaRVREQ1VmMi1wZ2w1eW9BYkR6dmJxalJQVkdlZ01tSmM2TVE?oc=5",
      "source": "Al Jazeera",
      "published": "2026-12-26T07:07:30+00:00"
-    },
-    {
-     "title": "San Antonio Spurs vs. New York Knicks",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONGg4Zi1ZcGFFa1FoYzJxQV9zZzNHcmUzTVdfZ3NVa1F2WmRiZDItZ1FJNk5MbDU4Sm5QcU5aSGthdUlvMW9xcjRIRWNZLXpvMmFrNVg1VTk1bkxIRHJXbHFTdC1idmNHYWFxSllWZWJ6Skp2R3VOWm9mdXpZdkx1a1VVTGMwY2doeEVMT3BRSEJueFVEMXNkSnAtTmVEdzJtU3FNQ1RkdG0?oc=5",
-     "source": "ESPN",
-     "published": "2026-12-26T07:04:20+00:00"
-    },
-    {
-     "title": "NBA roundup: Victor Wembanyama, Spurs edge Knicks in Finals rematch",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdmp1cjF6c2NyX3NCLUVsQ1NIQ3JfU0VVblFrQ2hRaV9wSU8zTk1iQTAyVjFzWnA0ZWQybjR6ZG5kcklZb3AwM0QtazI1Y1cxVk5vU0tZZ3NkM3pWOVlpYXdoX1RiMnpkX1IzSkJOUTBncVAxdmxuR3hma1QwU0xGU1BvME5KYmtjYThQNGkzaw?oc=5",
-     "source": "SRN News",
-     "published": "2026-12-26T06:46:04+00:00"
     }
    ]
   },
   {
    "label": "Cowboys",
    "items": [
+    {
+     "title": "Dallas Cowboys game plan appears to be leaked by college team ahead of Frisco Bowl",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZWtBdXRlOXpieTVXR0RLLTk4bUJaS09Ld0JYQm5FamlJY2xPZ0MtZlM1Rl81MTVCMTFHVE5YZnN3azVxeHRHa3NkZGVIbTJFRkh4TUVwaHk0RGt5VW5CeFllVFU0UU5WSFZhdk1mR0ttVkpNNlNldWpuSk5iRjhZOWxn?oc=5",
+     "source": "AOL.com",
+     "published": "2026-12-26T08:28:14+00:00"
+    },
     {
      "title": "Shannon Sharpe obliterates Dallas\u2019 defense with Mike Pettine \u2018blimp\u2019 suggestion",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUF90em1Dd2ZQUE1wYVdqUENHTkt5ZnJnQ19lLWZlSjkyOXhycW1SX3o0bWJaa1JhM3l6Sk96Ty1sQzE3SHdWZElRXzROWWVTX09zb2c0SHRraEJWWjN4Ri1Gck9ZWV9WMVJCREtPMFZhanZEaVNJWlFxQ252QTBxUGFMRDFDRG02VVM5X1pSa0MzeVQ3VmdxNlV3?oc=5",
@@ -152,12 +158,6 @@
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeVVnNTNQRjNyWjFDMml0cHV2N0NrTGxWRTVGUXhKVXgtanBsRC1lNHVPLTZpbzFnS1RiUkw2V3JlYmFzbzlJY0R0VVBVSjZIX092MEJNUk9xbmNZMWVldUs5SUM4MkttTG5MV0h6dXBVOGFYT2F4Zzh0MGpybHRDRUEtd044VlBBbDJSa1JQcjFkZ0I2M2FZNnpsemJENmRUZzdEcldsRXlSWHNsa0Rv?oc=5",
      "source": "Dallas Hoops Journal",
      "published": "2026-12-26T05:51:28+00:00"
-    },
-    {
-     "title": "Cowboys deny college team found their game plan for Sunday\u2019s clash with Jaguars",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOWJ4T3ZKeUdYWUc4YlJzaGNlWlRCczEyZTlFcjgxLXNKWjJnRTZNZWw4WjRrcWo5OVBvbnQ1eEo2cTZweUpLVkhTcTJpSGdDQURJZ21VUGllX3l6TEZFVnJkckxXMTZUbUlrTElETVhiQlJVeHA1TlhrVllDV0dmZlZCdHZvY0ZmU2hWdXdlTjhzcjZ1cUJVU3lBTVFOcmNaUnQ4?oc=5",
-     "source": "The Guardian",
-     "published": "2026-12-26T05:33:00+00:00"
     }
    ]
   },
@@ -178,9 +178,9 @@
     },
     {
      "title": "Notre Dame Athlete Who Never Missed a Game For Marcus Freeman, Ruled Out For Cotton Bowl",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdklfSTQxWHd4QWRILTJTdkxMa29acmlubC05MENVdDNxQkNyMjFRdGE3TndCUEYybWlhYmdTOUZiaGJGNkw5b0pqNnQxYk1Cc29QeHlZVzFjVVN5Q1ZSLXVoUG4za0FfUGZZamFrcXZXZThYc3lMclVOM1FUUzZNMWlOUmZ0NjVpUkdNMXczM0FEMHVmdWVKWVh3bVpDQlk2cEQ0Z2RDVU5FRTZwRklTWndET0loM3Mtdm5YelNDX3RyenhmaDV5UDlLRGJHVUVULWJTT1BFbWNvYzNEdGVCbS1PMXFyb1h2ZzZWVA?oc=5",
-     "source": "NewsBreak: Local News & Alerts",
-     "published": "2026-12-26T04:51:16+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPS2tFcVNid0FvMlcySHZwaDVFVFYyMG5FZzZ6R0UtaHhxbXd6dzVXb0ozbVM2UUpRSi0xV1BEa29xa080NjhnZ2VsR1ItZlBvc3lTU1RncTRWSU12d0Q2U2VSVmhHa0g4cTNMUDZURjQ0UnVGZmp1OEsycHplMFdNeTdmUHVUWHd1RTN4eXhEZHgzX2w5T3FhbjBkTmVkWDcyQmQ0X2RFeUdyeFBJazVxaVVuQnBIRkoxc3N4ZXhxZkdVNi1uY2o4SEd1emt3WGgwZnMxRnhaRk1BMHlqYVBzZDFHcw?oc=5",
+     "source": "EssentiallySports",
+     "published": "2026-12-26T04:22:00+00:00"
     }
    ]
   },
@@ -653,16 +653,16 @@
      "published": "2026-12-17T16:20:00+00:00"
     },
     {
-     "title": "Rory McIlroy nearly aces Par 3 using his putter with mind-boggling shot during Golf Channel Games",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WTGhsZmJLeFI2MExmS1VnZWZTcmw1MFFyaWJLOUFMUG4xTUI3N1ZCWGxOaXplWVU0eXlZdDVkNHRoenB2YXFMUHVqcWVrTjU3eW9xSW1lMVFQMG9XUUhFZzdkWGxqMC1IYXFQVmUxTTU1MElaQ0NZd05uR2Y?oc=5",
-     "source": "AOL.com",
-     "published": "2026-12-17T12:56:40+00:00"
-    },
-    {
      "title": "Rory McIlroy almost made incredible hole-in-one with putter",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmg4WWNNSUs0VDNiZHE2TXFKZVBad2hMMGVfY25lUXBRaG1nODhwOGM3S0FqQWRHVWtDWUQ0eUJPX3d6LVlzVTFPektUcHo1MFpyS2EwVXNlbnVhNTJwdV93ZjM4aU8yNHQ3cXQ5Q3hMYzN5a1NTNzdHekN0MDR5VGxpaS1DVHYxY1lGV1NObUdWYTg?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-17T12:51:53+00:00"
+    },
+    {
+     "title": "Haotong Li becomes internet's favorite golfer with Optum Golf Games antics",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX1hINmlId2taNDZpMnRfemhxUFNKQnBlMHhDZEQ2YzRIQUgyeWcyb3hQZG1ZdGZUZW10bmhuYzNyNGNLNmNFOEJxU0RzZnU0dnZsS2FENWdWSWx2WTgxRk5qZWY1eDVyMVZHLXBfOXlHN1UyRzdDeG5kd1Q3a253U0lNTWRiMU5o?oc=5",
+     "source": "AOL.com",
+     "published": "2026-12-17T08:00:00+00:00"
     }
    ]
   }
@@ -764,9 +764,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 49114.42,
-   "change": -741.7089062500017,
-   "change_pct": -1.4876985488478642,
+   "price": 49146.46,
+   "change": -709.6689062500009,
+   "change_pct": -1.4234336315690894,
    "currency": "USD",
    "spark": [
     43018.3359,
@@ -790,15 +790,15 @@
     46998.7852,
     49187.4961,
     49856.1289,
-    49114.4219
+    49146.4609
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1565.91,
-   "change": -21.914707031249918,
-   "change_pct": -1.3801716860939748,
+   "price": 1567.78,
+   "change": -20.044707031250027,
+   "change_pct": -1.2624004994057274,
    "currency": "USD",
    "spark": [
     1327.8859,
@@ -822,15 +822,15 @@
     1524.1122,
     1559.9957,
     1587.8247,
-    1565.91
+    1567.78
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.8048,
-   "change": -0.014053020668029825,
-   "change_pct": -1.716183529074022,
+   "price": 0.8051,
+   "change": -0.013753020668029747,
+   "change_pct": -1.6795469175664608,
    "currency": "USD",
    "spark": [
     0.7364,
@@ -854,15 +854,15 @@
     0.7746,
     0.8122,
     0.8189,
-    0.8048
+    0.8051
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 59.84,
-   "change": -1.5212709045410122,
-   "change_pct": -2.4792037096292137,
+   "price": 60.04,
+   "change": -1.3212709045410165,
+   "change_pct": -2.1532652193539175,
    "currency": "USD",
    "spark": [
     56.5435,
@@ -886,7 +886,7 @@
     59.1451,
     61.2576,
     61.3613,
-    59.84
+    60.04
    ]
   }
  ]
