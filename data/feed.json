@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-26T16:18:27+00:00",
+ "generated": "2026-12-26T16:54:19+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-26T16:18:27+00:00",
+  "updated": "2026-12-26T16:54:19+00:00",
   "state": {
    "regular": 2.9257,
    "midgrade": 3.4366,
@@ -73,6 +73,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "San Antonio SUV Hit-and-Run Injures Pedestrian at Crosswalk",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZWJILWxKMkZnN0piUE5XT2pVVF9qdVRsT1dJUzRyOW9JNm9CMDRKNFJLc1hmYWtwOHJxVEF6eTdJcUM5Rm1QRk5QeEpTSENPb3hBUmd6dHBqelFuYkd3TEswMTlnT2VwdS1meHFIck5CV1p1R09hSTYzNXhWeGZDc0Z3MGFEdDFqMUJISUJRQ0NTX21OSndqUU1HU3M1a0xaaEhnb2RB?oc=5",
+     "source": "Hoodline",
+     "published": "2026-12-26T16:41:40+00:00"
+    },
+    {
      "title": "Woman treated after hit-and-run crash on the West Side",
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVmpiSmRyTjdMbTBMbXE3RkxjOWpCa0Nvd0VDbjZMdHpwLVY3MW5mVmxoZ29LME9Ecll4c09fOFVYZWdDeC1NNERadzF6a3VVZW1xM2c2SGF3TFRvSkQwRmVCMU5YTDVpV21MbTZGdWJsdEZCcGxwTWNNMkRsM3IyTksyRWdmTWNRX1hpRlNUWDhEWEUxaGdtdDFSWjhTaHlJakcyMUpfVTJSbUtneTl2MXJFUXpwQVFZSlVVSGdPM0F2T1VDemdqQWU3R1BOeGlMSFJFRQ?oc=5",
      "source": "KABB",
@@ -83,12 +89,6 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaEVOOEFnY1liQ2JrTFJidGNLOGxIS2NIZVUzRG5UUTh6MkxwUG4xdURaNmpQcDdOZkN4RXRaQUxKdGljbGY1NEpSTzhNWG5sVUNfWkFHcGVCcXBwd1FRSGVjZERiVktCaVRTeF9hMFlLdWsxS1dNYWdUNmxxR2pIYmw0YVYtNmNSc1ZXWnRR?oc=5",
      "source": "MySA",
      "published": "2026-12-26T15:10:56+00:00"
-    },
-    {
-     "title": "Driver sought after SUV hits pedestrian in Northwest Side crosswalk",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZHVVRlZGSS1RMkRkcTBjLTRMQl85OG1OS0xpUENFTUI3d3lGZmtqN3E2N1d1UmlKTF9uTXRMQUI2dUpqLWVpakJqc1BNUE1LUUh4TnR0YUpMLUNqREdCOEdTTnV1RVJuTVhNS2tRdGpHWWJOVmJGZWc4dU1NTlQxZkRpNW5FVlBFME5oUWlJMWlORXBSUzh4N0hLbDBjOFd0aXQtc0IzWUVCUW9PYmJHcUd6VWZyd1lMN09rakZrOUhKZ3ZpbEpfWVpVZmxjb2VkMU44OHBPQ1RGUQ?oc=5",
-     "source": "WOAI",
-     "published": "2026-12-26T15:05:43+00:00"
     }
    ]
   },
@@ -96,22 +96,22 @@
    "label": "Bruins",
    "items": [
     {
-     "title": "Nearing its midway point, including for the struggling Bruins, the NHL season produces items of interest",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbVZFVWwzTjNjVlpZM1liSk1DVV9KTlpDc3VqZUdCdWlRSDhpd01LVnhVU2JaenJJazZRTTdUaU5oaGwwSWdwdV9tRDNUUlFaVWtDWm1zNm9MOHM5TkhlWHhFeVhwQlRaSnZjelJzMzl2WmN1TWxFbHIyeE1YdHN6VjI3S3dxZjRHRWx0N1ktMHE?oc=5",
-     "source": "The Boston Globe",
-     "published": "2026-12-26T16:07:12+00:00"
-    },
-    {
-     "title": "Kalle V\u00e4is\u00e4nen Waived: Why Bruins Are Ending His Deal",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUnBRWFIwcjBTbEVaeWhqY21NQU1RWjlKVUd2c21yYURrb2xyYUFlQmdGSkw0QmlxZDVfUl9ZZFF0MWdldHB4dC15SUFVYlVBemhvc2U3X0J5ZzVOb2k5TGRwaXJibC1sMXNaRHFxNm9mWk9LN2puaEQ3VFRsaHZCeUxaVQ?oc=5",
+     "title": "Bryan Rust Trade: Landing Spots and Price for Penguins",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hcWY1Sm05azhiM25uREJwTWVNckVEQjJ5ZHB5YkZ3bmZfR2RYbjRzYW9GdGZTU3hsdzhhaVJnMXg4dGNUOG9pczctR3hMQjlQTXF0U0JPeUlHbE1uUlFacWh3aDJ2T0tpcU03ODR2RUZGY0JzbzVnZVNrRF8zQQ?oc=5",
      "source": "Inside The Rink",
-     "published": "2026-12-26T15:19:14+00:00"
+     "published": "2026-12-26T16:45:00+00:00"
     },
     {
-     "title": "Islanders at Bruins preview: Boston looks to halt skid in return from holiday break",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV21qeW42Mmg2TG02cl9oblpLTHhsQ0tqcm95alB5MGhjNG52emhqbjM0Vi1taVZxNEZJbldUblEtN3VPbTZ4ZE9RMUg4bE1HaWI2amQwZEg1UVIwSmhVT3B0UFdjN1ZlU3gxOWpFc1V1bUg1dWZoYlo5eTFfQUIyVDU3bFp6b0VIdWdF?oc=5",
-     "source": "The Boston Globe",
-     "published": "2026-12-26T14:46:27+00:00"
+     "title": "NHL Status Report: Hagel expected back for Lightning",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YVThtTl9CMEhZektRWWJBSVpMOUwtXzF6dnEwX1Z2OGlnVmZYQVJ6eXNGZzdOOTFVZThEWmZXUzV1YnMxQTlRN25Vc2JfX2lscFN4QlpxTmJ2b1IwQ2FUQTFENk9WcDd5c2Qxb0xlMWk3X1MyNU5RTDVIN3JhS2M?oc=5",
+     "source": "NHL.com",
+     "published": "2026-12-26T16:44:34+00:00"
+    },
+    {
+     "title": "Bruins Could Find Themselves On Wrong Side Of Two Remarkable Records Saturday",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQlROeFFvTHFIMnY1MFpzYklxMk55ZXJsVHB4OXhjRkx6YVlidHRsZkx0VzlPakQxaW1hX2lNSGc0YjA1c3hCcVZOc1NPaTF3UlF3M2hhb1hFdUNLOGF2TTBKRzEtV3p6M2ptbXRjRWNTc1pUa3hiUmlXS1Z0U2loSmtSNUgwOGlxZVFCbnNrbzU?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-26T16:08:48+00:00"
     }
    ]
   },
@@ -119,22 +119,22 @@
    "label": "Spurs",
    "items": [
     {
+     "title": "Knicks\u2019 Mike Brown Takes Swipe at Refs After Spurs Loss",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ1oxNkxDa2dObVcxWDd3a0d5a0duMU5jTnZNLXlJUmdjUlF5UnBDWl9PXzM4VTFXMVlVd25keDFSSEJnbk1RYkJyLXduVGVnbHlfUW1CRWNoRmF1b0hFTlhsWGJvRWFxREdkUnRuR050eVNENDdTU0RmUWpoUHVac2czT0ZCczM0THc?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-26T16:30:13+00:00"
+    },
+    {
+     "title": "Knicks Bulletin: \u2018Once A Knick, Always A Knick\u2019",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdHdIMnlzTk9UREttQjEyb0hhay1ROGhUNkYwd2JBaWVvdEtwWGNlcXV1X3BPdnRlaHBDczJVNXRYMEdpeUhITExickRjYUhTSmdUNXpJbDNDS2JILUVkRmYwak5USmVGWUR4UEM2X0phVktBcDk0VERGMjdBTENieVBBLWhsRW9idm9BWDIyeUp3MnhlNzVGdi0yZ3Q?oc=5",
+     "source": "Posting and Toasting",
+     "published": "2026-12-26T16:30:00+00:00"
+    },
+    {
      "title": "Knicks\u2019 Mike Brown says Mikal Bridges\u2019 0-point donut vs. Spurs \u2018was a one-off\u2019",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMU1wUXk1bjNZd1RRVlhzN2hMb0I0TUZjWnJaZmZKNXhWSmQ5NXR0Q3FwV3REcVBGWjUxaWVsVWpnUnFOYUVSYllfOU8yc1U0TVBOem9vQm1GVUVMY2VSOS1MWWxHSU9IU2g5cVd0aVViNjZFM0Q2di1zLWNaSjBPVmx2RHVMWGlRWFNCaVBVMmFFMy1iSTN3ZDNiTnhsUHBw?oc=5",
      "source": "New York Daily News",
      "published": "2026-12-26T15:26:46+00:00"
-    },
-    {
-     "title": "Catching Strays | Mike Brown not changing Knicks\u2019 starting 5 amid skid",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWDhNVEdwZFR6RHBLQ3Y4RWItdkoxTEY2TWNKdjJJM2g4bXlqSGxGZGN0ZHFvR1ZySGE2THR6bTVtd2JlajdaeUN5T3NYcGVvb3FPZUU4WUVHR2ZFOEtIM0trMUFETWpWOW9XQzdsbi1Bc2tyeC11Nl9LYlJNakJhYzBWWUYtS2JVUTVLaHpybkdwVzFvRHBQMkI3Ump5N2REcXNLMmhGZkppRGs?oc=5",
-     "source": "New York Daily News",
-     "published": "2026-12-26T15:14:03+00:00"
-    },
-    {
-     "title": "2 Winners And 1 Loser from Knicks Loss Vs. Spurs",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPT3RWUHJEQm5xckZMQVVIWXJ0MkpjaUVTNmcwdXIyMHAtODJwZGJnSXBNY05KM1JHWDJBRnRtOW5zQ1pmTnNJcF9sdENPVGxHVFFNNzNsNFVHcEFnc29pOTlkTmVtS19xN05MNFdPMklOQmdNUEJ1Slg2ai1tSXRQQ252Ql9YV2w5aUVhc0E2Yw?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2026-12-26T14:58:06+00:00"
     }
    ]
   },
@@ -142,22 +142,22 @@
    "label": "Cowboys",
    "items": [
     {
+     "title": "How to watch Dallas Cowboys vs Jacksonville Jaguars NFL game LIVE: QB Trevor Lawrence set to return for Jags, online streams, TV channels and kick-off time",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVl9adGFLUE9SemZpZHR5YzJCaGNUN3pYUHRiTkh2ZTNwVGV0RXRkX1BpUzFGWXVScU9UNmFqdDlFeUFha2llOGxtMnBsc0lLUzlvTW9lU1VwX0J3NVBJeXZxV0tzWnBfbVdLakRnNWxORTJQS25VLWo5YWpwNXM0UFQ0YXF4bUFBZDVnRjl0emhhdkpzcjNwclBLRGdYRDhOSDVPdDJoN1V0b2hfUjktWTN0TnJ5WG10Tkh2QVlPbXFlLTRt?oc=5",
+     "source": "Goal.com",
+     "published": "2026-12-26T16:47:57+00:00"
+    },
+    {
      "title": "Cowboys Daily Blitz: Jaguars Preview - Why Losing Won\u2019t Fix Dallas\u2019 NFL Draft Problem",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVZ6ajU2RWhVWGRrQXpWcF96N21RUjZlWndMdGRGZDVrMUVLMnlrbFFHYUN2UnZaSG5Mc05QeUZWbENKUUxHVklBOXAwVzdvbE0wYUdveTZEWGFNWE16TTEyVl9BallJQkFTVVByVWhwaVd3ZnlDTGYyYzhQTU56MHV4RlhMcS16SWx6NmR0NmNQdG01eklieTh4NHpxOEpZeHZtMnpVZFVNN3dCYzhyajFWQWRwWmlZNUlqc2hsMWhVS0p4OW9ZSw?oc=5",
      "source": "roundtable.io",
      "published": "2026-12-26T16:02:19+00:00"
     },
     {
-     "title": "Quinnen Williams has pledged to raise the standard",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa0pUWVEwT2VMU2JYWHRIbnZCUGVwMGx6U3VQTE1YdkNQcnkzbFNUVjBjQWctcmxtWUUwQWw5RDNmc0JJOXNCRVg4SjAzRXg4WURLdWZ0am5ZQWt0TEVTX1BMYVFsSUtTUWFxU1VNQlRWSlhpWW1HMDlaSUxIUG5CYS01NkQzYTY0R29GN1Nxdk1STVk?oc=5",
-     "source": "Blogging The Boys",
-     "published": "2026-12-26T16:00:00+00:00"
-    },
-    {
-     "title": "Todd Bowles and Bruce Arians Linked With Potential Cowboys Move",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX1E1c2htSGhzLWVOSUpUcDZVa1JGTG9nSWN0WFI3SGJHLXl5andXQ2k3VkpRY040RDVTRU9fUExBN2tCX2lVSnM2R0tRUC1kalJ6SlZzQVF4REl4MVh6MU5jN1VMMnE2TF9sUzVXeFNvVjFGYVhDOXVIM0RaSWhnU1JEVGp3SEtfLTNTcmN6aklBMHkzd0JsSURROWJ1dHJzYTdWUWtiNG10S2s?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2026-12-26T15:52:01+00:00"
+     "title": "Cowboys Daily Blitz: Jaguars Preview - Why Losing Won\u2019t Fix Dallas\u2019 NFL Draft Problem",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSnNvMUp2Rk5aUDBHb2dVMkhJM0UwRGY4ODBXQjZwbWRBT2IwUFBpVlhwblRvd09TeHpOTVNDQUhrajJWQ1VqcHBQZGlHRmhTOFgwa0xyMWMxOEFHSlhONExGVDNFNjk1c0ZXQVI0Zy0yTWRWblhlcXJDelpPQV9jVzBiQnp2NHpON2E2LTNRTDQ3QQ?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-26T16:00:30+00:00"
     }
    ]
   },
@@ -659,10 +659,10 @@
      "published": "2026-12-17T12:51:53+00:00"
     },
     {
-     "title": "Donald Trump\u2019s Coin Flip Backfires in Front of Golf Champion",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPR2pWcGxXNEFfdzFjdHFkY0Z4bnNnQU9oNG5pbHVYcXFhM0xLYnBqUDRMS0ZLUEEwODUxSGlkN3MyZTlkOW1sQnkyazUySjhkME5QMjBiNTJLVWo5ZUNRR1ZyTndxQmE5MmVMSkk5a1dIc1R4b05qU0c3NGgxY0hudkZCclo?oc=5",
-     "source": "AOL.co.uk",
-     "published": "2026-12-17T10:31:44+00:00"
+     "title": "Haotong Li becomes internet's favorite golfer with Optum Golf Games antics",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX1hINmlId2taNDZpMnRfemhxUFNKQnBlMHhDZEQ2YzRIQUgyeWcyb3hQZG1ZdGZUZW10bmhuYzNyNGNLNmNFOEJxU0RzZnU0dnZsS2FENWdWSWx2WTgxRk5qZWY1eDVyMVZHLXBfOXlHN1UyRzdDeG5kd1Q3a253U0lNTWRiMU5o?oc=5",
+     "source": "AOL.com",
+     "published": "2026-12-17T08:00:00+00:00"
     }
    ]
   }
@@ -764,9 +764,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 49318.59,
-   "change": -537.5389062500035,
-   "change_pct": -1.0781801917689948,
+   "price": 49293.78,
+   "change": -562.3489062500012,
+   "change_pct": -1.1279433814595756,
    "currency": "USD",
    "spark": [
     43018.3359,
@@ -790,15 +790,15 @@
     46998.7852,
     49187.4961,
     49856.1289,
-    49318.5898
+    49293.7812
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1575.1,
-   "change": -12.724707031250091,
-   "change_pct": -0.8013924317276451,
+   "price": 1574.89,
+   "change": -12.9347070312499,
+   "change_pct": -0.8146180730134798,
    "currency": "USD",
    "spark": [
     1327.8859,
@@ -822,15 +822,15 @@
     1524.1122,
     1559.9957,
     1587.8247,
-    1575.1
+    1574.89
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.8037,
-   "change": -0.015153020668029815,
-   "change_pct": -1.850517771268378,
+   "price": 0.8029,
+   "change": -0.015953020668029838,
+   "change_pct": -1.9482154019551858,
    "currency": "USD",
    "spark": [
     0.7364,
@@ -854,15 +854,15 @@
     0.7746,
     0.8122,
     0.8189,
-    0.8037
+    0.8029
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 59.98,
-   "change": -1.3812709045410188,
-   "change_pct": -2.2510467664365117,
+   "price": 60.06,
+   "change": -1.3012709045410134,
+   "change_pct": -2.1206713703263818,
    "currency": "USD",
    "spark": [
     56.5435,
@@ -886,7 +886,7 @@
     59.1451,
     61.2576,
     61.3613,
-    59.98
+    60.06
    ]
   }
  ]
