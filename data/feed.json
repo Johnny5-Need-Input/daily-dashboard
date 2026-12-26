@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-26T09:12:11+00:00",
+ "generated": "2026-12-26T09:53:34+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-26T09:12:11+00:00",
+  "updated": "2026-12-26T09:53:34+00:00",
   "state": {
    "regular": 2.9257,
    "midgrade": 3.4366,
@@ -73,6 +73,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Alexis Scott",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tWVpCOFRKUEZld3VLRXhIUnZ5Vk5aczV5aE5SamU3OTBxSmdiX1IyNGZCNEFyRGNhclA0dTNmeVR6N3dWZWlybng0d3g3LTRQWEE?oc=5",
+     "source": "KSAT",
+     "published": "2026-12-26T08:55:52+00:00"
+    },
+    {
      "title": "Kwanzaa marks 60 years as Detroit and other cities plan public celebrations",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONU5PekJDM1lhM0oyRFpiSnJXd0xFUncta0d6eS03UkJVcUEtNHVYaDBZRll0d1FQeWZPSkFuY2MwYWRVWElqVlZjVU5EUHR3VzlyeU4wSmpJMVRJWUV1LVp1eFpLTWZpTkhGVGo3YXN1eEdNQVBNQVlRTmhnM1RGRGRpdUJ1QnM5S1ZRYWRhbzdxNkkzbG56WXFFNmNscjlQVFE?oc=5",
      "source": "MySA",
@@ -83,12 +89,6 @@
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTXM0TG1EcnNFUk4wMXdSbXg2SV9fbFNOeGx0dzY2aDVLX2o3bEJ3Um1oNXlWekhWWjVPUnM5d2luWFNmbk9VcjJ1MmdkTVZwSHgzaXRPQW4wdDF2TlBmRE9FS182VDlPdDN1Mm55TXdlN0s0cTkzeDI3QjZYYlJVNkM4SGVmQnJUV3c?oc=5",
      "source": "NBA.com",
      "published": "2026-12-26T08:39:25+00:00"
-    },
-    {
-     "title": "Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcHFZWkhRVG1mY3luanZRb0FPQTU1U2lIV0x5a2djMUd4NTNJUm1aY1dPdmlxVDZGRkJ2NkZPUFFvVWxPWTV5bmszdjJra18zWVVUTENWSGJJV2NDY2xDY3k5N0QtOGdmN09VZ1FkYnUyc0J1alF5MHlBSEk5THRnWkl6TVVmTVIxNGhHYmh0MUhrdTRLM2RKZE9hM0xsbXRueHJabzNQd0xjNXV1UHY4?oc=5",
-     "source": "MySA",
-     "published": "2026-12-26T08:09:03+00:00"
     }
    ]
   },
@@ -134,7 +134,7 @@
      "title": "Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcllJcTFfekNadVRRUVUyYjRUUlVzOUM4OTJCVFc0X0hIbGhEeFd1Wjhzc0hGX0VJMmI3NGtKVzhVNVNIM2xTVjBlbzYzbWxwMkR3Tjc5SE1TSmJpbk9FMWUxbkVodXF6NU5ZdXpQdkVCeFRvb1hxMkliUk9RMWlyWVF6SmNlTEdQQ2l3MmcwWGNac1JsUFZuSy1ReHJFT1VvSkhyUUpBTEFfWW5U0gGyAUFVX3lxTE5wMjk2S3YyaVFlZTRack9zWVNKd3BrS0tocTVRT0ROOEVkQVpadnhITDFuSHlabkt1dFhzNXdFTVZVcVhrVlNTQk5Da1dwZlVBQnpyenpmakVfdVVYdjdYU0hhMUNjcG1DR1VvajQxYm9yTEdpSmhBWW11N3E1WnllSGRxRVBUQnpDbzc5WDJaRVREQ1VmMi1wZ2w1eW9BYkR6dmJxalJQVkdlZ01tSmM2TVE?oc=5",
      "source": "Al Jazeera",
-     "published": "2026-12-26T07:07:30+00:00"
+     "published": "2026-12-26T07:10:46+00:00"
     }
    ]
   },
@@ -165,6 +165,12 @@
    "label": "Notre Dame",
    "items": [
     {
+     "title": "How Notre Dame, Iowa football reached Cotton Bowl CFP quarterfinal game",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNM2VuMjVLb3o4OG9NNjRzQ0FoakpOSHA1TjFURk5lZjB2WjRDb1pjbnJnV1B1RmR5ZVdzVW1oM2ZtMGladjcxclNWaG83TGp5eXFlRFdFVjgyUjQ3TUtWbzQ0Q0NJNmg0UFEweWtsZW1kWWRTZWhpdFJNU2Zuam5KVUJPSlZTR0JZc1RuTW1aUGVZdUJRYTk2SHVLQXZPWHNOTXVLME9Sb0R1QlBwU2FYNFBJbktKdHB1ZzFSYUdVc0M3NzhCQUM0Ni1UQnJ0SndxN20tUjhOQ2JFSUFHdXVueDlwdF9qRF9VZmJDbi1R?oc=5",
+     "source": "South Bend Tribune",
+     "published": "2026-12-26T09:00:00+00:00"
+    },
+    {
      "title": "Iowa-Notre Dame Cotton Bowl matchup puts Iowa native Tim Boyle in split loyalties",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbl9iOFQxQ2VZX3NpZlUzczF3ODBrcmFoYmo0MnBoN1QxY0ZPcjU5Sms4di03SVNGc2ZtWnNDRlkxWG5VeXdKbWRIQUJnWHpRRDZ2UUlEQmxRT08wN015ekQzbDhOSDBMR1RMc3JpWnpZVjh4c1NxRVZJdmFnYU9uRlV4YTJCcmhzUEdTTWFQYzVEbUpXRzJrRS1YTEc4TmtYR1MxN0xIR2VSeHhNc1JhLS1MMA?oc=5",
      "source": "KGAN",
@@ -175,12 +181,6 @@
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVHRTRzNrZ2xYa1FXekFVOFhjQ1N0dXdIaHk3UG1wVG55MkFKNE9qVFBSaFk2WXMwYUs2bUxQQ1JJQWpGQUQ4QVJsNENnQktsZzF6c1RqTXJyOTlzaVFVd2VxQmx2OUtRYzg2MGNQaV9iblo4dDg1YWZ5VmNZU2kyM3hEZFJyRUUxWTJrOUNmdmZfSmVVVklUV0x6aWgxamdDR2FwWUdHbl9kSzRCX3c5aUlTWXFMV0o0d2c2MTE3cmlYbnh0?oc=5",
      "source": "247Sports",
      "published": "2026-12-26T05:15:03+00:00"
-    },
-    {
-     "title": "Notre Dame Athlete Who Never Missed a Game For Marcus Freeman, Ruled Out For Cotton Bowl",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPS2tFcVNid0FvMlcySHZwaDVFVFYyMG5FZzZ6R0UtaHhxbXd6dzVXb0ozbVM2UUpRSi0xV1BEa29xa080NjhnZ2VsR1ItZlBvc3lTU1RncTRWSU12d0Q2U2VSVmhHa0g4cTNMUDZURjQ0UnVGZmp1OEsycHplMFdNeTdmUHVUWHd1RTN4eXhEZHgzX2w5T3FhbjBkTmVkWDcyQmQ0X2RFeUdyeFBJazVxaVVuQnBIRkoxc3N4ZXhxZkdVNi1uY2o4SEd1emt3WGgwZnMxRnhaRk1BMHlqYVBzZDFHcw?oc=5",
-     "source": "EssentiallySports",
-     "published": "2026-12-26T04:22:00+00:00"
     }
    ]
   },
@@ -612,12 +612,6 @@
    "label": "Golf",
    "items": [
     {
-     "title": "PGA Tour Golf on Sky Sports Golf HD: full details and when it's on",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOckpDWUpjTFdXRE5kVU94U0FqVS1NTVc2ZHdrT01UdkhLODFERlpDaHhtQkp2X1U3TFZBblFpSk9zNWZWOFVHTmp1WnZoNFJweERlTVk0NDdZOU1aQldqSEpMZEZsUmVQYzJreng2T3llTnZmWHROLURoSTNQM2kwNHowc1hIV0R0RWZ3U1Z3?oc=5",
-     "source": "TVGuide.co.uk",
-     "published": "2026-12-26T06:50:44+00:00"
-    },
-    {
      "title": "How Scottie Scheffler compares against the PGA Tour's best players in each strokes gained category",
      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbV9ac0pOdXhYT1FLRGFBa2p5TWwwbENwTk1BUzlocnNIQWF1d25ETUR2OVlhTWlSYXlPM1VqWW1tNEFtdWdRUERqTFN3NkxzMEJ6aGwtN19LMWptUGxWczZRYXYzU1dwSEFTNmk2OVpvQUZGT1Y5Y2xjMUloUjFUaUlFbHRHTC1HM1Vua0lNMW1oR1pOZFlLSHQ4T2UtN044UzIxdWZadXlTN3NFbnl0c0haenA3dTV1bndkeXZPdnFSY2JOZDRlaG5Ld0dYcmNERjJxQ0RxV0w?oc=5",
      "source": "The Golfing Gazette",
@@ -634,6 +628,12 @@
      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY2Zsb25vZWxGX2phaF9pbE9CZzlQbVlPU3BTUUdaSWd4RWwtWlI0ZktwZlc3MnhCNTlDMTNlVWN5UTBVZy1sMTNXSFhNdC1FeUhjQktlb2R1UjdWWlZxOFVoTzhxQXl5TDlBN0FrVjBnbVNmVE1ibDdOTVEzTmNleHdlMjhFb2l0Ri1SWVZPeGxrdlpPQ25XcFRXMzh2YmYxaHFiaXNCanhyb3dfWHl2S0phaVhSTGk4UzVYdGlUUXlUYThmUmZ5dVI3N2dLdDBDeGZYcU5kb1EyX1Nac3hQczh5enM?oc=5",
      "source": "EssentiallySports",
      "published": "2026-12-25T21:12:00+00:00"
+    },
+    {
+     "title": "'I Can't Reverse Time': Pro Golf Caddie Opens Up on Quitting Alcohol for Good Amid Growing Health Scares",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWnJLNU5YZUc4V05GdWc0Y0E3cVRpM0w5TTIwaDR0N0JFay1Cc3dUdk9HQzlFeFNBYjV5Rm83M2M4ZFo4QjdJWFhsdUlhVXo1aGVycDc2UW1VMGRRWjhaZGpwcnNUbFU4UGVfUzhobFpFeU4tS00tcDI5dlJfTndFSU16U0xLSEU?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-25T21:05:00+00:00"
     }
    ]
   },
@@ -764,9 +764,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 49146.46,
-   "change": -709.6689062500009,
-   "change_pct": -1.4234336315690894,
+   "price": 48837.75,
+   "change": -1018.37890625,
+   "change_pct": -2.0426353360987384,
    "currency": "USD",
    "spark": [
     43018.3359,
@@ -790,15 +790,15 @@
     46998.7852,
     49187.4961,
     49856.1289,
-    49146.4609
+    48837.75
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1567.78,
-   "change": -20.044707031250027,
-   "change_pct": -1.2624004994057274,
+   "price": 1560.27,
+   "change": -27.554707031250018,
+   "change_pct": -1.7353746234852936,
    "currency": "USD",
    "spark": [
     1327.8859,
@@ -822,15 +822,15 @@
     1524.1122,
     1559.9957,
     1587.8247,
-    1567.78
+    1560.27
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.8051,
-   "change": -0.013753020668029747,
-   "change_pct": -1.6795469175664608,
+   "price": 0.8018,
+   "change": -0.017053020668029828,
+   "change_pct": -2.082549644149542,
    "currency": "USD",
    "spark": [
     0.7364,
@@ -854,15 +854,15 @@
     0.7746,
     0.8122,
     0.8189,
-    0.8051
+    0.8018
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 60.04,
-   "change": -1.3212709045410165,
-   "change_pct": -2.1532652193539175,
+   "price": 59.8,
+   "change": -1.5612709045410185,
+   "change_pct": -2.5443914076842846,
    "currency": "USD",
    "spark": [
     56.5435,
@@ -886,7 +886,7 @@
     59.1451,
     61.2576,
     61.3613,
-    60.04
+    59.8
    ]
   }
  ]
