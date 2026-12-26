@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-26T10:33:43+00:00",
+ "generated": "2026-12-26T11:04:46+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-26T10:33:43+00:00",
+  "updated": "2026-12-26T11:04:46+00:00",
   "state": {
    "regular": 2.9257,
    "midgrade": 3.4366,
@@ -73,22 +73,22 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "The National Desk Weekend Edition",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdHdzTHoyQzE3S1pfWDV5VHNfNTVOa0Jjd3RmTWpiNG8yWU0zdnhOelZwTWl3a05QdS1pRnZZeFhwaU9nODZIblpna041azlFRkgwbDV4SEE1WjhhdmpBR213MEhsU2trSEFfeFBjb25XNEp3VEtOUW4zUFhQa2FYZ0U3RW41TXFpbzV5UlVkQWIwQQ?oc=5",
+     "source": "KABB",
+     "published": "2026-12-26T10:46:21+00:00"
+    },
+    {
+     "title": "2026 Texas closures include a beloved brewery and IKEA",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZlFPSmRwVmJKdE9zNHpGNkg3Vy1TYjQ4NDVNX1hyTnBiU1VzQjBhX3d0ZGZtdXZtRmxFcE5ONUdEUnlrTjA3ZFlycmVRV1FYLWNxS3lFNUF5Qkx5YnFZYTFzYk5PY2VCdm4yanR4RjUxV19yR3d0Q0s5Z3dCcmZEUGdMNXRHdU5icnJVTQ?oc=5",
+     "source": "MySA",
+     "published": "2026-12-26T10:37:54+00:00"
+    },
+    {
      "title": "Will San Antonio see more freezing temperatures this weekend? Here's what to expect",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPR1c1TWhBZDcwZDRya2pvNFFfNjhjTEZKOVRUZHlkZk00ODJ1WGxGYnF0YW56ZkJCY3g5bjJZSENHUDE4T0ZJV1lITDVPRGZlSU1VNjljZ05Rd0tzQTZnOFpyRi15UjRXbFVocEQ4ZGVtRTctc2Z2VkFpaFRpb1VWNlU5MjZfNk5LVzhIanB6MzZGU1FTaC1ZVFZBQ21jeDg4SFhjU1NJbnlKYktlb3A2MkFtU0loamhPM2c5RlZPVQ?oc=5",
      "source": "San Antonio Express-News",
      "published": "2026-12-26T10:08:54+00:00"
-    },
-    {
-     "title": "As the city charges a $30 library fee, Bexar County should invest in BiblioTech",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQVpmNVhpY1JuRGxoZVpHemExWEJSS2xUMWsyZTgxR0tRVUpILWdSQkdDcGtuWkhLOXEtUHBTQjB4eHlzcHBwWDVtUjB2bkhKMUxlZmc2b3l4c2p4azlRSWtnQ29tTjNnRHZxdkZ1bkk1ekVsMGh3eEE0QkdST3hVVVhkZk44MVFwS3Y0Z2JmaDZoY1k0VW9NVndUZTBLcmlPdTJTYkR2bHBodw?oc=5",
-     "source": "San Antonio Express-News",
-     "published": "2026-12-26T10:08:54+00:00"
-    },
-    {
-     "title": "Tejano Star Shelly Lares Sings for Hospice Patients in San Antonio",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSFhOTjc2NGZSaGlGODVqTzRTMWpsYXh3VjdNVS1abWJEUGFEbjgyaldzYVJlQ1FMZHVuUUJrTFJzT2tVMzlmR3pnRE9Qb0pWMHNEZ3FheGtDVFUtMzBOLUtYR0pQSjlJbTczaFRHc1hpRVplaF9MOHk5dVJwZzctbGhR?oc=5",
-     "source": "The New York Times",
-     "published": "2026-12-26T10:00:12+00:00"
     }
    ]
   },
@@ -96,28 +96,34 @@
    "label": "Bruins",
    "items": [
     {
+     "title": "NHL trade matchmaker: Predicting where top targets go by the deadline, Part 2",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVHB0WG0tUllpeXRaMEZJY0licGZ4SUxKQWJ5REljcmZQcmRHZEdFeVNDcHZBQjVEYnBuTHlrN0NLNnNBRFg2WlQtamxBQ1BNQWE4cVhBX1NvMnlfc3Z6Y2h0T0c1OXJhOG1wZ2syc1ZmaXp5UVlHWEw4RjZvYkladng0YWdybGNSOHdEQ1dBQ2tJYmo3SDFBSFlRTFZvOVdF?oc=5",
+     "source": "The New York Times",
+     "published": "2026-12-26T10:35:29+00:00"
+    },
+    {
      "title": "Boston Bruins @ New Jersey Devils: Live game updates, stats, play-by-play",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52YkgyeWJyT3lEUmZEMGVxQmZVNVVFWndHMW4xV3lZcmdXbVhCTzkwcTVoVGowT29XQWxjb0xfTTR5SjBCVXQxbW9nWXh2RzBMbDdMY1c0aVdCWVdnRkgzNTFPM1MtdS1vNXJ3QlNwcEx0aEV1Tl9DeVNPem8?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-26T09:16:32+00:00"
     },
     {
-     "title": "Watch New Jersey Devils vs Boston Bruins",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE42dU5aZFBxcnhfcHE4N2dZNTBCS3RBOWduM1ZkZVY1OU02dnh0aHJQd3FhS0VvaUxIc3pSS1YxNFNPeWZhMU9GTWFtdnNFcmNxa25yY0Zsd3YzUzJyVmVMUE55aUJCYWNpdElVNjRYVFRQZ09fazRsbEhzekc?oc=5",
-     "source": "Fubo",
-     "published": "2026-12-26T09:11:23+00:00"
-    },
-    {
-     "title": "New York Islanders @ Boston Bruins: Live game updates, stats, play-by-play",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAyczBFS3ZQTTMwelR0VWpES1MtMUZpY0hvZTJjWGZTUllHY24xTHkxckJUVmVXOFJOVFI3SE5ibnNMQVAwcVJGZmdhMlhTa1NfODBUZVpxb3NETU5idFlaTTg1X1doNGY1MGhkeDNja1lJWUcwbGF2TmVwU01FZw?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-26T08:50:34+00:00"
+     "title": "Islanders vs Bruins: Start Time & Matchup (Dec 26, 2026)",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FN1duUWdpdTZHYkNyNzZzSm1QT3JYNk5QSlVxNHV2V0RRUngyZVhIWlZ1aFNIM0ZjSW5hRkVGNHdPbDZCN1Q0NVlNNWp5U2wyRXEwSkVQbw?oc=5",
+     "source": "Hockey.com",
+     "published": "2026-12-26T09:03:14+00:00"
     }
    ]
   },
   {
    "label": "Spurs",
    "items": [
+    {
+     "title": "Dom Amore: Tarris Reed Jr. brings new dimension to powerhouse Spurs, \u2018He\u2019s been coached hard\u2019",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUWYzWEw5dzR1RzJGSy1vektDNkRnc1ZTSkZVcDQ5eWdoOFZvdHA1eDluZ1loOGg1ZElSWWtCZFZuQTQ4dnlIRXVUa0VlVEV1amVvMEVJY3RVeXZvbHFIQUNoX0NNb2dNNE8wcS1wLWFEVlg1NzJaWDduVzdoTWtIazBTRnVyMWNNUENtSWFXM2xMTi1tNXdEdTdTam9VUGV0XzBVVEI3Z2ZIYTRzYWJpMGllMVg0Z21rXzJtVnpCZXg?oc=5",
+     "source": "Hartford Courant",
+     "published": "2026-12-26T11:01:59+00:00"
+    },
     {
      "title": "Wemby powers Spurs past Knicks",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ySmhLQWlXUjFKT1B2dDFFelZLdHdlRzU2YVZ5QkhPc3BBLXh4RFN1RG5SLVVucGxFMHZXZHQ1Mmd3V0dIaWdPUG14S2dqdXIwZnZidWxlSlFfOFd1NzlPVWlCVU5xLVpkMjlGTTRlNnVkdjAyOHc?oc=5",
@@ -129,18 +135,18 @@
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTXM0TG1EcnNFUk4wMXdSbXg2SV9fbFNOeGx0dzY2aDVLX2o3bEJ3Um1oNXlWekhWWjVPUnM5d2luWFNmbk9VcjJ1MmdkTVZwSHgzaXRPQW4wdDF2TlBmRE9FS182VDlPdDN1Mm55TXdlN0s0cTkzeDI3QjZYYlJVNkM4SGVmQnJUV3c?oc=5",
      "source": "NBA.com",
      "published": "2026-12-26T08:39:25+00:00"
-    },
-    {
-     "title": "Finals rematch goes Wemby, Spurs\u2019 way",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMGE0S2tjNnlzRzVLcTlVSDhHeUFFdjA3U0pTQURYazRPRmRiR3hNc011bzFjSDdTYUR3V3NsTmtROXBGZm1YQXlBcEpHYWpzNGhsOHZVeEc1c2MxZ2dYSVY4bEhfclBXcldTcHBiNkpPWTk4dE1BQUxoQUpQZFRjRjBZaWlTZw?oc=5",
-     "source": "Northwest Arkansas Democrat-Gazette",
-     "published": "2026-12-26T07:55:00+00:00"
     }
    ]
   },
   {
    "label": "Cowboys",
    "items": [
+    {
+     "title": "Why Jaguars could have their way on the ground against Cowboys",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IclFEZ1dxb1VPblFxUjRaNlhkeVFZNTAtRnB0azRwZ3FONjM5QnBwc3V1N2FtbWxwc0JEelg1SzlwXzFZSUREcEdndXRLRldMMDNVd0xDS280UnhQZ0diQ09EYWI?oc=5",
+     "source": "Bradenton Herald",
+     "published": "2026-12-26T10:03:00+00:00"
+    },
     {
      "title": "Dallas Cowboys game plan appears to be leaked by college team ahead of Frisco Bowl",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZWtBdXRlOXpieTVXR0RLLTk4bUJaS09Ld0JYQm5FamlJY2xPZ0MtZlM1Rl81MTVCMTFHVE5YZnN3azVxeHRHa3NkZGVIbTJFRkh4TUVwaHk0RGt5VW5CeFllVFU0UU5WSFZhdk1mR0ttVkpNNlNldWpuSk5iRjhZOWxn?oc=5",
@@ -152,12 +158,6 @@
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUF90em1Dd2ZQUE1wYVdqUENHTkt5ZnJnQ19lLWZlSjkyOXhycW1SX3o0bWJaa1JhM3l6Sk96Ty1sQzE3SHdWZElRXzROWWVTX09zb2c0SHRraEJWWjN4Ri1Gck9ZWV9WMVJCREtPMFZhanZEaVNJWlFxQ252QTBxUGFMRDFDRG02VVM5X1pSa0MzeVQ3VmdxNlV3?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-26T08:01:29+00:00"
-    },
-    {
-     "title": "Jaxon Smith-Njigba Ties Michael Irvin\u2019s 100-Yard Game Record",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeVVnNTNQRjNyWjFDMml0cHV2N0NrTGxWRTVGUXhKVXgtanBsRC1lNHVPLTZpbzFnS1RiUkw2V3JlYmFzbzlJY0R0VVBVSjZIX092MEJNUk9xbmNZMWVldUs5SUM4MkttTG5MV0h6dXBVOGFYT2F4Zzh0MGpybHRDRUEtd044VlBBbDJSa1JQcjFkZ0I2M2FZNnpsemJENmRUZzdEcldsRXlSWHNsa0Rv?oc=5",
-     "source": "Dallas Hoops Journal",
-     "published": "2026-12-26T05:51:28+00:00"
     }
    ]
   },
@@ -165,22 +165,22 @@
    "label": "Notre Dame",
    "items": [
     {
+     "title": "Jordan Faison Believes Notre Dame Is Equipped To Make A Run",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbXZYeFp4STFCYk1uLUFSY3ZrOS03T3llbDlUM2liVWJrNlFuYldwM0dLcktyRmdoeG5sSlpKdmhuM0I4cXZfbFZNTHI5R1B3V29rc0ZxclcyaWtfZnM4UXAyZExLTmtDYkstdG93T1g5TWxicDlxenI0SG5qdHNrZ2tNd3QyY3RZUkZncjN0Zm02M29uQzYyVUtXSV96aHFIbUlrcjZWNlRneHJlLXJfcDE1RQ?oc=5",
+     "source": "roundtable.io",
+     "published": "2026-12-26T10:02:22+00:00"
+    },
+    {
+     "title": "Jordan Faison Believes Notre Dame Is Equipped To Make A Run",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc3hwX3ZXdENOazItR0diX0lnMjVxTWlvcHZkVVU2Smlnd0YtQnJ0akZjQjFZMHh2U055a0lUcWV4YmhrUmp1TFdiZG1JVzZQYms3VmFCQlhydTE5TDh6a3RGd2ZlczBpazlJV1NHQW1qZUlJYmNXeG9zcWROMlBNYVdIQ2dfR29LTHlkZ3A2NEszZVVELWdVV0JfN21YemN5?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-26T10:00:30+00:00"
+    },
+    {
      "title": "How Notre Dame, Iowa football reached Cotton Bowl CFP quarterfinal game",
      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNM2VuMjVLb3o4OG9NNjRzQ0FoakpOSHA1TjFURk5lZjB2WjRDb1pjbnJnV1B1RmR5ZVdzVW1oM2ZtMGladjcxclNWaG83TGp5eXFlRFdFVjgyUjQ3TUtWbzQ0Q0NJNmg0UFEweWtsZW1kWWRTZWhpdFJNU2Zuam5KVUJPSlZTR0JZc1RuTW1aUGVZdUJRYTk2SHVLQXZPWHNOTXVLME9Sb0R1QlBwU2FYNFBJbktKdHB1ZzFSYUdVc0M3NzhCQUM0Ni1UQnJ0SndxN20tUjhOQ2JFSUFHdXVueDlwdF9qRF9VZmJDbi1R?oc=5",
      "source": "South Bend Tribune",
      "published": "2026-12-26T09:00:00+00:00"
-    },
-    {
-     "title": "Iowa-Notre Dame Cotton Bowl matchup puts Iowa native Tim Boyle in split loyalties",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbl9iOFQxQ2VZX3NpZlUzczF3ODBrcmFoYmo0MnBoN1QxY0ZPcjU5Sms4di03SVNGc2ZtWnNDRlkxWG5VeXdKbWRIQUJnWHpRRDZ2UUlEQmxRT08wN015ekQzbDhOSDBMR1RMc3JpWnpZVjh4c1NxRVZJdmFnYU9uRlV4YTJCcmhzUEdTTWFQYzVEbUpXRzJrRS1YTEc4TmtYR1MxN0xIR2VSeHhNc1JhLS1MMA?oc=5",
-     "source": "KGAN",
-     "published": "2026-12-26T06:00:58+00:00"
-    },
-    {
-     "title": "Iowa All-22 Previews: The Strengths of Notre Dame Star QB CJ Carr",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVHRTRzNrZ2xYa1FXekFVOFhjQ1N0dXdIaHk3UG1wVG55MkFKNE9qVFBSaFk2WXMwYUs2bUxQQ1JJQWpGQUQ4QVJsNENnQktsZzF6c1RqTXJyOTlzaVFVd2VxQmx2OUtRYzg2MGNQaV9iblo4dDg1YWZ5VmNZU2kyM3hEZFJyRUUxWTJrOUNmdmZfSmVVVklUV0x6aWgxamdDR2FwWUdHbl9kSzRCX3c5aUlTWXFMV0o0d2c2MTE3cmlYbnh0?oc=5",
-     "source": "247Sports",
-     "published": "2026-12-26T05:15:03+00:00"
     }
    ]
   },
@@ -660,9 +660,9 @@
     },
     {
      "title": "Haotong Li becomes internet's favorite golfer with Optum Golf Games antics",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYWppcGlTSUo5RG5ubEpiRlZ6V3RPZ2g4WjFvTWlkUmtMYnV5czY0Q2tBTzJnT25PMjEwcjJpeFJxenU2c1BMTjRNQjVFM3JjVElGNUlmTE9YZmhFaXpFVnFRNmhzT3BMLXlUdzJ4SXBhZjEwQ0xqaEZZMGhoMWItejFmeVhhMlN4OWtmUzlTQWxMbERKQy1rUTdjcGtLX1VoR1BfaXpUb2d0MjdCZjBEd0pJOGFpVGdDdFNUSEM2cnNGNXNqTl9wNnh1cm9HWWUtNlE?oc=5",
-     "source": "NewsBreak: Local News & Alerts",
-     "published": "2026-12-17T11:21:28+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX1hINmlId2taNDZpMnRfemhxUFNKQnBlMHhDZEQ2YzRIQUgyeWcyb3hQZG1ZdGZUZW10bmhuYzNyNGNLNmNFOEJxU0RzZnU0dnZsS2FENWdWSWx2WTgxRk5qZWY1eDVyMVZHLXBfOXlHN1UyRzdDeG5kd1Q3a253U0lNTWRiMU5o?oc=5",
+     "source": "AOL.com",
+     "published": "2026-12-17T08:00:00+00:00"
     }
    ]
   }
@@ -764,9 +764,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 49002.47,
-   "change": -853.6589062499988,
-   "change_pct": -1.7122446627479404,
+   "price": 49297.83,
+   "change": -558.2989062499983,
+   "change_pct": -1.119820007084444,
    "currency": "USD",
    "spark": [
     43018.3359,
@@ -790,15 +790,15 @@
     46998.7852,
     49187.4961,
     49856.1289,
-    49002.4688
+    49297.8281
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1566.08,
-   "change": -21.744707031250073,
-   "change_pct": -1.3694652145768704,
+   "price": 1573.9,
+   "change": -13.924707031249909,
+   "change_pct": -0.8769675247896149,
    "currency": "USD",
    "spark": [
     1327.8859,
@@ -822,15 +822,15 @@
     1524.1122,
     1559.9957,
     1587.8247,
-    1566.08
+    1573.9
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.801,
-   "change": -0.01785302066802974,
-   "change_pct": -2.180247274836336,
+   "price": 0.8046,
+   "change": -0.014253020668029803,
+   "change_pct": -1.7406079367457208,
    "currency": "USD",
    "spark": [
     0.7364,
@@ -854,15 +854,15 @@
     0.7746,
     0.8122,
     0.8189,
-    0.801
+    0.8046
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 59.81,
-   "change": -1.5512709045410134,
-   "change_pct": -2.528094483170511,
+   "price": 60.13,
+   "change": -1.231270904541013,
+   "change_pct": -2.006592898730025,
    "currency": "USD",
    "spark": [
     56.5435,
@@ -886,7 +886,7 @@
     59.1451,
     61.2576,
     61.3613,
-    59.81
+    60.13
    ]
   }
  ]
