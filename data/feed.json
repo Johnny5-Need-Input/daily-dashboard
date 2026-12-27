@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-27T15:36:15+00:00",
+ "generated": "2026-12-27T16:08:39+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-27T15:36:15+00:00",
+  "updated": "2026-12-27T16:08:39+00:00",
   "state": {
    "regular": 2.9162,
    "midgrade": 3.4182,
@@ -77,6 +77,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Motorcyclist dies after losing control, striking curb in crash near airport",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT01kejN1QnZ5LWZlbWZ2SzhjTEpnTVRQcmdXS0NlTmRBUERJRUtfb3ZFY3d6NkJOd0JWZ3dZOWYyb0JORmZKay1OR2R4ZFFFZkFHQXZzTlBjRVdZck9Ia2h6LV81N3k1T3ZnUWlMajB6MC00T3dyMEtkLUg1RE5zQ1QwQ0xsbk5KYlNIQkRNTTRUNWcteE1ld2RuVQ?oc=5",
+     "source": "San Antonio Express-News",
+     "published": "2026-12-27T16:00:48+00:00"
+    },
+    {
      "title": "Where to recycle your Christmas tree in San Antonio",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORnZvYXZsOUtOcDVYUTJGNUZPQW85YVdXTzZTSXAzcjFpX2xPT091cVFOYktsbFlFSm5iczc0VDFNZHlzTk1GQXp1d3Npdm5vQnBtNUpVSElWV3RIWTBGUGtSb3hlc3ZBdVJ2dFZVaHlYbExNQkQwRmVWWjNhWXVZSEVYNWVUNFdPbXdmTDJYYllGdk9GMWtMYW9XU3JoMTRVYUl2YzdGZ05ZeURKb2pCWFZsbjlrVlBHR0FfM3BycmNlalU?oc=5",
      "source": "kens5.com",
@@ -87,12 +93,6 @@
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMTZQZk1IdU51QkRWSmxhc0FCUTNKUC1EQ3hGNF9xVC1BN3hDd2lmS1B0UmNtdUIzQjVvcHVsRjdGMmFHLTFXazNRV0hEdXZHZWd5VWRSS3VpT3pqZFRnZnZybWNrZDBPdzJOTTl0M3VUNFJzWk8yY0NpSXFrdFlMWDdWVUJZV2J0YmtIWXhFbThMbFFFUXF2bndSMXppWEJZQ3VfM3dFc0J5N2hFcTFLdVA5Rzc?oc=5",
      "source": "San Antonio Express-News",
      "published": "2026-12-27T15:05:48+00:00"
-    },
-    {
-     "title": "Man dies after motorcycle crashes into curb on the North Side",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR0dGSFJlRnFFek1ZVWxTNUcyT2RnSlNrellDRDMtY1ZvV3poNm42bUpkS3Y1Y000cWJobi1iXzkxeVZwcDFLaE83OEswemhhVFNpUnU4c3ZaSTd3N25WRk1Vd2hZUGtjam10bHRnNDFUUWRtNVl6N0taVnkwOXBzNVRPYUN6c3kyMzcxS2hVSnZpWUZEZmVycFdxVi1KS2tmWXc?oc=5",
-     "source": "WOAI",
-     "published": "2026-12-27T14:09:19+00:00"
     }
    ]
   },
@@ -100,22 +100,22 @@
    "label": "Bruins",
    "items": [
     {
+     "title": "James Hagens drops subtle quote about his benching after Bruins win over Islanders",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZkhZQjNkM1NWbkw4Z0ZpVVhFSkxtTm5XelJzcFRxS0FxckZ6NGl6eU4yYWJPTm4zZmtGVG82OElsSXNWRlZHZTh6UXpKaEJ2UWRoWXRYeFBJQUdwaVlFOFNQSE1fclFselJPNEFmeW83X25tZ2RKZlRTdDRZa3NxXzNlN1VhNTJIeWhONHhxd2FNdF9VS2YtdWtBUHVDTnFHaTV0cnFpcnVqOU1M?oc=5",
+     "source": "Causeway Crowd",
+     "published": "2026-12-27T16:00:00+00:00"
+    },
+    {
+     "title": "AHL Game Preview: Providence Bruins at Springfield Thunderbirds with Line Combinations 12/27/2026",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSUFQSUc5bXUyWng5NDZXaEJaOFh0UzFWVGhqNG5tbTcxRUxtX1R2TTloZFNHRl9Va2FmNl9zZUVCbk92UUJXZGkxRmFBZm5jX0F6V2ZFQWRIMjVhZGowRTdsVDFQT0J2ZWRBTUNTd2JiRU4tckZhdFB3R09vQkt5T290N0JVcXhuTzVjZUFuQU9BbkVNVVA0S3ViVXJKbHBjVDluc2lFQWxjbFBES19Ca3BCZFBUSWN3eFRJdGtuTFk?oc=5",
+     "source": "Inside The Rink",
+     "published": "2026-12-27T15:30:00+00:00"
+    },
+    {
      "title": "Bruins\u2019 Playoff Chase Exposes a Costly Flaw Hidden in Their Record",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeDRTcmltamI4cWtuWXRYVFVaMk5sQVM4X0ZVQktiRTdIUXBDdFJibU5zQU1tZmlOYlRqQ2FvWWpGcC02SVJ3cGJraF9iZHIyN0NIcFhMMlNBZk1WNkg3SlpjMTN6TzVlR1hkQXUwajl1dXhtU21pcWFnaHZ2X1lueldLS1dzbjNMbkR3UG9EVl9Fakp4c3VhVGY0OXo4Nlk?oc=5",
      "source": "Heavy.com",
      "published": "2026-12-27T15:11:11+00:00"
-    },
-    {
-     "title": "Game Preview #40: New Jersey Devils vs. Boston Bruins",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa05aZUlnakFOV1cwQ29sQU54MTRJakFvMWRoOVJzTlJISEpoQVdoYzRXeUUwSF9PMG4yaVYyRksxaFBwNUZ0SWhEc3U5N0xzdnJyZ1FYMTVYeUx1NVdNSHQtM0Z4N0djUmNZampQeGVIbERNRFAzc0phS3Y2Qk1JcTBkODEtM3hKRWc?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-27T14:15:00+00:00"
-    },
-    {
-     "title": "Bruins\u2019 best hopes of getting on track might rest on Mikey DiPietro",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaHBXcHRNeTg4Q0V0MFB2ZkpuMUNmZ2RpM1pOTGRSVVBBWDhzWWduY3dzcENYMUI1SU9DSzV4aWp3MlRfY0FxZnBpWi14MHQ1NG85MmJ5eHJkcENoS0J6MXlPOUR2LS1fSncxVDlGeXFHU1NYWEJJVmUtTWswLTdzUE96c2pZUmt0Skp4dGlXMms1cVRDLVZTdnNLTXJva3ZmVEdBN3ZTQ0JDbXhqeVhud29sR1BDMHVMZ1VxLQ?oc=5",
-     "source": "Boston.com",
-     "published": "2026-12-27T14:10:00+00:00"
     }
    ]
   },
@@ -123,22 +123,22 @@
    "label": "Spurs",
    "items": [
     {
-     "title": "'Dirty play' by Knicks leaves Wembanyama on the injury list",
-     "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPZkFHeVIzeUtsQkhSU3l3WGhKT0NsdHI2SEgtRXZiRXVlQ0tSb3Y4ZHBOMXhqdUlKRVFvcEljZkZLS2hzSHpqYjI0amVkc09Xdl9iMFN2bmN2eFNzOThBeFhVbFpMaWxZYnp0QjRSTnlyQzNwdDRzcGVRTFZLTTlhZW9TMlV4ZzEzdnE3MEV0Q1BrYWpLV29ibm9mMjlsUHZzOFozUmdaTWtRYXo0MS1LV1Q2S29vZm0wWUVWMXJlWDlzRFkxN1VNVFpKcXFtelZ4bzNHMGh0WTRXSEVVdkZzX09kQlVieTVrbTVZQzEtek04WHdjRV9TRzFrdTNmRmhrQkFrN1NVYkM4M3gtQ1FhbGhCazZzZzRuZWZVQkRES21tbXdLbGFLanh3?oc=5",
-     "source": "KABB",
-     "published": "2026-12-27T15:23:39+00:00"
+     "title": "Hawks given huge potential boost over Spurs with latest Victor Wembanyama news",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xWFBMRjQ2QnlCMy0xZVdnSm5kbmo2YndHdmtGeXJmaU9NYjZ4bXNwVFlBdHN5MjM0RVl4d21pTmJ6Ti16ODMxcjFQek42OXd3UGQ4SXZlRmZfZXNmTTRXN3FaRXJjWHVzV3VBQWlkZw?oc=5",
+     "source": "Soaring Down South",
+     "published": "2026-12-27T16:00:01+00:00"
     },
     {
-     "title": "Wembanyama Doubtful for Spurs vs Hawks With Ankle Sprain",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUFl6RUhheEllQ01Pem83UlBIclJsbERIMk44M3NPaHh5ZWUtVndaT3JrVVpPZ1g5c0xxcWpoZjROa0tNZktnbFk5T1hMSG1xc0g2emhtMko5aGZ6MkVvWklqaTRzZldRY2JwN3o4WHp0dDN0RkNmUENHQVFKeXgwVXYtcE1ERHJuc1c1ZjFvSWtkUHNZaWlXWQ?oc=5",
-     "source": "Hoodline",
-     "published": "2026-12-27T15:15:16+00:00"
+     "title": "Spurs vs. Hawks injury report: Is Victor Wembanyama playing tonight?",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdTUzZVhmR3pvak1yRDhFNVlvandmdkYyVjRBUXV5ZUxKVVlJYjAwVHAxVWFhRS1MRXJRNXBXbHloQXlwOVYxZHhMSGV6c0EwQ0syNXlUSktPRllhY0l6a0huSHdET3NkQ2pnTmRiLTg4elN4b3FOaTFOZDV6M1E5NlNXS3FuRkdyamc1MklmLU9Fd0RkUDVrQQ?oc=5",
+     "source": "ClutchPoints",
+     "published": "2026-12-27T15:56:15+00:00"
     },
     {
-     "title": "Inside The Game: Pregame Blueprint",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mY09FR2pKZUhzMTlGSDZsYU1PMVRfc3diZkd3dzRpeDBtcGNEZWNiUGxXN0JMbkZjbHhTT0tKcW10VGtmYk1DVWlkdWRfaEVQZ3ppMGZSdFBhaWFHWXc4ZW9hZWYtTWoydWpiSnRhTGV6Zw?oc=5",
-     "source": "NBA.com",
-     "published": "2026-12-27T14:24:36+00:00"
+     "title": "Spurs Projected to Trade De\u2019Aaron Fox for All-Star Gurard, NBA Champion",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMUFycXVkaThmZHYzekN4S1RiNGlRZEV1U0NrZlZKR2VYR244Ti1sREhsYlgyLUtNcnFHX3lzRmpuajl4OTlVdWt4NUtGNzE3cTllMGJETXFuUXdqVzZjbXpwTWhaTjFic2RJUHg3aFIya3piMDlOV29RNWlMWHgzZWYwOA?oc=5",
+     "source": "Heavy.com",
+     "published": "2026-12-27T15:48:05+00:00"
     }
    ]
   },
@@ -146,22 +146,22 @@
    "label": "Cowboys",
    "items": [
     {
-     "title": "Jacksonville Jaguars vs Dallas Cowboys Preview & Start Time \u2014 December 27, 2026 | SI",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RSmljTi1XTnpFV2I3U0FNR2t1cXNKZ0JFVUpTTk9IdTRuSUJRSElyREEyNXowYk9sX1liM3NmbDFoR2lpVFRVZXh3bVpBV3RMWWFSU3l4R0VkSWVxTXlIR09jN1h0VGV0b1ptczJMQjhEV1h4SEE?oc=5",
+     "title": "3 bits of Cowboys news fans may have missed over Christmas break ahead of Sunday Night Football against the Jaguars",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbWhXbWlKemt5QUd6X1VPUnJaZ0RLRDlBSHFkLS1zbU9xRUlOeGJvQllfRzhNMlZoVzRzZHUtRnZHRUliNThkaXE2X3FvcUt0Wk5UclQySUJxRm93U3ZFNTl0U2VlZlJNbEhnTG1FSU5iZkY2clZ5WGxHVjRKd0tSMDhoZWxKRFRHY21IenNwb19NR3ROY3RpSHJiMF9SbWFBcHRodnVVdGh3ZVNqNDVINTVOWHZtdXBlM3JGMGo5RlBDM25KZWc?oc=5",
+     "source": "A to Z Sports",
+     "published": "2026-12-27T16:03:28+00:00"
+    },
+    {
+     "title": "3 storylines for Cowboys final 3 games focus on the future",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPN3lQbkFBYUV2REd5cUtoM1A1MXRHU3N0cFp2WDVaRkRxai1vd1BkNXBET2w1eTZKakJvVkVhQ1ctVWY4d2NBZHVuaTFNQXdLZktiVFBRR3Uxd0NvelBiTWsxS09WQUpCaUd4VnNjN1NYUlZRODQ0YVhDTkVIdHloMF8xNEJEaHgyMjZpZHd0OXJmNlpHN3RYUXM1Y0VwbzBCRlFKM3pVSEVUamI4Tl8zZV9IQUtmYzg2ZExKNm4wS1Rscm5IczJ0NWpVcHJWNFRoeGRGb2lBUC1CVTA?oc=5",
+     "source": "Cowboys Wire",
+     "published": "2026-12-27T16:00:00+00:00"
+    },
+    {
+     "title": "Jaguars' Jourdan Lewis Hopes to Avoid Tears During Week 16 Homecoming vs. Cowboys",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWERkMTRQWUJoWGVmV1RQbnNEQTRyVGZFVEppR0JMRlg0alFuYWFBdzIzZjBaZlI5SkROOV9zbWFoWTZoaEl4bTJoMHpYUjN5YzRmR25LRThnOG5kc2ZPN1ZMdmNOZGlLLXJVZnZFMi1rVVFLWTlKQ0tFclQ1OVpMejVEYVFnOWJ2c3M0d0gyejVySmVsdlJTRllKSWRXVGhILVFtMw?oc=5",
      "source": "Sports Illustrated",
-     "published": "2026-12-27T15:33:10+00:00"
-    },
-    {
-     "title": "How the Cowboys can beat the Jaguars",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNFI0M3pxRnlBbkx1cGRDX3VxekhPNGpZMEZJWnBOTlVnT1RYWDc5UnRCc3hGUG53ckg4ekh3cW5BcnhWUFQzOENlV0NXSVA4WWxyazNOSEg0ODVkenZOS1hhcXJ5ZDJLWHhTR21xZmZXaENON1BrZU1ublg4VkZFQ0pwYjRsYkh6RC00YWhBV2k4ZnEtaE5qeEFPVDl0clNrS2duV2JqNHcySnphNVJKcDNzQXo3UTcwUlNkRzJNYkRlb2Nr?oc=5",
-     "source": "Blogging The Boys",
-     "published": "2026-12-27T15:30:00+00:00"
-    },
-    {
-     "title": "Jaguars reveal uniform combo for Sunday Night game vs. Cowboys",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdzB0Z3NTU2ZrNTRUdVZsREdib0R2Wl82WlBoYXNqVUtqTkY2NmI4ZVJ2TzJoT2swTDh4WnQ3RmxadW1HRkJiNFRhV2kzUDRBc3VrbHBjeUZQT3VGVXFpRTR0Qk1fOFhuLTdPcThaQ3pHbWtCZXJaRVNXM3A0UXhQUWY3emp1WWlTaTV3YlY5S3NZTE9FV3FUMmJCdWE0MmVPd0lSUjZhSjVIczBzdlNPVHFhb1M4Z3pSa0FpcVFLcjAtSW82UXVlQUJlODlTQ19sOGc?oc=5",
-     "source": "Jaguars Wire",
-     "published": "2026-12-27T15:29:00+00:00"
+     "published": "2026-12-27T16:00:00+00:00"
     }
    ]
   },
@@ -169,22 +169,22 @@
    "label": "Notre Dame",
    "items": [
     {
-     "title": "Notre Dame WR Jordan Faison Addresses Teammates\u2019 Transfer Portal Decisions Ahead of CFP Quarterfinal",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb3d1aVE1d3BURk9WN0d3NEtrTzkySUhuUGlKaGwxNGNqY1MtclhRU3l2dWY0WkxpLWRPT0NXelZSM3V0bC0xakJHUi05ZE1oczZTWGZOQ3BfRXJKd0pNLVhpVVctNE5PYVdtRHVEeFpqY1lrNUxOeXJHb1N3bFNwdm5weDlXV0U2Mk5RYlRlejMwckNYcHJyd0ZZSVlGSUhMNjdhclZZWWQtcG9YN0p4bw?oc=5",
-     "source": "Athlon Sports",
-     "published": "2026-12-27T15:05:00+00:00"
-    },
-    {
-     "title": "Everything Notre Dame Edge Rusher Boubacar Traore Said About Facing Iowa in Cotton Bowl",
-     "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNLWFWbUJQT0FJcnB6bmU0QUUwcGplenRaSWx0Q19UWUVtdXlBWVBvNjlRLXJucnlIRDE2VXpFRGFYcGdOdG5QRFVNdnpNSnFnaW90X01QdXA0VDkwdGZ0T1FhSVZhNGY2MXJzeFJMWDAtSjY5ODRTREJyX05OVHFXeVNTRUVmWW1pZDlUTS1TNjM2VjYwYTZWOWR5MU5nVW1MUGQwdU5rTW1DNVNRSjIwMm5ENWZWNDRPZGNZdjZibWl0alk5T0hTZGxXazhGWS0zUGthY2hpS2t2TV9SczV0dGozYWVhdG9CRWt6T3hscG1sb0VkdHNjSW1ibjNWWnRIZWt6OFZjbU12c0U5MWNGemItMWJTRWE2bGYxemxhV0IzZw?oc=5",
-     "source": "247Sports",
-     "published": "2026-12-27T14:33:52+00:00"
-    },
-    {
-     "title": "Iowa Football vs. Notre Dame: 3 Advantages Each Team Has in CFP Showdown",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM2JNdnBXNTBCTWdjdVh0TTd2V290ZGZOcTRjb1d4TGpIWER1amV0emNmWXF3UUtfaC16b2JpZzdJVXBTd0E2MHo3QlBxZ1E5TV84RzV6cjZkWWRvUUFKRWFkRXJSVzRhX2VMWm51Z19QTEhqd0c3V283azNGdl9EZy1XZERodmpLUHc?oc=5",
+     "title": "Iowa Football Wasn't Supposed to Be Here Yet. The Scary Part? The Hawkeyes Are Just Getting Started",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNekRLaW5kcWxnWjN4eHhEeWhvYkg4a2NLVG5QcTIwRWlTR2xkQmFFRkRGSjkwV0RaNEphekg1Z05kaFgzaDNobDFYRHdEbEVjSV9EeWs0NHlrbHZvR19FU05URXB3ZFV4bkwwYUtTSllrZ21CVnlMU0Zoc3JzZVFDU1RMSGVZU08yYVFUQmVPcDZkSW1fcGNLUkVkcFhyaXNZbHc?oc=5",
      "source": "Sports Illustrated",
-     "published": "2026-12-27T14:00:00+00:00"
+     "published": "2026-12-27T15:45:00+00:00"
+    },
+    {
+     "title": "Notre Dame\u2019s CJ Carr Addresses Cotton Bowl Concern",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeG5LdGN6TzB6clp2MVBDQVd4TGpVMU9aVzlOTWt6ZGxGS3dDM3JfNldhcE1Ydm1zVzZ4a20tRzl0MEdKd1QzT2xXa1p1UHJFTmtXS3FadG5xamo1XzNGVzE1VTFmWF9QZ1Q0VHp3Mm5rbnh4SXRONlktVFBkSDRRUzFyWnZlU2p4OF9XNDZYLWxqQ094b0hROUlycjU0N1NfbGFnTnlCOXF5WXV0RzJCajRUTFZpV2p1U0E?oc=5",
+     "source": "Heavy.com",
+     "published": "2026-12-27T15:42:00+00:00"
+    },
+    {
+     "title": "Iowa DC Says Hawkeyes Have To Stop Notre Dame Run First",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbnl3X3c3cm1hNnRWN1lFZDZJWUc1eTJWSWhuRnF2bS04TGNaWEZKWnh5ZkRLZWxJV19HNEFUcDRoY2gzcXVQSE5RZFdVcElnNGk0eURsblVXekl4NWFValBpOExmZEtVZXk3Sm83LVdOanYtM1RJZ0VsWlEzN0RmOGxic3NMRHRwcmRySF9ZMlUwU2NNUzRJ?oc=5",
+     "source": "Irish Sports Daily",
+     "published": "2026-12-27T15:12:57+00:00"
     }
    ]
   },
@@ -288,10 +288,10 @@
    "label": "H-E-B",
    "items": [
     {
-     "title": "Everywhere this H-E-B rival has opened in Texas since leaving San Antonio",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMWlfcGZPN2kwcktUZGpPMUh6S045bUNLbHdYZU1vZ1AtZ2NONnN5c0I5SlN5ZHBCTi1sYUxMc05kWUxkTElWRVczWkJHbnFNdHVZem1uNXdFZGpSclQ4eDIweFlyWUpudFVpYkMwb0s4a2pHNGp0X0YxVUtVNXJQcTNlNzRBQUc2NUpWczRzemE?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-27T14:02:00+00:00"
+     "title": "Everywhere this H-E-B rival has opened in Texas since leaving S.A.",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LZEhTRV9EOTdHOGxkb1RzYVBGUEgzc0RkSzEtWkdRLVZHTEJEaVhwUFZPYzAtY1dQLVVKcjQ2T1dKSDBfSnNDSHZmZVRoVzhZRUdiRnNabUV6eTlleU9VM0NrRU16dEtEYVdhY0VWVzdsd3VmTm1LcTVENA?oc=5",
+     "source": "MySA",
+     "published": "2026-12-27T13:11:33+00:00"
     },
     {
      "title": "H-E-B\u2019s major Texas project is nearing its $4M debut",
@@ -774,9 +774,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 49874.32,
-   "change": 576.6754687499997,
-   "change_pct": 1.1697830073492508,
+   "price": 49915.49,
+   "change": 617.845468749998,
+   "change_pct": 1.2532961252506556,
    "currency": "USD",
    "spark": [
     46408.9492,
@@ -800,15 +800,15 @@
     49187.4961,
     49856.1289,
     49297.6445,
-    49874.3203
+    49915.4883
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1594.8,
-   "change": 16.719433593749955,
-   "change_pct": 1.0594790880560037,
+   "price": 1597.32,
+   "change": 19.239433593749936,
+   "change_pct": 1.2191667525292287,
    "currency": "USD",
    "spark": [
     1431.2723,
@@ -832,15 +832,15 @@
     1559.9957,
     1587.8247,
     1578.0806,
-    1594.8
+    1597.3199
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.8035,
-   "change": -0.0003499951362609943,
-   "change_pct": -0.043539856736786633,
+   "price": 0.8034,
+   "change": -0.0004499951362609833,
+   "change_pct": -0.05597998867745274,
    "currency": "USD",
    "spark": [
     0.7701,
@@ -864,15 +864,15 @@
     0.8122,
     0.8189,
     0.8038,
-    0.8035
+    0.8034
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 60.62,
-   "change": 0.6915141296386693,
-   "change_pct": 1.1538988839707522,
+   "price": 60.77,
+   "change": 0.841514129638675,
+   "change_pct": 1.4041972150924313,
    "currency": "USD",
    "spark": [
     61.2493,
@@ -896,7 +896,7 @@
     61.2576,
     61.3613,
     59.9285,
-    60.62
+    60.77
    ]
   }
  ]
