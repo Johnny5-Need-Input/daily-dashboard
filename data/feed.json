@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-27T05:20:16+00:00",
+ "generated": "2026-12-27T05:59:28+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-27T05:20:16+00:00",
+  "updated": "2026-12-27T05:59:28+00:00",
   "state": {
    "regular": 2.9257,
    "midgrade": 3.4366,
@@ -96,6 +96,12 @@
    "label": "Bruins",
    "items": [
     {
+     "title": "Zacha scores twice, Bruins top Islanders to end four-game losing streak",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWW5iTnBVRXZ1VjhkOVYwZ01YcU9Yemg1cEY1bmRVbERQSXBOY0ZJSjFRYjFIRklwR1pkdW5peHBfZERaMlItZXpMMm9qcUhZU0hSNzFLSHNJRV9HY2s5cTZYUjh3aUZOcXVsbXlhVXNZb25NWGpJVzNaNG8zSGxoRm01MjlhdWpJUFAzd2lVZGhKcTNEYU93Z0ZHNmp5MTA?oc=5",
+     "source": "NHL.com",
+     "published": "2026-12-27T05:15:00+00:00"
+    },
+    {
      "title": "Bruins 5-2 Islanders (Dec 26, 2026) Game Recap",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvaWltUFUtTFlETXhTMzlLOUI2RUp1OWZ6cVBWVkFpRjc4TkN6WWp4SGFzcE0yY2FlOWlBQjBsQmVncUhTazNsNUNPc1RPdHhjbXJfQWpRYzU3WUE?oc=5",
      "source": "ESPN",
@@ -106,12 +112,6 @@
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84eEZVZjBhUWN1RzZkeEdiYlNmMmNHYllzWGJ1cXhTTDJRaEdJb3NsZVIydC1IOHo5Vm5jNzg4bXRQdllNUFdwQkVKbm5kbjlORFZWdUVXVWZyczdWYmZHN1JPVUFibDdibFZ0Y0hzTHpjaXlfcV82bE9ZNA?oc=5",
      "source": "The Boston Globe",
      "published": "2026-12-27T04:15:12+00:00"
-    },
-    {
-     "title": "Islanders crushed by Bruins as three-game win streak gets snapped",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSFkxYnBJT3hseGptdm00ODVkNnBhS1ZlbGdMaWx0WmlDRUtlQzJxcUppejgtWUp4dnVjZU9yLXNmRU1PYzY4ajBJVE1SQWVHaENwM0dObTl4WWRidkNmdm15YVU5Z1EzVUo5RDl3cGh3T0JtQUxxZlBxNGt1OFZTQkpEY2Y3b2ZkMDFIcGdpcHkyR3AyRjhsdWpEQQ?oc=5",
-     "source": "New York Post",
-     "published": "2026-12-27T04:13:00+00:00"
     }
    ]
   },
@@ -148,16 +148,16 @@
      "published": "2026-12-27T05:10:49+00:00"
     },
     {
+     "title": "Updates: Brown to IR, Goodson back on 53",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Xa18zanNFenFQcEhPYjVIeXBrT3Z5cnhHTjFnLXVqZ0phOWlDeThhb2lHVlFzMWYyU29CNV8tSUpNYlNkZjRDNUplekN0RGZHQWp6YURpZmljOUplbWIxN1loQlR5TmM?oc=5",
+     "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+     "published": "2026-12-27T04:05:23+00:00"
+    },
+    {
      "title": "Sunday's TV/Radio listings (December 27)",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdXZER2UtQWh5UG5RUGphVlkzdXFRa05zb2NtR2ZaVG16X1p4d25mdEdsN1BwS1cwcF96WE5VQVUxNEFtc0tzUGhVaUVBeklYbDN1SUpDLXRwWGxzUk5KS1ViLUhSLTNXUEpxMVJBRUJxVkV3WHdSMUhRSFdkaVBZZFBkeTVvUm93YTUwS25DdHA1MDVUR0paMGlZdzh4VGhEMTVtMjQzTk9zeDdIR1E?oc=5",
      "source": "Dallas News",
      "published": "2026-12-27T03:29:18+00:00"
-    },
-    {
-     "title": "Jaguars elevating 2 players to game-day roster vs. Cowboys",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQamw2WFd4UURHT0dvUE8tZGZuOGxDSTBmZVFSSk1YcDZGS21rQUFoYVNrbDFfcDdnTWZSQy0wN0ZKb3haVE1scU9maGRNaUpUcWRXOUtqQWNnQVRXS2x3UkV2VkZnTWd0MEJyNUNvekQtcjBzV05zZ3V2Q2t1X3h4ZUs1Z0taMHVWYjhwd3p3?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-27T03:24:00+00:00"
     }
    ]
   },
@@ -165,10 +165,10 @@
    "label": "Notre Dame",
    "items": [
     {
-     "title": "Everything Notre Dame Quarterback CJ Carr Said About Facing Iowa in Cotton Bowl",
-     "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQWU9felJJSnFaR2JEVmIxaF83M3Z5cDF4TmFHeWNsMmtwZDBXRmNIWXYzN2ZBcXpOdWJCanprZVdIcTZPbTJMOXFEaTRrY1J0MWNFa0ZXc1JuMU5jclVfUTA1Z0tNcEp6bWJvR3dZR05iQ2Z6LXdURzY1RE5sTXN0cEtQcGI0MnJ4ZjVIR0ZEUGh5dzRVZEk4ZUJjaVJrR1NianY5WUdHUXdEcHZSR2ZZNThaVDRCdHV4TjRyUUR3N3hNMGtudF9GWFhvZTRiSk13cXVHOE5UREMxYUg5Y0ppSmJac24yQkNMYmI2dTRDaFQzLU1sUnVLb3ViUElVVTh3d1A5WVRocTRqVWxidE1RX2prQnNmaktaWjVkYlI1Wm1LU1M3ZTNkWnpjSThMT2pP?oc=5",
-     "source": "247Sports",
-     "published": "2026-12-27T04:05:57+00:00"
+     "title": "Iowa looks to stop CJ Carr and Notre Dame\u2019s efficient offense",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQWFkTTUySW9zQS1TTmRNWHdveXc2Q0tGeUg1Y01aUUlEOW9JWVZJUTdzTlFHeks3dS1waER5N29QaHFpQ1AyckFmSDlJQ2RKZ2RVRkdxbGJlMTRURkp1QVhURGFPTjM3NmRjbTk3bkp6eml4bC1hUFpWcFN3WGZwMXZXcW1jMVQ3c213bUFTc9IBowFBVV95cUxPcndzU2pDUXQwSHBLY2FoaXpOVDRIS1ZRUFBzS3VOSE5Yd1FzdHEzOEVYVmdfNmpVY2lTN0tPeGtYdlFYQkYxeGd5bTE0MFE0SG9laENldFJHTHVKaGowMEs4X3BrS19IZ2hWYlhvRk5mNkhrdTRqY3ZZLXBkNXdfUGIyTUg3TFBXcnljcGdlaHNoTUpFclFWWUhiVWJ1ZEVCVzNZ?oc=5",
+     "source": "KCRG",
+     "published": "2026-12-27T04:57:00+00:00"
     },
     {
      "title": "How Notre Dame\u2019s Offense Defeats Iowa\u2019s Defense",
@@ -194,16 +194,16 @@
      "published": "2026-12-27T04:37:00+00:00"
     },
     {
+     "title": "Justin Ray joins ESPN\u2019s TGL broadcasts as Season 3 strategist, FOS reports",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5QbG1pbkZrbzF6VnVHeWV2bWkySlp2U0xLZDJBeGQ1eE51cHZoeElBVzFEYTNOeDd3TUgtNmtPcDFncVM5UkxV?oc=5",
+     "source": "Digg",
+     "published": "2026-12-27T03:42:53+00:00"
+    },
+    {
      "title": "Rory McIlroy, potential savior for the European Tour",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcFdpaW9Vd1VKMGx3TnpZblBxeVQ5UU4tUTdEcXVoUFczMl9FU1dxLThXLU81VTA3LXZSOXZRdkRPYUVmZk5KQUF1bXg3ZlMtczlNVzhJRVBwSjZWckxZT3NheTYxQ2NkUFF4VUdWZjZ2algzbnNjMTlWNGo4d3lEdG9ldjAwbE1NcE5Na0x0VDFScERWUE1PSnB1dE9LV0oxejZIMGJ3MkVmUQ?oc=5",
      "source": "Tennis World USA",
      "published": "2026-12-27T02:25:14+00:00"
-    },
-    {
-     "title": "How Much Did Jay Monahan Make as PGA Tour Commissioner? His Massive Pay Before He Steps Down",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10ZDZIanh0ZFE5Z2JjRmpwYjd3MEc2YVV2emt6NXlGVUI3VjVCTk1jOVdibWtYdzBCaGpWcFpLQmpxTEo2akxnNUdDYW9PaVVZMC1NaVZSZnZ1SjM0TnZkV1JnbW5rSzBM?oc=5",
-     "source": "ziregolf.com",
-     "published": "2026-12-27T01:49:32+00:00"
     }
    ]
   }
@@ -624,6 +624,12 @@
      "published": "2026-12-27T04:37:00+00:00"
     },
     {
+     "title": "5 Big Names Who Had Disappointing Season on PGA Tour in 2026 Featuring Brooks Koepka",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVXlQaFAtNzQ1bVE4a2ZzSVVHeEFGWXZyd1I2ZlJxeWltRzNwTHppZm5kRWoyYkEzMHlGMWQzekRKMGptSUdJakNrcGNCcUpodWFTU011TUFfREg4UzREOG5Wa05RcHZKUEVPM0FNamlVSFpiakhFWjlUcXlrYXRTOFllSjVkdUFfbUxseVVaRlNWUkVsZ3RYam5CeTh2ZW5Hd0dLaFVubzNaTm8?oc=5",
+     "source": "Women's Golf Journal",
+     "published": "2026-12-27T03:55:11+00:00"
+    },
+    {
      "title": "How Much Did Jay Monahan Make as PGA Tour Commissioner? His Massive Pay Before He Steps Down",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10ZDZIanh0ZFE5Z2JjRmpwYjd3MEc2YVV2emt6NXlGVUI3VjVCTk1jOVdibWtYdzBCaGpWcFpLQmpxTEo2akxnNUdDYW9PaVVZMC1NaVZSZnZ1SjM0TnZkV1JnbW5rSzBM?oc=5",
      "source": "ziregolf.com",
@@ -634,12 +640,6 @@
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUVJycjJmeW1vUktpOGw0U0k0NFRlRmNCVjZOWVBQNkpPVU5ZV1VpNlVrNl9ZWHp1LThUWHREMzJ4NW9XNlRlMXlTeGMtcHVQRHNVSk1qQTFmMXAzY0JjalZIZk9oZ1hsRi00d1g2NE4zZWNKLVhmbV94VS1vdzNUWtIBhgFBVV95cUxPR19zRzRCWGRJeVZCSzB5MXFWUGN5WGhqWjhoOXZPVG1wTWowNGlpS3BEUVV6REIwcFNsZEdJbFlSaUkxUUtoeVowNFJMa3o1N2R4N3VqUFJ6eXNpaUFSejk3al9Pa2RDRVZiYVRsRlVtYXhIWkFXTC10Q2daUEliZkppNHlTdw?oc=5",
      "source": "The Mirror US - News, Sports, Celebrities and Showbiz",
      "published": "2026-12-26T23:08:00+00:00"
-    },
-    {
-     "title": "Tiger Woods warned he'll be 'abused' if he competes on PGA Tour Champions",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcU1xX1VFbmxVQlFPS0t2MUs2bVYyaTFSZlpPZ29OZktWdmRDTFpRbzU4eS1Cc09VTGtNaHQ3dElYMVRWT3lQZzgzRzJQbkdmTERtV0d1cjR2cDR0Vkw1cnpzeUtrZUdCS0RSVkVLQVllcDFVMW5uUjdaMnpJdEZCR2xn?oc=5",
-     "source": "AOL.co.uk",
-     "published": "2026-12-26T22:23:44+00:00"
     }
    ]
   },
@@ -770,9 +770,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 49155.22,
-   "change": -700.9089062499988,
-   "change_pct": -1.4058630736614057,
+   "price": 49210.01,
+   "change": -646.118906249998,
+   "change_pct": -1.2959668558803812,
    "currency": "USD",
    "spark": [
     43018.3359,
@@ -796,15 +796,15 @@
     46998.7852,
     49187.4961,
     49856.1289,
-    49155.2188
+    49210.0117
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1575.96,
-   "change": -11.864707031249964,
-   "change_pct": -0.7472302816998838,
+   "price": 1577.31,
+   "change": -10.514707031250055,
+   "change_pct": -0.6622083020051605,
    "currency": "USD",
    "spark": [
     1327.8859,
@@ -828,15 +828,15 @@
     1524.1122,
     1559.9957,
     1587.8247,
-    1575.96
+    1577.3101
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.8014,
-   "change": -0.017453020668029784,
-   "change_pct": -2.1313984594929387,
+   "price": 0.8024,
+   "change": -0.016453020668029783,
+   "change_pct": -2.0092764211344325,
    "currency": "USD",
    "spark": [
     0.7364,
@@ -860,15 +860,15 @@
     0.7746,
     0.8122,
     0.8189,
-    0.8014
+    0.8024
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 59.84,
-   "change": -1.5212709045410122,
-   "change_pct": -2.4792037096292137,
+   "price": 59.91,
+   "change": -1.451270904541019,
+   "change_pct": -2.3651252380328684,
    "currency": "USD",
    "spark": [
     56.5435,
@@ -892,7 +892,7 @@
     59.1451,
     61.2576,
     61.3613,
-    59.84
+    59.91
    ]
   }
  ]
