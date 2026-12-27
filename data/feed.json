@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-27T20:02:34+00:00",
+ "generated": "2026-12-27T20:33:47+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-27T20:02:34+00:00",
+  "updated": "2026-12-27T20:33:47+00:00",
   "state": {
    "regular": 2.9162,
    "midgrade": 3.4182,
@@ -77,6 +77,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Texas clears backlog of untested rape kits, Gov. Greg Abbott announces",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOEZPN3ZLQ2prdXBuR3ppdUtvNDhETnZDajk1QklESnBxcHQ0cC1FeUZ2a0JvTF9UMDVoNENHVzJYOTMwYkFFZkhaUi1mUlhqODF5YWdJZng5OWg5eDVZLVM5dUxGT2ItajNpQUZBV09pSlI2dlNKSmpBLU44WW1TaWdLX1NYSkxqWXJhWXNwWFlpZjQzX2xRM1dXNHo2OGc?oc=5",
+     "source": "San Antonio Report",
+     "published": "2026-12-27T20:00:00+00:00"
+    },
+    {
      "title": "Wembanyama ruled out of Spurs' matchup with Hawks after spraining ankle in game vs. Knicks",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGxHTUQtSkEybmtoam12RFBjclpIcnF2WDctTndEeG9peDNMck5mSWNzNEpkejcxMXUyby1ITzk0QnpMS1I4OFFhQ2lOT2tMWUNCdFVHLVZmNTEyS1R1YWFVcWljWjlOcTc5SjlTazI4SER1a201YTFUSUw1N0hlbXdYWElLM3ROTVpyRy1GVTN5c2Nucm83WERuYTFRZEZLa2Rwb3VVNWrSAa4BQVVfeXFMTWEyM1ZOWUsyaDF2YWxDcGdBcEp3SUNKU29jbWhMakhOdkNYZFFKUV9HUTQ4amhBS0dMWk04Vk1UbEZRb3ZFQ0dtbnJsQk91U0QzdWVCbTNnWHlBaGYtSzhWMEtoMGZRbUpVVWxoY3E5QVZXaDZLNG1KUUtxSnR6NmlxNUFFY1hZLUtMeFdEbm9EeEpnOTlXRnZwVk5LeEpyRUpjcTJwSWhaMERFWGR3?oc=5",
      "source": "ABC News - Breaking News, Latest News and Videos",
@@ -87,12 +93,6 @@
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWVJWVGlfRDVqWU9YbUZxN3hndzg2TE1ERXZ4YzREYzVuM2pxT3U3UHJTQ29OZGJFM21fb0NiVTJOZUxTeEJ1Ui1OUE1tT2xoQ2pnRWdmd1BCdlR5MUhKaXkzYnBzV0U5VzFzeTl0SEEza3J3aGhSbWJSOENrb04tUGdxbnA4alhoOElFelg1QUtuM1Z3bm04R013RC1ERElUUjNXbnVjRQ?oc=5",
      "source": "Lyndy's Sports Annuals",
      "published": "2026-12-27T19:30:00+00:00"
-    },
-    {
-     "title": "Spurs vs. Hawks Preview: San Antonio Seeks Fifth Straight Win Despite Injured Victor Wembanyama",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRnZ4Q0pjczNwemFnRnQ0XzJQZUNPMXozVWhaRC0yd3E1VUtxREdfWVZ2N01SSGlFcWlLSHl2RFowa19Yd0tfekFVOEUtU1g1SXd1NW5zZ0R1Z1lOYmNFVk9ZcEJCUFJXajlYV1NwRmtpOVV1X3p4U2JTV0U2dE9lanBFUTd2bHVlUzhxREZ1NzNSSzNRTGpWQXd6US1waXpHcnc?oc=5",
-     "source": "Athlon Sports",
-     "published": "2026-12-27T18:54:08+00:00"
     }
    ]
   },
@@ -123,6 +123,12 @@
    "label": "Spurs",
    "items": [
     {
+     "title": "Is Victor Wembanyama playing tonight? Latest on Spurs star's injury",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaEg4dnZqQS0xeGwwRy1FMzhNbGJUOV9Zei1MQW1VNTYwYjRjaWtGb3dCNnJzWFRXM2ZDUjZIRDdTRnQ4UnY5UVpySkc2aHlHMTEtUGVTaU1DT3N5Mlhodk5fZU0waUVwcjVmYXNCMUdnNmRzRkNmbHFieENQdUs3MER3dlFCUmpxSHQzM0c1OHN2Y2J0cjBjUktCb2w5UnlkQ3VPX2l0YlVEZS1Wa0xGMzl5QXpzZw?oc=5",
+     "source": "USA Today",
+     "published": "2026-12-27T20:06:00+00:00"
+    },
+    {
      "title": "Wemby missing game versus Hawks with ankle sprain, Spurs say",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaE5LSkFPRHUyYTNxeDJyak4zUDJERFlSMjZXS1E1N1dNQzJUbmZmekhPcS03ZXhRLXRUd3N4M2pQZno5bUlRRm83U0w2bmxIZ0Jfdk5MWVlKOEdkbVZUREFVU1JKam1fTkwyamg2dTFBcC1KRVBFY1ZFTGFyVnpUNnd3SEQ3MU56ajZOSTFfbTA?oc=5",
      "source": "MySA",
@@ -133,18 +139,18 @@
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRUhsQ01LUUlnTjVWQmhZZTNtcjJSekVwZ0tsRlRpWXZYVTlabzVDRHdJSml3aFVUbEgtclNnQmEyQmpUcTJXQW5vNXo0RG5lVy1wOUxZam1LcmNIWWRRMmQ2WUZKRk1CajJIN0xtMnZ4MnNFY1FndHVWLUNzZWNoSENHRDQ5alJNUGE3bWFFSUpvVHdmYk1hT3g0LWlaZw?oc=5",
      "source": "RFI",
      "published": "2026-12-27T19:18:02+00:00"
-    },
-    {
-     "title": "Victor Wembanyama Out Against Hawks With Sprained Left Ankle",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdnZsNk9yN2V0ZkhaelJPZVIyelg0Q0N2NWQtdEFXaGFQRUpjbTBkNzRla08td05ZMENDbVhDZmszRHFiUGg2X21sWEtJeVlSRzlfajkzNzFqakE4MFd6bWNZVThHcXk2R3poYjRxQzU1RVp1U2xBcFMzQ0JnVXpiQ1dlTkhoRTZtMzBxeXFrdw?oc=5",
-     "source": "Dallas Hoops Journal",
-     "published": "2026-12-27T19:17:04+00:00"
     }
    ]
   },
   {
    "label": "Cowboys",
    "items": [
+    {
+     "title": "NFL Fans Are 'Boycotting' Sunday Night Football Tonight",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON2dqMDJSVHkxSGpacUxPLUVWSG5TNExvRV9Ka1NnXzY5bmRBOUlOcExXNFlfeHMyTlJQaHdnTXlIMmJPcjVyS2lxdHFmVzlGTmFPekJvejhuOTRsNGtwWDVMcFN6TjBabHFZR3NRdmp5Q0cxWWlPNnE3YkxvQnFFd3c3Z3pCQnctSXFJRTRR?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-27T20:16:58+00:00"
+    },
     {
      "title": "Jacksonville Jaguars vs Dallas Cowboys Preview & Start Time \u2014 December 27, 2026 | SI",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RSmljTi1XTnpFV2I3U0FNR2t1cXNKZ0JFVUpTTk9IdTRuSUJRSElyREEyNXowYk9sX1liM3NmbDFoR2lpVFRVZXh3bVpBV3RMWWFSU3l4R0VkSWVxTXlIR09jN1h0VGV0b1ptczJMQjhEV1h4SEE?oc=5",
@@ -156,12 +162,6 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRUEyMGN5TGpnMGVuNkVwWUNGQVFxNU5lX05wM0hFaS1zZ0xIMnM0SFN2SUZjSThjQmU3ZVlnbVZvd3JxYU5wTmFkcTdwdWtDM3ZWZmVUZU96SGRjZ3RQUm43Tk83WkRNWjFXeXUxOWxuSVJfbmZ6UVR5UmVkOFRMVjM3WXUyREE?oc=5",
      "source": "Dallas Hoops Journal",
      "published": "2026-12-27T19:27:19+00:00"
-    },
-    {
-     "title": "New Dallas Cowboys 2027 NFL Draft Lands Problem Solver For Troubled Secondary",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMXA4NFdHVnFXMkxqR0dQWjBPaHh3Y1pOUHVzS1Iyb0RNRmdBREM2SzQ3aTQ3OVNJaGpaejQtQ3pqM2tKX25rSWFxdWFpREo3SVpULU4xRjVidEc3dkY4ZTFSV0xXbkY0Q3BnRzUwTmUwQXE2T0dfZ1hacERKQzU0a3lvbnphQTBVbkktOFdmeklHNTRsNmhiMzhDQUdWcHNNM2Qxd0hWUUtFTlNIODYxVndzQ2w?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2026-12-27T19:21:14+00:00"
     }
    ]
   },
@@ -169,22 +169,22 @@
    "label": "Notre Dame",
    "items": [
     {
-     "title": "ESPN FPI Predicts Notre Dame vs. Iowa, Rest of CFP Quarterfinal",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVS00a2ZhVDJyVU5KZEk5SGlvWHdQNnlKMEdZdzhpWFZNSGtvWUg2eXZOOWJJOElPbTZYbGdHYy1xM0ViWEc1ZUNNZlZDMHU2dzlDZUIxaDF6UVhsc3Ftam84TnQtYWd1LVU3dWMyVnAzUE1BV3c4WWt5Z0FjMGk1bHAycWs1cldYaVBEclNuOWlKWDR3NUFiSG9meDJCUm03WEE?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2026-12-27T19:50:24+00:00"
+     "title": "Faison Backs Notre Dame Teammates Entering Transfer Portal",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XbDNVVkV2b0hXU3BpVndySDJtX1UyX1E4Z2dyeWtZSElJRlR2OWR3cDZNOGppd2VPaUZrVjk5YnJCVEc1bm9BQlk4TkNaYzVRLWxVVjVCWm0ya0dWRkE3Mkc3YmpxNGRLYV9Z?oc=5",
+     "source": "cwibc.co.id",
+     "published": "2026-12-27T20:08:00+00:00"
+    },
+    {
+     "title": "Iowa to test rested Irish in quarterfinal at Cotton Bowl",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOLXJTWVBGZWZkRzFBazEzelJRME5nb2tEcTBhdk5rYlk4YXN3azV5MndxdDA0YTFxRGRIUWxTVkJvRjRfTUtQZkxISDFYQ01iVVdwb1VyQmxuaTRKc1MzenhXU2hPNDQ5Ymh5VkYtUGRiRENlZEwtMHZaUU1fVlZ2STI3R0lucWFkV2lyWjhYLWM2Q3pwOU16RjFCTVFfemhpd1lwX0lqeEs2bllLd2VGLXhIWjJPSC0xQ2EzaHBqTlhrdFdvRHk0TUZvRElKekxIWkQ1XzNjOHZxTzdVWDZuZGNBTzBXX1lWVUE?oc=5",
+     "source": "The Daily Item",
+     "published": "2026-12-27T19:40:19+00:00"
     },
     {
      "title": "Iowa vs. Notre Dame CFP Quarterfinal: Game Notes and Preview",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRk55NHVEYm1XVXJMQnFqZlFvQmhjMXA2bWI2d0pNaDV3TnZsSFlfSVp6QmRLVmhvTDhUNjFhYmcyT1E2b0UyZ3JGQXplNXEyQkNWdVRyNVIyX1lkMTdySWM2TzZRQjBVbEprVVpoLTlPaW1RbG9Jc2h2X3oyNzlPMFVkNVl5dWp0LXc0UkhETjcyV3FnbkZr?oc=5",
      "source": "BVM Sports",
      "published": "2026-12-27T19:36:11+00:00"
-    },
-    {
-     "title": "Iowa Football: Hawkeyes Release Depth Chart Ahead Of Notre Dame In Cotton Bowl",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVU91dHRRc0ljX3N5V3Vib3FENld2SVJpbDU5WU1SaEo4MEw4VGVKUUhIYlpzd1pBdnBjdjhwWkZ2c2tadENVWmpFUU0yYVNVNlNTaHpqVkFyUEllalp2ME5TMVdlaEEzNkVQcE0yR1hLOS1rUER1Y1lzMXpwbXcycjl4M0JNZlB6eTVYNW9DSmFXWWtKdUZzMk5wMW5na0N6T1N5NEZJQVFNa25mZWEweHpvTHhtM2E0ckRVRTJwaFp1UFFKWkJKQUQzTENiLTQ5cmdadjczelM5N1h3Z3FjclpzSHdkUUJhaVdr?oc=5",
-     "source": "247Sports",
-     "published": "2026-12-27T19:08:52+00:00"
     }
    ]
   },
@@ -192,22 +192,22 @@
    "label": "Golf",
    "items": [
     {
+     "title": "\u2018An Idol for All the Young Players\u2019: Jon Rahm\u2019s PGA Tour Return Gets Strong Push From 2027 Cardholder",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWE9HYXFkMnZrSWFvSmtYSy1IczhXQWxuU3JtSkdFa1d3QWVrS29GNnlYM0E5ZHhzYUpPSzVOcWNUOGtwUXI1V2ZwTVBBdGViUFlLZlBVRm1hUUdUaGp1TjNpRG1VR09weHpSWUppcmswQ1lQeHYxU1pkV1VvanVGVzN3SWtlX21YSkdycE9JMlFOV3BmYkdGSGZ0b1V1bnpQOVk5T2plYnNHemxCZjdpbTFBQTJxV3QxMTZoaDJXQU12MGZkakVleGZYT0NuaWVuTUkyVzNVTW5sRFNPOEVuOVc3SlRmM1FDUTV6Yg?oc=5",
+     "source": "EssentiallySports",
+     "published": "2026-12-27T20:14:00+00:00"
+    },
+    {
+     "title": "'It Hurts Their Instinct': Brooks Koepka\u2019s Coach Spots Putting Flaw Behind His Overthinking",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR3NzZ3FMRVFSdFY2YmdCRkJZTzk2YkdBdzhobWlMRjRsT2RTS0ZONnltOXFkU0YxNE9RdHY3eGtzS1d3TG1Md09SWnRKQUlJZ211U2w3YThDNzAzNWJkUTVOZkhKN0V0c0dWMGp4bnJNbmpfX1JyVWlEb0pmZFYzenJscFhpQ3dQMDB3emR2QlE3QQ?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-27T19:41:50+00:00"
+    },
+    {
      "title": "How Gary Player reacted in 2017 to the criticism PGA Tour stars got for playing golf with Donald Trump",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWdtdTA3MWlOUkNLVmh1c19DeDU3RkluVzZFSWRVVkxlR2NZdk5MdnAyTHVJc2phY29abzJic3Npb2lTTUZIUFk3VzA0ZGpBaDNLcWdaYVc5QlVSZFJoYkE0YnU0UWNKaGxIRnRkejZEM3M4djNOUmJTRS04amNNOTczLXJ4MEFWZUFLU1hFY3daZw?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-27T19:30:00+00:00"
-    },
-    {
-     "title": "Mount Kipipiri Golf & Resort Accredited as Africa's First PGA National Course",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdnZlcUFJTlc3MTN2U3VCdlRPc1BjUGlJNlViakNRckF0d3FZbEVTbU1wclFCLUN0dzhma25ZQ3J4X3NOOWwzamN0TG4zeWotdF9XU1o0eGxnYWdMbFVOSUg2cDRMX05UZVQ4ZzBSZXM0Ry1ockgyc0EyMWhIS240TkRNc0xCbkJ3X1kzemdWUEhWZ0V6SEd0ZUxPaTg0eFZkaV9LdGFOWE9nUlo3WTJJMWstWQ?oc=5",
-     "source": "Mwakilishi.com",
-     "published": "2026-12-27T19:16:16+00:00"
-    },
-    {
-     "title": "Rory McIlroy receives the highest praise possible ahead of TGL return",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzWTlsT001UlJrVllSdTNrVlpsaW9iYTI3RGg0X0dQOXFPMzBzM1dpanJtNWt2ZTVYUk1mVXlET1IzTFNtOVB2MzRXV3JucEVFMmlPZlNVSFlCRkFlSWlaMnlIMDJCUHRCNFFuQWdpMzllTl9ET05XT19aZHY5UdIBgwFBVV95cUxOdlVBd3BoV0Q3Q0t3TXR0YmpvYXgycWRoRHRsV1Zkb0ZZTTYwSUxNLXZWV3NZM0MwNU40bWVYc0NEOXEzTEhOcmtSR2NqMTRfTjJuWWRTOG5FUml4cERycVlyMTRJT0ZNc1pxUnRUV28tSGFiWGFkeU5oSUl5azgtelp5Yw?oc=5",
-     "source": "The Mirror US - News, Sports, Celebrities and Showbiz",
-     "published": "2026-12-27T18:52:00+00:00"
     }
    ]
   }
@@ -622,6 +622,12 @@
    "label": "Golf",
    "items": [
     {
+     "title": "\u2018An Idol for All the Young Players\u2019: Jon Rahm\u2019s PGA Tour Return Gets Strong Push From 2027 Cardholder",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWE9HYXFkMnZrSWFvSmtYSy1IczhXQWxuU3JtSkdFa1d3QWVrS29GNnlYM0E5ZHhzYUpPSzVOcWNUOGtwUXI1V2ZwTVBBdGViUFlLZlBVRm1hUUdUaGp1TjNpRG1VR09weHpSWUppcmswQ1lQeHYxU1pkV1VvanVGVzN3SWtlX21YSkdycE9JMlFOV3BmYkdGSGZ0b1V1bnpQOVk5T2plYnNHemxCZjdpbTFBQTJxV3QxMTZoaDJXQU12MGZkakVleGZYT0NuaWVuTUkyVzNVTW5sRFNPOEVuOVc3SlRmM1FDUTV6Yg?oc=5",
+     "source": "EssentiallySports",
+     "published": "2026-12-27T20:14:00+00:00"
+    },
+    {
      "title": "How Gary Player reacted in 2017 to the criticism PGA Tour stars got for playing golf with Donald Trump",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWdtdTA3MWlOUkNLVmh1c19DeDU3RkluVzZFSWRVVkxlR2NZdk5MdnAyTHVJc2phY29abzJic3Npb2lTTUZIUFk3VzA0ZGpBaDNLcWdaYVc5QlVSZFJoYkE0YnU0UWNKaGxIRnRkejZEM3M4djNOUmJTRS04amNNOTczLXJ4MEFWZUFLU1hFY3daZw?oc=5",
      "source": "Yahoo Sports",
@@ -638,12 +644,6 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcUVvQ1pGZzJLT2RQejVlS3o1cDBUbjZaRmFYenF5UTZBYXpkZnhGU3d4UGtkYU5HdnAxaDFYZE15MENVZ25pMGl3WkhJenRmblV2cVdEMTFLcGlJbVZaTVJHZl9fRDFFV1gwVTZmdldNUTFsczAyclp4NjY4Z1p3aDVEQjVidC1DZDl2bk1B?oc=5",
      "source": "TVGuide.co.uk",
      "published": "2026-12-27T18:03:54+00:00"
-    },
-    {
-     "title": "Nelly Korda\u2019s Father Warns PGA Tour Pro About Tennis Swing Shift",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUGRjYjJuOWFBN2VKanJYWUxXZlpZNUhXdTVVQWF5RTdtcVYzQkVkcEdXRWI5eS1hYVNEUjRMXzNna0dZaGVaY2NlaXFwNUFRcG44c0lTNlpiNDUyWmQ4a3RWd1EzWlZZbW52TzduaE9BNldLRjNwQjA2U2xTaHQtbkZKcWFUd2M1TEE?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-27T17:42:35+00:00"
     }
    ]
   },
@@ -774,9 +774,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 50056.6,
-   "change": 758.9554687499985,
-   "change_pct": 1.539536981871199,
+   "price": 50247.99,
+   "change": 950.345468749998,
+   "change_pct": 1.9277705411413109,
    "currency": "USD",
    "spark": [
     46408.9492,
@@ -800,15 +800,15 @@
     49187.4961,
     49856.1289,
     49297.6445,
-    50056.6016
+    50247.9883
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1603.71,
-   "change": 25.629433593750036,
-   "change_pct": 1.6240890445863445,
+   "price": 1608.03,
+   "change": 29.949433593749973,
+   "change_pct": 1.8978393265404423,
    "currency": "USD",
    "spark": [
     1431.2723,
@@ -832,15 +832,15 @@
     1559.9957,
     1587.8247,
     1578.0806,
-    1603.71
+    1608.03
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.805,
-   "change": 0.0011500048637390625,
-   "change_pct": 0.14306212237323268,
+   "price": 0.8069,
+   "change": 0.0030500048637389643,
+   "change_pct": 0.3794246292459026,
    "currency": "USD",
    "spark": [
     0.7701,
@@ -864,15 +864,15 @@
     0.8122,
     0.8189,
     0.8038,
-    0.805
+    0.8069
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 60.94,
-   "change": 1.0115141296386696,
-   "change_pct": 1.6878686570303145,
+   "price": 61.04,
+   "change": 1.111514129638671,
+   "change_pct": 1.85473421111143,
    "currency": "USD",
    "spark": [
     61.2493,
@@ -896,7 +896,7 @@
     61.2576,
     61.3613,
     59.9285,
-    60.94
+    61.04
    ]
   }
  ]
