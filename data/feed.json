@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-27T14:33:25+00:00",
+ "generated": "2026-12-27T15:05:14+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-27T14:33:25+00:00",
+  "updated": "2026-12-27T15:05:15+00:00",
   "state": {
    "regular": 2.9162,
    "midgrade": 3.4182,
@@ -106,7 +106,7 @@
      "published": "2026-12-27T14:15:00+00:00"
     },
     {
-     "title": "Bruins\u2019 best hopes of getting back on track might rest on Mikey DiPietro",
+     "title": "Bruins\u2019 best hopes of getting on track might rest on Mikey DiPietro",
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaHBXcHRNeTg4Q0V0MFB2ZkpuMUNmZ2RpM1pOTGRSVVBBWDhzWWduY3dzcENYMUI1SU9DSzV4aWp3MlRfY0FxZnBpWi14MHQ1NG85MmJ5eHJkcENoS0J6MXlPOUR2LS1fSncxVDlGeXFHU1NYWEJJVmUtTWswLTdzUE96c2pZUmt0Skp4dGlXMms1cVRDLVZTdnNLTXJva3ZmVEdBN3ZTQ0JDbXhqeVhud29sR1BDMHVMZ1VxLQ?oc=5",
      "source": "Boston.com",
      "published": "2026-12-27T14:10:00+00:00"
@@ -129,22 +129,28 @@
      "published": "2026-12-27T14:24:36+00:00"
     },
     {
-     "title": "Victor Wembanyama 41 Points: Why The Spurs Could Be NBA\u2019s Next Dynasty",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTnJOeTA1R0tiMmw3blc2YjBhRlFBcEZYc0dieVQ1M2haOG5ua1JGOHBuaTRySGxQN0JDV2g0Y0lsQ2JUU0Z0cHg1S0JsUWxpV2JiaTk0MzI4dDJldDNOWmFObzdYTTdfNE83b3YxOGJQcXQwMTQ5LUtENzlvSk5JWG42WHFBbmVhbktiWW5NdERpZHJRX0tyVV9UNTRaVzhqN0l4Nk9TUFZmbG9sNTdybVliUVhiWkduSXVlaWZZTjBSREhY?oc=5",
-     "source": "Yardbarker",
-     "published": "2026-12-27T14:01:12+00:00"
-    },
-    {
      "title": "Atlanta Hawks face Spurs\u2019 Wembanyama after his 41-point showing | Watch on ANF",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZEJZWDRjU2ZiRGN0LU1HMFQzOUNOSWlJdnVRZm9MbmxPUl95ckZzUXpLdnEyUmNoY1FHQjdmTGNuWnZ3VURONmNtRW5IZTljZjlWRnctb2JJQVJtNFNNZmstVHY0S19VU1pVNFdMSnI4QUlKcFBsQ3RfdWNtVDl0TnRRaTRDX1VLRWhSMFBzelFmeTBwYXhJMlZ0UjdJZnBaTTVLYVloZERiSFY2Smtyc0psYmFmbzg0?oc=5",
      "source": "Atlanta News First",
      "published": "2026-12-27T13:30:00+00:00"
+    },
+    {
+     "title": "Spurs face uncertainty over Victor Wembanyama after Christmas scare",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBakdvbHYtUVZBWVhTUTVfUjJDRWc1VUFKVE9RU082eGx5RVJjTm43MzRzQnREdThiaDd5d0pxN1VDZlg3bVNSVmNVYWFpZXYxVUZxNnFqVVZIZ0Q3R3JBbDZ3cWpjcVRKY1c4NXV3T2NQUkYzaTFtVV8yM20xUQ?oc=5",
+     "source": "TalkBasket.net",
+     "published": "2026-12-27T13:25:18+00:00"
     }
    ]
   },
   {
    "label": "Cowboys",
    "items": [
+    {
+     "title": "NFL Punishes Rams DB for What He Did Against Cowboys",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb0FVX0JROUdzdkZtSWRTcnctWlpaWHc1TmZ1M3o1WUFYbDVKWU5oLXJBUnRPYnZXZ19obS1jUkdXa1NwLXB2SV9EendDR0VyOERWbnNOWGFqa3VfZGhjS2kwSnN0SVl4SEh5OEk3S3Qza0VTa3JWX0d3cWhoU0VYaTFUbw?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-27T14:30:47+00:00"
+    },
     {
      "title": "Jerry Jones' Cowboys Super Bowl drought: When was the last time Dallas made it to the Super Bowl?",
      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONFFsSXZVN0JCdXUxTkYtNm8wSTNWM2duT1d0TDZXcW5Bcmo1NU45bUp3NlpVdXdkekwtTlF5OEVRNHloY3RCSlpxdUxNUnFWaTBUdlRlM1lhSmpHTG5XV1FueGFYakVuSmIwOXNtZmROUi1kTnFTY3JiQzRCeGxzUHU4YnEzU0ZCb054Tlp5aFo1TkJPNXZ0cDZqc3lBeVNTMXE0azJuMGlOSFVvRzlnamVrakxIeXlQeF9CMmhsNmRwcTFEal9obm9SN1pmZ0p2T1hTNmlPVW9tMkttc2EwQTJtRFpFUmVSU0HSAeoBQVVfeXFMTkY3d3JJamsyR0Q4Q0NoQmRpaklMLUlzRDlwWFp4RTVGUk9zV1F2SElTTlNjQWRtMnZWVG5ldk9jV3RfYVh0NkNKY2lsT2Z6YmdQRXFlNDZjWHJzc1V6MnRPdnA1ZERadEJHYnNESy1VV3B4WjYycW5IVVNaTU0tLTljUmhYQ3ZOX3NaTnlJczBXbG9lU25HeFhhaWowT0VXcDdKSERYWGpRQW9LWGhPeThCTi1jMkRQWDUxQ1FVeklSVEd0RnN1SkZ6M0pBaW5YYXhLdi1zdWVRcXRNV2NpUDV6bmxxMkhBenJB?oc=5",
@@ -155,12 +161,6 @@
      "title": "Jacksonville Jaguars vs. Dallas Cowboys game discussion, live chat",
      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONFNJZVFiQkpaOVpKNzBBM3RhVFhhV2ZTS3lpOEdoU3JDUm04aTkzS2FKRGp3RkhsRGoxWEV2NFVad0V4YkMtbWFNano3UHdzX25odE1EWlBBbHVXVlhfVUdBT2I3OW1iX19fRHZIeE5zcDRSN1Q2STlaM2tsQWw0Yl91VW5JTldGMmVBNG5jME5BTHpTVU93N2dBdm1vN1YxQ3RDd2R2WHU2V05mZ1pkazlUNjFhNGpiR1lOWFYyS3NLNHdza29QWUtXOFc?oc=5",
      "source": "Big Cat Country",
-     "published": "2026-12-27T14:04:00+00:00"
-    },
-    {
-     "title": "Jacksonville Jaguars vs. Dallas Cowboys game discussion, live chat",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZDhVQ2x3TGJEV1BBVFhWb3Q0TDBHMjFYcXlaMXNldndQQ1g1TE5CSEMyaWU0aVh1Vzg2cDdsRlBvenEwaDV2NEgyYk4zdERmYTRoaUVZNG5LcFdzYWE0VTZTVUtvaDhmYVdfczF5cE1mQnFvczVXZEJCVmY4UU9oMEtPS3dFSkZsLVpQekpDYnFNdFU1Z3c?oc=5",
-     "source": "Yahoo Sports",
      "published": "2026-12-27T14:04:00+00:00"
     }
    ]
@@ -175,16 +175,16 @@
      "published": "2026-12-27T14:00:00+00:00"
     },
     {
+     "title": "The Tips, Tells and (Mostly Winning) Tendencies of the Iowa Hawkeyes",
+     "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOSHdnWUxlTzBSOEEwYWVKYXBnNEk4VDFyV2ZkU0tGTjA4TVFPN3dLY2Y0RXFuU0ZnVTRzSC11YmZKMXp0Vl9XMG5sNXlwOVg5WTVqN3V1MFV6TXk4Z0tGVDZibmZmYjZXVTJ4Z2tvdkxINUFiSVo0TFAwRHhDdmhQbjhHeVBBYUZsNTV5QXFDTzlJa0dnTEZvcGhtdldPZ3M0WmxvcVBQWjk1NG93RVNLUlFZdzhwRi1IMktjQUlwTWZ4eVcwY05EV0NHOTdEUk9uQ1dMSFJubEE3bFl1ZlRqaHpfYU1MZXRwZ255QkR6bzdfMktsUXdPLXFFNFNpcmJOVTRqSHBOS0VMR2d3aXpXTVdXc3hEY2cyRW1mbWg5UW01bTM5YjdhNVRwRVNaeWs?oc=5",
+     "source": "247Sports",
+     "published": "2026-12-27T13:56:33+00:00"
+    },
+    {
      "title": "Notre Dame Star Corner Leonard Moore Raves About The Talent Around Him",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUGFVRVlvV2M4TksweU9iV3BoNEpub0pUem5HOUFNS0hQZWZOT2Q2STZXOUdySld2UWlFSllwQjdUX1ZPVkpMY3JsM0lLc2k1Qkg5RExLcnR2QTV2QzNqcnJ3NFI2WDhZOUhuN3BERVNFY1Iwc1Fnazl3dVBOTTdaUFl2ZE5YekY3a295TWlrRTN1X1JPNzgtUzFJbTU?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-27T13:00:39+00:00"
-    },
-    {
-     "title": "Iowa All-22 Previews: Notre Dame QB CJ Carr's (Limited) Weaknesses",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWnhpQ2ltRl9ZM1BWalgyMkZ5OXRiY1hxN2RoLWg3QldZbm1XeWdkb21DX3Itb1BIbjFZZ1pWazRDQlB5djhUWS1wMURfeXhGRXlkUjROcTVhcVk4QUJZYTRqdWR5ZGFqUjdRdWZwRnV3ajdkMUszcEdnWmw3U2pYa0RyTC1FWk5HT2FvMllqRGE2alZsQnpuVU1OWUxfNjN1dW84NzdqSVFhdVRnVlI5N1hhYklmeGJQOUE0LWVVeGRmdw?oc=5",
-     "source": "247Sports",
-     "published": "2026-12-27T12:33:52+00:00"
     }
    ]
   },
@@ -288,6 +288,12 @@
    "label": "H-E-B",
    "items": [
     {
+     "title": "Everywhere this H-E-B rival has opened in Texas since leaving San Antonio",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMWlfcGZPN2kwcktUZGpPMUh6S045bUNLbHdYZU1vZ1AtZ2NONnN5c0I5SlN5ZHBCTi1sYUxMc05kWUxkTElWRVczWkJHbnFNdHVZem1uNXdFZGpSclQ4eDIweFlyWUpudFVpYkMwb0s4a2pHNGp0X0YxVUtVNXJQcTNlNzRBQUc2NUpWczRzemE?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-27T14:02:00+00:00"
+    },
+    {
      "title": "H-E-B\u2019s major Texas project is nearing its $4M debut",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HMXAyY2lLdHRqS3huTTNNcktJR0h5TGtRX3l4bnFNY3RMOU50QXFIVU44Zml3WEpVZUZhdkNlcmw1dWhHOUlmeU5oUVUzeV9tRng5aVNTamdHVFF0NFJ1YnhVNGdHRjFUY2dyenV4a1J5ZTVOUDlv?oc=5",
      "source": "MySA",
@@ -310,12 +316,6 @@
      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNSkJFQm9uZDlEak04OFMtd2x6WHVfc1oyclJIcG1Dd3ZnZmNoQzFFaDU1ZDlGTzlnM2t2czdEeVlaVFg4NDl3S1k4S19LLUxwWEZPd2dvT2N0d1dFNkJVZnJoUFFUMHZPelNaQUxkLU5XTmswMDlrYVlkdVFvMGg3RjdKajdaU1lxQmJrT2M3LV9zSENOTVVWaWltelBqQXZVaE42eVN5bXJrMzNUY1lSUWxsMFdPdUhWakVfZXM3T1ZCVHVQM3dSc2pXU2dpZXJfZzk4dXg3UWpOODlDd3p5bWp6TXhtYXJPOFlaVGNxcGJ3RmJpUE9lbEppb1pJNVBaM2N0Ug?oc=5",
      "source": "NewsBreak: Local News & Alerts",
      "published": "2026-12-25T15:40:53+00:00"
-    },
-    {
-     "title": "What stores are open on Christmas Day in San Antonio?",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXlIVW9fSTBRZzZBM3hHUFk2UVNjOHFFeWg0Y2VoanBvNGZSY21zQ1BDUi1kM0J4c3RESndvTU5yZ0RoZk9weVl2RFdRWlBuTk5YbTR3X1Fmd1VqNmhLX2IzM000WEIxNDZsZlk0V2hseHpSS2hNaXQyZzVLQkFDdU9DUURTWVVlZEt1aVo3anljT3QtbEpGekZR?oc=5",
-     "source": "MySA",
-     "published": "2026-12-25T11:38:24+00:00"
     }
    ]
   }
@@ -669,10 +669,10 @@
      "published": "2026-12-17T16:20:00+00:00"
     },
     {
-     "title": "Rory McIlroy hits ridiculous shot with putter from 150 yards at Golf Channel Games",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMkpxX3p2UF8tMU9RZlgzanNiMkZPODZrbE9USTNoMWJUNDVENzl2LW1fSkJtbmNuWlU2dnJIeDh5VUM1d2gtbXREYmtoakVud1pybDhPUDdoRjAyQ1M0Nk5LS0dpTTR6ZzV0Q1BXYVlDemZhUlh0T0NSd1N1YUVNWTVsWndyUQ?oc=5",
+     "title": "Donald Trump\u2019s Coin Flip Backfires in Front of Golf Champion",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPR2pWcGxXNEFfdzFjdHFkY0Z4bnNnQU9oNG5pbHVYcXFhM0xLYnBqUDRMS0ZLUEEwODUxSGlkN3MyZTlkOW1sQnkyazUySjhkME5QMjBiNTJLVWo5ZUNRR1ZyTndxQmE5MmVMSkk5a1dIc1R4b05qU0c3NGgxY0hudkZCclo?oc=5",
      "source": "AOL.co.uk",
-     "published": "2026-12-17T13:48:28+00:00"
+     "published": "2026-12-17T10:31:44+00:00"
     }
    ]
   }
@@ -774,9 +774,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 49789.45,
-   "change": 491.8054687499971,
-   "change_pct": 0.9976246805022081,
+   "price": 49801.41,
+   "change": 503.7654687500035,
+   "change_pct": 1.021885474529446,
    "currency": "USD",
    "spark": [
     46408.9492,
@@ -800,15 +800,15 @@
     49187.4961,
     49856.1289,
     49297.6445,
-    49789.4492
+    49801.4102
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1595.56,
-   "change": 17.479433593749945,
-   "change_pct": 1.1076388598812617,
+   "price": 1593.25,
+   "change": 15.16943359375,
+   "change_pct": 0.9612585007808079,
    "currency": "USD",
    "spark": [
     1431.2723,
@@ -832,15 +832,15 @@
     1559.9957,
     1587.8247,
     1578.0806,
-    1595.5601
+    1593.25
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.803,
-   "change": -0.0008499951362609393,
-   "change_pct": -0.10574051644011719,
+   "price": 0.8022,
+   "change": -0.0016499951362609622,
+   "change_pct": -0.20526157196545988,
    "currency": "USD",
    "spark": [
     0.7701,
@@ -864,15 +864,15 @@
     0.8122,
     0.8189,
     0.8038,
-    0.803
+    0.8022
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 60.47,
-   "change": 0.5415141296386707,
-   "change_pct": 0.903600552849085,
+   "price": 60.41,
+   "change": 0.48151412963866846,
+   "change_pct": 0.8034812204004134,
    "currency": "USD",
    "spark": [
     61.2493,
@@ -896,7 +896,7 @@
     61.2576,
     61.3613,
     59.9285,
-    60.47
+    60.41
    ]
   }
  ]
