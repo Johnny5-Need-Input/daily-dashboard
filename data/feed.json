@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-27T11:06:04+00:00",
+ "generated": "2026-12-27T11:42:28+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-27T11:06:04+00:00",
+  "updated": "2026-12-27T11:42:28+00:00",
   "state": {
    "regular": 2.9162,
    "midgrade": 3.4182,
@@ -77,6 +77,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "H-E-B\u2019s major Texas project is nearing its $4M debut",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HMXAyY2lLdHRqS3huTTNNcktJR0h5TGtRX3l4bnFNY3RMOU50QXFIVU44Zml3WEpVZUZhdkNlcmw1dWhHOUlmeU5oUVUzeV9tRng5aVNTamdHVFF0NFJ1YnhVNGdHRjFUY2dyenV4a1J5ZTVOUDlv?oc=5",
+     "source": "MySA",
+     "published": "2026-12-27T11:08:55+00:00"
+    },
+    {
      "title": "Wembanyama leads San Antonio against Atlanta after 41-point showing",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaHd4aE5SaTl0SGpyZ3FqWWFsRWhpbVRubmlPSklMSF9fZEFKbnNXN0dsQU9jSTFub1RObU5UODlaU2ZUSGpWckJ5aDlkMVFwMDVKck1LTXFEaHhqc0h4NmtEZV93TXM5WmlCUzZzYXkyTkFQRmtIV21mZlFtMTZjZk02UXJ4cjNsNnRQcXA0WmsycXd0YnZ3c0JXQUFnSU3SAaQBQVVfeXFMT2xqdUpZQ25tVDNmMl9zMXoxNlNTLVV5a0lqLXdHMXFqbS12b09ZdmxZX05KSXdHMjBsbVJpVzNhRkctWVJEMWZhSThSUVNFbG1aQzJQcUM0cFB0NHo4OFA2N3EweDdvRnN1V1p0ZlltRHhsY09ndjI3Q3Z5Y1FBSmUtdW9MWEV6Z1I1dWJCMEI2cTNYV3RpSXh6RVNQajJrQTJiWS0?oc=5",
      "source": "ABC News - Breaking News, Latest News and Videos",
@@ -87,12 +93,6 @@
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeDFPUFFCZ3hIazVTT2pPNlFEMTM3TC1JY1BRME05M2x1aGUzMDZMTGNwT1J4bWtRSnBSN09KN29FYXFYeTRVOWVyN2pMZzc5VWwzVXROaExJYXh4QjVWazV0T2kyVXVtOEduRHk1RlFRalowaFYyandydFcxdkljUzJ2WFhVUXlZTVNDb3d1NnVoVkM5ZGpV?oc=5",
      "source": "MySA",
      "published": "2026-12-27T10:12:34+00:00"
-    },
-    {
-     "title": "Normal San Antonio temps Sunday but could it be a warm New Year's Eve?",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdjJ4RDNGRWtsbV9ZVzg2d0d4MFZkT3dFMlM2QjZnMUYzS210NUNmdGtPUmh0Rll4V1lreng2YXlrNjFMZkUtVC1FSnhGSXhZTTlkSl9SZFloSHFyUkhOeC10bXZXNXotRmRKLUwxZF82aEthYU0zbjdtb1k5YzNvdUNBT21YQjRJOHA0WXdiSUFXb2JCR2ItNFNXNV9SZlJLYlctYmduLU9fWUhrcjVNWjI3aEZrUmx2OU1iUHBFMFRaRjNMeUVn?oc=5",
-     "source": "San Antonio Express-News",
-     "published": "2026-12-27T10:10:45+00:00"
     }
    ]
   },
@@ -100,34 +100,28 @@
    "label": "Bruins",
    "items": [
     {
+     "title": "The Sunday Read: JJ Peterka, Peppermint Mochas and Building a Family Rink",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeHlHV1RTdzZ4REZ0YnBibFdFajAzVVlEMV9xN3FEVXd3X1h3RDFTQTBnQ2FXanVrQUhjQ1ZRNkN2RDZpaWd5TVI4eGQ2TXlpMllNU0ctcEx0TWRXbFoybWZOV3BqQVhqZ1o2MW5pZUo2bG1jbmpPb2VtMk1scTRuak9MOWtORWRGUC1qeFlEUWJDTU4wckgzZWJFd1ZtZVV3YS0wY1pn?oc=5",
+     "source": "NHL.com",
+     "published": "2026-12-27T11:25:19+00:00"
+    },
+    {
+     "title": "Why a devastating RI rink fire hit Bruins rookie close to home",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSUZwMk9ucWNQVlV1c2xsVVd2YUpQY01FOEVWLUc3WVJGQU9vdUM2NVpVTnR3dUlsUm5mb1M4MHNqUHVIUG4wV0FwbUVNakxnR29wMDZKMkFpdmlLR0ZRVlNFQ0s2anJ2R3JZdW1aV0R2NkFCbHJTMEpuNEgtSFJoTVhvUks1WGtidlpnYS1xcXlUdnh3X1VYS05MLVVMbXlqRmhTOHBMc1R4TUJkbWMxZnpVdThYWFNVNlB5aWN4QW9CNlR1YXlZM014YnRtZks5V25yS3lRMTNzYkh3WUE?oc=5",
+     "source": "The Providence Journal",
+     "published": "2026-12-27T11:04:00+00:00"
+    },
+    {
      "title": "Bruins\u2019 Michael DiPietro could be starting a run in net: \u2018We trust this guy\u2019",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcWlNSnRFLTR2MzJ6SFN3OVRCSEZFTmowbXdubWZDS1h2RUYyYkNabEQ4MmxLeUpGWlAwOFluUDZLRUdsenVFcFVINkJTTzJWd2p5R2M5Nlg0RmRFQkxPaWM5N3dtS3M4cnFNQnJIOFAzYldaQU82RGRNbWNEcWJIcTlnak5ITFQ0SjNlVWpINHk0NTh2WFFMUQ?oc=5",
      "source": "The New York Times",
      "published": "2026-12-27T10:46:10+00:00"
-    },
-    {
-     "title": "Boston visits New Jersey after Zacha's 2-goal game",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTVlkcnRlbjczY2RRZmJxSUJnTU1NLW5DT2s5M2ZFNXR4QWp5S0FSN0dwUW1QWjR1WjlSMTA2Z0prMFNkcTNMbFY4ZGdvSW5KYnU3aTkxejhHY09xeWtOVjZ1OElqT1dpY0ZIdVRaY0Z0YTRWN0U5ZkJUcEZiZFZ1cFhaQUJDb3NkNFdVd1NxcENfbXNhNUHSAZsBQVVfeXFMTkZfYnZ3R2Q3UV8xM1lOQWYzX20xOGlfNGRvSThEMzhGSmVYMkhPRlBzSU5WTzF2eFJNUWxVUXFNM0hWbmdLaW9JeTk1YkpjcU8yaThOVVJ3dkRLRW1WSHdwOWVjZVJoOC1KWUUwT01tNWlqdTZEellfSG9QM3pxN05lZjJzcktWaEhIdEpCUndEaGVhVnJDT1k0RWc?oc=5",
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "published": "2026-12-27T10:45:01+00:00"
-    },
-    {
-     "title": "Bruins coach provides latest update on Jeremy Swayman",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLUd3TV96U0YzVmtsRnIyal9QOEdmTGVBeW0xU053TC1oRnJscFFLX0dDVlNsQnhYQ2VBOE5ZbDN3bE8yTWgwTHQxQVRxbERDcE1ib3pEVXV5U0tMbU5yaWRiMzR6dHE2NVZVOGk1azBRdEMzcmEybEJLdlRmUGZScHljY3hGSmp0Y195VE1PbERsWVk?oc=5",
-     "source": "MassLive.com",
-     "published": "2026-12-27T10:00:00+00:00"
     }
    ]
   },
   {
    "label": "Spurs",
    "items": [
-    {
-     "title": "Memphis Grizzlies vs San Antonio Spurs: previous stats | NBA 2026/2027",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX1ZfeHJqRTJkeThRZk9Vb3FNd0RCTXU3SzVhTTh3cklpSFZnZ0N2S2o2WjllM2t0N2hKYWFQLURpUk1aRE9TcDN3RThYckQ2T2JzaS1LTVBKZV83eWtXaVNWOEhWNzZUMFlzVFNBUzZVNkFVMU85bDFKMVczTHFOZlFZc21yNDNvMUVvMnZzMU5HbHVFekE?oc=5",
-     "source": "Diario AS",
-     "published": "2026-12-27T09:29:55+00:00"
-    },
     {
      "title": "Spurs-Hawks battle may happen without Victor Wembanyama",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQUZnZWtJbzB5WGtBQ2FDa25oaV9GNnlTTjllT1plaVlza05ZQ0ZaaWVwbUFZcmR6YXZFd0NLXzhhZGxZQ1Q4QzZONllSUlpzS3hlV0lVWGFacHFwVWFKUmJsc1U5RjZuQjdIMWQ0Mm9kTGZVdlZ1cjM4ZzA3Q2lwbS1LSUxCLUE3ZFRrZF92c0NvMklVa1FuOUIwLUF4MXVEeDNLNGF3?oc=5",
@@ -139,12 +133,24 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mcjRzNzhEWnh0QWtyOVRydDZWYlA4MTFYa0tvY0lhdHozSW1VSWs5UWNlOS1vQlBMR0xveGo1UndYclZ1cUpTcWl4NFgtYnhfejNHdHk4LXMtUQ?oc=5",
      "source": "NBA.com",
      "published": "2026-12-27T08:35:41+00:00"
+    },
+    {
+     "title": "Game Preview: San Antonio Spurs vs Atlanta Hawks",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNckI2eWIyckNPZjBHQ25BblVfNjExakQtOWI5dWJaR3hRYjg2dzZ0RWp0bVZ0d3JhdVMzLUZGbWxJY2hBQ3NCN1pBSXZlSDZWNkQwLUhjNUtzR0RWOUZTbWNURDgwMFpFODk4bEFNbkZYa3BVT0VRTm96RDRxSHk5cnZ1bzZaVHNuRXJ0Uy1UVGZrOUVITVFVVlp2UDd0N1BTTHBPSDhobk9rZw?oc=5",
+     "source": "Pounding The Rock",
+     "published": "2026-12-27T08:15:00+00:00"
     }
    ]
   },
   {
    "label": "Cowboys",
    "items": [
+    {
+     "title": "What channel is Cowboys vs. Jaguars on? How to watch Sunday Night Football",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQUtJZ0huVE9VVDIzYmlyWmNOMEs0NnRDU1B6enBzUXhJdUNNQ0h2cExwVkhjOUgzajhqb2JJdUR3OFhnVnVIUG11Wm9SMHF4a0Jtb1gwQkZJVXRPVWhSaldyZ0RycDNNWG1LT1FpYjZYSFE5V0VzN0tVNVFZXy1fZnM3NmJsMDJLNkZnQXZCTkNLam94X1NtTWpBMHRIbjRJWDFkMlNR?oc=5",
+     "source": "Austin American-Statesman",
+     "published": "2026-12-27T11:30:05+00:00"
+    },
     {
      "title": "Jacksonville Jaguars vs Dallas Cowboys Preview & Start Time \u2014 December 27, 2026 | SI",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RSmljTi1XTnpFV2I3U0FNR2t1cXNKZ0JFVUpTTk9IdTRuSUJRSElyREEyNXowYk9sX1liM3NmbDFoR2lpVFRVZXh3bVpBV3RMWWFSU3l4R0VkSWVxTXlIR09jN1h0VGV0b1ptczJMQjhEV1h4SEE?oc=5",
@@ -156,18 +162,18 @@
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS3FJNUZTZmZsbm5RYTBzSlFhS1NBX2hWbXd1WG1haEZ1bUlDbXRPcXRpMFU3ZWlZbERrZ2tuZmI1UVRlZjVGWTRIZ2RTdXlLRmY2WXZmLVJFaTFFUzRmUlYzWWtLRGZOemZ0bnA2MHhETGU0QXpIdnNXRjJhY2ZOOFU3SHdOc3pfcXRmYW5wZnFlQTdHX3k5aHIyV0ZOekpIVGFVa2pOZ1lMRndOZTZFZQ?oc=5",
      "source": "Dallas News",
      "published": "2026-12-27T11:02:51+00:00"
-    },
-    {
-     "title": "Dianna Russini thinks the Cowboys might be the most attractive potential HC vacancy",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOelMwaXNJeTVpbnB3RGswb29pcVRNdnlFcWkwLVBrTTlHVTJ1T0VaN1BnWGx4RXBBUUZBSWYzSHZHU2h0MUI5Zm1fbmVXOV9FSXdMZUlfNkpZS3E0MUFDMjEyWXl2SE1vNzZTUGRJbjk2N0w0LWlOSmRSUlRlRm0zVUJXaXRZMzFJWWFEOFVmQ3h1ZmJnOGxlU1YzSWJTZ2tqZzJWMkZQVTd0REh5RXQyZ0NBX3lRVmVTb2RLbnZ3?oc=5",
-     "source": "HITC",
-     "published": "2026-12-27T11:00:00+00:00"
     }
    ]
   },
   {
    "label": "Notre Dame",
    "items": [
+    {
+     "title": "Rest vs. Rust: Does Notre Dame's Layoff Help or Hurt Against Iowa Football?",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcjAzQzFTQ0FZSTk3eElRZDFEcGFacjJsTTVMdmxTTTZ2NzEzdG1xVkdodExILWdOTWpseFc4VVNycnlLS1p6VEthdzVHMW1NOGNqSGx4SDZqUF82WlZOcGhYWDhOTllTeFVEZk5YUW41UFJXRFVwOFkwa3MzUGMtb2JCTjNKcXZRa09RemdFMA?oc=5",
+     "source": "Sports Illustrated",
+     "published": "2026-12-27T11:30:00+00:00"
+    },
     {
      "title": "Iowa-Notre Dame Cotton Bowl revives a history of Kinnick, Rockne and the \u2018Fainting Irish\u2019",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUTFHZHMyQUZtM2Fwb2I4RU1mU0lZR0ZGa0gydk9UYjQyTTFrN2trUWtEWmNRU0VtYXc0N1EtNTNUQzZ5SDJQZmxHMW9rOU14dVAyMUhsM2pBWUNfTUp1dXZSRzZmV1BHaVpYWTZMbnBUc0E0TFBySF9OZjhsWlVjbVVqVWd4NE5oMTM0T3VyQjJzWjFrU0ZvdHFDNGtYcmdyQWR1Sm1SaXdoZVVOMmZQQ0R3?oc=5",
@@ -179,12 +185,6 @@
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdnRsemluZXdvd21XV1BZX3ZwaHY1eTNlc0c2cEZ0M1dJX1RtLVlXazFoVk5QSGxfZGo1ek1KOGFEWDZOUF9SOFhZYnJkY2JfRVlSSXFvNGF5cjVKUGdTdUxxcjdrVTBiQjlzZHI3Vk1QNS05b1JaYUZZUVRJV184S0tEWjVNRHVDemI3NVFHVjdyN3ZRSEU5OE1n?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-27T10:45:55+00:00"
-    },
-    {
-     "title": "Iowa All-22 Previews: The Strengths of Notre Dame Star QB CJ Carr",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVHRTRzNrZ2xYa1FXekFVOFhjQ1N0dXdIaHk3UG1wVG55MkFKNE9qVFBSaFk2WXMwYUs2bUxQQ1JJQWpGQUQ4QVJsNENnQktsZzF6c1RqTXJyOTlzaVFVd2VxQmx2OUtRYzg2MGNQaV9iblo4dDg1YWZ5VmNZU2kyM3hEZFJyRUUxWTJrOUNmdmZfSmVVVklUV0x6aWgxamdDR2FwWUdHbl9kSzRCX3c5aUlTWXFMV0o0d2c2MTE3cmlYbnh0?oc=5",
-     "source": "247Sports",
-     "published": "2026-12-27T06:57:49+00:00"
     }
    ]
   },
@@ -288,6 +288,12 @@
    "label": "H-E-B",
    "items": [
     {
+     "title": "H-E-B\u2019s major Texas project is nearing its $4M debut",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HMXAyY2lLdHRqS3huTTNNcktJR0h5TGtRX3l4bnFNY3RMOU50QXFIVU44Zml3WEpVZUZhdkNlcmw1dWhHOUlmeU5oUVUzeV9tRng5aVNTamdHVFF0NFJ1YnhVNGdHRjFUY2dyenV4a1J5ZTVOUDlv?oc=5",
+     "source": "MySA",
+     "published": "2026-12-27T11:08:55+00:00"
+    },
+    {
      "title": "De'Aaron Fox and his foundation paid $35,000 in groceries for San Antonio shoppers at an H-E-B in 2026",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVhLTF9ZWmVzTl9GVjBhSjJSZm9QcW0zR1RqZ2MwS280TWRJcWN4SHhYRzBENnNwU0JCdDM0MV90WWFyQXZtTHdOWjJIMXZOem9QQ2hJZWJMNjJZNXpxbm9rZl9iWGk5UVRVZWxuZ293ZU1YY3BlS3VtV0ZxTkNkWW9PQkZPaG1kdXNz?oc=5",
      "source": "Yahoo Sports",
@@ -298,12 +304,6 @@
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVkpwLTZlRG9GUFlvTU82aFVTQXJpV0xNNWVUcjNYckZFdzB3clR6NEpXTnZBN0VOMzM1SDhOWnl0Ty1rYUZ2b0lILU1ieU1hRVkxUERpbUtxRXAwd0JQUnlLVHRCNEFSd2xhOVNqYWd4VmtfWE5pUFVpWDdIMlk0aFZnMjVqeE9xbWtmcVRaVzZvTFZEampNU3VGOEpxMTFmQ0E?oc=5",
      "source": "MySA",
      "published": "2026-12-26T12:08:36+00:00"
-    },
-    {
-     "title": "H-E-B is building a $45 million store in New Caney, with gas and a car wash, as Montgomery County keeps booming",
-     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNSkJFQm9uZDlEak04OFMtd2x6WHVfc1oyclJIcG1Dd3ZnZmNoQzFFaDU1ZDlGTzlnM2t2czdEeVlaVFg4NDl3S1k4S19LLUxwWEZPd2dvT2N0d1dFNkJVZnJoUFFUMHZPelNaQUxkLU5XTmswMDlrYVlkdVFvMGg3RjdKajdaU1lxQmJrT2M3LV9zSENOTVVWaWltelBqQXZVaE42eVN5bXJrMzNUY1lSUWxsMFdPdUhWakVfZXM3T1ZCVHVQM3dSc2pXU2dpZXJfZzk4dXg3UWpOODlDd3p5bWp6TXhtYXJPOFlaVGNxcGJ3RmJpUE9lbEppb1pJNVBaM2N0Ug?oc=5",
-     "source": "NewsBreak: Local News & Alerts",
-     "published": "2026-12-25T15:40:53+00:00"
     },
     {
      "title": "What stores are open on Christmas Day in San Antonio?",
@@ -622,6 +622,12 @@
    "label": "Golf",
    "items": [
     {
+     "title": "LIV Golf Is Over: The $5 Billion Collapse That Shook Golf",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNHZRUHdzM2tJSzhVUnJTcjFjbFFsNHFtaHI1MlJhTEN5YTFFUGJBVm9TeUlMdGhSQlNHWXBQTHZjLVp1VWxWVko1djc1UmVFZUZTcEFGM09rbTFiUUxWNS05cEtiQnZmU2sxRi1tckVkNHlSVHVjeEFOQndYczFXWW5Mb19tdw?oc=5",
+     "source": "NGSC Sports -",
+     "published": "2026-12-27T10:21:54+00:00"
+    },
+    {
      "title": "Bryson DeChambeau Joins DP World Tour After LIV Golf Collapse",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ0xUMFlVQzNNbWdZMHpFNHhPM1AzOVp3dGlNdEN3Rkhjdkxna2I5WHdSSlByT3hVdDlvRk5NQlV0dGFfam1sOHNfX18yZlh1RVNJVDhFdW92WmN0WjVsY0ZuS2xBNXZkRy1IeVVjYkJWRTE2NElfZTFuZEgtdmFyWVFkaTFXUlFIcW9hQjlR?oc=5",
      "source": "NGSC Sports -",
@@ -638,12 +644,6 @@
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU3E5OHV1WkxNZTh0cWZFT2NxeXFRdjRhRmVCUjBMZ0xNaUtDR2dYQkduM182bmxFQm1IUkRldmxYOUctcHc0LU9wSWZJN3FvUkhHanNMR1VuUG9yTUdpcW5DMWRYMmNjTmUzaEJqZUdvSWJNREtKaTMyZFMzaTU2T0wzUWc?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-27T05:54:00+00:00"
-    },
-    {
-     "title": "Tiger Woods Faces \u2018Abuse\u2019 From Champions Tour Peers",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaWxIekQ3blJFV1NaZ2YwTE5LOFJjWHh3RUJkaW9fYmlWNVRrZ1lEQ0pWaUU4M1VpRkJOMHUybkstOE9taXZpdm5QM1A4UWFqMmI4M1M5NU9oMm5HTFFzcjF2VjN3ZHBqVW94czJhbnFOQmx4alRFRTJmNGJmZUZRcmpNZERCOGlfeWlfTnRnRzE?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-27T04:37:00+00:00"
     }
    ]
   },
@@ -669,10 +669,10 @@
      "published": "2026-12-17T16:20:00+00:00"
     },
     {
-     "title": "Donald Trump\u2019s Coin Flip Backfires in Front of Golf Champion",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPR2pWcGxXNEFfdzFjdHFkY0Z4bnNnQU9oNG5pbHVYcXFhM0xLYnBqUDRMS0ZLUEEwODUxSGlkN3MyZTlkOW1sQnkyazUySjhkME5QMjBiNTJLVWo5ZUNRR1ZyTndxQmE5MmVMSkk5a1dIc1R4b05qU0c3NGgxY0hudkZCclo?oc=5",
+     "title": "Rory McIlroy hits ridiculous shot with putter from 150 yards at Golf Channel Games",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMkpxX3p2UF8tMU9RZlgzanNiMkZPODZrbE9USTNoMWJUNDVENzl2LW1fSkJtbmNuWlU2dnJIeDh5VUM1d2gtbXREYmtoakVud1pybDhPUDdoRjAyQ1M0Nk5LS0dpTTR6ZzV0Q1BXYVlDemZhUlh0T0NSd1N1YUVNWTVsWndyUQ?oc=5",
      "source": "AOL.co.uk",
-     "published": "2026-12-17T10:31:44+00:00"
+     "published": "2026-12-17T13:48:28+00:00"
     }
    ]
   }
@@ -774,9 +774,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 49861.79,
-   "change": 564.1454687500009,
-   "change_pct": 1.1443659714662158,
+   "price": 49801.93,
+   "change": 504.2854687500003,
+   "change_pct": 1.022940291661058,
    "currency": "USD",
    "spark": [
     46408.9492,
@@ -800,15 +800,15 @@
     49187.4961,
     49856.1289,
     49297.6445,
-    49861.7891
+    49801.9297
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1595.74,
-   "change": 17.65943359375001,
-   "change_pct": 1.1190451216293533,
+   "price": 1591.62,
+   "change": 13.53943359374989,
+   "change_pct": 0.8579684638397856,
    "currency": "USD",
    "spark": [
     1431.2723,
@@ -832,15 +832,15 @@
     1559.9957,
     1587.8247,
     1578.0806,
-    1595.74
+    1591.62
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.8079,
-   "change": 0.004050004863738965,
-   "change_pct": 0.5038259486525776,
+   "price": 0.8056,
+   "change": 0.0017500048637389964,
+   "change_pct": 0.21770291401722935,
    "currency": "USD",
    "spark": [
     0.7701,
@@ -864,15 +864,15 @@
     0.8122,
     0.8189,
     0.8038,
-    0.8079
+    0.8056
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 60.41,
-   "change": 0.48151412963866846,
-   "change_pct": 0.8034812204004134,
+   "price": 60.3,
+   "change": 0.37151412963866903,
+   "change_pct": 0.61992911091119,
    "currency": "USD",
    "spark": [
     61.2493,
@@ -896,7 +896,7 @@
     61.2576,
     61.3613,
     59.9285,
-    60.41
+    60.3
    ]
   }
  ]
