@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-27T21:06:18+00:00",
+ "generated": "2026-12-27T21:36:36+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-27T21:06:19+00:00",
+  "updated": "2026-12-27T21:36:36+00:00",
   "state": {
    "regular": 2.9162,
    "midgrade": 3.4182,
@@ -77,28 +77,34 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Balcones Heights police to keep working with ICE after city officials' review",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWDd4enNoeW1NZXZDSGJzUmVKRmRMMnBvTUJQdFloNkFUdnFPNFhoR3UzWWZGNk9RWmVGXzItcjAxcFQ3V3VkUWxnR2dFNFJzQ0tIaFV0Umo5SF8td01KUUpXTlA4dmlORTVtemNZRXRaSEY0NDFQOXlhQ2xJNW1qNm9BMmpyVFVEaEtVc3dMQmRnV2xPRFpSckpNaksxQzJRN0E?oc=5",
+     "source": "San Antonio Express-News",
+     "published": "2026-12-27T21:13:34+00:00"
+    },
+    {
+     "title": "Funeral services set for former Bexar County sheriff Amadeo Ortiz",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZTNzS1B5RVJ5eFBuV3dSaktpN2FmX2JxNk1RQ0YwVjJ0MFpUQVRyOHQxYjhfWi1KdFRXOGx2cTBJNHZLRC1QQ1BWX1FUMm50Vk02SFpDb2xGV2ZHMS1uUHVvcFllMWliTzlFYVlXdk5kblFYZHpKRVFnR25nQkhzMldWSGZxM2JQbWFtd0VaZlZJUjVSSHBkaTN4OTlwd19EY0IwdE1QNUd0OHBmMTZuRDZmR2VXTWhQeGtQTThBUGhoWGNwN1JfNWtMYXI1QXlBaU54cWV2eUxMZFNqTFdv?oc=5",
+     "source": "KABB",
+     "published": "2026-12-27T21:08:45+00:00"
+    },
+    {
      "title": "Amazon delivery truck erupts into flames next to gas pumps",
      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbHBILVM3RlJ1b25xTzlDOUFsZ1JQTW1YSVFSTXliMXhGaUNKYjV1UVlYc2haQUNzUFluMEtYNnZCQ2R2NkxxdWlzbmJ6djFNYWt0ZVhJVUlwZEozRzZuTzBnU1Mxck55OUZTd2NPUmlNbzNmTUNQN0ZXVl9iamxoSWVUZjBHRy1TSjZ2aXVVVEY3QU84cmMxZHRjMl9CSVhGQmJKUUs1dEVFRW9URkVQS3piNmxIcEtmdWh4bmhiRFd3bjBIUWllTVZTaUZYSGI4eFIyeHU2aUdSX2pYa1A2di12T243RE9lNTdDbnlOMVpEeDBZR2l5M0xtTnBPT2IwVGpTdHd0bnAzY0d0?oc=5",
      "source": "WOAI",
      "published": "2026-12-27T21:00:11+00:00"
-    },
-    {
-     "title": "Spurs Rule Out Victor Wembanyama Against Atlanta With Ankle Injury",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNTdqcVpYeFFVZGJadFFFQnRNXzU4bXRUR2V1UWNEakVTVjRHS0pyMGg0ck56ZkplRDhoaUVRREtuMnBUWkhHR19LWjEwNHdUZ2RqZ1NYUXlPYnNvY29EWE5RVnV4RFd3aUtidVRycEltcHRIVXBtZWJ6a1M1N2tLdnF1NldJcXRTdHBHeTRNMnk1YjJHeWlSdHNTclQzYzhBNXdUVmp1U0ZKanBuc2M4TVotUHVqd1UyYTh4U3pUQlNLc1lUakViLTY2eWZ2WGJEYzdTRTY0MFJJa2s?oc=5",
-     "source": "News Radio 1200 WOAI",
-     "published": "2026-12-27T20:50:00+00:00"
-    },
-    {
-     "title": "San Antonio Chinese buffet has staying power, but is it any good?",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOHJqd1VTb3A4RVZ4Rlh2OHRtaDRWYWNPN3dHc2hSTnE1WVRFdHMtWlFCSjFkZjMtbnBqbjFRdkZxWjVxTERxQTM3UzJQTjBhOUdkbmJuRmdkSTlGZ0xQMkNZT0VMMnV3RUhPT1NNNHplbVNxMzIwLUxjQ3NqMTkyU0ZyWmtWYUxyalJabzBObUhQY3c2bzVJ?oc=5",
-     "source": "MySA",
-     "published": "2026-12-27T20:46:51+00:00"
     }
    ]
   },
   {
    "label": "Bruins",
    "items": [
+    {
+     "title": "Public Skate: Bruins vs. Devils",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPekp2cXVZeTRYRTRYVU1yX3hld1hYNWVfSTd6azZPaGZDQWtZcFV5d2U5MTgwZ3k5RVJsb256aUJDYWdSb0VyT3N3eUFmaDNVaDA3RF9wMXRKSFU4UjV5OGtxR2Q1RC1EMzd4UElLbWZfLUJPT0ozWkplVW9WMGJSV09Valotc1U5eVE?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-27T21:00:00+00:00"
+    },
     {
      "title": "Public Skate: Bruins vs. Devils",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ25EU3lZY0ZqZWpybHNleDRaM1dvLWNYa19aM0xLTnJNNzRvUm9tUllOZXptNEJrSmJ5ZlBnUFo4ZkhMb3RWTGlUcWVrOXhWVGNMUktjQVFpSE5CdjdoYVVfVC1HMF9yNzJQVzhYOGZhRUUxMkR2dnZZNEozZ3BtR3pMRHdyckV3cDhQalBka0haTkFkcGJj?oc=5",
@@ -110,12 +116,6 @@
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa0kyVFEzVGlQaHpCSXh0WjNDb0oxOE9TWkFQQ3BCLVc2UjMtS3hUazRLTElIMlZmc1dQUUtQSHJEZThBR2pVYWVsaUVPQi1FakxRZEw5NUlyS3l3eWtHa3BLdjBVSVBUNlhCYlBvak8wVmdFSllEVE9rYUdyTHFmUV9SMnk5Nm8xUHo0SFhQcE9PUQ?oc=5",
      "source": "98.5 The Sports Hub",
      "published": "2026-12-27T20:41:21+00:00"
-    },
-    {
-     "title": "Chris Tanev Reacts to Return to Maple Leafs",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSG9ZUlQwRTM5OEl6N1FLY0tqRy1CdU56Zk5jSy1GeHN6SHNMMVhRcTBDeEVZR2hia2NBYnFaQTZtbElxMmR3TmkzZlNXdzh2QmF2aWxzUFVYYnU5b2VPa2tvZUhLMDZFeFVJTXZnSWM0UkY0M2RqUlVmQWpRelQyVlNiZzFXd2o0cUJQcg?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-27T20:10:39+00:00"
     }
    ]
   },
@@ -146,22 +146,22 @@
    "label": "Cowboys",
    "items": [
     {
-     "title": "Dallas Cowboys Making Coaching Change an \u2018Inevitability\u2019",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRnFGbDBPQjhGd0hHR2VScUFYTEJ3WFZPU3lqS3AxTDdsQWd4azlPc25FUHRjcmVJM3lfY0FhZGdPLTRjNzZQVkE3Z1dLZHFxMzdpeUwtaGtlZC1YQ2daNE1SbW5QaTB3ZUxnQzFCak9Xd0FBVnZwek94ekxrQ01jN2d3UjNXWTlK?oc=5",
-     "source": "Sportsnaut",
-     "published": "2026-12-27T21:04:36+00:00"
-    },
-    {
-     "title": "Dallas Cowboys Cheerleader Abby Summers Spends Christmas With NFC East Enemy",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbEZGYnMwSWJZc21ELU5EczQ0R0d5VmZKVHJxM2QyTDVqd2NuSGUtSlZya041Y2ExRnVkWnpKbHhtZXZoUmNEOWdXR04tX2Exc3ZuVXMybEhJMFZ0RENwbHVkVjRraU5zWmlXdnNhRkNNMzBkdURKbHBNdDkzTVZvRl9wZFV6UHRJLTZUdHBBUlVvaTVYMm1kVzA3Wk9zLTlH?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2026-12-27T20:51:20+00:00"
-    },
-    {
-     "title": "Cowboys\u2019 5 Interceptions Sit Below Franchise Low Of 6",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSHppZE5CdG13ZmRRZWRkR1JXbDF6TVVMVm5CUkFlMXFTY19YdXQxZjM4RHB6R18zMHk1VTdMdV9mRE5OWWtkNHZZd2dZeEFBZGlHRDZnM0gyUFpBMGFsY1RCTTQwV2t2Nkd2eDFJNGg1bHBxQkU5MUNGNFcydnQ2V1VMRnRwMDdtNkZEdnM5TXFzbm52b0VtOGNSTmprZw?oc=5",
+     "title": "McClay Shows How Hines-Allen Opens Room For Jordan Davis",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZmYtTF9rQzliWmFvZ1hCY093akFsR0g1dG5fMG9IUmhUQkZqT1poU1RYUGtuUjF2aUxCaHZSX0FwdTRTbHJFUDkxRkFCbm1ZMFN4WXlCMm1palQ4YjM1aHJMWFkzUW1SMXZLTFFGN0NXYjVyVE8xY0psWjd3emY1RHlOelRQZ19xU2c?oc=5",
      "source": "dallassportsjournal.com",
-     "published": "2026-12-27T20:47:20+00:00"
+     "published": "2026-12-27T21:28:13+00:00"
+    },
+    {
+     "title": "CeeDee Lamb Chases 3rd Straight 130-Yard Home Game",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdjVnYUNxcXhvU3l6czFwejBmd2dPMVRqS19Qek01dlBZZ3cyRE9tcWxPN3hiWUJzcG5EaFlPNUNPT0VMNWZteXUyMXljOWFubzF2Wml2WnVNVW90REMxTnRKWmJRUGJRWEVwamd4X25KQ1VqVV9HS2pYTUQwNGItNnlZXzU3b28t?oc=5",
+     "source": "dallassportsjournal.com",
+     "published": "2026-12-27T21:26:20+00:00"
+    },
+    {
+     "title": "Quinnen Williams Needs 1 Sack For 10 And 5-Game Home Streak",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUTR4TnlHTGsybzFEMTd2dWdreTlxT29rb2JLb2xIRS1UV2poSTNVeWt6bWNBMmR0T2Z4UmZFU05HaHVlM0RkMkJHZWlSRGNzTGx6dHdoS3FWZE1acVdfZU1VRFBmYm5pdmZKbGppcDRvdERGOFRRV3h3ZE9xX2JjUG1oOA?oc=5",
+     "source": "dallassportsjournal.com",
+     "published": "2026-12-27T21:24:28+00:00"
     }
    ]
   },
@@ -192,22 +192,22 @@
    "label": "Golf",
    "items": [
     {
-     "title": "Tiger Woods Dishes on Potential Return to PGA Tour After Back Injury Ahead of TGL Season",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZzRGSUlqcmNBVThnZllLRktEZmU4UVFVTlRBeXlXUV94UWEwMDVPck9uV2RiX0xmalQzTWlQWmJzMFBCUnYwV3o5MzhiSFl0VXB4dktIWnlxcWZuN2NWZ1BRYWdfLTctM1lNcVVHTVB0bHlRMTBpQmlWQm5MMTFfaWdVenpFLTlVZTdQM3VTNnpQWUR5aEgwX1ZlMTEtMzN5dTNucWJhWHpVMnJtZTFydkYyVFJVZGdLMlRnZkhablU2QQ?oc=5",
-     "source": "Bleacher Report",
-     "published": "2026-12-27T20:48:41+00:00"
+     "title": "Rory McIlroy, Brooks Koepka for PGA Tour upper-tier event in PB Gardens",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYkF2NmZYTy05dU1JLVBkR2FTNDNqZ3J6aUZHQnJoSDJXR0l1VDBHY1ZQaU5yVGg3UThMS0RQNzdLX183eXZnd2lZUXVGVUdKQ1JTNTVFWlNLemZvOHdoOXhJdXhrTEFMbVFKQXRCRmhGdnlZZ3JKLXRkMWV4Z3ZSRmlnVEk5T290OGJrVkUtSWtCaEdIUTQtZ2Jkckh2S3V6WmFueGFnNHZNanBlU05WT1pGbjVtOFRT?oc=5",
+     "source": "The Palm Beach Post",
+     "published": "2026-12-27T21:31:00+00:00"
     },
     {
-     "title": "Tiger Woods hopeful for busy PGA Tour, majors season as he returns for TGL opener: 'I would like to play more'",
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVnR1NzFrbFptZlpHTkg1RnRFMndNbkJWV255cjZ2MkZvbU5Na3dBTGVZWk9CdTdXNlJqckw0T3pzcldCdVExZWtGbjc2R1pscEtnbWZYVkpEczZ4RjVrMV9XZHl1U2NYcm5UUWN5ejYzSDFTYzVVNGMyQ045cU9DTlJ1REFoTEhEcGhtWHczVUxIZkljS2ZzdndZX0tWT0RIckE1SFRzQkFGa2xZZ19tVU8yWlptMGpQMXlyMUk3R2JsNmJ6bjdOUFdFeGpWYUhsVmFjVF9kUkRlS0NXcEx2VDBDQUVfUGdxa2I2bVlYZW93TTV2S1FLWGxYOGlLeDNhWV84?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-27T20:38:22+00:00"
+     "title": "Rory McIlroy claims \"inside knowledge\" over Brooks Koepka's TGL move after Boston defeat",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOHFSOWI5OXZzOFlkSXNFOUx4OUtBRHVnU3NrVkR1dkROU0RFQjcyMnIwYzctQjR0Q1I0QjBwb0NxbEJWYWJ4YmMxeXhsck03eXZwMmx4TFZYUGgzVzBLQXE3aVlHb3kybGMtRmZPRkIza0RTTjhyS3pPV21hOWpkQW1tak5LWFZaQ1FCLTBzMGRHT1NqT3NjSUNkb1dVSXFPelZDUXBwWWRkMEpZS0VDZHN2WEpzckNkYmswNmdpVnpoVDQ?oc=5",
+     "source": "Golfmagic",
+     "published": "2026-12-27T21:12:22+00:00"
     },
     {
-     "title": "Brooks Koepka stripes tee shot on sixth hole in TGL debut",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNXF4V0tleWtVQzlocDdJbnJVNXd1NXFuX2o2Mi1TeUx0OXFLZE55WVNXWkRpNHJsWDN5NDNaNGVsMlhrQThyajFXbWlTVWNYRWFqbzlPanlCX1Z4MjY0YThYOGhOc3Q5T2VEQ0N6elB5d19rSkFzTXBaMmc0UlhRd1NzT3Rfelk2dXk4Q2NDa2RpWnNfdVU5LUF2Um1pTldOWWdfRnJTSElNbjdaTXhnbkwyNA?oc=5",
-     "source": "PGA Tour",
-     "published": "2026-12-27T20:32:13+00:00"
+     "title": "Mount Kipipiri Golf Resort awarded the coveted PGA National Status",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUmJmUWhhRUlKam42Um02TmlvT3RzMnc5MzVaZmdYaS1BOVhIRUFoNHdVUXBFVVZZUG41UXJXRGhodzFPaFJuemtmcXQybzZaWjBBSUFaXzBDR3ppX0ExbGprSXZKeS1OR2oxVmUyVUt4eDdZTnVrNVViYW10QUVZTXo4NjZFQ1c5UlMwNHA3Q2RPT2owVzUyaVFDYkxIeldrcWFhUmJUaHpLR1hZNEJZOW4tMEpfakFiZGVDVVZxXzU1NWpiX2thVDljNA?oc=5",
+     "source": "The Standard",
+     "published": "2026-12-27T21:07:48+00:00"
     }
    ]
   }
@@ -244,12 +244,6 @@
      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQajJUd0xUOE01VUc2anpreTJRd2JDNkc1cDQzZTRXeTJUWi1XUWJXcThOLXlVY195RWJ3eEF6ZzYtWV9naHowZEw2c0ZadUpmVnhIRmdZVlltYVprSU9YZ2t0OE5MN1NzNG9IV29yWXdvZ19QVDdoWWcyX09IQ0UyTlZaSGNNcVNtQXJUR3ExUHJvZHRsQWdYejVYeE1vUXMzUGl4VlNuMkZzSldlajZWZVBONUllVk5sWFk4Sk42aW02MzctRll4TFNNX1VKYUJMYUE?oc=5",
      "source": "Action Figure Insider",
      "published": "2026-12-21T18:16:00+00:00"
-    },
-    {
-     "title": "Hasbro Star Wars December 2026 Fanstream Reveals & Preorders",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRS1zZ3hnV0p4U1ZWREJkVWdzRk5YaTFVVjhqUzl3LWpFX1NBcmJCaHIzSE10bVZKVmt3cEZTb3llVFNzd2E4T3RSWlk5bVJOT0JlZVNQMUpNWk1RMGhGcThPZTBWZ2VHSy13TGR4ei1WR1o3QU1zZ0x1aFF6enV3SW1fWDBFMm1s?oc=5",
-     "source": "Toy Habits",
-     "published": "2026-12-17T19:57:03+00:00"
     },
     {
      "title": "NECA Reveals Ultimate Buddy the Unicorn 7-Inch Action Figure From the Horror Movie \"Buddy\"",
@@ -315,7 +309,7 @@
      "title": "H-E-B is building a $45 million store in New Caney, with gas and a car wash, as Montgomery County keeps booming",
      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNSkJFQm9uZDlEak04OFMtd2x6WHVfc1oyclJIcG1Dd3ZnZmNoQzFFaDU1ZDlGTzlnM2t2czdEeVlaVFg4NDl3S1k4S19LLUxwWEZPd2dvT2N0d1dFNkJVZnJoUFFUMHZPelNaQUxkLU5XTmswMDlrYVlkdVFvMGg3RjdKajdaU1lxQmJrT2M3LV9zSENOTVVWaWltelBqQXZVaE42eVN5bXJrMzNUY1lSUWxsMFdPdUhWakVfZXM3T1ZCVHVQM3dSc2pXU2dpZXJfZzk4dXg3UWpOODlDd3p5bWp6TXhtYXJPOFlaVGNxcGJ3RmJpUE9lbEppb1pJNVBaM2N0Ug?oc=5",
      "source": "NewsBreak: Local News & Alerts",
-     "published": "2026-12-25T15:40:53+00:00"
+     "published": "2026-12-25T16:02:23+00:00"
     }
    ]
   }
@@ -774,9 +768,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 49750.03,
-   "change": 452.38546874999884,
-   "change_pct": 0.9176614279475963,
+   "price": 49557.37,
+   "change": 259.7254687500026,
+   "change_pct": 0.5268516806829614,
    "currency": "USD",
    "spark": [
     46408.9492,
@@ -800,15 +794,15 @@
     49187.4961,
     49856.1289,
     49297.6445,
-    49750.0312
+    49557.3711
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1589.32,
-   "change": 11.239433593749936,
-   "change_pct": 0.7122217859475583,
+   "price": 1584.3,
+   "change": 6.2194335937499545,
+   "change_pct": 0.3941138194175612,
    "currency": "USD",
    "spark": [
     1431.2723,
@@ -832,15 +826,15 @@
     1559.9957,
     1587.8247,
     1578.0806,
-    1589.3199
+    1584.3
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7991,
-   "change": -0.004749995136260954,
-   "change_pct": -0.5909056621261508,
+   "price": 0.7974,
+   "change": -0.006449995136260989,
+   "change_pct": -0.8023879051175024,
    "currency": "USD",
    "spark": [
     0.7701,
@@ -864,15 +858,15 @@
     0.8122,
     0.8189,
     0.8038,
-    0.7991
+    0.7974
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 60.4,
-   "change": 0.47151412963867045,
-   "change_pct": 0.7867946649923053,
+   "price": 60.22,
+   "change": 0.29151412963867074,
+   "change_pct": 0.4864366676463023,
    "currency": "USD",
    "spark": [
     61.2493,
@@ -896,7 +890,7 @@
     61.2576,
     61.3613,
     59.9285,
-    60.4
+    60.22
    ]
   }
  ]
