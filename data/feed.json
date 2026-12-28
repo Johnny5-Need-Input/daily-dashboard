@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-28T12:05:03+00:00",
+ "generated": "2026-12-28T12:57:41+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-28T12:05:03+00:00",
+  "updated": "2026-12-28T12:57:41+00:00",
   "state": {
    "regular": 2.9143,
    "midgrade": 3.4148,
@@ -81,15 +81,61 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "'Cuba libre': Cuban Americans celebrate US strike in Miami's Little Havana",
+     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNTEQ5eGZUVzZyYS1tdEo3Uk1TT2kxVll1R0VFSmtiVWF0Q3ZZVlpTb2ctX1VaWVhBNC0xNkRFSC1vUHZpbklIdkV0aHAyNlE1Y0t6cXM3WW03bVJ6Y1NoU3NKUW5QbkZ4UG5DSUFGakFsa2pqV0o2LXdoUV9QeTVUNFo3ZEpPQy1VYVVUZFVrRHVscDJoWW5aelE4WWdWekhqbU5XbHIyMGR5NkRrandZNDVhbnVFM0l4STM1VktnZVR2UGpVdjRmLUJueVl0eUF5T1IxNXRMTWd2dk5iYWlyQVpVZUJJeXFKa3JkNlJrd3BCWEEzZWd2c1E1aVNfeWhDT3REeVNsOXIxSUlUY0N6N3BaaDNNc1pFR0RmS2tn?oc=5",
+     "source": "KABB",
+     "published": "2026-12-28T12:46:35+00:00"
+    },
+    {
      "title": "KENS 5 News at 6 AM",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnE2RnVfaFdXYmZUY1BwNFFHVkRqZmFYak4tMURZNHY1d1NlNHphNFBfVXIyemJscUVsd1EtZThhdHZ1LVVpRFVmOHVlTVR3dmZkN1hUWGg1dXJIYWJqLVlZaDhXRnVoZmhaX1QxWlNQZ2tvYjgySTd5TnZUUVVJbGdwejZ6dUFROXJxbzZTWUJnUmF0MVBLek94NHYzSjB4LW54dFpzZUk?oc=5",
      "source": "kens5.com",
-     "published": "2026-12-28T12:01:04+00:00"
+     "published": "2026-12-28T12:40:43+00:00"
     },
     {
-     "title": "Thousands of Catholics to gather in San Antonio and Columbus, Ohio, for SEEK 2027",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWUEtQzJOOHRLQk5LbzZFV19ZY0stbjlUNXFlM2NZeVlXSTBDNjZRVVNjbDBwdnUwQmx0TE9oTHZDdVZobzl0MWlzc1dYcVZfT1F5RE5meUZjM3VqM0pKYmg0SEhibHMxUGwtMFJzZmNodVJZeDBtdmdWUEd6OEl1T01vUVJReWl1VV9QQjJVVS1STnpBX2hrYVV1c3NfRDB6a0dpUVZuQ3BSOGtEeU5nQUtScw?oc=5",
-     "source": "EWTN News",
+     "title": "The biggest shakeups that changed San Antonio TV news in 2026",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1Rhdlk4cHdnSUdFRUZJR2FDNl81YjZOTEcyeXJwTEphMlpsNjdqYVd5bGJnQlBUZXN4dDUxcjh2NEM2M2FsQkxxZkt2N3hXVVFzYllDU3BvamgyejJMUnFTSVZEbWhzN2ZrZDRBYmhSaEZIclpqWXlGYXVKT3QyejEwMEZSajA1d19wZ2I3SGM4bHhXT2F3?oc=5",
+     "source": "MySA",
+     "published": "2026-12-28T12:38:43+00:00"
+    }
+   ]
+  },
+  {
+   "label": "Bruins",
+   "items": [
+    {
+     "title": "3 Paths the Bruins Could Take at the Trade Deadline & Marco Sturm\u2019s Job With the Bruins Is Safe, For Now",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzcWQwQWVWek9WaWV3bkhyODdSRzBRbzh4SktTdjEybnRxMlVBMFk3TW5lUlFqVXhRT09OQl9PNDZuUDQ5M280S2dJUGpLZW9PdXVMZFRhSXJVWFV5ZE5aQlpMNUpYeldwa20wR0daMDNac0Fmb09WWHhhbUo?oc=5",
+     "source": "Substack",
+     "published": "2026-12-28T12:47:50+00:00"
+    },
+    {
+     "title": "Bruins\u2019 David Pastrnak Closing In On Former Captain After Ending Lengthy Drought",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdnk5cERwa1RFWURfYW1HeUhWUXFTbkRpMTlYOTRYUi1NTFdTSHYyaUx0SHlZS2o2NElTa2xwaElmZHpiR21RRDRiNmFicG1lRnU0V3dhSUUyMlZCd21RalR1dEVvNE95LWppSWVKNzcwMGRPVHRNeVl3MVBQang2ZTcxYWdPdVE5R196MzNRamhKQTQ?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-28T12:39:54+00:00"
+    },
+    {
+     "title": "Poitras, Khunsnutdinov lead the Bruins to a 4-1 victory over the Devils",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPejVHcVF4cXBhNTNUbTZqNUJQM2M4aERyaXZZelNhUVVUc3dUenE5b0tXREtPbzlPd29BUHRHZjc1Wkpnb3FfdFdGZm5kS0R2cDI2UWppdlgzd3Axam03QVJ1ZndKYU9VdEs4R0NJdDNkaVJCYVdvYVk3b3ljVnRkQW0wSmZvSE5icW9COUM3U0FzRTBrSGtMQVNHenY2RXpIY0gzMUdGemdiZXlONHgw?oc=5",
+     "source": "WJAR",
+     "published": "2026-12-28T12:23:23+00:00"
+    }
+   ]
+  },
+  {
+   "label": "Spurs",
+   "items": [
+    {
+     "title": "Mitch Johnson Hints At Rookie's Role With Spurs",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV3lmNDFFekxrRWtfMG91Mkx3REd4cFZwVWxfLV9lcGZzVEI3NUNKVTFjbW1IR2U1WTFiSHFLeEJablBJNFlhNG5HaHNSbXIwQUFKNERFYV9TMDJIQ2FVUlFGUVdwa2Z2cHpDaFg0dzViWnY3NWgtcllkNkV6NzZrUFlZb05BM3AtX1dteXlXU1hjMXZq?oc=5",
+     "source": "roundtable.io",
+     "published": "2026-12-28T12:51:15+00:00"
+    },
+    {
+     "title": "Open Thread: The Spurs had no consecutive home games in December",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV0J6c0ZKcDJjb1JDd3ExY0hJUS1XSEJpVHlNLUJJWE5Kc0gzVkRoZ25nRW16dEhYUXN0OG5aR0V3R2UwNll3Y2g2M3FYZnduNVVHZDFPOGt0djF2cGhacTVjZHZXSmdsX1BPNHZQSDc4RXRxeElGWXowUHlMZngwMjYtNWUyQllOcVZTcUNMTEVpcnM0U1BGQ0Q1cUNKVHFXWXdQUWRVb1hjeHRERGduRV9lZEpxVjlpMHQ0bzFJbGVoY3FiQ0E?oc=5",
+     "source": "Pounding The Rock",
      "published": "2026-12-28T12:00:00+00:00"
     },
     {
@@ -101,71 +147,25 @@
    ]
   },
   {
-   "label": "Bruins",
-   "items": [
-    {
-     "title": "Are the Bruins Back? Their Next 5 Games Could Provide the Answer",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLV8ybUlHeUl5c2NxblpRX3J0Y1cyQnFxcUVIMVBvRzFvWkpuT0taVGRmeVFRYUg3Y1k0V1R6dnMzTFhoYWtLdkUzeHBTdHZMWXh2U1J2c29oWG9RWEE0bkhiU3FjcENibmhZeXdXcU9VUkEydkJxanNWbGxQcWM1aW1Nb3lpdWZKV2NV?oc=5",
-     "source": "Heavy.com",
-     "published": "2026-12-28T11:26:11+00:00"
-    },
-    {
-     "title": "Three Stars of Game in Bruins Win Over Devils",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Nb3p6a0xueUFVMU9yOUxHU0dRWFdXM1FLajZxUnBhSWl0UUtTMWdaaUcyTUZOVmN3V1FBcFZ1S2EwMDdPdWp3cjBJc3NQQmliQWVob0l4NVdPbUwtQWxSX1V3SFE1RnpIWVBpRHNxSlUtTEpVNTBzSW1yMXJMZ2c?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2026-12-28T11:00:01+00:00"
-    },
-    {
-     "title": "James Hagens\u2019 ups and downs are \u2018absolutely normal\u2019 but still learning moments",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSWtsT3FUSFpMR1hMeG92NXhMR283aFEtVlBWN1c2X21sd3VNU1B3MkVudE1BMk84MHkwa09tWk1MM1p4M3BfU28ydkxUVENBZ3lEYnMzaUg5ZGVlSjJIXzdSTWt2d2h2NVFvVU5sdV9ad3c0NVB5a0lNRVhCOElobFFzc01UUElra05kUG1rX09vUW9HRWtxYjlVWQ?oc=5",
-     "source": "The New York Times",
-     "published": "2026-12-28T10:47:11+00:00"
-    }
-   ]
-  },
-  {
-   "label": "Spurs",
-   "items": [
-    {
-     "title": "Open Thread: The Spurs had no consecutive home games in December",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV0J6c0ZKcDJjb1JDd3ExY0hJUS1XSEJpVHlNLUJJWE5Kc0gzVkRoZ25nRW16dEhYUXN0OG5aR0V3R2UwNll3Y2g2M3FYZnduNVVHZDFPOGt0djF2cGhacTVjZHZXSmdsX1BPNHZQSDc4RXRxeElGWXowUHlMZngwMjYtNWUyQllOcVZTcUNMTEVpcnM0U1BGQ0Q1cUNKVHFXWXdQUWRVb1hjeHRERGduRV9lZEpxVjlpMHQ0bzFJbGVoY3FiQ0E?oc=5",
-     "source": "Pounding The Rock",
-     "published": "2026-12-28T12:00:00+00:00"
-    },
-    {
-     "title": "Highlights: San Antonio scorches the nets in blowout win over Atlanta",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZVFOaFlxSzJiYWl2S3c5ektHdkthQl9ubFRQSmdHNVVvR1plUDNFYy1QRHpnNUJmQmxFelc1OXdVelJ4aW1NOGwwdXNTZE1DWTFfdE9tWTRHSVF5bDd1eV9CbXNkZEozbERGdFdDSmRVUEhteUJ5ajVlQ210ektQZ3hPaUhSdXdKSG1sUmViMVRxTGp4LWhxYmhfbzNVb2FCME93ZWZlY0laTFZyWGhoVTNkbFNUMVA1LVVxUllMLUEwQQ?oc=5",
-     "source": "Pounding The Rock",
-     "published": "2026-12-28T11:00:00+00:00"
-    },
-    {
-     "title": "Shoppers at a San Antonio supermarket expected an ordinary grocery bill until Spurs guard De'Aaron Fox st",
-     "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPaVlZeDV1NWRiN09EMzdnZk54ci1abG55d283c2dNYlJ6Zmw1NkNmdm82Ri1TZ2tka1hmQTJnQy1janV1TkdQQWlZR3RlTlo0ZUF2REtub2NKTXVzVUtuVDlIMEpyR1BnTTJYU1dqbXFVSGQtcG5NUmVRYUVfYVlqb1NfejhvMlZBRXFMRFpsUkQxOTZQSmg4cm1LMTZiaUJMcU1oVjdCejNCWHNGRk5UVERiY0NuMkxQQXNod1IyWUZ0ZlE3ZXZiZFAyaVFoNEh1RmZiSTFwLVhKUUtXQWYyeEFHSWltR3E1R01SYmtkNzFRSW5SWFRMYmhKeTJXS25uNHNlVmdsTXk5aC1OUEFYZkM5bjJQVFdFNlRuOFdkXy05U2pOMF95TkROTUpmTmYyanMyQU1NX001WDBvYUNXTU9aZE53ODIwZ2FiYnZraEZQdW9EU185VUtqTTZpc2NTTjdsWVpOV0h4ZkVTWHA1WjNueDNxUTdMTTd1bUxZUUp3UW9lNmotSNIBjgNBVV95cUxObXQxWEo4enk0Z2dwUTM0VlJZS1F1c0d5SmhxQ3ZsUE42TzZqdG50MjdscHc5OWJoSXNpQS1jOTNuYXk3RXF6bVlWX1RaTDJWOWxRQU96dmVkMjF3a1JMZU96WXlkTzJBYlNZcklpMVZjNnhyZ3R2bm9uekE3bVpvVzBwajRGVzliOUdPcFVkdUdxbVJibEdSSk14Q0lodjJqdkJzeDVKVElxWmRIR05GWlFwSndEeF9ka3FobHROVkFWcC0ydDRTc0NrUE5QVk54MWJLSHdYUnoxM2JnOVVLdDZQUnZBM1BMUjVKR2NhblBPR3JDZXF0OGFYRlRmZFE4Slp6d2dRdE5IeFltYjVBZFpONFZMQlFtNkdTdi05VUZVUHY3SWFHYzR5XzNNTF9DUHY0LXN1UXpsajZIRlJGUklCNVU1bGpDQ1hvUm1MTE1kSDFwV1JscUlGaTl1UF9vbm43RWJ4TmduNmluU3NPZWxKajNaT0o4eC1ubWVFX2E2TXk4VzhBYlZyRlhHdw?oc=5",
-     "source": "The Times of India",
-     "published": "2026-12-28T09:30:00+00:00"
-    }
-   ]
-  },
-  {
    "label": "Cowboys",
    "items": [
     {
+     "title": "Shavon Revel Injury Update From Jerry Jones Confirms Worst-Case Scenario For Cowboys CB",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPODVpZW41dndpNzR1M0RlQkVfQzdqRkZUZ2Vxd0g2YzYtM29vdlZuWnAwX1dfbl9PbEtnUFZXYkRrOVpsdW9aRm5VN3BBbzVhcTcwMnFkYU5fNklsd2xfNk93ODBlcFpzdFY0dXdoUjU2ZU1kZXVIazRiVFBOY2ZtSl9fN1VRWTE4SXh1U2xGUEpwRkZuNlRBQlBxYjBTRk9QUVQzRGFRdGZiMUlhTXh2SVU5T3N0WjdqMzdqS1BB?oc=5",
+     "source": "Sports Illustrated",
+     "published": "2026-12-28T12:30:00+00:00"
+    },
+    {
+     "title": "Jerry Jones admits changes are coming for Cowboys but stops short of naming potential candidates",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQlQzZjlxanVRZkNGNEtkc28tWjhUQTg3NWlSdFE4bEVISnZRNU1oYk1ib3ZRak45VEVMRTdQSU5JUXYxTlV6RWU0RHVtNG5uYWhyazF1STMxM0JjYk5DWmtPWjZzV2RyTTdXdUdrcndMdzVFdlJmd292Y3MyUlhUU0oyd3hWYmpORTY3Q19MTWVJYXZxVFloUWYxT2xSd0pUd0J2bC1ZWHhDY04yTThvczlQZ2Zydl9PUlpTMy13?oc=5",
+     "source": "NFL.com",
+     "published": "2026-12-28T12:19:58+00:00"
+    },
+    {
      "title": "Cowboys news: Dallas makes it competitive before falling to the Jaguars",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQTI5Z3VPZFZpSFE3eGVKZ1pfVXJLM0dkbFM5V01kUGdKQk1aNGdYd1RhUEhmRDFQc1VPT0JTWTA2Q3ZVUi05Wk9vc20tQmx1dEEzU2M4RG42TWtTTWNjT1JJM3ZFRHYtMXpzbVVRUGFJcnRpa1hyczJENzR4RFRVUV9ROWo4ZzE1OW55LTFZSWVaZjA2bDc1dk5OTWFLbVM3cHEtVg?oc=5",
-     "source": "Blogging The Boys",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb2xxMWJJWFdQZ0xhRjFId2ZPcEVBeWx3M0hfMldHUkI5MVd6LXREaXRPVmNRVHdURGRXOEVxMDJhZ083OUZ6WE51c3BiWXFlXzl0bzJmUjdQSm1IclR3b2VMaV9jZDVWNDktTHZiNHBhQjNPVUkzMVE2TjZKZjhlZjNZOTZkb3hZc2pCdXJPdmdKU1dB?oc=5",
+     "source": "Yahoo Sports",
      "published": "2026-12-28T12:00:00+00:00"
-    },
-    {
-     "title": "Mike Tomlin reacts after Jason Garrett tells Cowboys to hire the ex-Steelers coach right in front of him",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQckszR0lGTWJWN1o0cDFXN3N5aG1WVkdsRFJFemZwdDlHaWpaNjZYRWcxUkhqNDVHd2o0aFp1cTg5MkNNaTlBTEc3WWxWRTZMWUdKaFBoUDZHRHJfQll2SXZtODBDYUZsOTJiMlNibW5RX3Q1bDQ3RkhmVnQzQW5MRkNxNmFDNGxfZnVnMW9mOVhwaWRvaWwtRU5OdDNUWDdOV1NmRVRJd1VkZjFtN3F2dkZLV1NxU0dMTWs2dEo5Nks1UnIxT3pxcnZFYlZiVWFXcG1oUFdGaUdTSkpVdDF4MGVJaTJ3QmpvbXJFb01IX184OGZD?oc=5",
-     "source": "Yardbarker",
-     "published": "2026-12-28T11:30:59+00:00"
-    },
-    {
-     "title": "\"I Would Not Think That\": Dallas Cowboys Owner Jerry Jones Rejects Dak Prescott Trade Talk",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWUQzV2QtM0dHUE9pMUpsMmwzZjh0TXV3c1pCM1JXOV9sUWRnSjZKUENnQTZmcTRnSk9WUDNia2dwdUhSZk9YZExGeEZzaHRMdUREaTlqS0d6djc3NGJJM0NQRXJmdVVYazRwbkFxN1dOLXZ4OS01VnpYT2hrbFdUTkJFVUZ0WU9lblViNE4yVlJLakN5aDVNMlpaM0hxZTFlbHJnNDRFeWE5MHQ3X3h5M05MUmNVeVpWeHlXRkU3MF9Hd1dLNWc?oc=5",
-     "source": "NDTV Sports",
-     "published": "2026-12-28T11:16:34+00:00"
     }
    ]
   },
@@ -173,22 +173,22 @@
    "label": "Notre Dame",
    "items": [
     {
-     "title": "The Iowa Football 2-4-7: Cotton Bowl Preview",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX1V3Z3ZXOElmRmpTZ3VmQ0hXLTc2VXcxb2YyckNEOThNcUJlalA0SnFjUWNpVkFZcFd1Q1BUWTFESWswNWozaXlKTWhneFI1d2hFMXA3RDZuYkp1WnEyQnV4aE5qOURXMFd3NG1RQnBlalpzRExXblhnMkwzNnJvYVJyT1J2NEFQWEhuemdNWWJIMHdzdGplbXhfZjctbnZpWms2ZXB3cWZGYllBS05IN2x1NXYxelhxS29MNzV2eXF3eVJGZmc?oc=5",
-     "source": "247Sports",
-     "published": "2026-12-28T11:48:52+00:00"
+     "title": "Iowa-Notre Dame Cotton Bowl Fun Facts -- Defensive dynamos, Joe Tess, and real Fighting Irish",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zT0hxSWp1ZzNMXzlISTc1RE0yWm1GQml4SWtxazRYbzBuNzVaQUxWRktvczFvZ2x5VUhMdVBtTVJ6OWVLQ0I4bzJWTnBCTmdsUWdnUnpSNnNpdW5vOGY4eVNNVjFmZnZ2cFhUbjkwRHNlYWt0WlFVbA?oc=5",
+     "source": "Mike Hlas | Substack",
+     "published": "2026-12-28T12:36:29+00:00"
     },
     {
-     "title": "Hawkeye History: Iowa Football and Notre Dame Set to Rekindle Ghosts of the Past",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVQ1a2lXSEhvblZyZTZySUpHSF9QR1VUUFZOY1hFVzlKSkVEdUhjaURfMW5ZQjlDc2haek1tTmtYMjA5eVZSUjI3WXIydFZvckdJaDFONFROMkRxdlBnVU9YSVEwZEFCQ19LWnpIVG5TRnZDcy1NQXViOWdCRDBFNzVaekxsZnZOY3poXy1iSDFqbGM?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2026-12-28T11:30:00+00:00"
+     "title": "Iowa All-22 Previews: Notre Dame's Star-Studded Defense",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRHgzeFZwQU9pVHZvVXpvd3JNbkM1LVlFRmJBazRVeE1CSjdXaklqLU50alM5b3lvNEF6V3A0VkREUW81TGlYYXliX3pIN3I2RTBLSnVrUXlNMzdtaEM5Q2xQMGJyZXdYWUNTQW1XWHZpWHVRdTBCRDFtemdnVTN2d21jSzlvS2tocnZwU3NVVE8xaGM3eDRvUmViSmFFRTZaV3NPXzJ6aHh2Z3N5UmlpaE5zYTBFS284U3JaVi10T2xHVzBKS2VFY3QzTF9tX1FIaW9MeHAxeFNWQzNpeEFkWHVhd2plbDZJWTlF?oc=5",
+     "source": "247Sports",
+     "published": "2026-12-28T12:33:52+00:00"
     },
     {
-     "title": "Ties That Bind: Why Joe Moore is Central to Iowa, Notre Dame",
-     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQRVRtX2xoRkFGVDhFVG8tOExDTXR4dE9tTUpnTTNvLWRxNm9jcVN3c25Wd1MybjJrWXdKbjZodHVTLVczU1AtYlpxeHRhUWZrYzdmazM3SF9JVkdGb0ZNYkVzc21vXzh1V0xJSmJFaFExS1Vuak95SWsyREFkaktkVmUwdmxsbUF6SXdlNG16VmxVaEtpc1FlQVVocnZvZ1lHYllTM1c4WF9HMG93QTBEbzE1dW4ySEpBZXBKd2Y2MEpyZndyMG80VlBKQldDTFlrcUtxZmoyMDhsLWlFNTlKaGR0TXdaYzVLVEI5R3QwQVpSQWxxcWF2b3NvZDB2SXowR1JvN05rVHZoQTBFbHAwclFLdHdOeDgxY3pBVQ?oc=5",
-     "source": "247Sports",
-     "published": "2026-12-28T11:18:01+00:00"
+     "title": "Iowa offensive coordinator knows Notre Dame poses \u2018huge challenge\u2019",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQWZEeUFsRVhEMF9jaWRTUFFhM0RSZTJkMmRsdUFGUDlHOE04M0lYNXJxQ1lEdmdwVXVKOUZSNXdseldlVjltWndzb21uSWNZVWJNMjc0eG9WSGRseWo1T09XZm8tcjI0Y1R3RlEwemtaXy1FZVFYUk5oRTc2YWpZbXNjVWlxTHljcTZRVUNrU1hMTjRSOS02bDgzX2ZBNWdXYVJrQTg0Zw?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-28T12:04:51+00:00"
     }
    ]
   },
@@ -196,22 +196,22 @@
    "label": "Golf",
    "items": [
     {
+     "title": "Indian sports wrap, December 28: Kapil Dev says Indian golfers should aim for European and US tour wins",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVnhuVEQtdTR1dW4tV0hSNFRfNzZTOENHamk2Qlk1cDR3eTNscTE5QXdHME1oVXFlZUNWSU52cWNibUp5cFk4d19ncDMtUWJJbENzQklUZXZsWHA1WU9aYWN0d3FYamRaT0Z3dTdRbWlHZHJkX3VzSDRoVzJxVWFtYUdTT1BXd19JTDlwaUZ6R3Y3SXRCNktfMlJqSkFReWtxbUxhV3hsZkktZUx3S0I0eTRBSnlXbFVfSlFyc3BTZVJGY21uYWNHMlowamptcFFQVlHSAdgBQVVfeXFMT0V0ckdWUkJJWENFTnBkT05sYjR4aTBDSzhMM1RmWFJqdjBYLWdwcG04NHMtRXZNa29CVVV6Q2llOHE2ZnZueEQwNnh1SnF5X1J3ZnFWb2oybDJwekREbHR0VkFsWVhySGFROEJMMHNkZVNrVXl6emRGOVFtT3lobURLVkVud1Q2UjMxRWlMcldZSlNhX1BCcUhMbGd5NDF6LUctb0ZRMFZDaGMtUWpIMGY4Mmx3OE9vdmlJeGNMZHI4ZkdrYUVacXNtSUNFYUNSb3FfSE5xbHRI?oc=5",
+     "source": "Sportstar",
+     "published": "2026-12-28T12:22:19+00:00"
+    },
+    {
      "title": "TGL golf 2027 schedule: Fixtures, results and how to watch, as Tiger Woods, Rory McIlroy and PGA Tour stars feature",
      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVmZGVnZZLTY3UllNc2VIV3NRalc5cUhZVmhneUdSbTVJa0xMeGNLLXNudEZUMzlPY19idWlCSVZGOU9icllkSWZNUW5pYjRVR0kzd29Zc3AwYzdmU3JkenJ3V0ZYcDZoUVNmX1F0VEpMbkdFNnJMbjZ2NU01VXRndVdsMUtESThPQm93ZkdoOWVQdmlNZVRpeE0xWEdVVDYxbmZNeXhRYTdyZzF6SW9oWHZqZVc4MThrNXh3UnRZNk16MDZfYlhzaW9nRWg1TVZTYWJ5Z19RMXJiaV9PT3QxalhKckVkaVV2c3lFQw?oc=5",
      "source": "Sky Sports",
      "published": "2026-12-28T11:30:38+00:00"
     },
     {
-     "title": "Rory McIlroy gives honest opinion on planned PGA Tour change that has angered golf fans",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSGxPU2hBRmxRa0VMclh4Q0dHcWZha0p1c21IRjkxYzZRR1M5TWhuWFlMNFRJMVhLMl9LRkJnLUdHekRaaDlsOXhJYVN3eGhPS181Y3Qtbk8xaC1DcjlZWVJoWjcyRFp4QzhyUDhjNVlsWjNPOTkwYVdLNkVOUDFYNHl1b2dHU2hpMi1BdGdTY3pVdkNWdnIyaHA0NFJlTjRmUy1pYVpoR2gxQUU5M2VfVHpVeXZVT25zYXh2NDJYMWNLNGdablE?oc=5",
-     "source": "The Golfing Gazette",
-     "published": "2026-12-28T11:00:00+00:00"
-    },
-    {
-     "title": "Tiger Woods has noticed one thing that has 'really changed' about PGA Tour players in the game today",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTkxtNGRMcDhOSnJzS0J6bm9mR1J0VlhYOFVlN2k1XzJ0eHJiOWRsTnJqelBQcWY1ZnpPa2Z4YnNIY25tYVBQRklreGkwa1dDRlU0N0lGeXMybklkT2QxbGstWGF4MEpkdmtvQnFlaWYxSUZYUmpacXVkcElGQWhaVW9zSnl0TTFfMUpXQVJtbUxjamVhUXBjZVpCYlhsZnBrQ3IxR1YxVU5zOVJDNS1hVWJfNnJDQUJBQzVRbw?oc=5",
-     "source": "HITC",
-     "published": "2026-12-28T10:00:00+00:00"
+     "title": "TGL Match 1 recap: Jackson Koivun shines as Motor City Golf Club dominates Rory McIlroy, Boston Common Golf in Season 3 opener",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPX25iU0dnVnU1OUd1aElmS2dod2l1bWJhMlI3cDAwOHJnREtpVU96M0xacGZYdUVOeVo2aGx0WHA1elhnckdHeDgyVEtPdk1pZnlvdWlyLXFJRG85SUl5STFkV2ZIai0wX0NqS19EbElNUGp3YzB5dWZjTzhydGgxVmotc1FrU3lKbjNQWEpCVjBTaXFuZm40NUd2VzFJYmhkQ0phcFdGSHFXcDBLeTZ6b2ZKbnM5N2d0ZTNXMlE5THZVZzE5TDhpYmVvcGFRYk1Id0lVT0hpaFFYZW9IcTZ5R2dBdHpkX3N6YjRTQ3FtMG9odkdON25iVnpR?oc=5",
+     "source": "PGA Tour",
+     "published": "2026-12-28T11:06:38+00:00"
     }
    ]
   }
@@ -620,28 +620,28 @@
    "label": "Golf",
    "items": [
     {
+     "title": "Paying tribute to those golf lost in 2026",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWDE3THJzNTZaak9CajYwY3UxaVBqelYzMUhYem9GQzBsLUVZWG9RWnVhNnRfU1FDYllRNml5a1J1aFFLSWdRc0hrRnFwUXFXRW85MnUyTlhCU1JXTTV6MjBPSzhhN1lnZEd3QU56N0RRZy1jLV85U2lsTlFyMG9JT0xjcjcwUHNJWGVicw?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-28T12:21:00+00:00"
+    },
+    {
      "title": "TGL golf 2027 schedule: Fixtures, results and how to watch, as Tiger Woods, Rory McIlroy and PGA Tour stars feature",
      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVmZGVnZZLTY3UllNc2VIV3NRalc5cUhZVmhneUdSbTVJa0xMeGNLLXNudEZUMzlPY19idWlCSVZGOU9icllkSWZNUW5pYjRVR0kzd29Zc3AwYzdmU3JkenJ3V0ZYcDZoUVNmX1F0VEpMbkdFNnJMbjZ2NU01VXRndVdsMUtESThPQm93ZkdoOWVQdmlNZVRpeE0xWEdVVDYxbmZNeXhRYTdyZzF6SW9oWHZqZVc4MThrNXh3UnRZNk16MDZfYlhzaW9nRWg1TVZTYWJ5Z19RMXJiaV9PT3QxalhKckVkaVV2c3lFQw?oc=5",
      "source": "Sky Sports",
      "published": "2026-12-28T11:30:38+00:00"
     },
     {
+     "title": "TGL Match 1 recap: Jackson Koivun shines as Motor City Golf Club dominates Rory McIlroy, Boston Common Golf in Season 3 opener",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPX25iU0dnVnU1OUd1aElmS2dod2l1bWJhMlI3cDAwOHJnREtpVU96M0xacGZYdUVOeVo2aGx0WHA1elhnckdHeDgyVEtPdk1pZnlvdWlyLXFJRG85SUl5STFkV2ZIai0wX0NqS19EbElNUGp3YzB5dWZjTzhydGgxVmotc1FrU3lKbjNQWEpCVjBTaXFuZm40NUd2VzFJYmhkQ0phcFdGSHFXcDBLeTZ6b2ZKbnM5N2d0ZTNXMlE5THZVZzE5TDhpYmVvcGFRYk1Id0lVT0hpaFFYZW9IcTZ5R2dBdHpkX3N6YjRTQ3FtMG9odkdON25iVnpR?oc=5",
+     "source": "PGA Tour",
+     "published": "2026-12-28T11:06:38+00:00"
+    },
+    {
      "title": "Rory McIlroy gives honest opinion on planned PGA Tour change that has angered golf fans",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSGxPU2hBRmxRa0VMclh4Q0dHcWZha0p1c21IRjkxYzZRR1M5TWhuWFlMNFRJMVhLMl9LRkJnLUdHekRaaDlsOXhJYVN3eGhPS181Y3Qtbk8xaC1DcjlZWVJoWjcyRFp4QzhyUDhjNVlsWjNPOTkwYVdLNkVOUDFYNHl1b2dHU2hpMi1BdGdTY3pVdkNWdnIyaHA0NFJlTjRmUy1pYVpoR2gxQUU5M2VfVHpVeXZVT25zYXh2NDJYMWNLNGdablE?oc=5",
      "source": "The Golfing Gazette",
      "published": "2026-12-28T11:00:00+00:00"
-    },
-    {
-     "title": "TGL Match 1 recap: Jackson Koivun shines as Motor City Golf Club dominates Rory McIlroy, Boston Common Golf in Season 3 opener",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPX25iU0dnVnU1OUd1aElmS2dod2l1bWJhMlI3cDAwOHJnREtpVU96M0xacGZYdUVOeVo2aGx0WHA1elhnckdHeDgyVEtPdk1pZnlvdWlyLXFJRG85SUl5STFkV2ZIai0wX0NqS19EbElNUGp3YzB5dWZjTzhydGgxVmotc1FrU3lKbjNQWEpCVjBTaXFuZm40NUd2VzFJYmhkQ0phcFdGSHFXcDBLeTZ6b2ZKbnM5N2d0ZTNXMlE5THZVZzE5TDhpYmVvcGFRYk1Id0lVT0hpaFFYZW9IcTZ5R2dBdHpkX3N6YjRTQ3FtMG9odkdON25iVnpR?oc=5",
-     "source": "PGA Tour",
-     "published": "2026-12-28T09:54:00+00:00"
-    },
-    {
-     "title": "Tiger Woods Sets Sights on 2027 Major Return After PGA Tour Exemption",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVlhkV2MxMXc5RTZHVkduaFJabGhEbmtzWUYxMjB6NnU1cU1LbFpYeFR1RjdSLVdieC1pVEZrNlhKQnZXOGxPaHMwQ29IX0NDOUNOWGNuUzBBcWltVzNqbE5SeXkzbWVvMzkxUmdaWHpRZktMSGtrNGRxb3lfNWlYaWowaHk1ZEtmc1NzY1c4OWR2cEtUOTVF?oc=5",
-     "source": "gadget.qoo10.co.id",
-     "published": "2026-12-28T09:07:48+00:00"
     }
    ]
   },
@@ -661,16 +661,16 @@
      "published": "2026-12-17T17:23:14+00:00"
     },
     {
-     "title": "Rory McIlroy's driving display brutally laughed at by Scottie Scheffler",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSF9VbzNhQ2VfeUV4T3NVdG85eXh5bndPRGJPeHNEbnVaVTBrS3N4akJJX1JvUjdHanBXZjJGSG9mclFnWlBzTzVqSm82bjNYZDlxeWNTZVZGRUNxSWQ2VWFXSXJZSy1RU252ek00TGRmOVBFSXF4NEFsQVowS3Z5Ry0yMUJlMXA0dkpwcdIBkgFBVV95cUxPSlRseXoyRVFtM1dTeGg2ekhHektFQkIwTnhOdElaWHpGLTVnWjRQaV9RWHVDMThmSWtaU0FSTjA2SklWdnZkNGFGWkdmZDVsR1RwRDNyWm95QzIxZzBGSVFaeGRMV1NCd25iT21aYWNJZlZWSV9xcXRLYzJFWGtSQ0lYV1NpdjB3RXRPRWJsREM3UQ?oc=5",
-     "source": "Irish Star",
-     "published": "2026-12-17T16:20:00+00:00"
-    },
-    {
      "title": "Rory McIlroy hits ridiculous shot with putter from 150 yards at Golf Channel Games",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMkpxX3p2UF8tMU9RZlgzanNiMkZPODZrbE9USTNoMWJUNDVENzl2LW1fSkJtbmNuWlU2dnJIeDh5VUM1d2gtbXREYmtoakVud1pybDhPUDdoRjAyQ1M0Nk5LS0dpTTR6ZzV0Q1BXYVlDemZhUlh0T0NSd1N1YUVNWTVsWndyUQ?oc=5",
      "source": "AOL.co.uk",
      "published": "2026-12-17T13:48:28+00:00"
+    },
+    {
+     "title": "Rory McIlroy almost made incredible hole-in-one with putter",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmg4WWNNSUs0VDNiZHE2TXFKZVBad2hMMGVfY25lUXBRaG1nODhwOGM3S0FqQWRHVWtDWUQ0eUJPX3d6LVlzVTFPektUcHo1MFpyS2EwVXNlbnVhNTJwdV93ZjM4aU8yNHQ3cXQ5Q3hMYzN5a1NTNzdHekN0MDR5VGxpaS1DVHYxY1lGV1NObUdWYTg?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-17T08:00:00+00:00"
     }
    ]
   }
@@ -772,9 +772,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 48081.68,
-   "change": -1155.3082812499997,
-   "change_pct": -2.3464235355962137,
+   "price": 48269.83,
+   "change": -967.1582812499983,
+   "change_pct": -1.9642921206419588,
    "currency": "USD",
    "spark": [
     47403.4336,
@@ -798,15 +798,15 @@
     49856.1289,
     49297.6445,
     49236.9883,
-    48081.6797
+    48269.8281
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1527.89,
-   "change": -49.6626123046874,
-   "change_pct": -3.1480796213911373,
+   "price": 1533.98,
+   "change": -43.57261230468748,
+   "change_pct": -2.762038613788679,
    "currency": "USD",
    "spark": [
     1442.1001,
@@ -830,15 +830,15 @@
     1587.8247,
     1578.0806,
     1577.5526,
-    1527.89
+    1533.98
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7642,
-   "change": -0.025060029792785654,
-   "change_pct": -3.1751297223761576,
+   "price": 0.7652,
+   "change": -0.024060029792785653,
+   "change_pct": -3.048428766765553,
    "currency": "USD",
    "spark": [
     0.7879,
@@ -862,15 +862,15 @@
     0.8189,
     0.8038,
     0.7893,
-    0.7642
+    0.7652
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 58.49,
-   "change": -1.2568147277832011,
-   "change_pct": -2.103567752539555,
+   "price": 58.77,
+   "change": -0.9768147277832,
+   "change_pct": -1.6349235222559335,
    "currency": "USD",
    "spark": [
     59.2481,
@@ -894,7 +894,7 @@
     61.3613,
     59.9285,
     59.7468,
-    58.49
+    58.77
    ]
   }
  ]
