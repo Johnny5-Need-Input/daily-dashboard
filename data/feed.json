@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-28T05:45:30+00:00",
+ "generated": "2026-12-28T06:41:52+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-28T05:45:30+00:00",
+  "updated": "2026-12-28T06:41:52+00:00",
   "state": {
    "regular": 2.9162,
    "midgrade": 3.4182,
@@ -19,9 +19,9 @@
    "week_ago_regular": 2.8815
   },
   "history": {
-   "days": 11,
-   "avg_30": 2.947,
-   "avg_7": 2.964,
+   "days": 12,
+   "avg_30": 2.946,
+   "avg_7": 2.965,
    "min": 2.881,
    "max": 3.01,
    "series": [
@@ -68,6 +68,10 @@
     {
      "d": "2026-12-27",
      "v": 2.926
+    },
+    {
+     "d": "2026-12-28",
+     "v": 2.926
     }
    ]
   }
@@ -100,28 +104,34 @@
    "label": "Bruins",
    "items": [
     {
+     "title": "DiPietro, Bruins hand Devils 4th straight loss",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWHdmVkY5MnlodG00czBNZjlVbVE4VkxSUDFLaGN4a19VR0I5M0ttVnB6cWNVYnRXRFR4YVk3NS1GNnh0R1ptQnhDVDVfSUYwVlRYWEtSalRKT3RpLWt2OFRLQV9OcVZPSWRUUHNoVWlXT3pSdFc4WmgyakRhcEdCNTNtUjZhWk5aaTdkTg?oc=5",
+     "source": "NHL.com",
+     "published": "2026-12-28T06:23:53+00:00"
+    },
+    {
+     "title": "Bruins Postgame: Signs of Life After the Holiday Break",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN2JGamRRRkdORmVjU0M5VkJSdDZJcG9INFlPRlRWZEo3NFh2RDRYeUNIVi1iY09CbnQyLWdtam1xbEdFMmtPTm82U2VUR3RRNUxjN3NOTVRnUUZRbFJCMktpaVQ2YkMyUTN0b3dHRlBKZWZ6V3NNX3Y4MlEtamg2S0JXTW1iSXF0ZENlR0J2R3pYT2tMUEdGX0lWM24?oc=5",
+     "source": "Boston Hockey Now",
+     "published": "2026-12-28T06:20:27+00:00"
+    },
+    {
      "title": "Michael DiPietro Delivers Unexpected Masterclass As Boston Bruins Silence New Jersey Devils On Home Ice",
      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZlFLOHJ5cTMxdXI1WGJhY3BycTJHakJmRXk0c25UU0pNLWZFbE5YNVA2X09tMWdXcGlMVDFBWG54WUZBbGpzSDVEd2lFU1ZxcllXZWVucjd4LVpYVHROaUFfZ2RpWFNjWUU4NEpEeVV4cWF4OWNUWWZ4OXhYcEFLVWpCaVliVXVsUVlwZWJKaUZhNW9BcG11RkRXem9rYUIwZFlVbXNUZENtemZETEd3UnpXcE5LWmJpWmZNOW1fUF9NSkpfNkMzNTRzZXE2OWtyOWh4VnZnVWtMQjA?oc=5",
      "source": "NDTV Sports",
      "published": "2026-12-28T05:27:06+00:00"
-    },
-    {
-     "title": "It might be Mikey DiPietro\u2019s net for the time being for rejuvenated Bruins",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ2tSVHl5VEw2VWJibFdKak9WTG1uaXFGWGxsdXFGNG13Ul81TDJ3SVZiVEhQQjBOM1BIbC00MnRRV1hTMWFUTDlQMjNlSzZvYlBhVUpta1N2b2pPcUR3T0c2S1BhLTd5NjA0SWJ2RHJPUnR2RE9XSllHUmVTdVFQLXZaalQ0UFU4a2ZUcURPMHduUnBfeVROVV9JaE5HM2pjdFpTbmtkWVY4b0N1WnFFWFFja0tCNkdWSElnQXQtRlI?oc=5",
-     "source": "Boston.com",
-     "published": "2026-12-28T04:39:18+00:00"
-    },
-    {
-     "title": "Bruins Beat Devils 4-1 Backstopped by DiPietro | Boston Bruins",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdVk1TkxyUkVSV2V5RVgxSE4xOGJTRlNzX0RGRGpubHQ1NmEyX0VwOXBkVEtuenN0UUE2NUo3RUZfdHJrMG9IdGNlcVJaZTExN3ladzZPMVd4cEhQbE50bFpEdl9zZVJLaFpUYUUtWTdYYWp2cW0zaEk2Vmdfbk1JVHJvUzQ?oc=5",
-     "source": "NHL.com",
-     "published": "2026-12-28T04:27:55+00:00"
     }
    ]
   },
   {
    "label": "Spurs",
    "items": [
+    {
+     "title": "\u201cMy Mom Loves It\u201d: Carter Bryant on the \u201cMijo\u201d Nickname and His Career Night",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iSFFZdDhjdGJqdTB1cnI4WVgtZG5fQjZ0UVlySmZBaFRMclAxTGxOekpRZm1JWmpCRDQ0c1h4aE04dXpvSFRMLXRUVXE2czVIcHJhWHhHRFJwSFRxRjQ3V3dSOGEzcldhTmo3UXFCZ3JNQQ?oc=5",
+     "source": "spurfect",
+     "published": "2026-12-28T06:05:41+00:00"
+    },
     {
      "title": "Grizzlies vs Spurs: Spencer\u2019s playmaking faces San Antonio\u2019s road strength",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLU0xV3lONWRDMHZTZUU5OFN4NElmeVRrWEYxdXpNVzFSQ0ZxUC1Qd202TjJkX3FYeXdpR0k3ZmV3Mkh5ZFNBdWZ0SHJLYmotdktVR19zNFMyVldlOWVxeC1IazkwX2JIdFRMbERPQm9lWDBzekltdzNoX052d0lMdFJWZmhQV2NJSFV3M094VV9FeXM?oc=5",
@@ -133,12 +143,6 @@
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ09TR0JyaEVsTlBWX0pIdHdFN0pjQWJUbllxYmYxOEJyc2FzcGZyVDNpMG5zVzA4dmFPZ3lsWFM2SXBORE5yamVMZ19CT2RMRWNOQUJLQUFlRmJ5SEdpdFU1dHZqekdIbjFjVWQ3Y2JrTzJSbXZ6dEVENlhycHNlUU5aRlNNc2Q3UDlIN3VWbC11UVdlWDdkUTVtM3ZUam1zbjctTTJVNWJ0S1FKUFRWUDZRT1lxRThZRzdpVDIwbjMxVnR1?oc=5",
      "source": "Pounding The Rock",
      "published": "2026-12-28T05:03:00+00:00"
-    },
-    {
-     "title": "Quin Snyder Explains How Kingston Flemings Built His Floater",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ2hWUW9neUVQOUQ2b3dFYWJBYUZCaFVKT3ZiZXNGaEdxNE1nVXUwOTR5TlR0Q3BBT3lGa3lqOVduckNnbjVqbjFBQWF2Y2YtT1JVVnExdXBOSThqa3NDWk1VYVlFV3RreHVVbkoxSW1XUWpmUUV2SmFfNjBMR1dNRGtxZFlhZldxTGFDS1ctVjVaMXdrQnc?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-28T04:41:00+00:00"
     }
    ]
   },
@@ -146,22 +150,22 @@
    "label": "Cowboys",
    "items": [
     {
-     "title": "\u2018Sign Him, Get It Done, Keep Him\u2019: Dak Prescott Urges Dallas Cowboys To Lock Up George Pickens Long Term",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeVk5cmtYWW9oU0I0X2d2NTF2WlJ1RlRGc0Y5NUhRRG12ZVlGTjVSWDd2QkF2aU5fYnpOMENaN0ttZTRTcjhPbUxlUDl3Rkd4TWZGcnN3YTIyOW9LeHU4VVp1a09Hd1pzUnR3bkIyaW1iNVl0S2RudkJkRDlaSFN2TGxCdXk2SERyaHl2aUVOTms?oc=5",
-     "source": "dallassportsjournal.com",
-     "published": "2026-12-28T05:40:06+00:00"
+     "title": "Jacksonville Jaguars vs. Dallas Cowboys Live Score and Stats - December 27, 2026 Gametracker",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9hRGpsY0ltVU9TQXkyXzdadWZXQ1g3RmZMcDBzWDl4bjNBaW1WZ1dMZi1RWGFpRmxnclVMckFpV1hQRDZnNjVmV1E0NGYyTGJoeTJiTW5mLVJmSk5uMHR6Ykl0R3RjRWtOenRZV0h4bV9XUWVHTnZSdg?oc=5",
+     "source": "CBS Sports",
+     "published": "2026-12-28T06:38:43+00:00"
     },
     {
-     "title": "Cowboys' near-miss against Jacksonville further illustrates ridiculousness of a lost season",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORFE2cTN4ejdkU3JxTFRNOG9ZaC1UTWk4UWVHMVpLVjFFVXAzNGpVYjl5WlVGRkNzSWE1cjRIb1JZRE5yM3FyNWxfWkl2QmNuWk50TV9FM1h6dGtfOFh2MkpzZGpDeTJMWkxCUWhrQklHcEUzR2Y3TEI1bWtROWhyU0dxajdKbzgzOVBZQWdtdWk5SlFQSVdIZVJYQkliSnRDelFGQ3Z2M2JGOTJJM3NGYXRB?oc=5",
-     "source": "Dallas News",
-     "published": "2026-12-28T05:39:45+00:00"
+     "title": "Jerry Jones, Dak Prescott reiterate desire to keep George Pickens with Cowboys long-term",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWHNxNTYwSVVwZHk3QkttdzlTaW45LWhEcDJ4NGo5dlhlZmZ2S0tCZUtESUpJTWJmMWxtaVNuOEpWOEtval9yekZjaTQ5ZGpNYUlnaG9yRkJNcVNvSmlEMU92eUxtVG1SeXJiVnctRS0wbnpnN290RlVPYlM4blF0Y1BwM1kyX1FPNEtRUDVWamRheThwdU5KNmtaYTROLWRITm9uUGNkdjFLbU0yU09GMXdfVGNsZlNXUnp2Zmlhbw?oc=5",
+     "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+     "published": "2026-12-28T06:35:11+00:00"
     },
     {
-     "title": "Jerry Jones Wants Cowboys\u2019 George Pickens Around Long Term",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQWtkc0JEMUtkNFZWTnlGYXFYaWtJVldXbWZxODlGQ2E5bTlMQkV0cHR2RF8yTHZpS09lZTVLMjlPZml1Q0pKdVVuTDVtX2QtN0NrbjRySHA1ZURZWjFDaElHcjhJUHd5RWFORk9rRUxBQVcwbE1RMnM2UDRvdHJCdUFXV3U2NVl4STVsU0RR?oc=5",
-     "source": "dallassportsjournal.com",
-     "published": "2026-12-28T05:32:29+00:00"
+     "title": "Caleb Downs, Joey Porter Jr. clear 'it's about pride' to finish 2026 season",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMzNPVFJuNnlneWhFQlV6MFBGMVY3R1MwT19HRk5RTzRjVkJrNmVrUnN5ZkhHQ1c1NWI5ZWJSb1RhRFZfaERVTk5wLXBRakN1Y25Zc0F0VXFIX1lVVmVfWDU5YXBsaDRwZjRkSlM2MnBwdGlUZEw2QVh1TkFUeGFMRDJ1Zi1sS1BMSk54NUhPUVRKVDExSWtDR0hWRnUxREI5WDhtVVBKTFAyZw?oc=5",
+     "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+     "published": "2026-12-28T06:30:39+00:00"
     }
    ]
   },
@@ -175,16 +179,16 @@
      "published": "2026-12-28T04:49:04+00:00"
     },
     {
+     "title": "Everything you need to know about Notre Dame\u2019s College Football Playoff Run",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNTljanNBSFFKeTNxRHRBdHJXdkV0NUJ4RXBUZGM3WjFseWlKc29UOERQS1dVMm9FbGNfbHNCdktTeG12aVl0d0VMbkJQODBZMmV0U1FvV25feTQtQnBkaE9ENkI3bmV0eW5BS3dISEN1b2M1Vk9yOUJXUDlnQndZdVZNblpReWt0bWdhZjhGdzY3SW5VRkJrNEI3VmZ2aGQzMTVfUUJFODh5WnZSRFJVYlQxdWlJMWJJQVZjOEkxelZVZUh2QkN5VTN3ck0?oc=5",
+     "source": "One Foot Down",
+     "published": "2026-12-28T04:39:52+00:00"
+    },
+    {
      "title": "Bird Watching: Iowa Hawkeyes News and Notes Ahead of Cotton Bowl Matchup with Notre Dame (December 23)",
      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNN3JMd0xiTmxHRmlKSWxyMXpiV2dOU0NRMUI4Rm1hYlB3R1V0clVDdHg2ckNCRk5raFNac282Z1I5Zmc5TmtpWW5YVFFXNjZ5dHRvNV9RaXBYZlQxUmVLZ2JTb1VzR3pXM3NPRE5vY2ZfSFhRRzJfNXFIRFdESnpzVkgxUHBYOS1Tc3JNNUFNcnYzU0JGNzBQQzNIdG1SSUhHYjdSY3pzX1FsTFQ3NW1CeWtTbko1OUEwNDBlOUd1OEhiQzJYUWh3b2ZrbG1yZmU2LXZVQ2dpTHhGX0FYZ0ZaVFpoU0w1YkVMLVpXRXRsOGkyVXFsQlJDU0xVZ2NvUEI4ME4xQWQzTVVhRzlSeUhRdFBxWFk2MFRpLUNQSkp1OW5RcnptYmxWUDdEOHFhbDJJSkRIMXhWVmpMWldJZWFZa2pqQXlaQQ?oc=5",
      "source": "247Sports",
      "published": "2026-12-28T04:04:23+00:00"
-    },
-    {
-     "title": "2026-27 College Football Playoff Stats Preview: Iowa vs. Notre Dame",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRFlwaWZKcnRVUFBHWldzczZxVDcxcGtISVljR2xKaWY3dmZMZ0ZCRUpCZkJLcjhtaDMzbkJHSFZLWE1mT0JJOVNWQThqZklsYmRJQXBQT0VVaWtFVTEzWGZ1Nm5VMlRWYmxRdGh6S1FKZEszOGhGM0N2cXFrcHB0d2NWR0h6RlJxRUlQOXNZdW5ndjBaOWw5cTdmVVV6WkltVFgwUlF5cEVhcF9ta3NoRmZ0NzIyNkNvYzFzVllJUGoxSXdkM3REOWpFT05IbVNHa0pEa1ZIQkVabjRrTHR3VFNESWZrSjE4d0xneGdYWDllMEpwdEVVcGlkaWw?oc=5",
-     "source": "One Foot Down",
-     "published": "2026-12-28T03:49:00+00:00"
     }
    ]
   },
@@ -192,22 +196,22 @@
    "label": "Golf",
    "items": [
     {
+     "title": "Tour Confidential: Tiger's intriguing 2027 announcement, golf resolutions",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUWZnS19hQnB0dkRKSEh0b2tFUXFvMkdyTXZaNGQ5ME13UTB5amRaQnJFX1huckxCajVpX0hfT01GRUU0N2VMd1N5Q2twLXhEVmE2UUVBSXYyNUV5aGQwQkVDTzkwWmpndnY0STBXUkNxQ1NJTnZMcXpBRFBOcVhHZ0Uyd2JmQlV3UTJxZFJ0cXBFODMwR3p4ZFB3?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-28T06:16:00+00:00"
+    },
+    {
+     "title": "PGA Tour Golf on Sky Sports Golf HD: full details and when it's on",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcUVvQ1pGZzJLT2RQejVlS3o1cDBUbjZaRmFYenF5UTZBYXpkZnhGU3d4UGtkYU5HdnAxaDFYZE15MENVZ25pMGl3WkhJenRmblV2cVdEMTFLcGlJbVZaTVJHZl9fRDFFV1gwVTZmdldNUTFsczAyclp4NjY4Z1p3aDVEQjVidC1DZDl2bk1B?oc=5",
+     "source": "TVGuide.co.uk",
+     "published": "2026-12-28T06:03:54+00:00"
+    },
+    {
      "title": "TGL golf 2027 schedule: Fixtures, results and how to watch, as Tiger Woods, Rory McIlroy and PGA Tour stars feature",
      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVmZGVnZZLTY3UllNc2VIV3NRalc5cUhZVmhneUdSbTVJa0xMeGNLLXNudEZUMzlPY19idWlCSVZGOU9icllkSWZNUW5pYjRVR0kzd29Zc3AwYzdmU3JkenJ3V0ZYcDZoUVNmX1F0VEpMbkdFNnJMbjZ2NU01VXRndVdsMUtESThPQm93ZkdoOWVQdmlNZVRpeE0xWEdVVDYxbmZNeXhRYTdyZzF6SW9oWHZqZVc4MThrNXh3UnRZNk16MDZfYlhzaW9nRWg1TVZTYWJ5Z19RMXJiaV9PT3QxalhKckVkaVV2c3lFQw?oc=5",
      "source": "Sky Sports",
      "published": "2026-12-28T05:30:38+00:00"
-    },
-    {
-     "title": "Tiger Woods converts eagle on par-5 ninth to pull Jupiter Links even with L.A. Golf Club",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWmsyNDN4cXI2aWFWa3E3TUxiYnY4bGdSVFc0NUV1RlJkVW9iVUJ1X1hBajk1dV82T2k1Vk5hd2ZRQWk1T0ZEbmlWYkRBWkRXNjlZTk40djhRclIyRkFWYzBfVzRhR3FWUGwyck1UeFBUV0c1Q1AxeVRRdWN4TVBEOXhBdVp4VHVWUlVTdlZTaGl0SDctRFJNc19ZQzJQcUJVY2JiRUxWQjhkNE1Pc0pZdlVJM1hYS0FlQ0sxYWpILTl5dWRjZWpSdV9wOVB4ZXN0cXpvWWI1OA?oc=5",
-     "source": "PGA Tour",
-     "published": "2026-12-28T04:04:07+00:00"
-    },
-    {
-     "title": "TGL Match 1 recap: Jackson Koivun shines as Motor City Golf Club dominates Rory McIlroy, Boston Common Golf in Season 3 opener",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPX25iU0dnVnU1OUd1aElmS2dod2l1bWJhMlI3cDAwOHJnREtpVU96M0xacGZYdUVOeVo2aGx0WHA1elhnckdHeDgyVEtPdk1pZnlvdWlyLXFJRG85SUl5STFkV2ZIai0wX0NqS19EbElNUGp3YzB5dWZjTzhydGgxVmotc1FrU3lKbjNQWEpCVjBTaXFuZm40NUd2VzFJYmhkQ0phcFdGSHFXcDBLeTZ6b2ZKbnM5N2d0ZTNXMlE5THZVZzE5TDhpYmVvcGFRYk1Id0lVT0hpaFFYZW9IcTZ5R2dBdHpkX3N6YjRTQ3FtMG9odkdON25iVnpR?oc=5",
-     "source": "PGA Tour",
-     "published": "2026-12-28T03:54:00+00:00"
     }
    ]
   }
@@ -263,16 +267,16 @@
      "published": "2026-12-28T03:30:00+00:00"
     },
     {
-     "title": "Local News & Breaking News - Find out what\u2019s happening in your neighborhood and across the country",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMRlFXWTRLSkw3T3lXU29aazVERXd1NV9UTFhVdXlDRmw3eWNKQjBFQUNweE9RQmxtUXV0VmhjY2RZS0wyamRpWlEyclQxTUhuMThDY3lodURTUklMbDBtRTE0RzVjZmxSZktjOFJpaw?oc=5",
-     "source": "NewsBreak: Local News & Alerts",
-     "published": "2026-12-27T18:37:36+00:00"
-    },
-    {
      "title": "5 Vintage Disney Toys From the '80s Worth a Small Fortune",
      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EVmItTzNiUWRXTElKZ0t0T2RaQzQ3ZTEzOWJFMVBJVFpoX3h1YUFWUzBaOGR6bjRGUEo3d280dWY2RVEwbkdtM0xJY3lSYkdfUTdjazNQVUJ0a0Z4alpORjduQjNVZlNKTzJObXF4MmhnRDhqQVBfSg?oc=5",
      "source": "AOL.com",
      "published": "2026-12-27T16:05:00+00:00"
+    },
+    {
+     "title": "Bloodborne will officially return to retail in May 2027 with a Hunter figma collectible figure for $80.",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdzVXQXRxMkdRM21sUTU5Ynd5QUwxN0Rwdkg1dU9CSTEwaDE2UnVDRkZYeF9pak5mMk02Nms4Qm9neFdrQmVhd2syM0pzTV84elEyR0JPem1hWl8wUlEtcGtQT3NMc1ZHT0FOY0xiYVBhUzN2NWxXQ1lWNVlOUWQ5TXA3UEVIZEF6dWlXUWxJb3RTeVh4NlJ0T1ZXODF6dFhZbmpDTDBJbDBWUXR6NlN6VEZTWFl6OC1ieXowUHNOT1pGYTRHeldpYXpTeGlUQUw0Wi01SUdHem0tNExHUVp5X2JUMGlEY3ptdW5LV2play02WTRUdDVv?oc=5",
+     "source": "GameGPU",
+     "published": "2026-12-27T13:01:56+00:00"
     }
    ]
   }
@@ -616,28 +620,28 @@
    "label": "Golf",
    "items": [
     {
+     "title": "PGA Tour Golf on Sky Sports Golf HD: full details and when it's on",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcUVvQ1pGZzJLT2RQejVlS3o1cDBUbjZaRmFYenF5UTZBYXpkZnhGU3d4UGtkYU5HdnAxaDFYZE15MENVZ25pMGl3WkhJenRmblV2cVdEMTFLcGlJbVZaTVJHZl9fRDFFV1gwVTZmdldNUTFsczAyclp4NjY4Z1p3aDVEQjVidC1DZDl2bk1B?oc=5",
+     "source": "TVGuide.co.uk",
+     "published": "2026-12-28T06:03:54+00:00"
+    },
+    {
      "title": "TGL golf 2027 schedule: Fixtures, results and how to watch, as Tiger Woods, Rory McIlroy and PGA Tour stars feature",
      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVmZGVnZZLTY3UllNc2VIV3NRalc5cUhZVmhneUdSbTVJa0xMeGNLLXNudEZUMzlPY19idWlCSVZGOU9icllkSWZNUW5pYjRVR0kzd29Zc3AwYzdmU3JkenJ3V0ZYcDZoUVNmX1F0VEpMbkdFNnJMbjZ2NU01VXRndVdsMUtESThPQm93ZkdoOWVQdmlNZVRpeE0xWEdVVDYxbmZNeXhRYTdyZzF6SW9oWHZqZVc4MThrNXh3UnRZNk16MDZfYlhzaW9nRWg1TVZTYWJ5Z19RMXJiaV9PT3QxalhKckVkaVV2c3lFQw?oc=5",
      "source": "Sky Sports",
      "published": "2026-12-28T05:30:38+00:00"
     },
     {
-     "title": "Tiger Woods converts eagle on par-5 ninth to pull Jupiter Links even with L.A. Golf Club",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWmsyNDN4cXI2aWFWa3E3TUxiYnY4bGdSVFc0NUV1RlJkVW9iVUJ1X1hBajk1dV82T2k1Vk5hd2ZRQWk1T0ZEbmlWYkRBWkRXNjlZTk40djhRclIyRkFWYzBfVzRhR3FWUGwyck1UeFBUV0c1Q1AxeVRRdWN4TVBEOXhBdVp4VHVWUlVTdlZTaGl0SDctRFJNc19ZQzJQcUJVY2JiRUxWQjhkNE1Pc0pZdlVJM1hYS0FlQ0sxYWpILTl5dWRjZWpSdV9wOVB4ZXN0cXpvWWI1OA?oc=5",
-     "source": "PGA Tour",
-     "published": "2026-12-28T04:04:07+00:00"
-    },
-    {
      "title": "TGL Match 1 recap: Jackson Koivun shines as Motor City Golf Club dominates Rory McIlroy, Boston Common Golf in Season 3 opener",
      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPX25iU0dnVnU1OUd1aElmS2dod2l1bWJhMlI3cDAwOHJnREtpVU96M0xacGZYdUVOeVo2aGx0WHA1elhnckdHeDgyVEtPdk1pZnlvdWlyLXFJRG85SUl5STFkV2ZIai0wX0NqS19EbElNUGp3YzB5dWZjTzhydGgxVmotc1FrU3lKbjNQWEpCVjBTaXFuZm40NUd2VzFJYmhkQ0phcFdGSHFXcDBLeTZ6b2ZKbnM5N2d0ZTNXMlE5THZVZzE5TDhpYmVvcGFRYk1Id0lVT0hpaFFYZW9IcTZ5R2dBdHpkX3N6YjRTQ3FtMG9odkdON25iVnpR?oc=5",
      "source": "PGA Tour",
-     "published": "2026-12-28T03:54:00+00:00"
+     "published": "2026-12-28T05:05:21+00:00"
     },
     {
-     "title": "TGL Match 2 recap: Los Angeles Golf Club survives tight finish for season-opening win over Tiger Woods, Jupiter Links Golf Club",
-     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSGtQbUtwVjA2X1FIMktvMVhGbTVheWFNdENwQlJ2dTB6REhMbG16NXF2MTNXYjlUZEFWQVhLZ1Q4NjRCOC1oZjVsSHVQX1JhaWRPSFM4dUFXdDJLYl9ndWRHdzFtZlUwYUFoUnMyTnVScU43V1dySFpUMVpKckNzNkhrX2VRazA5OFNhQVlVd3UzSXV5THU5UjJSaDI0UDhKZlQxRUxSZ1hxTGNIRzhCZTdJZWxYZGY3ZnNRSkRpQUEwRW9MZzZPSml5ZTQ1bHF3REdNdkpadGlZYnVaVFFFMm9EZnBTYlRzWlpadms3eEZUQm1CVjZR?oc=5",
+     "title": "TGL Match 2 highlights: L.A. Golf Club fends off Jupiter Links in Season 2 Finals rematch",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaVVLV01RY1lFRjNmdENfYURRUXVLWkllU3BvdUI2ZEluN0R3ZmZhd0JlSE5KQkNmSElXWThvdEhGbUJGdU9MR3laa1pPM2hTaE0ydmJnNElILWttTWVCT0NXUy1lcGs3b290OG4wSmpuOGpMdnU5YXNTa2Rta0NqY3dXT3VUVzh6bnlFTmlPcDF0WEtFX1drcW5UOXowbU1zV2xUMlNTTGt4VUY4dHcxUDJHZU5ia2JYRHhvZzJ2R1ZnMHhnMjNkSFlDdGZkT1JySC1HUDktRQ?oc=5",
      "source": "PGA Tour",
-     "published": "2026-12-28T03:10:49+00:00"
+     "published": "2026-12-28T05:03:06+00:00"
     }
    ]
   },
@@ -768,9 +772,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 48384.84,
-   "change": -912.8045312500035,
-   "change_pct": -1.8516189565028256,
+   "price": 48253.12,
+   "change": -1044.5245312499974,
+   "change_pct": -2.1188122499197064,
    "currency": "USD",
    "spark": [
     46408.9492,
@@ -794,15 +798,15 @@
     49187.4961,
     49856.1289,
     49297.6445,
-    48384.8398
+    48253.1211
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1556.43,
-   "change": -21.650566406249936,
-   "change_pct": -1.3719557079113263,
+   "price": 1551.3,
+   "change": -26.780566406250045,
+   "change_pct": -1.6970341677318295,
    "currency": "USD",
    "spark": [
     1431.2723,
@@ -826,15 +830,15 @@
     1559.9957,
     1587.8247,
     1578.0806,
-    1556.4301
+    1551.3
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.78,
-   "change": -0.02384999513626096,
-   "change_pct": -2.9669708627936404,
+   "price": 0.7777,
+   "change": -0.02614999513626104,
+   "change_pct": -3.2530938974290025,
    "currency": "USD",
    "spark": [
     0.7701,
@@ -858,15 +862,15 @@
     0.8122,
     0.8189,
     0.8038,
-    0.78
+    0.7777
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 59.18,
-   "change": -0.7484858703613284,
-   "change_pct": -1.2489650947972724,
+   "price": 58.98,
+   "change": -0.9484858703613313,
+   "change_pct": -1.5826962029595035,
    "currency": "USD",
    "spark": [
     61.2493,
@@ -890,7 +894,7 @@
     61.2576,
     61.3613,
     59.9285,
-    59.18
+    58.98
    ]
   }
  ]
