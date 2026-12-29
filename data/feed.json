@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-29T04:52:11+00:00",
+ "generated": "2026-12-29T06:13:14+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-29T04:52:11+00:00",
+  "updated": "2026-12-29T06:13:14+00:00",
   "state": {
    "regular": 2.9143,
    "midgrade": 3.4148,
@@ -19,9 +19,9 @@
    "week_ago_regular": 2.9173
   },
   "history": {
-   "days": 12,
-   "avg_30": 2.945,
-   "avg_7": 2.963,
+   "days": 13,
+   "avg_30": 2.942,
+   "avg_7": 2.953,
    "min": 2.881,
    "max": 3.01,
    "series": [
@@ -72,6 +72,10 @@
     {
      "d": "2026-12-28",
      "v": 2.915
+    },
+    {
+     "d": "2026-12-29",
+     "v": 2.915
     }
    ]
   }
@@ -81,22 +85,22 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Texas put more police in schools. What has that meant for children?",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZODNlQ0JKdDZYZmxRS1VxTXp2bU53bDRpMVlHY1duMGtEVUJkUlNseDREWG1xYUpzTHlDZGJ1TVczX1hSMFIwUDlsZnVzOHpMWXRCYUMycy1KazRwNmJiQkNFOG5rcVBBVHdtamU3eGRkeW8?oc=5",
+     "source": "San Antonio Express-News",
+     "published": "2026-12-29T05:03:17+00:00"
+    },
+    {
+     "title": "FOUND: 69-year-old Byron Tracy last seen Sunday",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX3dqcjdSRFl3Y081elphSGE4WnVrTEE3TXFRWXphenZ1UW9rbTVSLU80aU9WTVpUWEtJMEVsVzgyM1N6Vzc0bUtUc3prdUE1dzVKQWIwMVNvNExtb29IQTFFdDhlWmNueFJQYWNYelRCVV91NmI0djlKbmpsMEF2TjJSVElKckFJZWc0LUFHSUx4ZlIyX000?oc=5",
+     "source": "WOAI",
+     "published": "2026-12-29T04:58:51+00:00"
+    },
+    {
      "title": "Eventually warmer and well above average",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOek1vTFhXbEg4WmJqNFhBaHU5UFNmOXp5dXpxaHU4S1ZYeGw4QjBhUklKSUFEWDJKNXRxQnpTcHZjSU9DRXlOaGdURDRaaWNxMUszdDFaRjdSdFpsN0VDY2phaXFqWFBuYll2VHlvQjlnZk5Ld2xfZnZweV8zTHhPY1VpaE40MDhWa2lKN1YyT3Y?oc=5",
      "source": "KSAT",
      "published": "2026-12-29T04:39:10+00:00"
-    },
-    {
-     "title": "17 years later, family still seeks answers in baby Gabriel Johnson disappearance",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSGVGbWU2WkdwWUxHTDZrVU1tT0dfc2pIOFlsT0dnd0hzN3NtallkNHByUHg3d25Ta2h5QWQ0N1pLeFNyRFVFUEZaNkQ5VkhoSG5WOWJwUGZqbkJVOThkTElsVGRtYVJrbWowUkNaSEtuZjdjZW14RTYyZDJuN3NWaGNHbnV2OG9JSHhIbGVBLWtiZTNGc3dXYkdxOE9DN01heG9zMHdqOFVndFV3YWprV05MeTF5X2s?oc=5",
-     "source": "KABB",
-     "published": "2026-12-29T04:35:01+00:00"
-    },
-    {
-     "title": "Another chilly morning before San Antonio warms into 70s for New Year\u2019s | KENS 5 Weather Forecast",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOUDFhR1BUMHVSWk9oT25SNl80N2lvMldSeEsxNzB4SjFVd2xUTTNjbzFSZWFsRy12b0pMYW9USVJrckJ2VEl4WEVSdVVsZDVuVVo3dzk5VXV6aUYzVXdoMWFyYXdXSzBZcHh5SzBrR3dENmF5cnJhakZjcmlxRWQ0UTRuNU5YczVGNll1YlJadS1Ib1E3d3Z0Z2VEUHcxNUVGS1ZnVUNxRFJvRGJ2T040NEFLZ3piRzB4VWxhTU12RFVDNWJFSFdxbDZCSDRWVWs1UHdvcnF3MW9JT2k3U21ENC11QWlHMVU4X0dwVEgwYU9aa3hYZlJ0cVJRUUNValRO?oc=5",
-     "source": "kens5.com",
-     "published": "2026-12-29T04:34:55+00:00"
     }
    ]
   },
@@ -104,22 +108,22 @@
    "label": "Bruins",
    "items": [
     {
-     "title": "Devils Goalie Jake Allen Owns Up to Costly Mistake vs. Bruins",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWllMbjMzbkVzY3RGWHBLSGxMN1Jwdy0tOENSb2J3MFgyMmNsVGk2bHJPN2FHdDFnbTdsOTRqb2M5MGZ1emR1QlJETmdFRTAtRmlIR3NsVzJHckRKcFdaMXJFR2RCMVR4N3UtTXIzN3JWalZFRFMwbTJDWEpwaXo3QUpFVlFlbEN5dnc?oc=5",
+     "title": "Bruins Must Call Up Ty Gallagher To Fix Blueline Mess",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVDktRnFLWE5VWDMyQ3Z0RVNDZ0tTemxDN0tfVkUyanR4UWNseU84cU5qdG1RaEYtUngyZ2lZMEQ3ekxiY3ZnbTJUOXE3eHVnODhRcG1NbVVsdERyZTZCUGlZbVBvSXgtYXVpM05HOFNlRjR5NTRNdThpc1E5eUxNX0RrMWpNT3ZHekE?oc=5",
      "source": "Yahoo Sports",
-     "published": "2026-12-29T03:41:00+00:00"
+     "published": "2026-12-29T05:25:00+00:00"
     },
     {
-     "title": "NHL rumors: Insiders float 2 Eastern Conference teams as trade fits for Bruins\u2019 Pavel Zacha",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZ3hPTjZzYnpuQi1UUnlLSzlFOVV3MGtHVllyOGRKQUZmcjVleWZab0QyTFhDNm9LdTdNOXBRbHFRR3pJemotdkxVQkUyVGRkdnYyWjJZYzB4SVFGZnJjSm15ZC1WMWxUZVo4d2p6cHJVSldYUXRLU3JKR3dkZS13OEl4bFQyR09qOTVESEI2VFJFVXk4SGxua0ZwR1hPWW1KenhXWV9FYlAwQ2wxb3g4R0hIdUpWM0l6NjRZaVZOeXN3b0lCRldSZDg3N1Y?oc=5",
-     "source": "ClutchPoints",
-     "published": "2026-12-29T03:00:19+00:00"
+     "title": "DiPietro\u2019s Weekend Proves Bruins Finally Have Their Netminder",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSHpoRDQybnkwUmRadldSSk1ZaGMzdmRYTDRwX3lXV0NkWDlDMF9RNkR5VEt1SmxzbDB2YlF5TFNBYUVqMVhIQlAyOXZpUkt4ek5SZk1VOTRCYk1TYVlXZ01aVTBtUWVNN085UDgwR3hkc1R1UzdTamJpWlhhQTZVdzFwWGdwc1F6YW5BQXVQOEJhV0dCOXc?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-29T05:16:00+00:00"
     },
     {
-     "title": "Boston Bruins vs. Chicago Blackhawks",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tbmZHb3dTQXAyclgxWmlZSnJRM3VCUW5wNjU2TzA2WV8zMEw3UENMXzQ0dkhKUU1OZEZxN0pQeG1TUEp3Y2lZYS0zVHJjUWZVekJPQVI2aUdFb2VLWEI1dlBaMVd1ZVFzNXVrUQ?oc=5",
-     "source": "ESPN",
-     "published": "2026-12-29T02:24:04+00:00"
+     "title": "DiPietro\u2019s Hot Streak Forces Bruins To Pay Up Now",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWEdGR3l6T1lTOHMzLUFpclBqWjVaNzAzdXNQelpJWW5PbnVJdkx2MUR4dTJqWTV5UmM4YzhLNWluTVZrSk9VQnJYU3dNYTc0dS1zSEtjTGUyMWJ0NDhHenlDV1hmdnFkNUFHdmFNeUJPX2VBT21sTUtQMkRFTFBzekNGcHRRTWYyUGxET2Z0SQ?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-29T05:06:00+00:00"
     }
    ]
   },
@@ -127,22 +131,22 @@
    "label": "Spurs",
    "items": [
     {
+     "title": "Spurs Show Hawks They Can Win Big Without Wembanyama",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYWRaaVlnZGZRbjloczF3V3NnY3d1Mk90WHB1MlpxMDVZUlBFY3k1UVJ2VlQwV1B6RGI3MU9jeVR1YXdjUURRbGlOZi04S3pyODF2RURsZmk2b2dYaUVsdTRmaVM5RnZ4Nzd3d2l2NmdScTU4ZnVjN3hkN053Yk5uMGltSQ?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-29T05:29:00+00:00"
+    },
+    {
      "title": "Spurs vs Grizzlies Game Overview, Stats, Injuries, Records - NBA Game on December 29, 2026",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BTnlwdEFLR3VzSUo0RFNYMmJ6Sk1qMkZIc1dXOGstRFBSdmF4dHIyTlV1bi00VHBRZDhHRjRpeUNHS1c2T1NVUHY4ZDNmN0kxU21CQkwycVJPRHQzZy0wZk55TklMdUhfbWc?oc=5",
      "source": "Covers.com",
      "published": "2026-12-29T03:50:55+00:00"
     },
     {
-     "title": "Spurs Announce Victor Wembanyama's Injury Status for Grizzlies Game",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONTBCOXN5QzRJSTA5VmxoUmduRzg1VjlwVjc4YzVMRlVEd2syX0RwWm9GUFBvaDZLNWhoR1RzdGtMM2tucVA3RlJlcXJQaDN3WG1aYXgzUHdGZENYeXVLRXRkSlVNVHctOGw5YVZyM2dxcWJRY1dqZVpkbkVreW9CRmJqOFhhN0lIdXR3cWZlNHZXV2tTaHVCeg?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-29T02:37:09+00:00"
-    },
-    {
-     "title": "Nicolas Batum shares biggest problem for Victor Wembanyama, Spurs this season",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMnR5MjRWSF80ZmNTd2t4YXhqZmZma2cxXzdVQ1A1YWNVNGFtQkhsdXV1VjVOUld2MnhvNy1EcnJPY1RQVkNFUUlGMkFfelFHWi1COTNhLURWNi1FM2E5VFhxQVZUY1d5ZUJ3VFJseXN3aG5uMnE4QXJLWEhnQzNFUXc0dG9LS2Nqai1LV19MczN4UDJrNG9HU0FSSU9qRlBzdVJGaXY5eWdKOFE4V0EwNTBnNERpLWs?oc=5",
-     "source": "BasketNews.com",
-     "published": "2026-12-29T02:07:57+00:00"
+     "title": "Spurs\u2019 Victor Wembanyama remains questionable for Grizzlies clash after missing Hawks game",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT05EM0w2U1MwMWh6RjU0dWRGMllSVUVMNUpQRUlwR01KZEVDM2E3WlItR1MyWU10c195eWFKS1RTV2RQSEtXczZCelUzaWVJR0NpVVZtSWhSeWh4WDBEbHU3djVzSXNqNEEyUGxDTmc5S0Q0WlppX3k1c0tDNGxMbnBHTW40b05YMnlEbmdSYUdYbi12SE51YjRpc2ZjVGZMM1FYWldhMFlJZHV6MEx2bER0LUZ4ZG12MV80a2VFaUZwaTE3T0VtYmV5Tmp5Q3FGOEE?oc=5",
+     "source": "ClutchPoints",
+     "published": "2026-12-29T03:28:56+00:00"
     }
    ]
   },
@@ -150,22 +154,22 @@
    "label": "Cowboys",
    "items": [
     {
-     "title": "Troy Aikman Wants Cowboys Coach To Be Top Voice In Building",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQk1sS3FJd25FbE5TczZHd1VqU2pqRm5STkh5bjJ0VlBsQjBXTGpWNW5rS280SWVvSnRmQVp6UG16eW1tSlRMRWRQX3lUVkdtU3RFT0lyUHdJZklBUWZxb2xHMVNoTjZjbTJHalViTk83d0wwTUlKUl91WXJWQ3pYM1dqZzBhM01SZTlWZHVIaWhVb2hRRS1tWg?oc=5",
+     "title": "J.J. McCarthy Expects More Testing Tuesday On Right Thumb",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaXpXV0NkUTgzdmhFY3NjX0d2c05mN1owNmFLbHJzc1BGWHhfeFFZbXZ0d01XRkktWHFxSUlMS2VBdVdCeW5Nb2JSRGFReWN6dGVZUVB5RmRHY3gxNUU1SHFmemZLX2NiSUJUMVRVSGJWLU9jNEtGaC1vaGgyNlp4WjZTMXlidkk3R1Z0eXRCcGg4YzdfSTJlNmZsYw?oc=5",
      "source": "Dallas Hoops Journal",
-     "published": "2026-12-29T03:51:17+00:00"
+     "published": "2026-12-29T05:34:37+00:00"
     },
     {
-     "title": "Cowboys\u2019 Brian Schottenheimer Explains Late Timeout vs. Jaguars",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYWd4NEx2MXNtMVlnYW1kUG9tU0g2VmNuVXMzS2NRTnhCUXRzYkRYLTlQOWVYdkpwUGxFRWdyNXJCdmtXTVJSUE1Gd3BuUm9IUS1Cdk93R1BFVWpYeWZsUUNaSWNSN2lKU2kwTTEteHVIbUluMGxTb2xzY2pQbTNWbXpTcU1lVVF0OGZlOG9hamJvM2M?oc=5",
-     "source": "dallassportsjournal.com",
-     "published": "2026-12-29T03:49:15+00:00"
+     "title": "Jerry Jones Opens Door To College Coach For Dallas Cowboys",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY1lIUEZBZERnZkFqY0hDb2JVc19SUk9WRDl3aktJeXZQVEhWX1RxYW9UYmJMMDBoT0pQeHJONWZ3Y2ZlTzZRVG9QeG5UbGRIbGpqNWdudmoxam94OFRhOFUwRjg1SXpMR2J0TldzYlJKWVp0cjY2UFVsOUNEdTQxS0h3MEkwcUJJY3dN?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-29T05:08:00+00:00"
     },
     {
-     "title": "Cowboys Coach Pinpoints 2 Flaws Behind Jaguars\u2019 177 Rushing Yards",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMXA5SkM0dnM4SFZaWFZWdTh6bUw3RVBXaXJHTkNQdnJPZFBWNTJyUE94a2tDSlRSSXdkSE5LQlM0OXdudDU0SHA0aktkSWxTTGRkUjA0djIxcVFPZGszc09admhYWGN6SGhTYTc4cGVOTHEzWWlFREppLV9oWkFoSHhDLVRiT1lRcUZoSXhKamFCSU9QS0J0SE5fSQ?oc=5",
+     "title": "Giants\u2019 J.J. McCarthy Exits With Apparent Hand Injury",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT2ZVRDRyZUNrYW1qek5CalNsSmFxRUZuQXVQZ1N4V05FQ2h1ZjYzRm4zanUzVnVRTVBaZFlHa3lDZXo4V09seVlGOVN1M2F3aTZvbEV4d1pGRlBBbHlZd1dxQkFKU1dCZmU0dDU2QlhxTC1ic1gxVTdzdUQ5LXRmYVAzQW9ud0tCbl95Y1MzQmtQMVl0b3NHWFo2ejc?oc=5",
      "source": "Dallas Hoops Journal",
-     "published": "2026-12-29T03:44:45+00:00"
+     "published": "2026-12-29T04:46:06+00:00"
     }
    ]
   },
@@ -173,22 +177,22 @@
    "label": "Notre Dame",
    "items": [
     {
+     "title": "NOTRE DAME WBB: Three key games for Notre Dame in ACC play",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNckRCTWw2QWt4RlVwa0RqOURFcDVDWHhtdG1oejhXckx5TVU1a1ZXQ0dhMGtLZWFKWnRXOVpHSl9mRGFkWGJwaDgxcEVOeWxOcGZmNTZHNGR6TC1TNEd5Q015c2lETWdFYXFpT1hrUmJLLXdqU0RXZDlySE9IMHh0ZGU5c2tDcDJrckRiYlhsV19COU1BMU0ySnk5QXRadUZHai1taVdEZlJhUjBhWnRsclk2MnhVaUMzZXJLQ3BtUDVDYW91ZkpNUHVhejgtdHpmcjIyWDVFWXk?oc=5",
+     "source": "Goshen News",
+     "published": "2026-12-29T05:15:00+00:00"
+    },
+    {
+     "title": "Notre Dame Fighting Irish 95 - Pittsburgh Panthers 78: Final score, results, recap, box score, stats",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMWlPZE9jMHozaEx2ejdSQWtNZlNINzFMQW9VZHF1R2VRb1ROWlNnc2hwa0hOQjRzcU9rRVJQNUh4OWF6M1FjbTZhcl9xM2l6MEppam5FVkZDUzJWZUZpZG5UOGp5NElLaTdBalJkS3c2Q0dFeDg2LXB2bjhaZWUwMVVkVW93YnNTOFoxWk9RTDh0MVZz?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-29T04:36:30+00:00"
+    },
+    {
      "title": "Notre Dame treating Cotton Bowl prep like a road trip",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPczEtanpCRXRqcWhGdFFqaHBXNm0zVEgwS25DNGp5NUgyWmtjV1BtSkh2WmtXRWlPcjhvbnVNNG5JaTBuN09BOFVmY3dMU0xlYUlGdDM4YjJtOE9adHBvU1dfck96Si1UVTFjRzNNN1NJNVA0MzRlcy1IWndodnpUdTdIa2I5UllWMDJMLXRR?oc=5",
      "source": "WSBT",
      "published": "2026-12-29T04:11:06+00:00"
-    },
-    {
-     "title": "PHOTOS: Looking back at Iowa-Notre Dame football matchups from the 1950s and \u201960s",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcWloMDJYY2p4dHYxMHdLY3NGRHdtTVJnYXdvdk5CTmQyR3k4cEZPS1ZzRVpHczA0TVpIVjVvR2IyQkRQeE1EdzQ3R2gwSG9RLWRYaVgxMGIzRVZkaTcyYkp3WHZ5YkVSSEdGeGlRTl9Cc0xraUhYakVhaUwtX1Z6MjZkbm53M3psa3BuNg?oc=5",
-     "source": "KCCI",
-     "published": "2026-12-29T04:00:22+00:00"
-    },
-    {
-     "title": "Local talent to watch in College Football Playoff quarterfinals",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU1VadTFsVmtFcExsZVctTGVGZktxQjBTVnZ0b2E4SHlkS0RLeGF6dWI0bThtYkVVNE9pUnRaYVdGVkpKaGNWbWd4LUlZbzVuRTFmZzBRZXdlZlRsRmpKOC1rcWFLYUtYZzc2TGd1anFudkJkVzZiUm5pUEp2Y0FIa2NuQUllbmhVczhKQ096VzNWNnB5U21nV2JHZw?oc=5",
-     "source": "Crescent City Sports",
-     "published": "2026-12-29T03:35:53+00:00"
     }
    ]
   },
@@ -196,22 +200,22 @@
    "label": "Golf",
    "items": [
     {
-     "title": "Woods Sidesteps Riviera Future As Genesis Moves To Florida?",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTDJTLVYwcERublNFSFJQOFlCNTJlYkFpMjdxNDlaZzlwT0JZX2RKbEkzTG1yS0d0TWJpZ2lNaXZiNjdUSXFDQXNCSlpOVTl4WnI5RTRrTDNkcEVhQWxMTEJacXdWWmZqMDF1VGNkZXgzbGN5Q0ZYSlNXcnU1TlNNOXhhdWFfc3h3cHdnT3VCc044VE93V1lN?oc=5",
+     "title": "Tiger Woods Targets Major Return For 2027 PGA Tour Season",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOUtDSU1jMVQ4V1MxbWxWVG9JSnhaR29WekZsTUVxYXVXNUd2cXFpSUxFMjNKMjc2QmlWV3M5UVFqSU5ELXMxQWhOazJ4LWZrR0dxRlREdjlBSlFXWklPWVllbjJ1aUJsMGc4NjY0VzF3UXJvT25naVBtTUxpRG1nYmJMYnEzUXl4Vlp1ZU5GUQ?oc=5",
      "source": "Yahoo Sports",
-     "published": "2026-12-29T04:32:00+00:00"
-    },
-    {
-     "title": "Professional Golf\u2019s 10 Most Shocking Facts",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11WHpxaDItb21meXp2MS1McG1VbTF6emlLMnJ1elVYRjhydVFWeUgyc2NOem1Kd1NoeWFWM2NmYzFNQkVwSjdRR0VjTTc1TnNJM1ZrbTRDUWRUN2szWFB6OFB0cUVIMjNwaDB1SkFqeUQ2UkF1T2tfU29MRQ?oc=5",
-     "source": "Athlon Sports",
-     "published": "2026-12-29T02:51:00+00:00"
+     "published": "2026-12-29T05:40:00+00:00"
     },
     {
      "title": "TGL golf 2027 schedule: Fixtures, results and how to watch, as Tiger Woods, Rory McIlroy and PGA Tour stars feature",
      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVmZGVnZZLTY3UllNc2VIV3NRalc5cUhZVmhneUdSbTVJa0xMeGNLLXNudEZUMzlPY19idWlCSVZGOU9icllkSWZNUW5pYjRVR0kzd29Zc3AwYzdmU3JkenJ3V0ZYcDZoUVNmX1F0VEpMbkdFNnJMbjZ2NU01VXRndVdsMUtESThPQm93ZkdoOWVQdmlNZVRpeE0xWEdVVDYxbmZNeXhRYTdyZzF6SW9oWHZqZVc4MThrNXh3UnRZNk16MDZfYlhzaW9nRWg1TVZTYWJ5Z19RMXJiaV9PT3QxalhKckVkaVV2c3lFQw?oc=5",
      "source": "Sky Sports",
-     "published": "2026-12-29T02:30:39+00:00"
+     "published": "2026-12-29T05:30:39+00:00"
+    },
+    {
+     "title": "Insider Reveals PGA Tour\u2019s \u2018Hazing\u2019 Strategy For Brooks Koepka",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZXdRN2hJS0Q0V3l2ZEZkZjNOVlZwZmxVOHQ0dk5oZ096NENZeDR0OG1tVnhINWxYazlpYUhQY1I0WmdjS2VBcktqbU5EaHlqQXBFSFJDSm9hbVlndVN3aGRNMXV4eThOR3JfTXRCUEl3UHZjTEJGa1pKZFpzWGdLV2NNcEpHNmdZRFFVMkNn?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-29T05:22:00+00:00"
     }
    ]
   }
@@ -620,28 +624,28 @@
    "label": "Golf",
    "items": [
     {
-     "title": "Bryson's selfless $15m call to help out-of-pocket LIV vendors amid lawsuit",
-     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPaUNTYTNDTmJhU0VRQm02aE1NOFdQZm5Pai1OOTNVREFKUm94MzFOSHJIOXRaR1ZNODgzcUplY1dkbDRTcEEtQnRCQTZQNXQyQXp3azcxZE9XTDdxc05NTGg4Y2EyNXZpdnVRd3JyVFk0ckdsTV82T0czTFJuSkxqTmMzMEx0b01IQUMweFJJUnBKVUdwS2s5TzdBMldscGwxUi1ic3BvelJ1QTBYWVN0SHB2azV2ZS1oWTdOaTlOSnNaT09TdjY4aEtqZDJqQ1hNQkI1MFh3MkRfcGIyVTFIMkxNZDdyU0dPMUY5NE00Y1Vra2lyXzRwUmEwSHk2dWdwWGYweEZ4V1lHMVpoTGZuWnhkSmloRWxPOVJhWUtyZw?oc=5",
-     "source": "Fox Sports",
-     "published": "2026-12-29T02:56:08+00:00"
-    },
-    {
-     "title": "TGL golf 2027 schedule: Fixtures, results and how to watch, as Tiger Woods, Rory McIlroy and PGA Tour stars feature",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVmZGVnZZLTY3UllNc2VIV3NRalc5cUhZVmhneUdSbTVJa0xMeGNLLXNudEZUMzlPY19idWlCSVZGOU9icllkSWZNUW5pYjRVR0kzd29Zc3AwYzdmU3JkenJ3V0ZYcDZoUVNmX1F0VEpMbkdFNnJMbjZ2NU01VXRndVdsMUtESThPQm93ZkdoOWVQdmlNZVRpeE0xWEdVVDYxbmZNeXhRYTdyZzF6SW9oWHZqZVc4MThrNXh3UnRZNk16MDZfYlhzaW9nRWg1TVZTYWJ5Z19RMXJiaV9PT3QxalhKckVkaVV2c3lFQw?oc=5",
-     "source": "Sky Sports",
-     "published": "2026-12-29T02:30:39+00:00"
-    },
-    {
-     "title": "PGA Tour Changes for 2027: Everything That\u2019s Different Before the Massive 2028 Overhaul",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFdzVsR2xURWVjOWdmZU5qck5CMzZESS1FeGk4dW9KOWtncDdGZnV2c3VEN05lTjg0aWRXbmFCN21vd3VTQ09YZ3g1VEViLXVOX2tZRFJ3?oc=5",
-     "source": "ziregolf.com",
-     "published": "2026-12-29T02:24:26+00:00"
-    },
-    {
-     "title": "Insider Makes Stunning PGA Tour Claim About Brooks Koepka",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVjBnQW9rQUR2bEltZ1kyOG9vV0hEQUxrSEdJeEFEeDl5ckxaXy1KVE93MGZWa1cwMnVfdmdWSzB4b29nOVh3Tkpual84NnNETG9EZERNSktscTVKemE4TjJlTTBHVE5QeWhxTm1wLXBveEp4d0hQOFk3ZGhJMDU5S0NKakJCMGxmdHl5c0ZR?oc=5",
+     "title": "Tiger Woods Targets Major Return For 2027 PGA Tour Season",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOUtDSU1jMVQ4V1MxbWxWVG9JSnhaR29WekZsTUVxYXVXNUd2cXFpSUxFMjNKMjc2QmlWV3M5UVFqSU5ELXMxQWhOazJ4LWZrR0dxRlREdjlBSlFXWklPWVllbjJ1aUJsMGc4NjY0VzF3UXJvT25naVBtTUxpRG1nYmJMYnEzUXl4Vlp1ZU5GUQ?oc=5",
      "source": "Yahoo Sports",
-     "published": "2026-12-29T02:05:00+00:00"
+     "published": "2026-12-29T05:40:00+00:00"
+    },
+    {
+     "title": "Insider Reveals PGA Tour\u2019s \u2018Hazing\u2019 Strategy For Brooks Koepka",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZXdRN2hJS0Q0V3l2ZEZkZjNOVlZwZmxVOHQ0dk5oZ096NENZeDR0OG1tVnhINWxYazlpYUhQY1I0WmdjS2VBcktqbU5EaHlqQXBFSFJDSm9hbVlndVN3aGRNMXV4eThOR3JfTXRCUEl3UHZjTEJGa1pKZFpzWGdLV2NNcEpHNmdZRFFVMkNn?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-29T05:22:00+00:00"
+    },
+    {
+     "title": "PGA Tour Pro Michael Kim Tells Amateurs To Drop Confidence",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRkZVekEzQlJPZV91dU9lZDVMRzhRYU5LOFczd29wZngtaFE4QUVUTDZjSW1mczUwTnJYZWZXU0psZ2lPeVptcGkyRkw3c1c0Rk5YV2JkLW9aWUwyUVNoeWRodHVGRkpXZXNRMm1KTFRRWG1sUWh5SjExbkJvQ0luTEcwM08?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-29T04:34:00+00:00"
+    },
+    {
+     "title": "Woods Sidesteps Riviera Future As Genesis Moves To Florida?",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTDJTLVYwcERublNFSFJQOFlCNTJlYkFpMjdxNDlaZzlwT0JZX2RKbEkzTG1yS0d0TWJpZ2lNaXZiNjdUSXFDQXNCSlpOVTl4WnI5RTRrTDNkcEVhQWxMTEJacXdWWmZqMDF1VGNkZXgzbGN5Q0ZYSlNXcnU1TlNNOXhhdWFfc3h3cHdnT3VCc044VE93V1lN?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-29T04:32:00+00:00"
     }
    ]
   },
@@ -655,22 +659,22 @@
      "published": "2026-12-17T19:15:07+00:00"
     },
     {
+     "title": "Rory McIlroy hits unbelievable 150-foot putter shot within four feet of hole during skills challenge",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMzdFLWhQQWVtTmtacmlLZEhWMktXYllBMFFpQjJTMlcyZTVHUURZczE5QzZJeGFaVk9pMmlLdEo5bG1UNDc5ZS03U0dCN2EyTnYtTXdEMEUySEJRTnk1TEZSTnViM01UWk5WSGdEQnhDaTZ5d1Z5azZDRkI0RWQ0SXpUZk9wM3c?oc=5",
+     "source": "AOL.co.uk",
+     "published": "2026-12-17T17:23:14+00:00"
+    },
+    {
+     "title": "Rory McIlroy hits ridiculous shot with putter from 150 yards at Golf Channel Games",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMkpxX3p2UF8tMU9RZlgzanNiMkZPODZrbE9USTNoMWJUNDVENzl2LW1fSkJtbmNuWlU2dnJIeDh5VUM1d2gtbXREYmtoakVud1pybDhPUDdoRjAyQ1M0Nk5LS0dpTTR6ZzV0Q1BXYVlDemZhUlh0T0NSd1N1YUVNWTVsWndyUQ?oc=5",
+     "source": "AOL.co.uk",
+     "published": "2026-12-17T13:48:28+00:00"
+    },
+    {
      "title": "Rory McIlroy almost made incredible hole-in-one with putter",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmg4WWNNSUs0VDNiZHE2TXFKZVBad2hMMGVfY25lUXBRaG1nODhwOGM3S0FqQWRHVWtDWUQ0eUJPX3d6LVlzVTFPektUcHo1MFpyS2EwVXNlbnVhNTJwdV93ZjM4aU8yNHQ3cXQ5Q3hMYzN5a1NTNzdHekN0MDR5VGxpaS1DVHYxY1lGV1NObUdWYTg?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-17T08:00:00+00:00"
-    },
-    {
-     "title": "Donald Trump gladhands with Scottie Scheffler before Optum Golf Games at president's club",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYzdZY3BKTlYzU2RWOUUwS0dnTWFoa0VQNW80MFo2LWFSQnEtYlBHWjVBM1EtQXlrQ256Q1RsSFBRazNZem1pb0pEenJXUTRPQzRkTUI1RTdMNXRZeDFKSWtoSks0QUdzbzZDX25RSVVjNEtPc2ZQWUxIYXpfeGRlQUVYYWJzTmJSbnFIWQ?oc=5",
-     "source": "AOL.com",
-     "published": "2026-12-16T08:00:00+00:00"
-    },
-    {
-     "title": "Scottie Scheffler and team all left laughing at Rory McIlroy\u2019s dismal driving display",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMUJhOTlNWlJ3Ukp6czUwWnFsQnE0c3oyY2JYWkZrZ3ByYmRFYjkwSF80d3RpeTJtamhSSHBzT28wTTFsVHRvOURKR3lzbEN3N2pjdk5PUWo1YnRLOUFtdHF4b3dhUVZONGNwektINVoxTTVnRkNYaF9XQUNyWUhKbG9Ub3pPWFBG0gGOAUFVX3lxTE9Gb0NPUDllSmhnT1o4RGtJWmtDVDAyM1lzN2pzRF9aTktRc3ptWWh4eWcyeEdGVlA3cHp6Tmx1c3BNUzFQdlBGNjhDNEZrWHNvYm5zTWRxRVppbHl1TndMQmlfWUtZSHIyaXdyNXZhU0x0STA2UElSdE0zWXlDXzMtek85eEdsU2RaNDFpUWc?oc=5",
-     "source": "The Mirror US - News, Sports, Celebrities and Showbiz",
-     "published": "2026-12-16T08:00:00+00:00"
     }
    ]
   }
@@ -769,9 +773,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 49193.26,
-   "change": -43.72828124999796,
-   "change_pct": -0.08881185217953347,
+   "price": 48977.94,
+   "change": -259.0482812499977,
+   "change_pct": -0.5261253587856961,
    "currency": "USD",
    "spark": [
     47403.4336,
@@ -795,15 +799,15 @@
     49856.1289,
     49297.6445,
     49236.9883,
-    49193.2617
+    48977.9414
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1581.92,
-   "change": 4.367387695312573,
-   "change_pct": 0.27684577118047066,
+   "price": 1573.54,
+   "change": -4.012612304687536,
+   "change_pct": -0.25435679757300816,
    "currency": "USD",
    "spark": [
     1442.1001,
@@ -827,15 +831,15 @@
     1587.8247,
     1578.0806,
     1577.5526,
-    1581.92
+    1573.54
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7716,
-   "change": -0.017660029792785692,
-   "change_pct": -2.2375426508576903,
+   "price": 0.7676,
+   "change": -0.021660029792785696,
+   "change_pct": -2.744346473300108,
    "currency": "USD",
    "spark": [
     0.7879,
@@ -859,15 +863,15 @@
     0.8189,
     0.8038,
     0.7893,
-    0.7716
+    0.7676
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 60.19,
-   "change": 0.4431852722167946,
-   "change_pct": 0.741772217039558,
+   "price": 60.17,
+   "change": 0.4231852722167986,
+   "change_pct": 0.7082976291621632,
    "currency": "USD",
    "spark": [
     59.2481,
@@ -891,7 +895,7 @@
     61.3613,
     59.9285,
     59.7468,
-    60.19
+    60.17
    ]
   }
  ]
