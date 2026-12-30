@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-30T07:53:04+00:00",
+ "generated": "2026-12-30T08:52:56+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-30T07:53:04+00:00",
+  "updated": "2026-12-30T08:52:56+00:00",
   "state": {
    "regular": 2.9342,
    "midgrade": 3.467,
@@ -89,6 +89,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Today in Sports, Dec. 30, 2020 \u2014 San Antonio assistant Becky Hammon becomes first female to coach an NBA team",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSjhmTjBZempqQTVTQVpKdGtXMjdJX20xVWtkQ0tvQ2VGVEpQeUpOMmoyWENncFVrRXR0LWd5SmVjWUc1NFN0bVZGSTJZd3lMZzBMVk5ZYVlmRHNBbDM5N1RmUmpnbl9HcVV0WmJQZlFKT1Q3dG9INm9VX3pSN3lqQTB6dERBX2xxUXRVOV8xN2w2ZUV5QXZnSkctd3pmZDYxOU9IaVdvRXdyN2xUazdHZ0pPVnA0eml5cU4tU3JpeG11MWh3d1FPaHBXRnlGcWRVZTlsRUR1akZDODJsQ1RWLXM5WjlENUlVQWxOdUVuVUtsTmRrNVhfYkFMbk5Hdkk?oc=5",
+     "source": "The Cumberland Times-News",
+     "published": "2026-12-30T08:30:00+00:00"
+    },
+    {
      "title": "San Antonio plays Charlotte on 6-game win streak",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSTZjZXFsRnJManlaNzk1TjlQY2txNndYXzFFcWd4OWt1Wk5iZlpxb0FlY2pkTmZ0a0FiaS1WZGk2bnZPbXhQZFpCNDJ5a3BySnN6TURjMFVfc1VPZVVpQ3F6aHZTbVFvRkFJVXV3R08wdlphZU9vX0tuY0xia1EwdE95by1jVUxlaUQ2SWlBMVctNThJeVow0gGcAUFVX3lxTE5kM19PcDlkRUZIMUxxSjlnZ2FObmFBM2lnU3JBY0t5OTU0RFdodjkwb2h1cEE5UFhKcm5tYUV0UjZXVDRhcmk2MnFwdlZhWGdJZW9JWjVSc3h1UkkwQ0F2ZFBQQzJ4c0Z0ZU16NW9HRGRBYWk4Q3VQY1Awb2JrWmw5NDFhZEhKQnBDWnc2NjRDTWJmRFRMeE55TER0cA?oc=5",
      "source": "ABC News - Breaking News, Latest News and Videos",
@@ -99,12 +105,6 @@
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQmdxUW5uMlVFa3hVVzZra1hxMG9Qc0FrNF9oUExMNkNoR3JwcmN2MGZDZE9PSHZySlFueTVwNDZETWdoTnBZU21GMHJpbUJ2T2RXZFRkTnNHTGJRM0YtYTViVk5sb0hDRDdTVVkyNzg1YWNTT1hRVDA0T2xiMExZLUE4VG05cG9XUDRZd1dwc3JvR3RqTEFvbXItSnRLVDlRU1AtNHRFRdIBrAFBVV95cUxNdW1WYzNBdTJVSjZZUHNHd3A5dXdRRHdLSXhvcFpkM1c0ZGJUQVlGdnY0YzNNMmZqUXhzb1FRTmRSOFpkSGpVRDlZLUhCMW9YQ1lsa2oxejUtdzRlVi15MHVrSEUtdEtXU3dsTkU4bk5maXRSUHI5TE9teU9oUG5oSXY3cDFNcmtWRnlLM0tKWGlEVzdxWHhYLWF2TUJ2OWplZmVKeXRIaFRmR0lK?oc=5",
      "source": "DC News Now",
      "published": "2026-12-30T06:57:57+00:00"
-    },
-    {
-     "title": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ1lDTnV0MHNhVmxMNC04V1dNcTIyRkdZeUtnRnZUNHRWbnpXRV9tdjVoX29XZTl1QWdhX3lPajRHWlBGZWdZNGpqc0Y0T1dnRDkyWmJJN3VSblN3bXprT0RqYU9xVkhYOWN1TWVvbTdUV3ZNdnZaN2g2TW1vTXRScWc1N2hKTG9JRjZpTEFWbEFxaW5EOUxr?oc=5",
-     "source": "MySA",
-     "published": "2026-12-30T06:53:37+00:00"
     }
    ]
   },
@@ -112,22 +112,22 @@
    "label": "Bruins",
    "items": [
     {
+     "title": "Bruins center Matt Poitras is contributing offensively, but his defense in all three zones has really impressed",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85NWdWeUtfUmhleGFpaTdqN0F6Z00xcW5UNmJlT3M5amExZjVHSjY1NUxSbVVLd3lXMUl4bnR5NEE5a1lUbkxpaXFKdy1mNlNlei1wZGtpcG5kb0pZVE9XOFRQVXg3bFZuS2ltNWxfVDRDa0tO?oc=5",
+     "source": "The Boston Globe",
+     "published": "2026-12-30T08:05:59+00:00"
+    },
+    {
+     "title": "How to Watch Bruins vs. Oilers Tonight: Channel, Live Stream & Start Time for NHL Game",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOW1KVkgyajU3bUJFQWNUclFOclhtbkIyQjNLT3pPcWt4cEtfaVYteUhieTZEQkNZcE1CSFVCWFJuTklQZWNtY3lzQlZaZkhjV0tYMmRyQW5oaTF3bjBWY2xWYUJXck9QdjFqUEdNRzFLajRHWkhDZ05jb1k5SUlFRFhJdmJhUWkwVnAxOGUzbHItcW5jVFU0aEFUMmVJUmNqLTJtWlNjT0RscG9BOUlMVXdmMy04T2dVVXc?oc=5",
+     "source": "NESN",
+     "published": "2026-12-30T08:00:01+00:00"
+    },
+    {
      "title": "Flyers Grades: Hot Goalied, Missed Chances & Vladar\u2019s Return",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc1Bkb3RJNmdSZldZRERkbEhNVEE3NFh6YUhsTERkeDNlTmk1cElTa0Q3ajBMLUtnZnBaQkdFcEdfVzZXNGs5N0ZqdlZKYkZaVi1JRU5zOFpGbUg1YTNSeG95dmMxOXgxNWRIeUczQ2xjXzJYX0hKUHRCTlVwLUJuM2RuZHdYTGJPSjhFeDVB?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-30T05:50:00+00:00"
-    },
-    {
-     "title": "Columbus Blue Jackets vs. Boston Bruins",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53UExMZFd1MHdYcFNPcGd1cFEwZjQxTThrRndOSU96bkN4SGw3LXR3RS15Z0NIZXU4dXBXeFZoeEVkRGFZUElmbzhJOFRxSHVxcGRKUktzU2Jab3RDZV9DcV82aWpJaFRUanFkREIxczJrUQ?oc=5",
-     "source": "ESPN",
-     "published": "2026-12-30T04:52:54+00:00"
-    },
-    {
-     "title": "Peterka honing craft for Bruins with help from familiar face",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQnFRNGNwME1CbUZmT2VyckM1T2EyQkgyOVhqQ0VhbXBXVkRSYnlQVTA5dXJjbDBQVFNXMHE2U1A5R2R3QkYtQ2VDWE54Qm50ZU9xV2U0WmJNeDR2R2VQVWFUX2E3N1hHeFA3NjdtY18zZnMxSG85dkdBcmQxcUp5WkRBMkdTVC1XT0RpaXh1WW1aSlNla2NDbXdxOA?oc=5",
-     "source": "NHL.com",
-     "published": "2026-12-30T04:52:30+00:00"
     }
    ]
   },
@@ -135,28 +135,34 @@
    "label": "Spurs",
    "items": [
     {
+     "title": "Memphis Grizzlies vs. San Antonio Spurs - 1st Half Highlights",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbC1maU5leGZIWXp0Rl83VU5YN19UeklnWVN2blRlUDdrdWluT19HV1I0dVJrTklEb0w3Tm1WOHpJa2FWZ1lkdVdGaEp3a2pKYkx3MkR6NWYtSXJwRHZDUWg5cU1JN3dPYmFIRWdkWnVtb1lBQ1J0bDd3Tml1MGhLQnowQXk4WlprQVBpZzUweXZVTHN2STRzemd2MURvWW9jbnVXVjlhM2t6N2oyTzZBZldfVkpNc2dPdTNPREVPb0FQS3ZMLUtBRg?oc=5",
+     "source": "NBA.com",
+     "published": "2026-12-30T08:17:13+00:00"
+    },
+    {
+     "title": "Spurs 123 - Grizzlies 104 (12/29/2026): Wembanyama Dominates with 25 Points",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUGFpUGljSzREaXVZXzBTRy1ZeWlPdWhIUXltb1Noc1M0Qmc3djFpcjVGSTRfZTBmYktIaGpMS2xYMzFwMDJ2bC1hbzlSRURwbGJvLUY5alk1QkVjUUxHMkdxU2o1ZWNoeDVNVHZTZUpRc3FPM0JEN2t6TXZNWDJQQlNtbVpLaDl5TEFRd18yNnRuYVhmRjNVcnNiSUp1X0xDYmJmag?oc=5",
+     "source": "knup.com",
+     "published": "2026-12-30T07:12:02+00:00"
+    },
+    {
      "title": "Washington Wizards vs San Antonio Spurs: previous stats | NBA 2026/2027",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVjVtYVY0RWJMaG5jMHByclY1VjZVZ1MzNGhJVzliWVlVSlE3Q2NXaE1uTWRLY0xRYXAyLXdaRTVnLTVsSTFJaE12VUFFaE9RNVhRLTNxb1E3Q3ZMNmRRRzE0M1E0ZzMzM2ZoZWRlR25BaUlIZWVYQzhPMVV1T0QwaW0wQ2ZFT0tMc2RlV0dXR1dPTGtob0E?oc=5",
      "source": "Diario AS",
      "published": "2026-12-30T06:54:26+00:00"
-    },
-    {
-     "title": "Memphis Grizzlies vs. San Antonio Spurs - 3rd Quarter Highlights",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR21xa3IxOXJkN0lmQ0lNdDdOYWJKb3duVWZrM2hoTDdIQURUNkFOYjRsQldaRHY1MnptSUNoSVFQam1pUFpXa0xMNTJxSzI3NWM4cXJmbERtRW9WVFM4ZlBYRkNiMWFFTkE5SUFMeWZ2Q0tDeGtKN3AtVVgxWnIyTVFsSHc5eEd0b1RTenNsNWxBbU8yeVFPRXJOZ25EN0Fxek0xU3FpMUVVV2lKUkdteFRVRXBZTFNhRWFFcWFuUUdnZXhIZGM0Y2lONXo?oc=5",
-     "source": "NBA.com",
-     "published": "2026-12-30T06:19:57+00:00"
-    },
-    {
-     "title": "San Antonio Spurs 'Expose\u2019 Memphis Grizzlies Shooting Collapse In 123-104 Rout As Victor Wembanyama Ties George Gervin Record",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRUxETHdPY1kwSUhvTjExSGl4RU5nRzJ1Z2loMXFPaGkzUlJaU3dyMFo2N3Jhd2hrbTBGSTI2TWV3Njk2YzdZQmZ3T2VCR1B1a2NqTU1GMzZ5SlpPbnQzYTJMb1hHQ3ZWU2cwRElpUmljR0ZNdDNSeldCRWthZWdEczFaRWVoNjJPcGo2am9ya1B0WHBVclRXVzhSeWZqSWY0YXFBdThsRXVtUjc0VGYzZUdkZ3pZckRPS1dFbEFJclZIdzFxRi1VSEVoSmtERU9IR1AyQ0k4cmtja1N6UExGVE5LUHJKdHRhOGRveC0xWFNVdFp3eWc?oc=5",
-     "source": "NDTV Sports",
-     "published": "2026-12-30T05:55:18+00:00"
     }
    ]
   },
   {
    "label": "Cowboys",
    "items": [
+    {
+     "title": "Dick Vitale Urges Cowboys to Hire Bill Belichick",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOREoycVZrQTByYzdkRGdwZmJpcGFMQWIydWo2c3JPTWc3RjNIdHZ0ZExXZ2JVazZVRHY1REhDN2ZMY1JpMUk1NW1JQ3JPNkpfM0ZRUWNjYzJpTXZjbzEtVFpBY3lqd09MVFJna09LdHowUTJjQ0JBU2pxUXlfc3VBbktoWVI1UUtYVTd3?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-30T08:40:01+00:00"
+    },
     {
      "title": "What's 'perplexing' about Cowboys' defensive issues? Two Dallas icons offer their evaluations",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTU03cUdma2RJUGYzdXB2WEFaUmJKT1Iyb0trVnFVQUpScktjaTlkNnlFZDFEX0txTDdXeVZjbXhfdklCSHB2ZVRabFpZZEpMQkZiTlJKN0xkalVkVE9sOVpoM213cl90QldqazRFcU13NGR3UjlhWkdrQkx4eGVNOHFrNWVlanh3X0NxeWtBYjl3UTJIOVlHZzhB?oc=5",
@@ -168,12 +174,6 @@
      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObjUtWmlJbUtTR2NDaUhZSXdvWkhyNVpWNG5TaDYwQkNBWUtiSUlQWjBLVS1uMXM1ZDdvWWNrY01PQnpwck04YWZQeHhMS2l4bTBDeS1qbWN3SkxwT2ZTLURYb0V3dzRZMFhpUHlnU2dxLUpKUGdvaEpSTkVWb0NsdlQxZ09SMzQtcGxBekFVbXg0eUZEcXBXejBKWVpDUzF4NEVVRzNrbmF6WTdvWWwwbGJfbFd3NVMxbkV4RlNPeGtZT0NuVXhaMTRJWDRla3lYcUlUR3V5Yzk?oc=5",
      "source": "Awful Announcing",
      "published": "2026-12-30T04:14:06+00:00"
-    },
-    {
-     "title": "Trevor Lawrence Off Week 17 Injury List After Hip Treatment",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOUFrTER3azFSWk5SVkJ5QzJkbnJyTExiQm1mTWd0aE9FVmVLNXA4VWROazFvelJBZF8xVGJPSGRoTjd6cXJtQ1NpaW1KdzdZQVNSNEFPTVV1Yk5DREN6VFFMMU83UXQ2N2FVU003aTlhU3llMW53bS1Gd19kWlNrVjVDdUxQU2dfMkNZY0g3MXhhRzk0OFJSRFZWM2JJUzNldmc?oc=5",
-     "source": "Dallas Hoops Journal",
-     "published": "2026-12-30T03:02:33+00:00"
     }
    ]
   },
@@ -188,8 +188,8 @@
     },
     {
      "title": "Biggest Notre Dame Question Marks Entering Iowa Playoff Game",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcVJQRjN0blZFaHBOZXNYTGNOS0diOEdGNHhuVlozVDlZRFdYTTJ0Wk83c1BIdklJc0tZczNVRV9vcVFINXBmZndEWklORUZxdTk5NUc4Q24wY3U1YmotX2dmVUd1T2NyWFB1b1R2ODhBbU54aXZKX1c4elVpWWppZlk2eVNpdm85Y21CWlpodWM0Y05NTnBmRWhPSVR5MlNO?oc=5",
-     "source": "Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObWd0RDJDWDVPYTlGVlk3TWY3NFBGdXZtYk5JcXg3eXZXR0FXM1ozWjBFMWZGQ1FuNXBIVEh0bDRLcU1TQ0hTZENUbmY4ZU96UmlicWtFdURxbGNaLUI2bThRbF9POExDUWx2U0RjNzkyazRjQVViVkdBbGpDWlZ2Zk5qMHdvVldLQXdmeTFwTE9KWEJ3RDB6ekZHY29CSlRCcW8tZk9WSXY1Tk4wNjhxZjBrTXdTTTlmMjJn?oc=5",
+     "source": "One Foot Down",
      "published": "2026-12-30T07:11:00+00:00"
     },
     {
@@ -235,16 +235,16 @@
      "published": "2026-12-29T22:38:14+00:00"
     },
     {
-     "title": "AC/DC - ANGUS YOUNG - HIGHWAY TO HELL 8\" NECA CLOTHED FIGURE",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeHFxZDlRWFB0ZklZUzJWWTRnRklOajdrMENTV0p2RlpMSDJ6ZjRPdTVTb2pGdHRxME1BazlYc1lvZVlrVHN4YXlKZjAwakh0ekdjQWtma28ta2NFM0JhNlc5T2V0dk4zeWx4cnhZY2tQLXRBdWxsZTBhMXljSHlhYVJLZHdHLThVcTNaOE5aTEwzUQ?oc=5",
-     "source": "Revolver Magazine",
-     "published": "2026-12-29T22:20:50+00:00"
+     "title": "KISS Get The Action Figure Treatment In Their Classic \u2018Dressed To Kill\u2019 Business Suits",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNldnbjR5TkNIeXVOQUU0ckZuNl9qV3d5YkFZUjdGa2FIbDNJNndNM29iVk9TdUhYOXRicXI3RUxYdWdRUnB5RzVrZmNsUFI3d1BmRm9RQTBtbU5ENDZFZnRmZmZXYTdsTGxRN2U2Ry1QS0FyMjN1aGVBWnBBUkFaSmtjbXpZY001NnRnT2o1eENRcEpKeXBLQW1xVGFRLVh1bGhEMXdESkR3VkFJai1EOUpucTktSTdva3I2bTRNb3dmMUhm?oc=5",
+     "source": "That Eric Alper",
+     "published": "2026-12-26T21:12:32+00:00"
     },
     {
-     "title": "ROB ZOMBIE'S THE MUNSTERS - LITTLE BIG HEAD 3 PACK - NECA CLOTHED FIGU",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU2FiMnZvakdpSzViVDc4UHZPX2k2VEdodkdYN2JCaWxocjJINnhVVldraUljMTlGZC1mT1NVdVlsdEdPUTFldjdWaTJvMmdTUFRubTgxMVVUSWRCSWRKU2NsWHV0Z0QxYzZET2lWSXhoQndWbGk1eDBhMFZ0dW00THRaelZLcHNhQmdxVUdDeEN2RGdvSzhON2hXNTk4OWJVMFE?oc=5",
-     "source": "Revolver Magazine",
-     "published": "2026-12-29T21:25:35+00:00"
+     "title": "Sirius Dice Unveils New Metal Minis Based on the 1980s D&D Cartoon",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tLXRtYWQtSERHUVJYeFJ0bWJ5N2h0Q0NfcmFQenBXSXFLak8xdFotcnh2WllseWtpanBsYjJGM0k5NWYxUFBySURpLVRnSkZuQUxHTjVtVW1wWlphOEdPclNUcXo5S0dqbWpxbnV4dmdGSlU?oc=5",
+     "source": "Dungeons & Dragons Fanatics",
+     "published": "2026-12-26T21:09:58+00:00"
     }
    ]
   },
@@ -718,9 +718,9 @@
   {
    "label": "Dow Jones",
    "symbol": "^DJI",
-   "price": 50455.94,
-   "change": -25.98187499999767,
-   "change_pct": -0.05146768196411435,
+   "price": 50455.9,
+   "change": -26.021874999998545,
+   "change_pct": -0.051546918250125646,
    "currency": "USD",
    "spark": [
     50823.7305,
@@ -780,9 +780,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 48572.26,
-   "change": 539.181875000002,
-   "change_pct": 1.1225220120119088,
+   "price": 48724.04,
+   "change": 690.9618750000009,
+   "change_pct": 1.4385125875170026,
    "currency": "USD",
    "spark": [
     50420.1289,
@@ -806,15 +806,15 @@
     49236.9883,
     48965.0312,
     48033.0781,
-    48572.2617
+    48724.0391
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1572.32,
-   "change": 36.088554687499936,
-   "change_pct": 2.34916130623526,
+   "price": 1575.73,
+   "change": 39.49855468750002,
+   "change_pct": 2.5711330677432676,
    "currency": "USD",
    "spark": [
     1509.6072,
@@ -838,15 +838,15 @@
     1577.5526,
     1572.8896,
     1536.2314,
-    1572.3199
+    1575.73
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7558,
-   "change": 0.006321004199981717,
-   "change_pct": 0.8433864371655233,
+   "price": 0.7568,
+   "change": 0.007321004199981718,
+   "change_pct": 0.9768124578550783,
    "currency": "USD",
    "spark": [
     0.8157,
@@ -870,15 +870,15 @@
     0.7893,
     0.7722,
     0.7495,
-    0.7558
+    0.7568
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 60.03,
-   "change": 0.7509548950195324,
-   "change_pct": 1.266813413896303,
+   "price": 60.56,
+   "change": 1.2809548950195335,
+   "change_pct": 2.1608898941455976,
    "currency": "USD",
    "spark": [
     62.3841,
@@ -902,7 +902,7 @@
     59.7468,
     60.0131,
     59.279,
-    60.03
+    60.56
    ]
   }
  ]
