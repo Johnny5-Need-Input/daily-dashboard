@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-31T07:46:08+00:00",
+ "generated": "2026-12-31T08:37:02+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-31T07:46:08+00:00",
+  "updated": "2026-12-31T08:37:02+00:00",
   "state": {
-   "regular": 2.9449,
-   "midgrade": 3.482,
-   "premium": 3.8607,
-   "diesel": 4.3173,
-   "week_ago_regular": 2.9567
+   "regular": 2.9442,
+   "midgrade": 3.4798,
+   "premium": 3.8594,
+   "diesel": 4.2927,
+   "week_ago_regular": 2.9441
   },
   "metro": {
    "name": "San Antonio",
-   "regular": 2.9511,
-   "midgrade": 3.4645,
-   "premium": 3.8335,
-   "diesel": 4.1469,
-   "week_ago_regular": 3.0095
+   "regular": 2.9696,
+   "midgrade": 3.488,
+   "premium": 3.8561,
+   "diesel": 4.1101,
+   "week_ago_regular": 2.9883
   },
   "history": {
    "days": 15,
-   "avg_30": 2.945,
-   "avg_7": 2.941,
+   "avg_30": 2.946,
+   "avg_7": 2.944,
    "min": 2.881,
    "max": 3.01,
    "series": [
@@ -83,7 +83,7 @@
     },
     {
      "d": "2026-12-31",
-     "v": 2.951
+     "v": 2.97
     }
    ]
   }
@@ -128,10 +128,10 @@
      "published": "2026-12-31T07:03:55+00:00"
     },
     {
-     "title": "Bruins Postgame: Lapses, Individual Mistakes; Still Some Positives",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTVpHRGRueDdoMFhMSVZCVkNIb2N2cndTUFhMWDdPUWdqZklyVEFzOXh0MmdFTUEteURKaXhrcXhKMVJBTkJ0VXRxOUxMRjBsRFZxaFBydTlQd2NISEx3dWNndjBhdjRqZ1h1YTBVdnlnMExHOWtTbXlPUWxEdFpjYkoycVFDcUFZRTZVUk5tdk8wbk8wZEVJU2RKcGl5RHBSdm1qNVhZTnQ?oc=5",
-     "source": "Boston Hockey Now",
-     "published": "2026-12-31T07:00:27+00:00"
+     "title": "EDM@BOS: DiPietro with a great save against Leon Draisaitl",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa1BwSzY2elZub2dQM052bG5JS0diZTA2RUJZQnF0czdKQTZ6M25Ga1Vzcm1OS01sUjVBWnB5Tkh4N2xqUzFicThzTWZWUVJDcG9fU1N0NWRPb2MzQ3FiOGJBUkcxUEU4bm5wclFEZUZhb2FuSW44TVotNHhHN01xRlRaZjNPN1lfVW9GbFJkZ05fQ2J1QzlJLVJjNF93dXc0R25JSktGRQ?oc=5",
+     "source": "NHL.com",
+     "published": "2026-12-31T07:01:49+00:00"
     }
    ]
   },
@@ -139,28 +139,34 @@
    "label": "Spurs",
    "items": [
     {
-     "title": "Victor Wembanyama Just Broke NBA With Defensive Stat Nobody Saw Coming",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOEtKYTF1Q3hmTzhQdnkwYWZDNDdsR2dBYXdNRW04ZS1RMlFyMUExbHJEaVdvUU1XVmVWaHBiTEo1T1RBNXdtMWl5R1Q3ci01a3hidmZISk9yMUtSY0hSSVJrZUY1OWMtNkxDY2hLQnJxVXdZYnM3SXNqUENaMFRpbg?oc=5",
-     "source": "Last Word On Sports",
-     "published": "2026-12-31T07:20:01+00:00"
+     "title": "Spurs And Hornets Set For Clash As Victor Wembanyama Chases History",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTXE4dHZDVC0zZlZteVVYb1JfYW5hTmNoNWdWVTlGN25kTENKUjh5MmVlM295T3J0MThORC1QZFU1Rl9GZEhONGhEcGxNdWdFVWd1MTFFYWx4cFdESWpCVFRGX1p0bG9PZHFGZmlvS0g4UlB3eWFrejNRenp1bHhZZHV6OF92U21pb1k0?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-31T08:23:01+00:00"
     },
     {
-     "title": "The Spurs and the Knicks broke an NBA record on Christmas Day",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcFgzQWNLS3hoZ3ljWkpQN2NvaVJDVE9mSGVNbndrSjV6bDlNY3hQRmhwNWI5ZncxeUFTREJJMzlJZlVlRnFBWWJhSWVQY3R4VnAxT1J5bHdSVmFITFhzV2JkMUNQMERTVFA3OG9adHhZTkVHajFsck5pckVYVDhfa0QtVG5kREpnYTZKcUxyakJxWERyM0kwUGtn0gGuAUFVX3lxTE1GMWZiNzNFNXQtMGNxNEFMcDBERm13M1ZSb01RNGs1bVc5bjZSV3NGa0ZZSDVzWHdkOGlYR0VDSnY1U0x4Sks5LWQycmszamFNTE5mY3pHZDRGV0NLU0pENjNLTmJoWElPeGc0Rk9FM2xFRldEREVESExJTUNzYmZyZzFSQTN1QWc1Z0xUaHZQb2JEUUNYUmJNeXFrMkNuS1hiekl3M2ZLUWtFNW9sUQ?oc=5",
-     "source": "Diario AS",
-     "published": "2026-12-31T07:08:32+00:00"
+     "title": "Game Preview: San Antonio Spurs vs. Charlotte Hornets",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNVpCR21ScGFVeXZjTXowdERPNU9ET3o3NGxGeGpNU2hMQXdZTTZsZy1ZSFVEVHlub0Y5WldnazY2MXd5M2dYNllzeUpOTDI0Vl9kczM4Y3R5bnZGZ3o4ZnF3dExJT1dNM1RscnVTREtzdHkzNThjNHBJUGxzbVhLMFI4bmtZb09jM0JiRnVvdzJYQ1Z4Zld3VUxnTE5LMWhvU3BOb051SmJUWjVaaDRZ?oc=5",
+     "source": "Pounding The Rock",
+     "published": "2026-12-31T08:00:00+00:00"
     },
     {
-     "title": "How Spurs Built Unbreakable System That Wins No Matter Who is Available",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TOFNPS043UTRxcTNnbmlzQ0pZZ3VBak1INlVKWVkyY2lRenJBWTlBOGxqTWhoR3cxMlNuQnctZWhUOE1PNE9VdnNWY1ZqYjQ3OFlmckktZjBRQlZCOUlHQW1Fd3AtbVhNN2VIZ3h5a1BWS2tHekhRblZkNA?oc=5",
-     "source": "Last Word On Sports",
-     "published": "2026-12-31T06:48:12+00:00"
+     "title": "NBA Christmas viewership dips; Spurs-Knicks rematch sets Noon mark",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWjlacWZmV3RuUEVQRy1BcWRDTUZQaDVFR3VtYzVOWGc1VXFMM284a3VJb1p1R0FCYVNzSkpwakdCbmVNdjhyX2Z2OVpzazVJMVpKRVRmQzNPMC1zZzEwbTM1UGt6cXhrYXJETE1leE1QRDhCUmhNVFVYZFNxeVZaa2Q4NE5sQk1PdG8yR3JfS3BZdExydzdYTGxTc2oyNGZrenc?oc=5",
+     "source": "Sports Media Watch",
+     "published": "2026-12-31T07:30:44+00:00"
     }
    ]
   },
   {
    "label": "Cowboys",
    "items": [
+    {
+     "title": "Shannon Sharpe Questions How Long George Pickens Will Last",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01NWFpRFJ6cGZ0QWk3cTNfNzRmM0o0XzVtaE9KSXdSRGhRVGkyMUIzaWpnOW5QRl9HWHljMzhBU3Badkg4WGZPSHh2RUdRTWNBay1HdEprQW54ZldkRm1OenREckZjYjljbTM0Y3pzWUVzNEFIVHNHLW5EN01Pdw?oc=5",
+     "source": "dallassportsjournal.com",
+     "published": "2026-12-31T07:54:16+00:00"
+    },
     {
      "title": "Giants\u2019 Jameis Winston Addresses Aaron Rodgers Question",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcGJDLU9faTFLc3BQMFUzcjJWdkhsS3hsQmM0a3VCYUlfSThVM01MWVlkYnQ0T3hxUzJza3V2MnJKeVdmTHRvLUJvazNoLS0xbElwTWlHOXR3TE9xcjhFRUVnTTVPQzRBaXhSRFZHRWN0anF5bzMyQ3drdW4xcE9CTGhOVGctdjBPSjEtRjVtWkRhMXZMTUh3RXJNUXVJQQ?oc=5",
@@ -172,12 +178,6 @@
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRmxFRVJxR2VKbS1LZGt3V0tVRElaX1Rnb2NkbmZlUmJiTDNualJqcWxhclFGTWFaaUw3UEZRUHBTUWQtRVNGZ2tfdVhHbWxpaWRhUllEMTE3QkFJbFlLb2FxN3NtR210Q1JWT1JwdkRTMUJhUTY5TTY2azVtR25JeQ?oc=5",
      "source": "ESPN",
      "published": "2026-12-31T06:17:59+00:00"
-    },
-    {
-     "title": "Cowboys 2027 NFL Pro Bowl selections: See which Dallas players were chosen this season",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeTZ6Rm1xZFl6eEwwZjQxMVB5SlFETzlRTDk4N0x2bmdheFNkSDhfUnN0WDNrcjhGWUd6N2NiNFdaUTNMMmV4Qk84clBhNlNQdzdrRGVLeHBmd2Q1bXBPZVRic2R0dWlUYnUtbjFiQ3M2VTFweW50UHk1ZVVkWmppZ1NLSTlsdDdyVE1fSWh1dUhKOFRSZE9PWTVfV2ZrSzJFZFBOX2tCTl9NZDNmT3FB?oc=5",
-     "source": "Dallas News",
-     "published": "2026-12-31T04:59:18+00:00"
     }
    ]
   },
@@ -191,16 +191,16 @@
      "published": "2026-12-31T07:27:04+00:00"
     },
     {
+     "title": "Notre Dame Gets Good College Football Playoff Update After Utah Wins Fiesta Bowl",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeEZucm5ZNlB1cVgyekpPdTAxSVcwQUdhRE13R3EtUV80bGU3ZGVwcXA2dXdxLTVodm9ZSFFFWjludkx6U1N6cGVDUkVCVVd0emtWVUNEcUI5dUw5a0JVVmpIRmZqWHYyNm94VkRQeW80N3BWSnItSGtsLXhYdVhJQ1pOR24zZ2haRHNTWk5TN3FlNGc2N2dMaHd3?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-31T07:15:00+00:00"
+    },
+    {
      "title": "Five things to watch in No. 11 Iowa\u2019s Cotton Bowl matchup with No. 3 Notre Dame",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYWFKYWx6SnRLOGVUOUNBREN5RkdLNnFaRUQ5SXdQQk0wZkctYWUtdV9aV1hub1VpSk5fV1h2Z2tXMWJHeUNkdUNPRnRRcndrRjZHdjRlNkp6ZE55TWlfdEdqTnc4OG1iaWJTTk1DNGlGZkxvVTk2X3NpQlRKZ1RwMFlTYW0xcGI0c1VuNVlMRWhDR3hleU1qdTJBc0pjN1ZYNHpHeU1ya09IUnFnbFR3VA?oc=5",
      "source": "The Daily Iowan",
      "published": "2026-12-31T06:52:56+00:00"
-    },
-    {
-     "title": "Notre Dame Bowl Heroes: Greathouse/Leonard/Angeli/Jeter/Gray/Love (Orange/PSU)",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ2xSbTlUdlZDUGRfdG1YVmNLWHAza2oyQ3JrbkFIaGRxTUR4VFBNdFA1WTM1WGlFMjlGU1paWkFVbVFHckVUNlpmQ09uMmFoSU1xLS0wY0VBNHI3R0FvN3JobngyQ2NSSGd3Z3VsRjIzUVExRm1yRVVMckNBdExDTFZGbzV2bEV0VXdxYk1idlZWMUJuWUVMSno0c0c2OW1SSV93dTVwQm1ZZmxOY3RubkZ5ZFowRGFSNmhoNndqdHJUa1M1U0szek1pcFVLTkhBaXQ0?oc=5",
-     "source": "247Sports",
-     "published": "2026-12-31T05:39:44+00:00"
     }
    ]
   },
@@ -254,35 +254,28 @@
   },
   {
    "label": "NECA reveals",
-   "items": [
-    {
-     "title": "NECA Reveals Ultimate Buddy the Unicorn 7-Inch Action Figure From the Horror Movie \"Buddy\"",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05T3lYVUpvbkR0QXFUYk9BV2xHTW1ZSnd6ZUhNQ3p6a0JIM1FVby1JalRwQU9XMG1mMWtMMDViX1dJSTF6X1V1WUpvZGtvLUVr?oc=5",
-     "source": "\u73a9\u5177\u4eba TOY PEOPLE",
-     "published": "2026-12-17T08:00:00+00:00"
-    }
-   ]
+   "items": []
   },
   {
    "label": "Collectibles",
    "items": [
     {
+     "title": "Super7 Adds Mark Grayson and Atom Eve to Invincible Wave 2",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wRXp2VlgyRWNEbEpvUkMyV3h5cW5Bd0d5N2h3MHRaUFI3TnNQaU1PTzJ6QUlEM1ZTZFNMMGlUeUZLWl9qamdSc1o3VFhaV1FhMlRuSElMYWg5MkxYWXp5eVNwWHpRdw?oc=5",
+     "source": "bsinews.id",
+     "published": "2026-12-31T08:29:50+00:00"
+    },
+    {
+     "title": "Super7 Unveils Invincible and Atom Eve DX Figures",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KOHo4aXRFZWJ6aTVCT3pUSUpNR3AydzE4TVUtMk45c0YtSE5OT0RzQXAxdUFjNi1aZmFMRWFzQ2JtQ2FCMzZNQUIzajdENTFXdE0yMk80NGVQanR4Q3hyWlVRdWV4LTAtTnV4LWRlNEpFZGpp?oc=5",
+     "source": "BeritaJejaring.co.id",
+     "published": "2026-12-31T08:25:59+00:00"
+    },
+    {
      "title": "Jack Kirby Had a Bigger Impact on Kenner\u2019s Super Powers Line Than You Might Realize",
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeHZnZEY5cVpHMFJJdGR5WVVUWUFJQS1rSTd2bE9vNng4UktZOURRU1R4bFRJcXpqSmgwMU90MFZvbFVVRWlFRlYzR1R0VzRUVHlLNDhRYkQ1YTlkNmhZTzducTk4aXpjSk5hWHRtUlpoSWRmNktvY25XWGRQT1JNYWNSLTVWYV96TE5kY2JkZ3lrNlpFVEVDUEE5bzJVSHJDN0lpUjN2TXJPeWswdXFmeTN4cGxUc1BEQ0FLdUdKRVg?oc=5",
      "source": "ComicBook.com",
      "published": "2026-12-30T23:59:00+00:00"
-    },
-    {
-     "title": "Absolute Batman Gets Massive New 2027 Release DC Fans Will Treasure, View First Look Here",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYUFhc2xaY2pMQXVmX0NGajc1cXlaX1hMZElyUGJDX0xvU0stb0NQTDBRVVNUbUdnN0QxSUtFZ1pzZEpOdVNHNXJGQXl1UEVuanM5THdaQ19tOGZhWVRiaDdZS1U1cmJUR0wzQzZ4YXMzRm9XVEFSV0lyX1FzN3BySnlITC1fb3BySEU2UXhzUHpRMWkySF9Yd1VpR00ydTBuaTFaelRONzc4UFJ4blNmWUE2WEc3X2J5Z1A4azJVUnhtNVVVRG5SRHFLVUdoSld2eU1xOW5fTXhhRV9mQlBYaA?oc=5",
-     "source": "NewsBreak: Local News & Alerts",
-     "published": "2026-12-30T22:07:07+00:00"
-    },
-    {
-     "title": "Mattel Brings Derpy Tiger to Their 6\" KPop Demon Hunters Figure Line",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTkx0Sk14N0E5X1ZtTXFrUUxoS2RPcGZEa1Y5OUN5YTdHdm1KSldNUXFENTZxQWhTaDdWSmVGSHc3SWRjSndfVTltZVJKV005RjVzQnZBNDRaMnFhTlcycUtGZkRqUWN4WU0xcWUzaExGNVJsekpjNXFpRXd3cVdVSFUzLXVlZ0tqZG1LTkFaMlV0MGdzOFBUTmtzVFZ4WTVtaGlOcFBRZ09fUQ?oc=5",
-     "source": "Bleeding Cool News",
-     "published": "2026-12-30T18:22:08+00:00"
     }
    ]
   }
@@ -578,11 +571,11 @@
   },
   {
    "tour": "Champions Tour",
-   "event": "Skechers World Champions Cup",
-   "date": "2026-12-03T05:00Z",
-   "end": "2026-12-06T05:00Z",
-   "state": "post",
-   "detail": "Complete",
+   "event": "Sony Championship Hawaii",
+   "date": "2027-01-14T05:00Z",
+   "end": "2027-01-16T05:00Z",
+   "state": "pre",
+   "detail": "1/14 - 12:00 AM EST",
    "leaders": []
   },
   {
@@ -655,6 +648,12 @@
    "label": "Optum Golf Games",
    "items": [
     {
+     "title": "Donald Trump gladhands with Scottie Scheffler before Optum Golf Games at president's club",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPczM2YzFPMlE4M2I1OHI2bmNsZ2hfbDNodnJOZTBRRi1Yd1VmSVhiR0ctb0hBWlBaTnRvcDVaV2J6bUZFb2hHdk5QVnEtTXUzVnJ5ZGpjajdHYlBBQ0ZIcVRSWTZqaEQwQXNNMUoxU1hjczNqV0QtU01paGtOQzdiTTcyT1h6cTUtbDRiS2tVd2xsT2llWmtBYWsxczhtZzVsQzFoT2RWMHY4TVBoeVJKb0J4eDJSeGFmYVNmR243a1VZYzc0YWRlYmhtVW5xT2ROdFRrVXlmdng4YjE5V2QtUHVJUFk3dw?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2026-12-17T22:45:56+00:00"
+    },
+    {
      "title": "Rory McIlroy almost made incredible hole-in-one with putter",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmg4WWNNSUs0VDNiZHE2TXFKZVBad2hMMGVfY25lUXBRaG1nODhwOGM3S0FqQWRHVWtDWUQ0eUJPX3d6LVlzVTFPektUcHo1MFpyS2EwVXNlbnVhNTJwdV93ZjM4aU8yNHQ3cXQ5Q3hMYzN5a1NTNzdHekN0MDR5VGxpaS1DVHYxY1lGV1NObUdWYTg?oc=5",
      "source": "Yahoo Sports",
@@ -705,9 +704,9 @@
   {
    "label": "Dow Jones",
    "symbol": "^DJI",
-   "price": 49962.51,
-   "change": -493.43140624999796,
-   "change_pct": -0.9779450992244818,
+   "price": 49962.5,
+   "change": -493.44140625,
+   "change_pct": -0.9779649184959558,
    "currency": "USD",
    "spark": [
     50823.7305,
@@ -769,9 +768,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 51240.92,
-   "change": 1302.7168749999983,
-   "change_pct": 2.608657888108581,
+   "price": 51071.57,
+   "change": 1133.3668749999997,
+   "change_pct": 2.2695387580587876,
    "currency": "USD",
    "spark": [
     46876.6289,
@@ -795,15 +794,15 @@
     48965.0312,
     48033.0781,
     49938.2031,
-    51240.9219
+    51071.5703
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1648.69,
-   "change": 54.133115234375055,
-   "change_pct": 3.3948688661760587,
+   "price": 1637.86,
+   "change": 43.3031152343749,
+   "change_pct": 2.715683312906067,
    "currency": "USD",
    "spark": [
     1448.0616,
@@ -827,15 +826,15 @@
     1572.8896,
     1536.2314,
     1594.5569,
-    1648.6899
+    1637.86
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7676,
-   "change": 0.010680973625183054,
-   "change_pct": 1.4111117904300068,
+   "price": 0.7635,
+   "change": 0.006580973625183062,
+   "change_pct": 0.8694422251085344,
    "currency": "USD",
    "spark": [
     0.7805,
@@ -859,15 +858,15 @@
     0.7722,
     0.7495,
     0.7569,
-    0.7676
+    0.7635
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 61.22,
-   "change": 0.8541819763183582,
-   "change_pct": 1.4150093617272954,
+   "price": 60.87,
+   "change": 0.5041819763183568,
+   "change_pct": 0.8352110396658008,
    "currency": "USD",
    "spark": [
     57.8792,
@@ -891,7 +890,7 @@
     60.0131,
     59.279,
     60.3658,
-    61.22
+    60.87
    ]
   }
  ]
