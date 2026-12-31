@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-31T23:19:19+00:00",
+ "generated": "2026-12-31T23:51:36+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-31T23:19:19+00:00",
+  "updated": "2026-12-31T23:51:36+00:00",
   "state": {
    "regular": 2.9442,
    "midgrade": 3.4798,
@@ -93,22 +93,22 @@
    "label": "San Antonio",
    "items": [
     {
-     "title": "KENS 5\u2019s Zack Briggs reports from downtown San Antonio ahead of New Year\u2019s Eve celebrations",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVmoxcG9wMC1acTBrZUxUd3d3eDNhSVFCTVJHZUVfS29Dei14R2l0WTg3NWcyam9XanJMVm1jblg0R080Vjl0YUc5SnhDN2QydWpzMHNBdkxvbW1VYk5oRmYzRjRfZXlobmFpekxVVUQxZ3ZVdl9rYzAzTVJFR0hITV9qZU5iUUh3VV9Rc2hDekhYVUVkUjNqN3hfVXluSGJ6LVRMRExUUzJ2SEpMeGR6S1lkTnNJQm5xdndmblI4bmV4V09NUUdJcnJHNkdtdldUQWs1Q3l5SEZ3ZXo2enZiZE1aV3Q5ZXBSSVpSMG0tXzB3Qzlsdm5sSThmZnZodw?oc=5",
-     "source": "kens5.com",
-     "published": "2026-12-31T23:11:30+00:00"
+     "title": "Blood donations Jan. 1-8 earn Spurs swag through South Texas Blood & Tissue",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQb3pHZ2xWUzZIN3c4WEVPWjEtaGpLLUM1MTk3Rzd3czljaVk5S0JTamNURzItSERtS1pBV0xYWUxYbEE3SGdNWDhDenc3XzNsMWpXUFBodTdqNno5MFIxWFNWTG5pcnRtUVRucG1Sdm53VWltTVVQX3hKS096WFlDbG9Ga3MzT3BBQWl5U3BRYjd1V0JVV0pfRTc0cWJXSG9CeDRidm9hV3VIUVdFQ3dackY1XzlSRE1FWHNYOG8xb1g5cV9IcTBfaXlySUE1aGRybTc4d3JYa1FUZkY4aFE?oc=5",
+     "source": "WOAI",
+     "published": "2026-12-31T23:38:34+00:00"
     },
     {
-     "title": "Your latest headlines",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONTlUMlJIclJCNVNObjlWWFZOMU9kSWkxSldzQ3g3VThnbUtjaUtUT3F6T1FyVWxpMUVXWjBsbHV5WjFXcjJNUGFraXBJMzRzWjNEd3pXNS1QckxyWXc2TjRxWkFvcHkwdUtiX2RpWVJ0d1dSRU15QkFpRnNBS2tleU9zbG12ZGVlaEFHcnYtaUYtOXJFeTIwVlplTzdmU3FI?oc=5",
-     "source": "Spectrum News",
-     "published": "2026-12-31T23:05:00+00:00"
+     "title": "KENS 5 News at 5:30 PM",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYnV4WnJwUzBmdExFWVlEYXR6M2xaRFcxNDQtaWJHNG53SWZ3aHV0V1VCYVdVX19LUGdteUpnRlg4NFdFaV90cmNjenhha3drOEdyWW5qalM3cEx3aEIySHhqNTNqNWtKZHlhT20yMW5zdnIxa1AyN2dBMFZkdi1rVjMxTEthNmJHUGg1ZVpLbi1Qc3JkZEVNd20zTW5Jd0Ytdk9lNExjT1hIZkE?oc=5",
+     "source": "kens5.com",
+     "published": "2026-12-31T23:33:14+00:00"
     },
     {
      "title": "KENS 5 News at 5 PM",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZTFyNW5LdEFsdkUtYVpoTWV2UTRibGJGZlVDMUFoUERBNlFvMnJxelhCX1kyb0NFZnpmWC1uV0dpb0JSNWJEeWZ6OVpaTVdmOUdnM01uVEIydDhkUWhOT2FSVkZOWW1pZDdPRmJKMmdpX0xxZWdmaHhiN2VjZzl2UXZoZUFVMVEyajZmMlRVSFJiYXRTVTI5VFhqNFg5WEc5dmRfWGVGMno?oc=5",
      "source": "kens5.com",
-     "published": "2026-12-31T23:03:57+00:00"
+     "published": "2026-12-31T23:33:14+00:00"
     }
    ]
   },
@@ -154,7 +154,7 @@
      "title": "Spurs news: Hornets player reveals what Victor Wembanyama, San Antonio have 'mastered'",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWWd0ZWFLWFRxSzVtdU5UTm1rSnBjUGRQZmswa2F0V1ViRDRLZEkyekVLdDhybzdxY0JpaGVHY1p3aFJXTTFVY0ZSWWJwd09Nc2lkSl9TQlNiUm5tWkZURVcwVTJxZVpHclJXb0JGV1NjVlRSblZfVUNYWXE0d2xoNXg3M0J3MlFHRWlPNVJQYWF1VzJCcFlqNmFDbVY4Nk1hQWU0TFJxclFTVFlWZC05NHJmMjBJNjlL?oc=5",
      "source": "ClutchPoints",
-     "published": "2026-12-31T22:39:45+00:00"
+     "published": "2026-12-31T22:40:48+00:00"
     }
    ]
   },
@@ -162,22 +162,22 @@
    "label": "Cowboys",
    "items": [
     {
+     "title": "Cowboys Overtime: George Pickens drama and rematch with New York Giants (Video)",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdnZXWFZvYkd6a1ZzZjIyWFktbHpBblhia1I5YUZsQy1OckEwRWcxdXB4VV9WWjVmQzFGS2xFU1VMcENNTnJsek1nSTNZR1VwdjQ5Q0RDclVhcVhnSlhVTXhvRllpaEZmN25QR3M0aU9vdFRjT0UzMlduci16cFNuU3B6OA?oc=5",
+     "source": "Fort Worth Star-Telegram",
+     "published": "2026-12-31T23:41:16+00:00"
+    },
+    {
+     "title": "George Pickens declines to comment on Brian Schottenheimer, his future with Cowboys",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObVlWNnVNQU43ZUdmd251S0hkZjhMbW8tXzlGVXdxQmJPeGkwX2lSc29ONjhCakJlckJfODMxTk14ZTM4SHduYXBJY21kejJqMDdSTW5yNlAxczVBdDFIcV9tNjRkUFBObVM0SDlpOXZsVUpGakltWi13LThrWUdLMmNEb1ZOU3F2aF9Ya2VPdkJ6NEZfN3JsUlZXc0o?oc=5",
+     "source": "The New York Times",
+     "published": "2026-12-31T23:24:41+00:00"
+    },
+    {
      "title": "Mrs. Claus, gophers, and the pain of loving the Cowboys",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMXBZRWZrNmpraWxJaE1ia3N4TnRQRGUyTmtWSktBd2NCLXkxdjlEb0FvblVRMjducXk2N2FNZjQtZWhBUVhHME1OVG90VFU1b0lCZmVtSWZlRnRfYWJwanIxcWxfWFJXMHNBUXdDMzRyeFJUNlZkV3UwWVl0MUNiNjVkeEhKUnJJcF94NnBqbTQ5aTR3V3o4cEt5ZktSMldsUFFNMFlkTnNzVTNTNFJLbGJMWkhEUFE?oc=5",
      "source": "Blogging The Boys",
      "published": "2026-12-31T23:00:00+00:00"
-    },
-    {
-     "title": "Cowboys news: Dallas OC reveals what it's actually like coaching George Pickens",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaVZxMnBWZHVSMVpoWWdCOTZKZXI4VEJ0Q0V2OGNsbk8wRnRYdmhkaU0zb1E3czBuODNpYk5Rel8wRWlTeTNIMmphWmw2X1BQZ2ZLNmNCR1ByamtyY0tuN2pYcUgwSHpvTjZUdVV6MllFQVBOenFFdE5nT2RTU0dobC1FSFVaeldTYmRCbUk0SGp1T1BtQTZfbGRvUmxxbFVjMnhjdTI0c3I?oc=5",
-     "source": "ClutchPoints",
-     "published": "2026-12-31T22:49:04+00:00"
-    },
-    {
-     "title": "First-time honoree among three Dallas Cowboys named to Pro Bowl roster",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUVJSVWNKc3NZdHZvYXpYSml4TTZoaVktbkF3UUZLaXlWN0hzSlN1N0V2bkk2S2YzcWF6WE5ZM3JTR0NmNU1QSUhrQ1VxY1NiVzlmMDRwMlNvR1ozS0NPYTc3VVlndFRWVE9TWUV4TG93UVh6ZzRMbThKRll4cEQyb3A0TdIBgwFBVV95cUxOUDhNZzQzd2xqcWtNR1BOMnhTbHUzcVhGTlVNQmMzb0tsNUpCdmw2dFVvd05uZzFPQl9FajNTbHFxdW9fampuUlpoUzBJeVlDdzRTTEdSY0pXd1RjOTRvbkdhX0xCZ2o1NEZtRF9RSkZlTGM2YS1UV19lTkRLUjExSTdCSQ?oc=5",
-     "source": "Fort Worth Star-Telegram",
-     "published": "2026-12-31T22:37:43+00:00"
     }
    ]
   },
@@ -185,22 +185,22 @@
    "label": "Notre Dame",
    "items": [
     {
-     "title": "Cotton Bowl Unit Breakdown: Notre Dame vs. Iowa",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOTlVYXhRU2RrTW8xdUliZUhWNHJoWlYwdUd2QWJLQkVKYkhESVRfaXJTbHNPVkFxcU5wZ2lvSk54WGowNEs0UnU4UHhGNV9sLXBBOFRVd1F1SEVFVVlPS043UkJKQmthQlBmaEJwdTh1NzMxMGNYVkwxbmNjMXQyWUFYWjlCQUw1VEdQWVBibE84a01xQjVpUFhLQnBhak1hSC1CcDNtdTlJazZoTEhrallqUWtJQ21EbnFKNzItZ01DVUdBWk5neG14NERDdGFMZVE0RnRVUk1PQXEzaTRENjZBQlV4UXEw?oc=5",
-     "source": "The Journal Gazette",
-     "published": "2026-12-31T23:00:00+00:00"
+     "title": "Notre Dame choosing Cotton over Rose weeks ago has them staying dry for CFP quarterfinal game",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR3lVWWFXdUg4dkFCTzBFOEVNVWw5NVNiVzBieXJkejVtMTYwbU4zTFduajMwNTJ1QmIyNkxfLUo1SkxYXzZQakg2MnhOUmtvaXdPQUJQZGd2R2dLdmRKdWVvQXNIOXZuamFVbGQ5dkNjaUF5d2xqZklkUUN1SThZNURZWl93NWdST29PWkZwU0JaaUxDaXB1a1VkRTVoemIt?oc=5",
+     "source": "Newsday",
+     "published": "2026-12-31T23:48:57+00:00"
     },
     {
-     "title": "Hawkeye Football: Updated Game Line, Weather Forecast, Injury Report for Iowa vs. Notre Dame",
-     "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOempNZHlqQWp2b0hESEZBNTJVWXVrbk9UY2FKT1FjUDlLb2p5U0hsd3l5T1ZkQ3Exc3RaYW5UV2FWZmIxcWo3SGU2eHhnMG9nbGN2ZDJPNmV1bnprbnJwWE1zSmlfMEozbFdzallaQkVPbkhkZlpqX2pVYjZtcFlEWlhZdUhiSFI0Q0Z2S05ROXc5RFhWLWZkTHdLeno2RlFuaUN0Z3lKZ00tbi1PRGFXYWxYMFEtUmVVVVhjMTlTWk8wVGRQT1lQWm5hcDhSUmtHcURFZXJ4MDA2Z1UyMTgwZ25SNW9NM0ZQV2plQ0VfOTFkOEVlcVJRNzc4M1FJLWxtajU4ZE9FNkU3b2k1SGxrcXBEN2g0UEVQZ3Y0dDFmWldHSjlHMzlNNFY1SGx6azVVTXMxVWhCdW9fZkticjFIRTVNN2ZDQ25Hb0lyMEY4YjNRT0o4cURHUw?oc=5",
-     "source": "Black Heart Gold Pants",
-     "published": "2026-12-31T23:00:00+00:00"
+     "title": "CJ Carr Has No Interest in Outside Noise Ahead of Cotton Bowl",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTElnc3NQdUQzVjI2YkpLTWk3WllrdmszdTVUWVBOeUUwQjdoSXJvc2JfU3lWZHV6R1ZlU0RfVFFxa0tpTmZuX1BnbDBzV3hCeVh4NnNUclhLQTJySkRDalV3YW52bUtucUU5QWpHbUNtY2NLSHZnX1Rod0cxejl4b09rZjZVT0J1NnZvek9xY1RGbzdtRkNPdTRMc1hYSjQ?oc=5",
+     "source": "Irish Sports Daily",
+     "published": "2026-12-31T23:47:01+00:00"
     },
     {
-     "title": "Hawkeye Football: Updated Game Line, Weather Forecast, Injury Report for Iowa vs. Notre Dame",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd2QtMVA4VkVzaDJYZlQzZXV3a1JTd3lZSUZBWUhOZGJ2M05KQm5CZTVXOXVacW9GYXBCNi1XVC01TmVxZjRfUjNrNFY3ak5ZRHhILTJaaHFWZlZQRlNCQ0dITy1iTUZWNzhyNWhXUmtIQTVucWNCOXgtMmp6ZWhOZW0xUFVMcUFjTVBaaHBpSVlZNTRiWWc?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-31T23:00:00+00:00"
+     "title": "Notre Dame prepares to face Iowa in Cotton Bowl playoff matchup",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQVFQX3d1ZktNX0FBMlNoRERrVXRaSWlqS1p0TGVXNTA3NWM2dm1DR3RjcmRxYXJHQndBY2VtaW4wQk8takVrQ21tWlFQZnRUVThOanBweGwtOHQ2OWlsRnhsaTZLd05fQmFBSlRJSEJKVWlBNWRyejc4WjFxSDQ2aHF2YUYxNWlYQXVqNWpaa3F4Mk150gGoAUFVX3lxTE9XbG5qcWZhS3Zlc3VpckVCSmJ2N3ZYM2tfWl82V2I4cmZScU5mRG1Xb2s4QTRTVHVLdjRBQ2NRR2lEQzdYckpqdXZDQXFwMGhGb1ZCMFVGSFE1Nno5Mll0RUJLNTVSZXdYQ0ZCQmdZeVVoQjVHRkxMZTBKbTZVclVqMTl5R2ZJd1RTeDZQUC1lRXc0NkZTV29GdmZoSGQ1Wkw0bU13Xy01Ug?oc=5",
+     "source": "WNDU",
+     "published": "2026-12-31T23:33:00+00:00"
     }
    ]
   },
@@ -214,16 +214,16 @@
      "published": "2026-12-31T23:00:00+00:00"
     },
     {
+     "title": "Rory McIlroy Surpasses Scottie Scheffler & Jon Rahm in Significant Feat Away From Course",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcWdYdEpEZmxNRHBXSjlsb1RyeGFIUmpPZUYxTDZhTE4zLXItYjU4SDA4eTZvUkpnZXNWLUhRbEV5ZlNDYXFXZ3ByRFhDZzEwRnVMZTV2bk11Zl9vNERlcm1RRzFtbS1ZWTUxZmkzVWFuMURBZWE4SUkyTnJzbTBVd2VoR2Z4N0FodXdDbzh5bnhhTllzcmpQU0RiNWotY1VJUUhjeFg2SmtoYTBRQTU5eFA0b2RDbC1oSkNtdExlMGM0UDFDc0g2eTdwY0gwdm9PcUwwZ255ZTRHUXduTFRiOTRqQTQ0Zk5ONHd3?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2026-12-31T22:40:09+00:00"
+    },
+    {
      "title": "Justin Thomas Wins Less But Makes Cuts More Often",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTEx0M0NuTnlnMUVtZmZnYlJNNW5SNVBscTNaTEtCNzlERGVmNWI2eFk4VnR6dDBBOUFCcndfU3ZnLTRmZzl5T0h5R3dSM3VHTTA2My11eVlIVUtFTW5FbnZEZ3pDYnd6MjZUZTBaMmYtcWtwb2ZLYjM1cHY3bEJhTHdGeHF4SnNjdlZZ?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-31T21:59:40+00:00"
-    },
-    {
-     "title": "Jay Monahan's 10 years as PGA Tour commissioner: Triumphs, turmoil and the LIV Golf war",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONWNmVHdFeV9PWVVyVjVBaWJfaV9RYWxnLS1RTXA5XzAzenpLRm00ZlQ0Snh1eHBhUVBNemlzcVRPR2N6OGZ4QXN3VjNaMkVJRmZGaDNLdktWZmNLb0hhX2xWcjVTMHBjVWJtNkkwbGZfS3luTnFzeUQ0QWUwYjBWSTlobVdBaFowS1g4SlhUdjV3aTVjckpaUXhqcGFNS2xGb1A1S0g0Qjh1UVRkTGdwSzdvamU0STdfNk5DcXFCaE5jYmptX2ZMeGljSHI5cFZ6?oc=5",
-     "source": "Golfweek",
-     "published": "2026-12-31T21:55:00+00:00"
     }
    ]
   }
@@ -667,15 +667,15 @@
      "published": "2026-12-17T08:00:00+00:00"
     },
     {
-     "title": "Rory McIlroy's driving display brutally laughed at by Scottie Scheffler",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSF9VbzNhQ2VfeUV4T3NVdG85eXh5bndPRGJPeHNEbnVaVTBrS3N4akJJX1JvUjdHanBXZjJGSG9mclFnWlBzTzVqSm82bjNYZDlxeWNTZVZGRUNxSWQ2VWFXSXJZSy1RU252ek00TGRmOVBFSXF4NEFsQVowS3Z5Ry0yMUJlMXA0dkpwcdIBkgFBVV95cUxPSlRseXoyRVFtM1dTeGg2ekhHektFQkIwTnhOdElaWHpGLTVnWjRQaV9RWHVDMThmSWtaU0FSTjA2SklWdnZkNGFGWkdmZDVsR1RwRDNyWm95QzIxZzBGSVFaeGRMV1NCd25iT21aYWNJZlZWSV9xcXRLYzJFWGtSQ0lYV1NpdjB3RXRPRWJsREM3UQ?oc=5",
-     "source": "Irish Star",
-     "published": "2026-12-17T08:00:00+00:00"
-    },
-    {
      "title": "Haotong Li becomes internet's favorite golfer with Optum Golf Games antics",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcjZXWktNNGl4UDFxUVdnY1Z0VGlhNUlIZHA2Q1Z3Y1V4NWZHZVBRYWxyT05DN0tJVTJSX1otUTExYVV0WXhHcE5yc2FKamRSTEd4RUFyYjFsTWVNOWN0RlFmZXJOSXFiWGozRjVCdVBoZ2R4d2ZfN0dubVhlTS10dHlqbEVZYXc?oc=5",
      "source": "AOL.ca",
+     "published": "2026-12-17T08:00:00+00:00"
+    },
+    {
+     "title": "Rory McIlroy's driving display brutally laughed at by Scottie Scheffler",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSF9VbzNhQ2VfeUV4T3NVdG85eXh5bndPRGJPeHNEbnVaVTBrS3N4akJJX1JvUjdHanBXZjJGSG9mclFnWlBzTzVqSm82bjNYZDlxeWNTZVZGRUNxSWQ2VWFXSXJZSy1RU252ek00TGRmOVBFSXF4NEFsQVowS3Z5Ry0yMUJlMXA0dkpwcdIBkgFBVV95cUxPSlRseXoyRVFtM1dTeGg2ekhHektFQkIwTnhOdElaWHpGLTVnWjRQaV9RWHVDMThmSWtaU0FSTjA2SklWdnZkNGFGWkdmZDVsR1RwRDNyWm95QzIxZzBGSVFaeGRMV1NCd25iT21aYWNJZlZWSV9xcXRLYzJFWGtSQ0lYV1NpdjB3RXRPRWJsREM3UQ?oc=5",
+     "source": "Irish Star",
      "published": "2026-12-17T08:00:00+00:00"
     }
    ]
@@ -781,9 +781,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 49305.36,
-   "change": -632.8431249999994,
-   "change_pct": -1.26725249488039,
+   "price": 49325.45,
+   "change": -612.7531250000029,
+   "change_pct": -1.227022773459078,
    "currency": "USD",
    "spark": [
     46876.6289,
@@ -807,15 +807,15 @@
     48965.0312,
     48033.0781,
     49938.2031,
-    49305.3594
+    49325.4492
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1596.85,
-   "change": 2.293115234374909,
-   "change_pct": 0.14380893251807453,
+   "price": 1596.48,
+   "change": 1.9231152343750182,
+   "change_pct": 0.12060499394837747,
    "currency": "USD",
    "spark": [
     1448.0616,
@@ -839,15 +839,15 @@
     1572.8896,
     1536.2314,
     1594.5569,
-    1596.85
+    1596.48
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7381,
-   "change": -0.018819026374816916,
-   "change_pct": -2.486266789322055,
+   "price": 0.7386,
+   "change": -0.01831902637481686,
+   "change_pct": -2.420209525258453,
    "currency": "USD",
    "spark": [
     0.7805,
@@ -871,15 +871,15 @@
     0.7722,
     0.7495,
     0.7569,
-    0.7381
+    0.7386
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 59.76,
-   "change": -0.6058180236816426,
-   "change_pct": -1.0035779245863594,
+   "price": 59.71,
+   "change": -0.6558180236816398,
+   "change_pct": -1.086406256309425,
    "currency": "USD",
    "spark": [
     57.8792,
@@ -903,7 +903,7 @@
     60.0131,
     59.279,
     60.3658,
-    59.76
+    59.71
    ]
   }
  ]
