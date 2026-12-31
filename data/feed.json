@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-31T10:21:04+00:00",
+ "generated": "2026-12-31T11:05:27+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2026-12-31T10:21:04+00:00",
+  "updated": "2026-12-31T11:05:27+00:00",
   "state": {
    "regular": 2.9442,
    "midgrade": 3.4798,
@@ -93,28 +93,34 @@
    "label": "San Antonio",
    "items": [
     {
-     "title": "Warm-up, rain chances loom ahead of New Year's in S.A.",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNWExSW9QOHpHMmUzc0pSbVZ6OGlhd21fU0tVaEZEb3Q4WGhNcGtxZTdmQmxwa2Z6aDNBSmpNTFg4X1NtVW5WaW84TmFQQkprSkFXZjEwVURnMGd2SkNrSXpQcVhPZGU2UnJKTGYzQjdGNm05TGYyTXZpalB6ODNZVUh1aWpCaFpqdTZ5bi1lN3Byd3FPcXY3LWtVNldNMDZNdVE?oc=5",
-     "source": "MySA",
-     "published": "2026-12-31T10:13:00+00:00"
+     "title": "KENS 5 News at 5 AM",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMm5BTVlCallGeVBNLUFMakIzeG9iVWtaa0hZclVtSTM1YnpSdHhyS00tVzZUOEJpWXhaV3ROZnJiVGFJZ3c5V28xb3l5QnNfalh2QnpISVJQYVpLZU9vaUxkZGtsNHFSaDlHaDJUQ0hhUFVpVDNlT2tzVVQ5V0RnRmEyZDdiNUxMQ0gteXlYVVp0WUhHbTVZdS16eC1qYVhWT0pMMXB2Slo?oc=5",
+     "source": "kens5.com",
+     "published": "2026-12-31T11:03:38+00:00"
     },
     {
-     "title": "South Texas fog to bring near-zero visibility. Here's a timeline",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRXdnUDUxbGNaUGYyS09xMEJJR0RDYWg3MlZzMWZ6M3pkQUpSRTJUaXpUMk5vc2x2SDFDQW5nM0VYQk1rN2JfOXJ1YVFReEN3QXQyU2draHRLOHlGTG9BSkpFcWk3dHl5WmZJRUxTbFBZQWVDRmpRcEw4X3Y4WUE4Wk5zU096SHBoVUFfbGV3SV9zd3pfUDBFTS03bm5FTzlTOVJHTG9jaC00bjhDbG9aTnlvOXE2LTdsZEE3VkNDbw?oc=5",
-     "source": "San Antonio Express-News",
-     "published": "2026-12-31T10:04:44+00:00"
+     "title": "For 85 years, San Antonio\u2019s Lourdes Grotto has been a beacon of prayer for many",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVTGNFVGxsNTcyc1lxVnVINl9jUVZFaWpHMWRJemVHOUVFNFBDZTFubTAzNDNWd1VISmRhSTBNcFFocVYtcDF6QUZOZkNlYXBtTVduak5UbjlNbkR4VFcyNnFfWVNLMEVraHFZRHlaRzlyZm5SQy1tX1ZTRWJuQQ?oc=5",
+     "source": "San Antonio Report",
+     "published": "2026-12-31T11:00:00+00:00"
     },
     {
-     "title": "2026 in photos: A year of change in San Antonio",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fLWRpZjU0eUdBUWdVNnI5eGRsTlU2VzNaZXNvelFpUFVIajRucXJnUnpfT1RWOVFpRHlvNUVIMUk4Znp2MzJzVHhJRHowbkJQckVmZmRfSEdnZjJGRmNDVVJZbUZ4akdxOXlIQ1Bn?oc=5",
-     "source": "San Antonio Express-News",
-     "published": "2026-12-31T10:00:00+00:00"
+     "title": "KENS 5 News at 4:30 AM",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTldjZjIxZktCQXlucy1uSFlYSkxkOTNlSm81N2x4TlRZZEZGMFdTRFdWbjZlYXo4M01ZSXVwV19rLV9yRVBLTTNWNkJnVngyV1BxTWJzeExpTmtiRFJiZDdaOS15RTNRc1dsXzFlSUJva3d5bExzSFNvVWlhQ19vUWd4QTdTR1Bhb2wzV3BTQ0hmcy1PSTZjNnlCUWJ4R2pVR2drMUFVUGFTems?oc=5",
+     "source": "kens5.com",
+     "published": "2026-12-31T10:31:08+00:00"
     }
    ]
   },
   {
    "label": "Bruins",
    "items": [
+    {
+     "title": "The Bruins have a keeper in net with Michael DiPietro",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVF9BaThmOExEc0hSelFibm1nalZPMF9jaGJ3RDRmMVRqX29iaUUtNXVyb3huSXFmTkh5Z2gtWXI2SkJSZm92ZVRhUEQxV1Q4bzJVcEVRUE1rbXVrVENtVDUwdlZyTG44WXhDUGRDeTA5dEQ5cmYtT3duUWg1Wms5RXpfeGQtSmRWcDdtT1piNW9yakND?oc=5",
+     "source": "The New York Times",
+     "published": "2026-12-31T10:53:42+00:00"
+    },
     {
      "title": "Penalties were a killer for the Bruins, and other observations from their loss to the Oilers",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc3hTdWk5YmN4VHAxdkVDQmZDNjZTdUpPaW9xRHhEenRab2NGUDJlWGVIWjR3VDIyc2NDSHFHRjVVNmRHYjV6azhLYkI2TUFsSnhBTUlIRXZ3MWdiNkRRLTFZbC0tdjlzS1V6dnJWZVk5Mm1fYXIyRHJXS2E1eEhGTHczQlNwR3c?oc=5",
@@ -126,12 +132,6 @@
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdzVSZzVHUEVZczBackNLYnZUMnpkMmJPUXduUXl4RUR6UlNTbERjekJTMl93REhOZGR0NTFuRVpBTnVvM3dBdHczd1hieFRPRE9tSWlHZEFVRkFpNFpJNTNuTC1FMXE5TThieXZad3NVVzF5LUI0ZXZGbHZEZlUxMVk4SS1zNExzd19kejlsZ0lyMUhNSDk2V1dDUlNfSnc5SG5iNHVfTG54TlJ5X1E?oc=5",
      "source": "NESN",
      "published": "2026-12-31T09:30:01+00:00"
-    },
-    {
-     "title": "Chicago plays Boston following Donato's 2-goal showing",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX09KMGV0aVpBd0RGY0RLRVRCOHhUaEZ0TE95ODR6TnFOZ2lPbkR0YXJsOHJTa3JaSFZUZWVVWDRmSzhudzVFaWZGUUZBZUY2N24wOGl4VklKNGpHTW8yV0pQUVRYd1Q4VDdMQlYzODhWQWNhZGdrWUt0S3Q0YjI5T2FKUWNNRnc2S0Q4T0s5cGpYeHRvakE?oc=5",
-     "source": "FOX Sports",
-     "published": "2026-12-31T09:10:46+00:00"
     }
    ]
   },
@@ -139,22 +139,22 @@
    "label": "Spurs",
    "items": [
     {
+     "title": "Victor Wembanyama\u2019s remarkable 2026: Remembering the Spurs star\u2019s top moments",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMFprOGtKQnNvQVlWX3lvTlQyazAzaU1xQjRCRGhiWnBKaGY4bURjNmFzalhhNWpJWjl0MHA5SFRuMURUUnd6U2hGYVBWTEdDRlY2MjVET213cFBzaVg5N1VkRkYtSFAxS1hLSi1FeW5ORWJpcTZYVVFETXdLb2ZZWTBURDdaQXFZQUhfRm5fRUt1R2M?oc=5",
+     "source": "The New York Times",
+     "published": "2026-12-31T10:52:17+00:00"
+    },
+    {
+     "title": "Rich Paul Brings Up Victor Wembanyama On NBA Trade Security",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaGNya3ZBRDFFVmxyTXhoZTN4ZXNaRmdfZ3BIeTl3eTlUdjJmS0J2ZWxTZ1RjUWR6elYzSGp1UWZ6QjMxRmFNUjJuZmI1YkV2a2hoNmVTb0NPYVNyeHRWbVNkNG9jUHZNSG1naFhlWVZ4b0pTUjExd0V6eTRHWkloRHBWdXVGc2hZRk9jRlU5ZXFsVXhRODFkOVlB?oc=5",
+     "source": "Dallas Hoops Journal",
+     "published": "2026-12-31T10:40:37+00:00"
+    },
+    {
      "title": "Charlotte Hornets vs San Antonio Spurs: Game 32 preview and discussion",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdDU4dDlXWGdfcXBoNUx1blFmbE5ncVVxNDdJUG9UdVo3RjB2VzFGV2Q0TXp2UGlnX2VzOFd1Qm55dkhhNXBDVmcwMG9sNUk5elJvUkVXQTlwd0haSk5LQmFmUExFbVBzRWViR2VNZDdTVm12QTl1eGpqNzBCRTRKZGVrcndBQTUwZGVaZUQtWkNEUjJ5V3N3?oc=5",
      "source": "At The Hive",
      "published": "2026-12-31T10:01:10+00:00"
-    },
-    {
-     "title": "Spurs-Knicks Christmas Day rematch averages 7M viewers, a noon NBA record",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSTJFaDRVSGZ4U0dwdDVvYmVqY3FLV2Y4R3d2NVFzQk5VdDZzXzlaTjd6U1htRlhXeUxKMWpVc2VTTzJfcGZxNzFqQUFud2lWYTlZSHNoM2kyb3g1bXFKRXdhR3dsNWQ2djM4MkIwLWp3WGxyZnRnUzh4VjkySmY2dWE4allKYzQwVFljcEEzSXlIWUtOMU91V25TN1N3b1VDSDlHaFB6OVBzT0V6RWIyRFI4NE00WEZLbUl1TjlFdFpFZnF4QU9WdEpKc29KampUX0F4OWJBYV9nWVVrS1JGOVg4TTBac1JnOE1jdw?oc=5",
-     "source": "Black Hills Pioneer",
-     "published": "2026-12-31T10:00:00+00:00"
-    },
-    {
-     "title": "Spurs-Knicks Christmas Day clash was the NBA\u2019s most-watched noon game ever",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNlk2QVlDUjBwTW0wN1VYdjAxRVl3TDZrT1V6YU9yRUdNVC1xZGFrOUZqOXMxQmh1NlMzd3NwcW1DNmtHeUJYQ2JCYWEzRV9jQWs0WUFyYmFyYWZrZklHaTdzOG5DRkgzSTN5empNREx4Y1MxUGpoRFhaZ3lOVXBOLXMyZjhwWVdkUWN2aGIxUHRIemRaMW1ZNE5GRGNxLWFDaGZCNEIyYWFBNERaeTlmRHVHSEtBdWl5VDUw?oc=5",
-     "source": "Basketball Network",
-     "published": "2026-12-31T09:27:53+00:00"
     }
    ]
   },
@@ -162,28 +162,34 @@
    "label": "Cowboys",
    "items": [
     {
+     "title": "George Pickens Chases Terrell Owens\u2019 Two-Year Cowboys Record",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV1k2QkEzVkd4MXVMd3NWOXgwX202dVhEYmhjcUdoeHNWQmZpYWRsQ210RlFyMFJqY1JROURwRU1NTmhkWE85UFczckFqaXNfOUR1bTMxd0xGOGxlSEVDQTRqZGF2cmRQSHB4cXlLMXNqTk1zTG5HTlY4akRLMWFOUTNqRDY5bTV2QXNJOWJpRl9wR1BjaWJr?oc=5",
+     "source": "dallassportsjournal.com",
+     "published": "2026-12-31T11:01:31+00:00"
+    },
+    {
+     "title": "Five NFL coach-team fits we like for 2027, including Bruce Arians and Cowboys",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV2Q2YVEyZ2duRS03Q0hhUG1WcDhIMFNOX2JnTnZoZm9GVE9odXBVa1d3Tms5QnVmV0lnenJsZmRzd2N5QmNXeHU2OHItMjIxNFlGeWl5VjlEeHpCeVdjM3lVS0ZGT2hoNUxNZUFBVDh6amlobTRUUnVGU2twbDdodldEbHdJSlRLN25KeHctVlczSklUVEdma3hsSGF2UFpkc0ZNanNB?oc=5",
+     "source": "The New York Times",
+     "published": "2026-12-31T10:15:18+00:00"
+    },
+    {
      "title": "Cowboys' Dak Prescott Could Make History With 1 Throw Sunday",
      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQODJKWm9MR2o1bmNublRUbkJyM2VESXY4UnBZd0k1M2hLX3JRZkVPMTJYMHdnVTV5Vjd6YU1RVWlYSm05M24tZW4wa3F5ekUzMlg0ekJjRmFSbUg5S1laVjkxTHhET0tEOWlQTU9YSUIzX3FaNW43a0VPcHFPUDQyRlR3S2dwLXp2MGozb2dsSlREczJoNnJkNktwSzBLSTZLNEhvOGFkcFRsRURYXzhOWkVuNUtiSHRHU1lyVVU5bHNNd1lKVEZMQ0hHWQ?oc=5",
      "source": "NewsBreak: Local News & Alerts",
      "published": "2026-12-31T09:41:42+00:00"
-    },
-    {
-     "title": "Jane Slater Retracts George Pickens Report After Dallas Cowboys Blunder",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX3ZQTTN5VWhqX2ZMOXZxNXVObWxTSEtWVEtWaEJIWjBIc1lMQVBfbC1GVjJDWHd1RV9JX1IwUjBSX1AySkZzMkJ2QmdWdDF3bUdwcHRTX0VSdXNQQXNKMUR6QTBzYk9OXzN2dllQMHV4cTVHN1kzZlZkVVhHRm53bGNQN1lQby1zQlFrZ3hoUmNjUQ?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-31T08:31:37+00:00"
-    },
-    {
-     "title": "Shannon Sharpe Questions How Long George Pickens Will Last",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01NWFpRFJ6cGZ0QWk3cTNfNzRmM0o0XzVtaE9KSXdSRGhRVGkyMUIzaWpnOW5QRl9HWHljMzhBU3Badkg4WGZPSHh2RUdRTWNBay1HdEprQW54ZldkRm1OenREckZjYjljbTM0Y3pzWUVzNEFIVHNHLW5EN01Pdw?oc=5",
-     "source": "Dallas Hoops Journal",
-     "published": "2026-12-31T07:54:16+00:00"
     }
    ]
   },
   {
    "label": "Notre Dame",
    "items": [
+    {
+     "title": "Notre Dame vs Iowa Countdown: Irish Offense Needs To Win The Line Of Scrimmage",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdklKU2VHdHpCVmRJU1F3UW5zUTdZQnhBNmhTdF9hNVg3WWc4Nk53Y1JvYnh1WmVZZzJ3b2tSWE9yMTYxMlMyaGdQU05TTkE4SnRGSDFXcjNrMzhiVENmWmtVMFJoYjNOT1hDeTNxU002bGpBUnZnUDRWaUNJQnVjbENZa29fZEFQNUlVczk0RGFLMFBuTHNHbTdR?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-31T10:00:05+00:00"
+    },
     {
      "title": "Predicting Notre Dame football vs Iowa CFP quarterfinal game",
      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdl9HSlV2bmZ3LXV2cGdkQnJNcnlVRERRYkpacUdNcWhVS09yUGlPWjV1OHh2SVdiaFdkY2pRVnN0aXNkUy1DRlg2SGE3LVJCVFNodnVPWFo4SzRqcEM0YWxuRUlickhNbGdQOEY0VjJycGI0S1BOYlU2azhkbDctUmp6aEJBcTYzbW9jbVIwd25ZblloQUxFeXROdjlOS00wTWRfWGVxNXlqNXJUWUw5UnF5RnlqZmJuRDJDdk9xYVVuTmVEMHl4WEpoVFJxcGpmbDl1eUJGd3FJbUVISEhiLW16QndwSDhqRHFSZkJ0M3owQQ?oc=5",
@@ -195,12 +201,6 @@
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeWNXb3B1MEJmTjViSU9wNzM5anMzUVV6TU8yaTlVejlTZm5TRFc4aEZ5Zk56c3NyclJJZ3BQZG1qbVlVN05wQURLQmZQci1EVGh2dVFFNXdscUxaNWI3MEVvQ2hlRlNOdmFhdHJjMnJwZC1uYUtxTVBMTG5WUmdqS1l2c0E3ZUc2bDFVVXNDRzdKVmhnbmc?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-31T08:57:29+00:00"
-    },
-    {
-     "title": "Iowa vs. Notre Dame history: Head-to-head games in college football, last meeting, team records and more",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2dXWGQzZWRsVlFuVjFiUGw4YlRpQ0tOX1k5YkR3Tm9jYmFacWhOUmd5dFJ1c292U0d6SUprbUNxTktEY3EzWldMZlFUNndzOGZ2RVhYYlhyVmo2WkVCNXhpZlgxSTY1Zm5GVURJLWpkeUhoSFUtc3VwRmhrR21EUHZxaXlHZkNLV1BPa1FxOC1nc1RzcHdz?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-31T08:00:01+00:00"
     }
    ]
   },
@@ -214,16 +214,16 @@
      "published": "2026-12-31T04:09:00+00:00"
     },
     {
-     "title": "Robert MacIntyre wins RBC Canadian Open to claim first PGA TOUR title",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWGY3UzJVMUFlcWJRSmE0cy1NSmdBMy1rdkktbnVwS2lyVEZLVmpyelNXUnFnUWdXYmcxUFhkT21LYzJuX1M4a2Q1SWtscHV1b2lEdm5HdTladXFLeFpERFhyalg5TlFobG5nR3FWTmx2TmlGeHYwT0RpSE0xTjF0STRyUEdDSWlycVpvNi1GM3FUcG5EOGplbG9OZWlMaXV0cDNoWFZ1NHp5NnEtTjBXNUYxcHpVUWtxaVpF?oc=5",
-     "source": "DP World Tour",
-     "published": "2026-12-31T02:23:25+00:00"
-    },
-    {
      "title": "Play That Round While You Still Can",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZjlKbVFfaHVNVFFvUWdiNkYySWgwWVNKWEZzZmJqUWhHWnl1T1lYMUxuTElUZHZfRXM0ZDVtcXhvdmJsNTEzVzZnc080S3Bhd3FaOFM2bXhYcjJjUGVmVTJIYjZUazJMTXRzVEhwODhsQTY0QW55WnRpUkJjR0JQdmtR?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-31T02:23:00+00:00"
+    },
+    {
+     "title": "2027 Hero World Challenge - PGA Tour",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tTEJNV09QQXhfc2lfNmw5SWpWcEM0T2tSakFUUVltdXBNdGJjYUFVTlFHNW5lWndVdlFOU3RVU1Izem5nLUhyYXFpaDJBQUs1bWQyRXFFSzhOd0NQakZWTXREVjVHdmdiZjJ4VEhnRQ?oc=5",
+     "source": "Golf Channel",
+     "published": "2026-12-31T01:38:56+00:00"
     }
    ]
   }
@@ -625,22 +625,22 @@
      "published": "2026-12-31T10:00:00+00:00"
     },
     {
-     "title": "Robert MacIntyre wins RBC Canadian Open to claim first PGA TOUR title",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWGY3UzJVMUFlcWJRSmE0cy1NSmdBMy1rdkktbnVwS2lyVEZLVmpyelNXUnFnUWdXYmcxUFhkT21LYzJuX1M4a2Q1SWtscHV1b2lEdm5HdTladXFLeFpERFhyalg5TlFobG5nR3FWTmx2TmlGeHYwT0RpSE0xTjF0STRyUEdDSWlycVpvNi1GM3FUcG5EOGplbG9OZWlMaXV0cDNoWFZ1NHp5NnEtTjBXNUYxcHpVUWtxaVpF?oc=5",
-     "source": "DP World Tour",
-     "published": "2026-12-31T02:23:25+00:00"
+     "title": "The European Tour\u2019s bold bid to attract young golfers",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVHdDVi1PLS1YV2dzckxTZkdpNUJhZHBjdkZHVWZJNE8wZ1oxWHhmRWx2NmtXb2VVSmVYbkIybUllM3c5YVlseTdZdXBQZ28wWEhpaDRieXM0TVZpWWpJcnRIeUNqWVdoUWlQaFVwYzdlYjJtYXZRWVJMMUF3dVV1ZlpmVWcteTA?oc=5",
+     "source": "GolfWRX",
+     "published": "2026-12-31T06:30:01+00:00"
+    },
+    {
+     "title": "2027 Hero World Challenge - PGA Tour",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tTEJNV09QQXhfc2lfNmw5SWpWcEM0T2tSakFUUVltdXBNdGJjYUFVTlFHNW5lWndVdlFOU3RVU1Izem5nLUhyYXFpaDJBQUs1bWQyRXFFSzhOd0NQakZWTXREVjVHdmdiZjJ4VEhnRQ?oc=5",
+     "source": "Golf Channel",
+     "published": "2026-12-31T01:38:56+00:00"
     },
     {
      "title": "Jim Nantz Makes Terminally Ill Golf Fan\u2019s Lifelong Dream Come True Before Tragic Loss",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS0lsbWJGYXNXLUdfa3ZpdU5oYVYyS2FfdHl3b0dLSDVaV1VtdmhCdVJ1bmw1ekFnT2RkXzF1Q0VoYWx0R081WjNralVzMEcyVENWMng4Z3hqeTBESmRtQnE0WDJKUlVRdlp2MmdFZVl3WUllUEFDNFNKT01vWlo3dnJmV0F3dTRfU1p3SQ?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-31T00:28:00+00:00"
-    },
-    {
-     "title": "At 51, Tiger Woods\u2019 Greatest Legacy Is Bigger Than Golf",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ3pPX3hjWkV6LTRmcHg2SXd3SFk5eGpBaU5ZR1QxcmhUWmc3NkZ4eUp2LVh3b1FJT05FWGFMVTlNMFo5emlWcW10VFFNV1pTQlREbDJlTGdqYS1UUERVWTBoWUU5TTl5M0tPb3pLUUFid29mcDRkZ0tFelBXbDgxQmNPdWstcE1MYUItZg?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2026-12-31T00:18:00+00:00"
     }
    ]
   },
@@ -648,15 +648,15 @@
    "label": "Optum Golf Games",
    "items": [
     {
+     "title": "Donald Trump gladhands with Scottie Scheffler before Optum Golf Games at president's club",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPczM2YzFPMlE4M2I1OHI2bmNsZ2hfbDNodnJOZTBRRi1Yd1VmSVhiR0ctb0hBWlBaTnRvcDVaV2J6bUZFb2hHdk5QVnEtTXUzVnJ5ZGpjajdHYlBBQ0ZIcVRSWTZqaEQwQXNNMUoxU1hjczNqV0QtU01paGtOQzdiTTcyT1h6cTUtbDRiS2tVd2xsT2llWmtBYWsxczhtZzVsQzFoT2RWMHY4TVBoeVJKb0J4eDJSeGFmYVNmR243a1VZYzc0YWRlYmhtVW5xT2ROdFRrVXlmdng4YjE5V2QtUHVJUFk3dw?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2026-12-17T22:45:56+00:00"
+    },
+    {
      "title": "Rory McIlroy almost made incredible hole-in-one with putter",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmg4WWNNSUs0VDNiZHE2TXFKZVBad2hMMGVfY25lUXBRaG1nODhwOGM3S0FqQWRHVWtDWUQ0eUJPX3d6LVlzVTFPektUcHo1MFpyS2EwVXNlbnVhNTJwdV93ZjM4aU8yNHQ3cXQ5Q3hMYzN5a1NTNzdHekN0MDR5VGxpaS1DVHYxY1lGV1NObUdWYTg?oc=5",
      "source": "Yahoo Sports",
-     "published": "2026-12-17T08:00:00+00:00"
-    },
-    {
-     "title": "Haotong Li becomes internet's favorite golfer with Optum Golf Games antics",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcjZXWktNNGl4UDFxUVdnY1Z0VGlhNUlIZHA2Q1Z3Y1V4NWZHZVBRYWxyT05DN0tJVTJSX1otUTExYVV0WXhHcE5yc2FKamRSTEd4RUFyYjFsTWVNOWN0RlFmZXJOSXFiWGozRjVCdVBoZ2R4d2ZfN0dubVhlTS10dHlqbEVZYXc?oc=5",
-     "source": "AOL.ca",
      "published": "2026-12-17T08:00:00+00:00"
     },
     {
@@ -768,9 +768,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 50840.24,
-   "change": 902.036874999998,
-   "change_pct": 1.8063062316081242,
+   "price": 50848.38,
+   "change": 910.1768749999974,
+   "change_pct": 1.8226063775697725,
    "currency": "USD",
    "spark": [
     46876.6289,
@@ -794,15 +794,15 @@
     48965.0312,
     48033.0781,
     49938.2031,
-    50840.2383
+    50848.3789
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1632.07,
-   "change": 37.513115234374936,
-   "change_pct": 2.3525730309639457,
+   "price": 1631.36,
+   "change": 36.8031152343749,
+   "change_pct": 2.308046554249106,
    "currency": "USD",
    "spark": [
     1448.0616,
@@ -826,15 +826,15 @@
     1572.8896,
     1536.2314,
     1594.5569,
-    1632.0699
+    1631.36
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7577,
-   "change": 0.0007809736251831456,
-   "change_pct": 0.10317796197085118,
+   "price": 0.7549,
+   "change": -0.002019026374816879,
+   "change_pct": -0.26674271678528033,
    "currency": "USD",
    "spark": [
     0.7805,
@@ -858,15 +858,15 @@
     0.7722,
     0.7495,
     0.7569,
-    0.7577
+    0.7549
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 60.63,
-   "change": 0.26418197631836193,
-   "change_pct": 0.43763504739507175,
+   "price": 60.71,
+   "change": 0.3441819763183602,
+   "change_pct": 0.5701603781519815,
    "currency": "USD",
    "spark": [
     57.8792,
@@ -890,7 +890,7 @@
     60.0131,
     59.279,
     60.3658,
-    60.63
+    60.71
    ]
   }
  ]
