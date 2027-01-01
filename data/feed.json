@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-01T17:01:45+00:00",
+ "generated": "2027-01-01T17:36:22+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2027-01-01T17:01:45+00:00",
+  "updated": "2027-01-01T17:36:22+00:00",
   "state": {
    "regular": 2.9318,
    "midgrade": 3.4645,
@@ -97,22 +97,22 @@
    "label": "San Antonio",
    "items": [
     {
-     "title": "A favorite San Antonio taco shop has closed. Will it reopen?",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUVdQZEVhcnhrTTZObGUxVXhNLWtPSDZLbnFNUTRfdEQ2TjNJaXp3am9aTzVJQVFIWXBIMzN5MVBST2dYUnRxS2tNZ2pvSjI4QVpIeWg2TWZVdDlzQ2Z2SlM1YXBxTkJNVHBrMTdoYUFqNlNMRHZ0SWVlVmREX0xJS25wTnVISWZDWmZ1c3dKOWU1TWFkTzBKSGkxVzkxRWRlRHpLczhvbw?oc=5",
-     "source": "San Antonio Express-News",
-     "published": "2027-01-01T16:52:30+00:00"
+     "title": "Ron Nirenberg set to be inaugurated as Bexar County Judge",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQalBKU19QaVhsbzNXNlpwY1A2OWtoMmxFdzNNUE5lVGl4TFMzNi15TXE3MnV1VDF4aFVxaDV3eXE5ejVUWGZvb3BWaTNKYUFwbkRFdGFRZ2ZBLUtCUHZjRFNNM1d1OGV3bWVXSTlmNlphaUkxUWRWOUo0SnFHUVV1d0JrblFvVlFfQXRxSUFrckdaSHN1UlJVV1ZvNUtWQzBnbG5r?oc=5",
+     "source": "KSAT",
+     "published": "2027-01-01T17:32:20+00:00"
     },
     {
-     "title": "SAPD investigating deadly New Year's Day shooting between neighbors as possible self-defense",
-     "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOeFQ4MkZzU2pGb0dVczVBQ1RaNW9MeVNEbEd4VzBpck5nZThaRWFzU3BGdnhueDJmRkd0SENSQk9HY3ZkUDNLRHQ3NUtVY1JFRlZvTmw1dTlXSy1keVRmRnM1RWlSVzRoZElKQXA5YUlhYW80YzIxMTRoRE8wWGZ0anZvVC15X3lldmZRMlUtTmI0b0ZMNmw0WGJuSEJBVm5yUGo2YmVtbVltNzR4NkM2bjdqZnczU3JrR0x1Nk9jYS0xcjBzVFNIZ0tGWTBGdV9GaEwzaDJIcjFqNlR2WUtVNHpFdkt1bFJZelVFZkswbG5sRnBoVVZlNWFWOG02V2VRRHpUVlVHbWJvM2hXbERHdDZvWHo5MDFwNzRCX2F0d1VDOVJpSG13MUkyTjQyQjhqSEF1TDFVblhZOUpMOTgtUnB5RkJHQQ?oc=5",
+     "title": "H-E-B plan $1.3M remodel for tiny Hill Country town",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOXQ3ZS1XdmxpZlJzbDFrNU93SWR1VUd2WW5xY19RbWtESXlFMXRhWW4xOFhjaWlPRXZvQlNvb0VHbGh6VU9Jd000MWt3S0RYR3YtMTl4NTNDd3UxQmJhd09FbHFkQ1BvbC0wQ24xV3o2cWI2WEZDb045TmxEazdHS3U3aw?oc=5",
+     "source": "MySA",
+     "published": "2027-01-01T17:13:41+00:00"
+    },
+    {
+     "title": "Three-legged senior dog rescued from drainage channel, reunited with his family in San Antonio",
+     "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOLUt2NE5ma21IOE5KRUQ2V05nSy1SOGVhbEliZFdaLVMyRW5LSS1yTUN0TmRxZVRzM1ozZm1CVlhGR0F4X29uSjVadC1DOWhPMHhJR2FZeGIwSEdFRExTOEs0eGIyMUVwZGZyQWRwUElTQWdYZ1AtdEc1TlBXdkRNVGFOQVVJc3dzelV2ZFFySHp5T0lqS2w5Q0ZWMXdLbkUyUUt1ck9Tc1dBRVVJQVA5ZWRfcURqQTRzRXhsVkcxT2ctSElENjBIbWhoSnpFWDZmb3ZPQ2hJS25rdktRemN1UzY1UkJTQlVpV1h4OEVmdjRnVkJ0azlWSG9YSnBqZ1cyT1NoR1Y3ckRadmdLaUxxNlpSSGxjNzJGclQzcmxtYVB0cmtlaUpEY3dnalFHd0JheXpYN1JLQzBFMGhWOHZ0Ug?oc=5",
      "source": "kens5.com",
-     "published": "2027-01-01T16:21:14+00:00"
-    },
-    {
-     "title": "Man with baseball bat shot, killed during New Year's Day fight between neighbors",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRTJUeEdUcE9ZMkJ1emgzRGo2eEU5c0Jid2JCMzFHeWV1OVVvVjZhTU9POWNEVVFYUWpNenJpQ19QM2RVeFFqbk9ZeVB2cnZLWGdqZ3pLdXRRU0R4Z2lUWGtqR0RCeUQzaEk5VS1oeGg0Q3k3T2pGTmNReEZrNDVPdDczbjRfQy1EcWdHOVVFMVFoUEJZelJ4N0M4RzBVcnVGdmg1WHIzb2xaRWU4Q0ZDclVkdEgyRWdVZ2V0WmJwMHdxUkpueG5JS0I1dHlxeF9QTzlGa3h0YzVnQXFyMk95NXZ0SVNDUHZtc0VFZlZKUUhIYXA4Vkx0VnphQnY?oc=5",
-     "source": "WOAI",
-     "published": "2027-01-01T16:18:02+00:00"
+     "published": "2027-01-01T17:11:22+00:00"
     }
    ]
   },
@@ -120,22 +120,22 @@
    "label": "Bruins",
    "items": [
     {
-     "title": "Kane Returns But Blackhawks Still Struggle To Score Goals",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNk51aTRsZzY3TUZDQUZxZlhLUFNmYUFsYUhtTGY5cDltc1huRzRXUUVxOE5YaDZfcGUwcnpGZV9LVnlxTG5rcUlwV1gxRG9lMWlJVlB6dllrOFRpR2t3Zjk1UEVQVUNYanFGeWtrdjQ5Sy1QY3ZpZ0dEMUp6ZFZnaXFVdGZkQ3RMY0dNSGdOcDNzNlZwdlE?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2027-01-01T16:47:46+00:00"
+     "title": "Bruins Trade Pitch Lands Cup-Winning Defenseman for 3 Future Assets",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV1hSVDNLcThhY0Myb3FWWUlpeDFvbENqUjUzWFR5aUMzdjFTLWtwNzAwY2QybGZRZW1mRDh0WEg3bWFoN1pEY0ZhdVdpSjVXWjMwbXZZdUNLb2ZPNFkyMWpKN1ltNUo5Ykl6WUcxalJhVDhTWUpHT0puUWJ1MVdtUkZjajVLQXlXYzNqQThGX29TdDBGRVdZeFBHVVVMX0U0?oc=5",
+     "source": "Heavy.com",
+     "published": "2027-01-01T17:13:13+00:00"
     },
     {
-     "title": "Blackhawks vs. Bruins: New Year\u2019s Matinee, Preview, Lineups, & Watch Game 39",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWWx0a3VOX3NIWWZLQXFQQ3BJbkJGWDdOd2VFNVlqOEc3dFVCTXAwMmttMkZicG1jV3dDZ3dQdExfQ2dkYXQ3RmUzd3FOLWlLWHYzRm01Q1VkeTZTVUVOVE1pczM3dVZSek5Udk4tbkVmUWdEb0lUM2ZYOTNoMlhWTTZpQmRHXzdsWThUNWMwQklOTThVbkpRelFOcnNaZTBIdG5MRmxRbVU5UQ?oc=5",
-     "source": "Chicago Hockey Now",
-     "published": "2027-01-01T16:43:43+00:00"
+     "title": "Bruins at Blackhawks Game Central: How to Watch, Lines, Injury Updates",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa3M5LXcwckR0NEo1SmlJc25QbjhWVmFkakxPcHNDeTA4TzN4RUtaV3c1cmNpT2lwUjdMclpKQm1TUGt2Tm1TRmJJOEdaUDV3WTZieEx3N3VMU05nN1pNVi1zYk5sak1wNWllcG83V292SVlJMWdXLWt0eDljWDVSeEdxaTZEN05DdzB4NDZQNFZoWUttLUNZZDNkclU3QQ?oc=5",
+     "source": "Sports Illustrated",
+     "published": "2027-01-01T17:00:02+00:00"
     },
     {
-     "title": "Bruins Could Risk Top Prospect in Kucherov Trade",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdVVTT2c0Q2xpMTlhOGhZT0ZBcGFPa0p0em0td1UzMURvWW5zUVpSdVJVSXgwTkVWem1RaVB4QnFoNUJQOWdQSVpReGJnRTRxeTdMX2NWQmxwb0prbWVzNXJVQzVvZUpJdkFBbkVlalJ2aGxUSjdzM2NRRlVJT3ZaLW1rN1UxeGZVa3ZJ?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2027-01-01T16:17:11+00:00"
+     "title": "Bruins face a season-altering month of January that will determine Don Sweeney's path",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRk1TM2ZCTWFucC0wdjlPM1dKd0VHYVVoQndSZEdyLTBsVW96UFdzT2NsVFlDbXVjVUl6TlNNOTE1ZWF5dzAtR3o5bEt3RDcyanZXMDRVVDFaNlZvaXlpeGhFTFc3NUdHNThXTUdrSjBNOUktcjMxVloydnpGMzhDRjNpY3N2cjZvLVBBTHNCdC1hQUwwUWdza0hNRDAtdkgzTXI4b0p0M1VzWGZpd2puQw?oc=5",
+     "source": "Causeway Crowd",
+     "published": "2027-01-01T17:00:00+00:00"
     }
    ]
   },
@@ -155,10 +155,10 @@
      "published": "2027-01-01T16:00:00+00:00"
     },
     {
-     "title": "NBA Championship Tiers: Where All 30 Teams Stand Entering 2027",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYmVycmlGMFZaenlEZkMtSzBzTEEtbjBGUExyNjh1MjF5dTRiZ1N0WnItTVNkaHdmSG9wWmNFb09TNVNGUmZXZWlxWUZVR2E4NjFkZGlBSENFYU9jQVd4WmkxeWFoam5tMlNhRk4zTkJsMTJvVC1Nai1JWERlWmJOclVFSWpEbUlQNE51Q281T3ZxVGg4WHc?oc=5",
-     "source": "Fadeaway World",
-     "published": "2027-01-01T15:51:43+00:00"
+     "title": "Charlotte Hornets vs San Antonio Spurs: previous stats | NBA 2026/2027",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeE9IbTlMMThhVVFEXzU5YmhfbDN3b3lDLTVER3ZLdmhndzV2TjRyYjZqU3l0d0tPenRoTlRGNTYzeWZJQnZsYWZFNXZvU2VQdmUwWEk2NXFmRVRtZGhGcy01UGJUdy1tRHNiZVhJOXNKYVhTRDhnai03SVdjZGlkT21ieGs5VWpOc1JGaGlwdnhxRHhYYXpUV1lBNHZxMzA?oc=5",
+     "source": "Diario AS",
+     "published": "2027-01-01T15:53:11+00:00"
     }
    ]
   },
@@ -166,22 +166,22 @@
    "label": "Cowboys",
    "items": [
     {
-     "title": "New York Giants remain 3-point underdogs vs. Dallas Cowboys in Week 17",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTXlpbng1UU9mb0xsNXZpRGs5d21LNVpvNzRKUHdCcURXUnpwTVdtVE1ja2NJTDJrUkxCenV2b0RmZm5Xb3pJdUZjdnRKODVyNXRlcXA1RHFsekQ0ZVdldzJPSXNRS2tIUzNvZDhUTncyUnM4YXVQYzVZeVZER0EzUGFGVmhPM1Z4anZmNkUxUzFRdW84Y0VEQk9GQmdvYVYtQ2FmN2RtOF8xdFB4MF8tNi1RR3prbmc5cVFQQTVTdmhydmp4ZllsX3JIWnJHcUZQS1JJaXBNaWpWN0U?oc=5",
-     "source": "Giants Wire",
-     "published": "2027-01-01T16:55:00+00:00"
+     "title": "\u2018Worth The Production\u2019: Donte Whitner Says Dallas Cowboys Face George Pickens Decision",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUURiZDBXZ0VaSmE1MlFocGhxYXY1akk2QkNvT2M4YlhqMlIzVkowMFY2YkhSUVlSN0NqWUlnOEhvdDhUSEtsdlQzRkN6RjQ1OG5NcnAzWVloa3k0dUp3aU5za1VPRGVheGpiS2syTkFLeFNzUXlFXzJ5U0VPNWFUZFdn?oc=5",
+     "source": "Dallas Hoops Journal",
+     "published": "2027-01-01T17:30:27+00:00"
     },
     {
-     "title": "Giants\u2019 Week 17 Opponent: What to Know About the Dallas Cowboys",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdEY3blF1VWtNYmdSamZNTmRoOEt6NkE0dTE2ME13ZDh6a2dlUzhYVjVqU3ZHOGZvbUhjTG93Q04wbzZDU3lDNEVIaGdLVFVPclZpdXprbW9sYUxIdzA3bVJRQ3hfRFljb05velNFeHJrcFFBNm51cUlwWjBWSDJRUm9XWEVWa09jdjFwMVBQQ05kZXRI?oc=5",
-     "source": "Athlon Sports",
-     "published": "2027-01-01T16:51:00+00:00"
+     "title": "10 things to watch in Giants vs. Cowboys",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMTNVM0pHdVlRODNwZW5VaHNyYmxwWXc1QV94TGhremxBSUNYaEgtN3FOM2RrR2VOVHN4TzJFVHAweC1MQklRc3ljbFp0aml0M1pmX2xvc1B5ZmJfRUtNNnczNDBVMmY2R0dmNkp5dWpUV21SOVhOc2F1RWsyVTBaQjQtM2pDaWVDa0hwRHphMC1mbHotV1hIVkVXTml3N2NqbzNoekw3a1dZMDlEWi1UX1JwU0hnU0VtR0pJTGdVUHU?oc=5",
+     "source": "Giants.com",
+     "published": "2027-01-01T17:28:43+00:00"
     },
     {
-     "title": "Cooper Beebe's Pro Bowl honor is nothing but good news for the Cowboys",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMUQzZ0t3UjVlWXQ2NEFrcW95cDVuUUduWlhvVENaMGthSTJqc0hZTWU5Y0plMXQzbEEtTWZ2UTdwMzZlMnNpWU1pY3lXZmtYaC05b2RRRUFHLXBIcUF3dGlIcGVSeUs1SktDRVdwUlQ4ZEdOZFJ1N3Z4Y18xUFZfdkt1QVRyUlY0ODRrQjFrM2JDZDFBNWU4MzN1d000eUlOaW5KYWxTR044SmFhZGxwTWNWLUhhOW9jVlpqX3NzMHBTM0E3eURzYTJQMG5XcHR3?oc=5",
-     "source": "Cowboys Wire",
-     "published": "2027-01-01T16:45:00+00:00"
+     "title": "\u2018Will Remain Private\u2019: Dallas Cowboys\u2019 Brian Schottenheimer Keeps George Pickens Talks In-House",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd1V5UDdnX2ZlOElLWkRLa1ZybWhxN0dOM1VYUkdpMHVXNU9PMkl0VGxGWGthNVY0TVA2ZlhwNU1mc0lPSzhnZFFPY1BJbWVzVzhYcFN5cEVWS1VUYmlKdDR3clNJa1pGWmxBTk53NElIeE8wQ1B1Ni1fY1FxdnA1c3AzQWhJTFFGWDVaQzlCcmpRYTl1?oc=5",
+     "source": "dallassportsjournal.com",
+     "published": "2027-01-01T17:28:33+00:00"
     }
    ]
   },
@@ -189,22 +189,22 @@
    "label": "Notre Dame",
    "items": [
     {
-     "title": "NCAA++(LIVESTREAMs!) Notre Dame vs Iowa Live Free College Fottabll Game 2027",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OaWxQLTVCTjdubWh6djh2RGxybXlDS3BZMG15aUlmZ2QwcTBKbjlpSzBDYXpqR21MRDFIcFRaNmpPR2IyMmd4eVZFOEJ3MVJjbFpISnRvdnhyUQ?oc=5",
-     "source": "The Enterprise Journal",
-     "published": "2027-01-01T17:01:09+00:00"
-    },
-    {
-     "title": "$Notre Dame Fighting Irish vs Iowa Hawkeyes live updates, how to watch NCAAF Quarterfinal",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQUVkTEY2bEY5d1lTaTV4T2Q4blA2WjFadFU3Szl0OUFZRVBaM3o1cGtXNWRDdzBmVk91QVNPMkxqQXJIQmctemQtZU1uQ1pIbnR2dGZPZjZfX1RnQkdOLXRscTZuYmNrNHhrSVZLYWtobGhTcXRtbWoyUHdtRThXNHlOQWYxZzB0STc4TXV1QQ?oc=5",
+     "title": "[\"LIVESTREAM\"]TV!] Notre Dame Fighting Irish vs Iowa Hawkeyes Live Free January 01 2027",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYmZseWItemlYX2pKY25QYnhxWlNDMlVvVzdlVUFnMTgzd29xeTJ6clFpWUR1U2FHOG0zNHEwclZFeFZZVEdEZTNjQk1xRHdWMml4OUZHR1dMZUx2REFBcTdZZHJ5WGVCWXF6NmZzM0FzNWtWV3JNY0JMVEZtSEFPTUEtUVV2QmlHODhPMzBjYWdDaW51Y1E?oc=5",
      "source": "Buttondown",
-     "published": "2027-01-01T16:59:19+00:00"
+     "published": "2027-01-01T17:29:26+00:00"
     },
     {
-     "title": "Iowa vs Notre Dame LIVE Cotton Bowl 2027 | CFP Quarterfinal",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BNnlFSHJwc1hxMlBrdFQxNFRUVnMzV3BmQmozVW8yUW80RDZPSURBX3lLYWRLbFJTT0pUdHlYVmx4UjhKX2t1ZFlwcllxcUVuSERKQWtNcXVXZw?oc=5",
+     "title": "Notre Dame vs Iowa Live Game Thread: Updates, Highlights, Analysis From College Football Playoff - Cotton Bowl",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QZHp6NVJTTHppNk4ya2hqRkVMUmtCRzFSbWlPM3dOMVoyN01nRFB0UXJwNXNXMFFqSmozRjRJd1YyMVhtbFd5bDVWS0VRZW82RVRXT3pydGNYZw?oc=5",
      "source": "The Enterprise Journal",
-     "published": "2027-01-01T16:56:55+00:00"
+     "published": "2027-01-01T17:11:01+00:00"
+    },
+    {
+     "title": "Notre Dame Breaks From Regular-Season Jersey Tradition Against Iowa",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdGdUV2toekN2SE5CNGtUX2NwWTl1MlBfNzc3dDBReFdLRDRiSWpVTnR1N1VwLVBhaFhxRjRWTnNTbU1xRmhyRTlEZ2o1dXZqQVJoMmxTUFkwb0VPRkFwbDg1Sk11LXdpMGJNanI2blRMWnZFQnZJdFB5VmRoNERtSnVWYXNqR3RNMWowVkZLSy1yUXVJLVhHRkEzS2k0U3VaZEFpTldqTzI3S1J5VWM4WFVnN0w?oc=5",
+     "source": "Heavy.com",
+     "published": "2027-01-01T17:06:35+00:00"
     }
    ]
   },
@@ -212,22 +212,22 @@
    "label": "Golf",
    "items": [
     {
+     "title": "AJ McLean Sets 2027 PGA Tour Pro-Am Goal With Steph Curry",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd01xa1NYMHJZUWs1bnNkZnBHUGlxLURhbmQyZVlIYm8wQUg3TE9LUHVLOWJoQmNGYUdqOFdOa2NuWGNaOTc5WFhLNWxnb0dPRTFwUzU5NTNFeWxFUXp3UTZ3cGNwVDZkOHpWY0JPNmVwZERHbTY0Q28wcktFdDJoOGg5dGI4YTZwb0kxTHczTUZZNXhUU25jNQ?oc=5",
+     "source": "Yahoo",
+     "published": "2027-01-01T17:15:11+00:00"
+    },
+    {
+     "title": "Want To See Indian Golfers Winning Regularly On DP World, PGA Tours: Kapil Dev",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOam54UWtEMEN3anRuMFE5VWJUY19RdEd0Vkp3MXdNQ2JqQklHWk83ZWRaNlpPVjhZLTNKSFF5Q1JnLVJZeEtFTWZXMENJdTBpRndzekxnZGxZTnpnbmctMEdJWV90R0x3V1N2RGJOMjl2UUtHdWh5NTJFMXZDQy1oWjZEck0yNFNIVy02UFAzT3g3NXNSZDJaNndra3NwQW1CcnBBVjFGRWl4cGo0RE1xandmUFA?oc=5",
+     "source": "NDTV Sports",
+     "published": "2027-01-01T17:11:04+00:00"
+    },
+    {
      "title": "\u2018He\u2019s Got Kind of a Personality\u2019: TGL Investor Reveals Why They Bet on Brooks Koepka After Challenging PGA Tour Return",
      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbmR5bUN2MnI1Tzd0MlR5ZHhSVm5uRWZnSV80a3BwYWZEVldVYkh0aDNZV3ZKSmtEaFZiU1dheE9vZVFVQ0ZfSkxmUnYzaHFiTmRLRUdUdlZDU095R2RsWFJRN2FfMWtpakRmNUJTQ1Rxb0tCWUx4SzVtdWV2dktoUnhkZUVuVU1mTU1rYnU4YXVzVmR6R0twanRsSFhiZjNsamlmNWktRFNWRGN0QjI4bE4xai1scDNmRTZLNnZSd0RNdGFsazNkLUJPc3E3dmt2dlRqMnBKZlNBTEJhRG9iSVJZUEFrUVRYZ3M5ZTRhZzYyQQ?oc=5",
      "source": "EssentiallySports",
      "published": "2027-01-01T16:40:00+00:00"
-    },
-    {
-     "title": "Scottie Scheffler breaks the $30 million PGA Tour single-season earnings barrier: How his record-setting",
-     "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxQalE3dXhiOGNvZi1uMW9kTWZ1YVhzeDBxaFE0NGdNZ2dFWUl1bUFWdTBPejFsZGY4MjBncEpmdGRWVmtKMk9FZmVyazdwQkd2U3ZiR0VUQVB4djhmNXN1RHE0MU5qUnBOa2p2SGRCVWVZZk1tYUVlSWE5SmJsRHBVbXdxVHdkbldpNmM3YS1wYlMxNzJVZE81V1NSNEFveWJZekZPVWpoYmptSXF0OXlGZHdrWFYwbGdZQ3VyZEtOODl0WnNxSllJdEtvX2tyNlAweUptQzMyWkxjZ1NObDlicTJVWWQ2d0pHdDE2UHp1OWpINlJicVIzNFlQajZLRmRoYWNtM1FGalVKS3BQVVcwZHpkZHZNN0p1ZFVwUFhRcW9yQlJjTVZwOFZGZEdlclB6UjRva3Bia0V0QkJ4c24zQWhUTjh6b01OVjl4TFVwajIyanVOYUQ3ZkxiS05wSnVaMl8tQlBIazJhMW1LbUE5R2phRXZ0Y1dtSUJweC13TDFOMWoxMUxFS213UHlRaFZOVkdPdktIVVZhZVdTc1ZOWTZPQTZieEJwcno4ZdIB4gJBVV95cUxPRjBhSklJRDlkYjBDVkdESUxBai1hcjR6QWZONENRclZjbXFlVlczakotdEVjRks4OUZ0Mk9rb1JMblhZWEpqWFZZN0k4NmdCSDA5QkFtOV9uanRoZGpqZDRCanl5SlZ5Mm1HcENmRlFNSEtyTkVZTmlMSVZTaWYxclBsUWxuaVRGMGs2Z2szOTlBMDBNWEF0bEEyUXdKX1BseWFCemt6c0NGYTcwQ0d2MS1MVmNuQVltcUF1bWNoVDFOSXJBVE5SWmhuREtlQU5YaDc2b0RtcGxUVk1WajNPRkR2SU9XR1FZQUdVdGRMcVB3SkstMzc2MTN0SjNOWWhLbnFtN3NxZm0tTVVMVV8yUEFDZ0xsc3FJSHRLZk1iQWdjZnNScENHTDZKTms2Y3RZd2JmTlZKTWV2eHBwN2l2aHpvaWRUcXJpclBGTmdfcGdGZWRXZ1A4WGN5eW9BQmtVclE?oc=5",
-     "source": "The Times of India",
-     "published": "2027-01-01T16:30:00+00:00"
-    },
-    {
-     "title": "Kapil Dev Dreams Of Indian Golfers Dominating World Tours",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR3RsTDVkbm9vSkR3OGVfUEF6M0hZeW1LNkhnRnk2bGQxeklqWlJzNEhNZ0thOUV6MlZIdkYySTV1R2QtTmhzd0hDdEJNTnkzNDI5WU1MWGFXamQ0MHNlOUVSY21HRWFXOWlyNUhYXzVNV3g2TDI0YkhJTWJxNTVIeXNWeGl6U1ppMmpMTUlaWk9iTElSNHpDMXlOUVdTckdxNGphWVVRcUZkdVnSAa4BQVVfeXFMT090TTJRS0RocVdsSVJWQmRrNUZ1alNzdXBhNVh3aVZOdHNoZlhPaEZ6MEJJajFWR1oyaWFwTEloWmVRcW5ZMW9ZQnZxV1hwZW1BemJNZXZtcUNqQWxVY0tDN2FDSmF1R2ktU3NyUEJ0a2JfaDZvSHFKcE9DRlZoVHM4djdBMzFBZk9YbmNBZjdCS2VIQlhDTEdfYjFoREVKSEdjcmpQYnkySnJqX19R?oc=5",
-     "source": "Rediff.com",
-     "published": "2027-01-01T16:05:58+00:00"
     }
    ]
   }
@@ -296,6 +296,12 @@
    "label": "H-E-B",
    "items": [
     {
+     "title": "H-E-B plan $1.3M remodel for tiny Hill Country town",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOXQ3ZS1XdmxpZlJzbDFrNU93SWR1VUd2WW5xY19RbWtESXlFMXRhWW4xOFhjaWlPRXZvQlNvb0VHbGh6VU9Jd000MWt3S0RYR3YtMTl4NTNDd3UxQmJhd09FbHFkQ1BvbC0wQ24xV3o2cWI2WEZDb045TmxEazdHS3U3aw?oc=5",
+     "source": "MySA",
+     "published": "2027-01-01T17:13:41+00:00"
+    },
+    {
      "title": "Which stores are open on New Year's Day in S.A.?",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcE9ZeEpqaWdma0VEb252LWlDNEVkMnQyZk5XU2dNNWotbWstcGFKT2YxMkVpcExlTm5JRVA2bDh6cE9sT2dGQzl3UHVRTGpQbDkwWEx2eEp3ZlZ4RE9mRVNUSm42TWM5UURiM3o3Unh3SVM1VE5xQnNvWXBCYkFNTHBlNmVFZno0akRaUFV5VS1Td2tWQVBuZkZ3?oc=5",
      "source": "MySA",
@@ -318,12 +324,6 @@
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVlpaLTdseC0weENrSHFGQjhKQ2JPTDAxbFVkX1JoOGltZDN1SVhCRk9WMUh4d3JJWUxVQ3NsT2l2WDlOSjN1WDJ1N1JuQmx1b0Z1anlrMXdwUnVzdTltNWlJclZGdkJrazNybkYwUFJseXhNMnFqTVFRWDgyQ2YxZUNTSEpmci1oTDE1bkFyLWxZaDBvaFBFdjN0SVk1eHpScHZnNWlRZzE0eDB5dnlDUmxqaVlqSWM4MVMyZUNsWE50MlE?oc=5",
      "source": "WOAI",
      "published": "2026-12-31T17:36:01+00:00"
-    },
-    {
-     "title": "H-E-B makes special delivery after Texas mom's ask for help",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYkduWWluQ1VBUnFzaGlZeUtPVGFjdFNiQ3EyeTBrVmhNQjFfYWY4ZVZ0aS1Wem84UjVpdWU4ZEpYWjRCWXRBcGxLVVFlRnVYUW8xTC0yd2QtX1hlUUNpMFN5amlBRFBhclRZWUJyNE5pUVF0aGRoa0phcFRkdDBENU9sYmhtNmJJNjdRZA?oc=5",
-     "source": "MySA",
-     "published": "2026-12-31T16:10:59+00:00"
     }
    ]
   }
@@ -438,7 +438,19 @@
    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
    "record": "11-1",
    "standing": "1st in FBS Indep.",
-   "live": null,
+   "live": {
+    "date": "2027-01-01T17:00Z",
+    "name": "IOWA VS ND",
+    "home": true,
+    "opponent": "Iowa",
+    "opponent_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+    "state": "in",
+    "completed": false,
+    "detail": "5:26 - 1st",
+    "score": null,
+    "opp_score": null,
+    "tv": "TNT, ERADM"
+   },
    "last": {
     "date": "2026-11-28T17:00Z",
     "name": "ND @ SYR",
@@ -453,17 +465,7 @@
     "result": "W",
     "tv": "ABC"
    },
-   "next": {
-    "date": "2027-01-01T17:00Z",
-    "name": "IOWA VS ND",
-    "home": true,
-    "opponent": "Iowa",
-    "opponent_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
-    "state": "pre",
-    "completed": false,
-    "detail": "1/1 - 12:00 PM EST",
-    "tv": "TNT, ERADM"
-   }
+   "next": null
   }
  ],
  "golf": {
@@ -526,6 +528,12 @@
    "label": "Golf",
    "items": [
     {
+     "title": "Want To See Indian Golfers Winning Regularly On DP World, PGA Tours: Kapil Dev",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOam54UWtEMEN3anRuMFE5VWJUY19RdEd0Vkp3MXdNQ2JqQklHWk83ZWRaNlpPVjhZLTNKSFF5Q1JnLVJZeEtFTWZXMENJdTBpRndzekxnZGxZTnpnbmctMEdJWV90R0x3V1N2RGJOMjl2UUtHdWh5NTJFMXZDQy1oWjZEck0yNFNIVy02UFAzT3g3NXNSZDJaNndra3NwQW1CcnBBVjFGRWl4cGo0RE1xandmUFA?oc=5",
+     "source": "NDTV Sports",
+     "published": "2027-01-01T17:11:04+00:00"
+    },
+    {
      "title": "\u2018He\u2019s Got Kind of a Personality\u2019: TGL Investor Reveals Why They Bet on Brooks Koepka After Challenging PGA Tour Return",
      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbmR5bUN2MnI1Tzd0MlR5ZHhSVm5uRWZnSV80a3BwYWZEVldVYkh0aDNZV3ZKSmtEaFZiU1dheE9vZVFVQ0ZfSkxmUnYzaHFiTmRLRUdUdlZDU095R2RsWFJRN2FfMWtpakRmNUJTQ1Rxb0tCWUx4SzVtdWV2dktoUnhkZUVuVU1mTU1rYnU4YXVzVmR6R0twanRsSFhiZjNsamlmNWktRFNWRGN0QjI4bE4xai1scDNmRTZLNnZSd0RNdGFsazNkLUJPc3E3dmt2dlRqMnBKZlNBTEJhRG9iSVJZUEFrUVRYZ3M5ZTRhZzYyQQ?oc=5",
      "source": "EssentiallySports",
@@ -536,12 +544,6 @@
      "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxQalE3dXhiOGNvZi1uMW9kTWZ1YVhzeDBxaFE0NGdNZ2dFWUl1bUFWdTBPejFsZGY4MjBncEpmdGRWVmtKMk9FZmVyazdwQkd2U3ZiR0VUQVB4djhmNXN1RHE0MU5qUnBOa2p2SGRCVWVZZk1tYUVlSWE5SmJsRHBVbXdxVHdkbldpNmM3YS1wYlMxNzJVZE81V1NSNEFveWJZekZPVWpoYmptSXF0OXlGZHdrWFYwbGdZQ3VyZEtOODl0WnNxSllJdEtvX2tyNlAweUptQzMyWkxjZ1NObDlicTJVWWQ2d0pHdDE2UHp1OWpINlJicVIzNFlQajZLRmRoYWNtM1FGalVKS3BQVVcwZHpkZHZNN0p1ZFVwUFhRcW9yQlJjTVZwOFZGZEdlclB6UjRva3Bia0V0QkJ4c24zQWhUTjh6b01OVjl4TFVwajIyanVOYUQ3ZkxiS05wSnVaMl8tQlBIazJhMW1LbUE5R2phRXZ0Y1dtSUJweC13TDFOMWoxMUxFS213UHlRaFZOVkdPdktIVVZhZVdTc1ZOWTZPQTZieEJwcno4ZdIB4gJBVV95cUxPRjBhSklJRDlkYjBDVkdESUxBai1hcjR6QWZONENRclZjbXFlVlczakotdEVjRks4OUZ0Mk9rb1JMblhZWEpqWFZZN0k4NmdCSDA5QkFtOV9uanRoZGpqZDRCanl5SlZ5Mm1HcENmRlFNSEtyTkVZTmlMSVZTaWYxclBsUWxuaVRGMGs2Z2szOTlBMDBNWEF0bEEyUXdKX1BseWFCemt6c0NGYTcwQ0d2MS1MVmNuQVltcUF1bWNoVDFOSXJBVE5SWmhuREtlQU5YaDc2b0RtcGxUVk1WajNPRkR2SU9XR1FZQUdVdGRMcVB3SkstMzc2MTN0SjNOWWhLbnFtN3NxZm0tTVVMVV8yUEFDZ0xsc3FJSHRLZk1iQWdjZnNScENHTDZKTms2Y3RZd2JmTlZKTWV2eHBwN2l2aHpvaWRUcXJpclBGTmdfcGdGZWRXZ1A4WGN5eW9BQmtVclE?oc=5",
      "source": "The Times of India",
      "published": "2027-01-01T16:30:00+00:00"
-    },
-    {
-     "title": "Kapil Dev Dreams Of Indian Golfers Dominating World Tours",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR3RsTDVkbm9vSkR3OGVfUEF6M0hZeW1LNkhnRnk2bGQxeklqWlJzNEhNZ0thOUV6MlZIdkYySTV1R2QtTmhzd0hDdEJNTnkzNDI5WU1MWGFXamQ0MHNlOUVSY21HRWFXOWlyNUhYXzVNV3g2TDI0YkhJTWJxNTVIeXNWeGl6U1ppMmpMTUlaWk9iTElSNHpDMXlOUVdTckdxNGphWVVRcUZkdVnSAa4BQVVfeXFMT090TTJRS0RocVdsSVJWQmRrNUZ1alNzdXBhNVh3aVZOdHNoZlhPaEZ6MEJJajFWR1oyaWFwTEloWmVRcW5ZMW9ZQnZxV1hwZW1BemJNZXZtcUNqQWxVY0tDN2FDSmF1R2ktU3NyUEJ0a2JfaDZvSHFKcE9DRlZoVHM4djdBMzFBZk9YbmNBZjdCS2VIQlhDTEdfYjFoREVKSEdjcmpQYnkySnJqX19R?oc=5",
-     "source": "Rediff.com",
-     "published": "2027-01-01T16:05:58+00:00"
     },
     {
      "title": "2027 PGA Tour Schedule Guide: Key Dates, Courses and Why There Is No Hawaii Opener",
@@ -681,9 +683,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 49068.69,
-   "change": -254.49749999999767,
-   "change_pct": -0.51597942651212,
+   "price": 49207.35,
+   "change": -115.83750000000146,
+   "change_pct": -0.23485404304010452,
    "currency": "USD",
    "spark": [
     46930.4453,
@@ -707,15 +709,15 @@
     48033.0781,
     49938.2031,
     49323.1875,
-    49068.6914
+    49207.3516
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1613.25,
-   "change": 15.640625,
-   "change_pct": 0.9790018289045155,
+   "price": 1620.61,
+   "change": 23.0006249999999,
+   "change_pct": 1.4396901620585383,
    "currency": "USD",
    "spark": [
     1448.6273,
@@ -739,15 +741,15 @@
     1536.2314,
     1594.5569,
     1597.6094,
-    1613.25
+    1620.61
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7499,
-   "change": 0.010791973972320568,
-   "change_pct": 1.460134864225708,
+   "price": 0.7527,
+   "change": 0.013591973972320592,
+   "change_pct": 1.8389698790541313,
    "currency": "USD",
    "spark": [
     0.7747,
@@ -771,15 +773,15 @@
     0.7495,
     0.7569,
     0.7391,
-    0.7499
+    0.7527
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 60.68,
-   "change": 0.918533020019531,
-   "change_pct": 1.5369987827227047,
+   "price": 61.03,
+   "change": 1.2685330200195324,
+   "change_pct": 2.122660443466823,
    "currency": "USD",
    "spark": [
     57.2734,
@@ -803,7 +805,7 @@
     59.279,
     60.3658,
     59.7615,
-    60.68
+    61.03
    ]
   }
  ]
