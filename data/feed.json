@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-01T08:36:25+00:00",
+ "generated": "2027-01-01T09:27:20+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2027-01-01T08:36:26+00:00",
+  "updated": "2027-01-01T09:27:20+00:00",
   "state": {
    "regular": 2.9318,
    "midgrade": 3.4645,
@@ -120,6 +120,12 @@
    "label": "Bruins",
    "items": [
     {
+     "title": "Watch Boston Bruins vs. Chicago Blackhawks",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWjh5Q0xyMTBMbzVhVEx2WUZhN0Nadmk2SVVSMWZpQlF6Y1lseFVpMm5OVFpUcU1zcFV1N2Q3WjI4MTFEZ1BYMEtBTW9PXzh6NkEta0hKaHFKVlIxWWhyc21LYkpOMUJ3cUszTHBmSjVya2VsdjQxZGhONUozNXZ6VWwzc0lLckl4RWo4?oc=5",
+     "source": "Disney+",
+     "published": "2027-01-01T07:53:56+00:00"
+    },
+    {
      "title": "How to Watch Bruins vs. Blackhawks Today: Channel, Live Stream & Start Time for NHL Game",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMGdQbXlPd0tmaHMtOGJrOW1Hcl9JOUNNS0doa2NDbEVsb1lOWGZXT291QTlPUmR0ZEJUSlVlcWl1Qi1zLV9rZ1FOM2s0Z19yYVEwSmE2bVFaeUZsNVRYMmJWVV9tUjAyM1RpNVpjYmJQbEQwZkswdmh4X1ByNHVVRGpOODJ2ZWZWOEp1Z3lRMWNYVnhxMUVkMjNzWjlnR1ZVdFZOblNjdTEzZWJsVTZoZVBYb0tybEhZNkc2cndXbw?oc=5",
      "source": "NESN",
@@ -130,12 +136,6 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wVVRHaFpkcE1YSlpUUHVJMzl6NGwzRkF4WEhmcjZ1SmxFeGduUjhRYXQwOFhwSFNrR1FsaFJhdmZwN3FLZkRYR3ZzLXVUWTdIT0dCaTRNdzNyajRpb2Vv?oc=5",
      "source": "Fubo",
      "published": "2027-01-01T04:43:04+00:00"
-    },
-    {
-     "title": "Blackhawks Begin New Year vs. Boston Bruins | Canada, USA Go Undefeated in Preliminary Round",
-     "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOLVluUUlwcHhkc3hXRjFuZkZiZ2NORUpSVXc4MF82QjFNTkRxNUcxNi1BNHZlU3I1ejFJQWIzS1A2bXlkekNtZERza1BRakVFWEdGSHFNZ1RqRnNKOV8xbmphOUhnU1RpMzFzSVpfQ0xqZnp6Y0FsRlZSN2hBMWRWSC1MUmVfS1lxVjlwemFOcWRPZ01rZS1vRzN5dVpFY0pmdzI3UjJLNU5pWjRRbXlzUUg1YzE3Z0dRc0V3U2poMnlneHE4SzBwY3M4dXpBbVhGYlo1VUMxWTFucFFjRzFsRUZSLWo5WDNOTTdieGNGNWNJb2FBeG9pbkdZa1JoNzZDWG12ZlVuYkRRNndWY0k3dWpnX3o1MVJwUEdOcXdEYVZVUjRPUGVZ?oc=5",
-     "source": "WQAD",
-     "published": "2027-01-01T04:28:39+00:00"
     }
    ]
   },
@@ -166,6 +166,12 @@
    "label": "Cowboys",
    "items": [
     {
+     "title": "George Pickens' future still unknown as Jerry Jones refuses to guarantee a new extension yet",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ3hCaU1sTHRjbkk4bk5fRy1qVDJjMkNMM0xtbmFmNnN0Y2VmTTFFT2lVa0JncG1qTnlxVmVDNVpEeHVobkhNaDBGcmxCUnJ1UTdUb294cWMwM0xld2w4U3BhMDd3UWF2M181ZjhmZDAxYjNSdE9BT1VJb3BwWmkzRFNFR3dpZVJPTzg0My1TVExwQzNRV1ZiRDZ1YmRXRGtudjBIQ0s3cHdmbkhiVlBBNjJNV2hKc21fSENKcG54Nmotd2E5NUZ1VDh6ZEJNTkExN3JHUEFUZE5HYW52ai03U2ZB?oc=5",
+     "source": "DAZN",
+     "published": "2027-01-01T09:00:00+00:00"
+    },
+    {
      "title": "Dallas Cowboys fans say 'this can\u2019t be real\u2019 after hearing Jerry Jones' verdict on Brian Schottenheimer",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sbDhXcnppUzFlZXIwUGRWSnBwUXN4TDBqamIyaDFmUVZEUFp1RlAwT2txQl9aUUFuX1ZRUTVpZUxhdVRNMEJKM1ZMR3ViUDhxMGlxeHN1Z3ViUExVT0xFS0E4N3YtNk44X0pRdjNXR0RZYXZGRFB2M21DcXBJQ0E?oc=5",
      "source": "Yahoo",
@@ -176,12 +182,6 @@
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUHFSM1gzRHIzbHdHcVRBa0NtSjZ5Zy1GZnRoVDZ0Uzd1YjNMOEYtZWZHTHNqMEp6T2xQb0pUWGZKQUF5NURVeVFnRHRXWE5MSVhpVzBVcDBtUUxZSmdFUWNKYTB0TjVSaVVmQXdMWVh2bTF4RU1ncHp3OURNNUk0UkhnM1djRW94ZXdSbTI2YVB1VDRkQW9zRlBFUHBORkVpU29WMTA4TEg1dENpQjN5Rkg1bjRval9pZ2c?oc=5",
      "source": "HITC",
      "published": "2027-01-01T05:15:00+00:00"
-    },
-    {
-     "title": "Chris Brockman Names His Dak Prescott Price For The Jets",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVFzc3R6WXNUSlY1SmVMREYydlJhWDhfZ0poSmVmTms3VXlvQmFYckJxZElwTktyQ0VNcS1aRlBsUmVuY21HOE9vVkFpUEtrTjQ0V3BTVHpteVdTOEFNQTJrV2xDUFZ5M096MU5SbVBITTI2YUdBYUYySld2ODNvd1VCNmUwMkZvWnFpUkxlSDc0R3gw?oc=5",
-     "source": "Dallas Hoops Journal",
-     "published": "2027-01-01T03:52:37+00:00"
     }
    ]
   },
@@ -189,28 +189,34 @@
    "label": "Notre Dame",
    "items": [
     {
-     "title": "Why Notre Dame Should Beat Iowa By Double Digits",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb1JnMHhKbGE4NnJzMnVMVTNXdWNyY3AyQTlZT0JMMzdYVXZuelNQLVB4am1yc1M3STFSSWlhOUJBYXlvZ3c2RWhmeG9kYnhHbzN3c3I3THhXR1RRa1RIZG42SVhicnJxMF9iRTlfbEJ6X3VGUXllaEFMR2VnaGNEMGdZbVRQeEQtNGJMTTNn?oc=5",
+     "title": "Where to watch Iowa-Notre Dame football game today: Cotton Bowl start time in CFP quarterfinal",
+     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNNXhjWTgxSDc4UEN6LUpPWGhfbENIZ3V3VmJJWGtyN2xjOEhVbVRYR3l4YnZBMGV6VHpUajdCZjgyNlNOdGpOOXUxel9kdHZNcmpmTDJMeDkwSm93a1BqU2tJVjRiMFNtNm9jVGZaWHZTOVRNTVpTSU8tNEE4TF9DWFdENXpJRWcwLWtPdlM1a2ZWMGNFXy0yZTFPMmhxVFh3T044Y1VDMzdZZm1FMGQzdnF0cVQyblhacjJTM010MmMxZkljZU1mTVZTeVZ1NjdJV1hUVXJHMEFiaDhVb241Y1hNSkpTLWZnaXBDWWVoRzN5S1ZYTlhQV3Jzd2JVMFNETGdTVzdTTnZCUQ?oc=5",
+     "source": "IndyStar",
+     "published": "2027-01-01T09:01:00+00:00"
+    },
+    {
+     "title": "Notre Dame football vs Iowa CFP quarterfinal live updates, score, highlights",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcTZqQk1jOWIyaHgtZWRYcU91R3VfWmFOOHV4YVpqeXNtdFFpTGVHTWZ3VFZISTVJdFd0ZVI2N0hZY3ZSbXZmSnc1ekVrcnQwU3Q4N21ZWE05Z0RpTXZhOWdjX1RISjR4RHZ5NDdmZDhTYXNFNmpha2JTUEZ5MDhZakRzbnBSRkVlLXhvV0pFTUIxUThNLTlMTQ?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2027-01-01T09:00:24+00:00"
+    },
+    {
+     "title": "How to Watch Iowa Football vs Notre Dame CFP: Time, TV Channel, Streaming",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOXBZaFFBcXBycUQ3djQ5SXNWVl9WLVM5cldBRmxmNHhYQ21XRTdfMEFyb0pFTHQyc0VualV5ZjRTOEdncllDdDRZdzJVRUZPbmdpaXhmUnM1RVdrd0JjWXBFQlk0QTVUdExvbzhQQnFMOTIzRWhidEEzSTVTdHhzaUdOUG9FVDNUeUNIMEdaVU5UbmdkazlzRU9FVm9TYTZEbHhaejRn?oc=5",
      "source": "Sports Illustrated",
-     "published": "2027-01-01T08:01:27+00:00"
-    },
-    {
-     "title": "Irish try to wake up echoes after layoff against streaking Iowa",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZnR0eVFtdXo2UDV3THlod0ZIZFFaMUk5QVhodDdTZHBVaXpjNmQ0eFpPQjVyZWVvVjU1X1BQRVZMT1lSSkVaOUU4b0NKb1RHV2p3NS1PTGJ2UHVYcUhUcEhpYkpQeTY3NWZGUGdsaWdtUzltRXd4aHA3ajFabndOekNVSHdwdWc0YlNzOWsyQkRtUEh3dFdOVkpldkZoU19sNVZNZWxsRVU1alBOWFFKNDNET0ZQNnlKb3o1NWNDajBLbFVmbi05ajBDSnNTd1EtN2xTSnFaLWF0TDVEV2Y2c2xKNA?oc=5",
-     "source": "Decatur Daily",
-     "published": "2027-01-01T06:00:00+00:00"
-    },
-    {
-     "title": "Cotton Bowl Countdown",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU2E2U285UmJpaGYySUxXVENvSE1EaXpyYjB0UFBERnVpYmQtTmhIdDBmVkFUVmJmeXI5NU91OWhfMVg4QVRFV3NkWWhXc19mZE0zeWJ2dFR1ZVhLbnM1WXFtMGlHWXBRdml4MmZELTVOUWpkNkJEYXJMaENfOVhIS2xKenJ3LUI3emhMR3F3OGQweEhNaGNMQWNYa1ozR1ZiYkR3MUROTEJpdw?oc=5",
-     "source": "WSBT",
-     "published": "2027-01-01T05:48:45+00:00"
+     "published": "2027-01-01T09:00:00+00:00"
     }
    ]
   },
   {
    "label": "Golf",
    "items": [
+    {
+     "title": "Seven Scottish golfers to watch in 2027, including two late bloomers",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTV93V1BlN3htb2lrOFpVWXVlWkZzRFFiNWNMN1U2LU5VQmVVVTFtRXFzVXRPVDFVcVV2S1ZPYVZkY19aNGJQOS1Td2s0eUR0YkF5ZFlhVWRVbGR5RmpSMUFkWWwzX3drdzZ6aVVDSE96RGhRemkta3YxdUx4UE1meWxMVVozWnVZUU5CLVV6ellMREdaZjF6eHJWWkJ1M29PcmxoNUVOLU52QQ?oc=5",
+     "source": "The Scotsman",
+     "published": "2027-01-01T09:00:00+00:00"
+    },
     {
      "title": "Innisbrook golf resort in Palm Harbor sells for $19.8 million",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ3hYOUxHNDB0VTlwRTBxZHFBSWxkbEVoQ1lqUEtuUHJlczNaaFlzcUxBNkJNbzlWV0I0bkNVSUdXUEVJYWJPUTV6QmZPQ3kzYWg2cDh3TWFQSHdYM0NjWmdvTzZ5LUhmdU1CeW53NFkzZFlJVTE4SlFIQllLaWRja0ZLMVVucUxBdFRjYXNNM1FobWQ3Zy14RVRoYmdWdERHOWFKRWN5REM5UQ?oc=5",
@@ -222,12 +228,6 @@
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQVJQcXFKZXEwY3UyRmF1cDRkTUdaTERralcwVzdBWU9DcXlJQVZKWHJjRllVNUZQQnd4eFRMTGpnNVFmZWQ0dE5pNTlpMlFNSExXcUpXTlk3WXlIUjZ2MUQ3NUVCc05NeDB4Y0JaRkl2RU81NmdUR1p2UklsX0xlQzln?oc=5",
      "source": "Golf Channel",
      "published": "2027-01-01T05:48:06+00:00"
-    },
-    {
-     "title": "Former LIV Golfer Sets Sights on Scottie Scheffler\u2019s No. 1 Ranking Before PGA Tour Move",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQbVRVMlRwbDhGc1ozbjVJaHlPTVNxdGVCMFdoci1tdlRIWERzNl9WeVJBZ2FTY2tBTnhpdW9yOUo1cVViZEtLTWRRWnI1QjF2M2V5TUN4VnZxMjhuSHZzTzh2Z1A5WDhsMGhRXzF3WUY?oc=5",
-     "source": "ziregolf.com",
-     "published": "2027-01-01T05:14:42+00:00"
     }
    ]
   }
@@ -617,9 +617,9 @@
   {
    "label": "Dow Jones",
    "symbol": "^DJI",
-   "price": 49520.8,
-   "change": -441.7117187499971,
-   "change_pct": -0.884086295013529,
+   "price": 49520.78,
+   "change": -441.73171875000116,
+   "change_pct": -0.884126325026665,
    "currency": "USD",
    "spark": [
     50935.3281,
@@ -681,9 +681,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 49342.6,
-   "change": 19.412499999998545,
-   "change_pct": 0.03935775643047916,
+   "price": 49450.95,
+   "change": 127.76249999999709,
+   "change_pct": 0.259031312605247,
    "currency": "USD",
    "spark": [
     46930.4453,
@@ -707,15 +707,15 @@
     48033.0781,
     49938.2031,
     49323.1875,
-    49342.6016
+    49450.9492
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1600.68,
-   "change": 3.0706250000000637,
-   "change_pct": 0.19220123817814122,
+   "price": 1605.9,
+   "change": 8.290625000000091,
+   "change_pct": 0.5189394309857559,
    "currency": "USD",
    "spark": [
     1448.6273,
@@ -739,15 +739,15 @@
     1536.2314,
     1594.5569,
     1597.6094,
-    1600.6801
+    1605.9
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7425,
-   "change": 0.0033919739723206055,
-   "change_pct": 0.4589280393220323,
+   "price": 0.7443,
+   "change": 0.005191973972320518,
+   "change_pct": 0.7024648345688618,
    "currency": "USD",
    "spark": [
     0.7747,
@@ -771,15 +771,15 @@
     0.7495,
     0.7569,
     0.7391,
-    0.7425
+    0.7443
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 60.2,
-   "change": 0.4385330200195341,
-   "change_pct": 0.7338056479879227,
+   "price": 60.29,
+   "change": 0.5285330200195304,
+   "change_pct": 0.8844043607506892,
    "currency": "USD",
    "spark": [
     57.2734,
@@ -803,7 +803,7 @@
     59.279,
     60.3658,
     59.7615,
-    60.2
+    60.29
    ]
   }
  ]
