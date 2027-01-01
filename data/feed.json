@@ -1,27 +1,27 @@
 {
- "generated": "2027-01-01T07:46:28+00:00",
+ "generated": "2027-01-01T08:36:25+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2027-01-01T07:46:28+00:00",
+  "updated": "2027-01-01T08:36:26+00:00",
   "state": {
-   "regular": 2.9442,
-   "midgrade": 3.4798,
-   "premium": 3.8594,
-   "diesel": 4.2927,
-   "week_ago_regular": 2.9441
+   "regular": 2.9318,
+   "midgrade": 3.4645,
+   "premium": 3.842,
+   "diesel": 4.271,
+   "week_ago_regular": 2.933
   },
   "metro": {
    "name": "San Antonio",
-   "regular": 2.9696,
-   "midgrade": 3.488,
-   "premium": 3.8561,
-   "diesel": 4.1101,
-   "week_ago_regular": 2.9883
+   "regular": 2.9515,
+   "midgrade": 3.4582,
+   "premium": 3.8287,
+   "diesel": 4.0792,
+   "week_ago_regular": 2.965
   },
   "history": {
    "days": 16,
-   "avg_30": 2.947,
-   "avg_7": 2.944,
+   "avg_30": 2.946,
+   "avg_7": 2.942,
    "min": 2.881,
    "max": 3.01,
    "series": [
@@ -87,7 +87,7 @@
     },
     {
      "d": "2027-01-01",
-     "v": 2.97
+     "v": 2.951
     }
    ]
   }
@@ -103,16 +103,16 @@
      "published": "2027-01-01T04:18:23+00:00"
     },
     {
+     "title": "Silver Alert issued for missing 69-year-old Maria Guerrero",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZzBIUTByTUJSaGM4S3h6S0hrX0ZpZEV3ZUZMNEVVTkJ5VmJUUGxXU2ppLTZqNWJHUGVzM3M3dGR6UHdUendkUko5ZlM2dEw3ZWp0REFiUXlOa05TcGc5UjI5b2lqeUhWbFk5c3ZvYmtuU2lxMkNyZS1nclVTWko0ZjJwLVQtdXE0VDF5T19uUnBTZ21lMFZWMTVDV1ZGRFRQV3hRcW1yTVhLcWk2aW4yRUpsb0xtWlVuR2JOdnNsaHF4LXZYR2t3LXZQbXFPZjFJbUpDN3VFZTBONlhGUXp2QlRUZDItd19tbVZOZEYzbjIwdw?oc=5",
+     "source": "KABB",
+     "published": "2027-01-01T04:17:25+00:00"
+    },
+    {
      "title": "Expanded 24-team College Football shakeup could threaten San Antonio\u2019s Alamo Bowl",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSWdZWG5RWXhVTDVOYWdpTEo1Q1NBYXZkaF9fdTExX1U4Z09WU2xKMFk0bThld1U5NUNXTkN5YWFjNGlsVzNCdl8teUMtLVRVNTh4d1hBSkZFeXFfZ2NtVHFOS01YdHp3WlZjT19MRHB4OUdwaWNaUmJRZXBMRkNnLVFPT2tsWF80bGRyT1BGcHkzWmhBalMwLXRjRVJ5aEVTenozT2lyNGtpNTl4ZnpqUUtqamlDeGQ1Y1ZZ?oc=5",
      "source": "WOAI",
      "published": "2027-01-01T04:16:31+00:00"
-    },
-    {
-     "title": "Silver Alert issued for missing 69-year-old Maria Guerrero",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZzBIUTByTUJSaGM4S3h6S0hrX0ZpZEV3ZUZMNEVVTkJ5VmJUUGxXU2ppLTZqNWJHUGVzM3M3dGR6UHdUendkUko5ZlM2dEw3ZWp0REFiUXlOa05TcGc5UjI5b2lqeUhWbFk5c3ZvYmtuU2lxMkNyZS1nclVTWko0ZjJwLVQtdXE0VDF5T19uUnBTZ21lMFZWMTVDV1ZGRFRQV3hRcW1yTVhLcWk2aW4yRUpsb0xtWlVuR2JOdnNsaHF4LXZYR2t3LXZQbXFPZjFJbUpDN3VFZTBONlhGUXp2QlRUZDItd19tbVZOZEYzbjIwdw?oc=5",
-     "source": "KABB",
-     "published": "2027-01-01T04:12:29+00:00"
     }
    ]
   },
@@ -133,9 +133,9 @@
     },
     {
      "title": "Blackhawks Begin New Year vs. Boston Bruins | Canada, USA Go Undefeated in Preliminary Round",
-     "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPNjNXNXZ0RWo4eld6eG5BMTRIWW9ncG5UazBGdjd1Q3FSVUk1RmJPRTNucWpxRjNmS1BxSURHWjNKSTVFamdNa0l5bjdUczFpRHpmdVZMa3l2Y3F1bEZDbTRRRGJxVERXUWUyRzNja1ktMDk1M0hMRWZYRTA3WjJIMlZNX1NUSlFuLXg4RGZPMUdOeFF3T0l1UzJFOFhFcmZaQzcwMG9PU2pyS0JjR2lWWjZWMVZZVXB3QjQwUEVCcFJxdmtXM3NsRjNLLWEyT2RFQnpzUmZJTGcyalFmMDhKM0c3RVZ0THJ0Wmt3QUFKMWtDQnBHWDFmdmV4dWFaRWROSnBEb1llUGI4aWowb2hxYjl2UlowTjBGLVR2NWdrY3FvamtDWUdNMXM3QkFGWHQySU1JZA?oc=5",
-     "source": "firstcoastnews.com",
-     "published": "2027-01-01T04:17:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOLVluUUlwcHhkc3hXRjFuZkZiZ2NORUpSVXc4MF82QjFNTkRxNUcxNi1BNHZlU3I1ejFJQWIzS1A2bXlkekNtZERza1BRakVFWEdGSHFNZ1RqRnNKOV8xbmphOUhnU1RpMzFzSVpfQ0xqZnp6Y0FsRlZSN2hBMWRWSC1MUmVfS1lxVjlwemFOcWRPZ01rZS1vRzN5dVpFY0pmdzI3UjJLNU5pWjRRbXlzUUg1YzE3Z0dRc0V3U2poMnlneHE4SzBwY3M4dXpBbVhGYlo1VUMxWTFucFFjRzFsRUZSLWo5WDNOTTdieGNGNWNJb2FBeG9pbkdZa1JoNzZDWG12ZlVuYkRRNndWY0k3dWpnX3o1MVJwUEdOcXdEYVZVUjRPUGVZ?oc=5",
+     "source": "WQAD",
+     "published": "2027-01-01T04:28:39+00:00"
     }
    ]
   },
@@ -143,22 +143,22 @@
    "label": "Spurs",
    "items": [
     {
-     "title": "Wembanyama breaks Spurs record in win over Hornets",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWTFza01IY1RybXZDbExyMWNUTUJRS0diQWhseXZPS1NIV3ZENUc4QmxwLTRVSHA1VlM0blgwVy10QWt1MFdjdGREdFFlZjBsT1U5bkd2cmdraDFqM0czWG9UYXBGRHFrNzNXV3ZQUjA5Y2NFeEtqOXF4VG82WFYtSnNpZnNuYlBsR3ZfZw?oc=5",
+     "title": "Tobias Harris praises Spurs\u2019 response in win over Hornets",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd2pic2tIaDhERUxBeTB1dGVzNDIzMVROZWNQRU9lWFlqZGRMdnRjMmZtOW5wR3RDcDlHdW4yelk1UTNXOFRuWE13RXNCUnR5Z2JMMzJaWENpT1F0U2ZaRkRTUDZ0VDFNR2E5R1cyNXNFOEtvNHZMOEtzc1MtRVR0SGNBU19aVUVkVjhFVWdSdzVsRkE5?oc=5",
      "source": "TalkBasket.net",
-     "published": "2027-01-01T07:21:51+00:00"
+     "published": "2027-01-01T08:32:13+00:00"
     },
     {
-     "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTDNjamRlNDFHc0s3U05wTTNNSC1ac3UtOTRMRUJhWUtEYURiZ0hJelhmVkZXLTVFNFQ0TER3czdpbHZwYnRFcEhkZlJ2YkZTT3Z4dE5VSFc0Wm5fVVdJelUzTFFyRTliLVZWV3dmZmtHZThkcGgteG04Ul8zc1huRGVZLXQ3YTNDNF82dFVVM1FZYTlvVUU2NmNYNldKOHI3dHVaSDZ2SlhfSXBhSGww0gG0AUFVX3lxTFBGWE9yZ0hmdExoTXJiR0ZwMW1jQW5MWFlOTFRqVmQyRUEtVUdJQkNnYWRRQTVndDgwMnhIb2hEZVJscWpRYUhPU3ZaTHYtWlcza0FETl91VDFNRUtuYXl1N1I4Q09WaXpCZ204dF8tSm83c2JsNXNJM0ZmeGZDb2VFcWV6d2l1RHA1Ql80Ti1UUjFobDJ4QlFOT3MwRS1UWnFXdXFaZGNSUGNCMThzN1ZmaWdIeg?oc=5",
-     "source": "Al Jazeera",
-     "published": "2027-01-01T07:20:05+00:00"
+     "title": "Stephon Castle says Spurs can become \u2018pretty unstoppable\u2019",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaVlKZmJHUkJoUjJMMGlLREpycFVTcWNZTnMxMENZMGtwTTNXWmRwT1JRS2t2MGZHTFVhelRaakRMOWhvalZVdm4zc0VseWQwaGt3Qnl2eTNQLWFEQnlZbWtkTmxzSHZrcXJkeHNnZnR1bXlFMEZrT0o1dktHN3BNaVBGRHNFeVhMZ2Vza1J3TjFBVTQ?oc=5",
+     "source": "TalkBasket.net",
+     "published": "2027-01-01T08:27:49+00:00"
     },
     {
-     "title": "Spurs face the Wizards, look for 8th straight win",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNREZXVDVUNFRpbTFsTVlYaVlKMVFnMndRY0JFNFpGcTFGOUJCSWRiMGZyZ3IzNm1HMERqS2Q4cVUxbFRuTVFDclU1QTFaN0ZiMXZlMmlqckc4bkdXOUFfZ0JLa3NHV2Z4ZDhnd3Mxa0x1aTRzMVFkNjBNZHh4VUFZbWxhNWNFX09Lc3VVajNnbWwyQlpRdTh2Q0JBajBhMVpWYldqWEk5N2htN2ZEZDRLWDY0QTkwN1RyS0FBbGUtc0xFbngzNy1ZRW9GdTF6Qk5hMnQ1TnI3dzgxbnEyNFNCbk15RlhXMGNyd21ZQUpWZThBN2pNcDBNbWUxN0Q?oc=5",
-     "source": "The Register-Herald",
-     "published": "2027-01-01T07:03:34+00:00"
+     "title": "Wembanyama leads Spurs to 7th straight victory",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdHFyMHlUQVFEVk5NUmNkSEJyNTNnODNnWDdfYTJTYVF0Q1ZhcHRjZm9oTEhCTGFuNTVOZnp2Yi1rYWttcVY0cnN5aW1ELTg4eG5LT2gwVFZYVHZBaGwwY2NtVGdwNkFQWmJaeDR0NUN4OFpsTmhodndLYUVJV0kyaGhRc1diSkVSTGs2M3ZRVmlKNlJlUzgtMXE2QQ?oc=5",
+     "source": "The Arkansas Democrat-Gazette",
+     "published": "2027-01-01T08:19:00+00:00"
     }
    ]
   },
@@ -189,6 +189,12 @@
    "label": "Notre Dame",
    "items": [
     {
+     "title": "Why Notre Dame Should Beat Iowa By Double Digits",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb1JnMHhKbGE4NnJzMnVMVTNXdWNyY3AyQTlZT0JMMzdYVXZuelNQLVB4am1yc1M3STFSSWlhOUJBYXlvZ3c2RWhmeG9kYnhHbzN3c3I3THhXR1RRa1RIZG42SVhicnJxMF9iRTlfbEJ6X3VGUXllaEFMR2VnaGNEMGdZbVRQeEQtNGJMTTNn?oc=5",
+     "source": "Sports Illustrated",
+     "published": "2027-01-01T08:01:27+00:00"
+    },
+    {
      "title": "Irish try to wake up echoes after layoff against streaking Iowa",
      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZnR0eVFtdXo2UDV3THlod0ZIZFFaMUk5QVhodDdTZHBVaXpjNmQ0eFpPQjVyZWVvVjU1X1BQRVZMT1lSSkVaOUU4b0NKb1RHV2p3NS1PTGJ2UHVYcUhUcEhpYkpQeTY3NWZGUGdsaWdtUzltRXd4aHA3ajFabndOekNVSHdwdWc0YlNzOWsyQkRtUEh3dFdOVkpldkZoU19sNVZNZWxsRVU1alBOWFFKNDNET0ZQNnlKb3o1NWNDajBLbFVmbi05ajBDSnNTd1EtN2xTSnFaLWF0TDVEV2Y2c2xKNA?oc=5",
      "source": "Decatur Daily",
@@ -199,18 +205,18 @@
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU2E2U285UmJpaGYySUxXVENvSE1EaXpyYjB0UFBERnVpYmQtTmhIdDBmVkFUVmJmeXI5NU91OWhfMVg4QVRFV3NkWWhXc19mZE0zeWJ2dFR1ZVhLbnM1WXFtMGlHWXBRdml4MmZELTVOUWpkNkJEYXJMaENfOVhIS2xKenJ3LUI3emhMR3F3OGQweEhNaGNMQWNYa1ozR1ZiYkR3MUROTEJpdw?oc=5",
      "source": "WSBT",
      "published": "2027-01-01T05:48:45+00:00"
-    },
-    {
-     "title": "What time is the Cotton Bowl today? TV channel, schedule, live stream to watch Notre Dame vs. Iowa in CFP",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOVlvajNFdzBCZ0JNbjg3cXJwREVCaWVUYUN5c1NuUmVTX1hfVnk0X3Y0dGpPMlhCblJDZjdZOXpBYjRrYUc1bTgxMk5oMHRCVHNLeUdDX2pGRUNsVWRmUFROMUtnaFU3NnhtckxiSEIzdkZiS2tFTXlJTFhLMzdTWVZ5M3RUSVNmMFpCdlRHcGhhYzFoTXc?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2027-01-01T05:20:00+00:00"
     }
    ]
   },
   {
    "label": "Golf",
    "items": [
+    {
+     "title": "Innisbrook golf resort in Palm Harbor sells for $19.8 million",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ3hYOUxHNDB0VTlwRTBxZHFBSWxkbEVoQ1lqUEtuUHJlczNaaFlzcUxBNkJNbzlWV0I0bkNVSUdXUEVJYWJPUTV6QmZPQ3kzYWg2cDh3TWFQSHdYM0NjWmdvTzZ5LUhmdU1CeW53NFkzZFlJVTE4SlFIQllLaWRja0ZLMVVucUxBdFRjYXNNM1FobWQ3Zy14RVRoYmdWdERHOWFKRWN5REM5UQ?oc=5",
+     "source": "Tampa Bay Times",
+     "published": "2027-01-01T05:58:18+00:00"
+    },
     {
      "title": "2027 World Wide Technology Championship - PGA Tour",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQVJQcXFKZXEwY3UyRmF1cDRkTUdaTERralcwVzdBWU9DcXlJQVZKWHJjRllVNUZQQnd4eFRMTGpnNVFmZWQ0dE5pNTlpMlFNSExXcUpXTlk3WXlIUjZ2MUQ3NUVCc05NeDB4Y0JaRkl2RU81NmdUR1p2UklsX0xlQzln?oc=5",
@@ -222,12 +228,6 @@
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQbVRVMlRwbDhGc1ozbjVJaHlPTVNxdGVCMFdoci1tdlRIWERzNl9WeVJBZ2FTY2tBTnhpdW9yOUo1cVViZEtLTWRRWnI1QjF2M2V5TUN4VnZxMjhuSHZzTzh2Z1A5WDhsMGhRXzF3WUY?oc=5",
      "source": "ziregolf.com",
      "published": "2027-01-01T05:14:42+00:00"
-    },
-    {
-     "title": "'It's Your Job to Fix Me': PGA Tour Winner Recalls Heated Exchange With Doctor After Car Crash",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IaGZ4cWhmeG9Za2ltVVMzNkc4cjl0QnUzM1ktWGxWaG9Cc2R5VWZyQWdyMS05ano3S1RoT3dDME9kUTA4dWY0c2Y2c0hzUFBGSVd6VlRCcG5tUWJFZnRzSGMtN3U5ajh4YlE?oc=5",
-     "source": "ziregolf.com",
-     "published": "2027-01-01T04:59:49+00:00"
     }
    ]
   }
@@ -526,6 +526,12 @@
    "label": "Golf",
    "items": [
     {
+     "title": "Innisbrook golf resort in Palm Harbor sells for $19.8 million",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ3hYOUxHNDB0VTlwRTBxZHFBSWxkbEVoQ1lqUEtuUHJlczNaaFlzcUxBNkJNbzlWV0I0bkNVSUdXUEVJYWJPUTV6QmZPQ3kzYWg2cDh3TWFQSHdYM0NjWmdvTzZ5LUhmdU1CeW53NFkzZFlJVTE4SlFIQllLaWRja0ZLMVVucUxBdFRjYXNNM1FobWQ3Zy14RVRoYmdWdERHOWFKRWN5REM5UQ?oc=5",
+     "source": "Tampa Bay Times",
+     "published": "2027-01-01T05:58:18+00:00"
+    },
+    {
      "title": "2027 World Wide Technology Championship - PGA Tour",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQVJQcXFKZXEwY3UyRmF1cDRkTUdaTERralcwVzdBWU9DcXlJQVZKWHJjRllVNUZQQnd4eFRMTGpnNVFmZWQ0dE5pNTlpMlFNSExXcUpXTlk3WXlIUjZ2MUQ3NUVCc05NeDB4Y0JaRkl2RU81NmdUR1p2UklsX0xlQzln?oc=5",
      "source": "Golf Channel",
@@ -542,12 +548,6 @@
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IaGZ4cWhmeG9Za2ltVVMzNkc4cjl0QnUzM1ktWGxWaG9Cc2R5VWZyQWdyMS05ano3S1RoT3dDME9kUTA4dWY0c2Y2c0hzUFBGSVd6VlRCcG5tUWJFZnRzSGMtN3U5ajh4YlE?oc=5",
      "source": "ziregolf.com",
      "published": "2027-01-01T04:59:49+00:00"
-    },
-    {
-     "title": "AJ McLean Hopes to Tee It Up Alongside Steph Curry in 2027 PGA Tour Pro-Am: 'I've Got the Game'",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaEpDZFAxNVZSY1pGOHp4Rndac1JiRkIxaTZ6N1VoeVpLOFktR1ZtRVNnSmpIdWZFb1NOX0Z4dFhiemNiWFdxQkoxTmRDbVRBbF82dUhtc29OT3VFQ3pxUW93RG1Lb1djd29Md0Ezc0c2dU9HWnJBZ3NSbkhzQm1oYXVxR3BmemNvd29ySkc5aHJqZTVZaUdyOXB5RUlXdXM?oc=5",
-     "source": "Complex",
-     "published": "2027-01-01T03:38:19+00:00"
     }
    ]
   },
@@ -558,18 +558,18 @@
      "title": "Donald Trump gladhands with Scottie Scheffler before Optum Golf Games at president's club",
      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPczM2YzFPMlE4M2I1OHI2bmNsZ2hfbDNodnJOZTBRRi1Yd1VmSVhiR0ctb0hBWlBaTnRvcDVaV2J6bUZFb2hHdk5QVnEtTXUzVnJ5ZGpjajdHYlBBQ0ZIcVRSWTZqaEQwQXNNMUoxU1hjczNqV0QtU01paGtOQzdiTTcyT1h6cTUtbDRiS2tVd2xsT2llWmtBYWsxczhtZzVsQzFoT2RWMHY4TVBoeVJKb0J4eDJSeGFmYVNmR243a1VZYzc0YWRlYmhtVW5xT2ROdFRrVXlmdng4YjE5V2QtUHVJUFk3dw?oc=5",
      "source": "NewsBreak: Local News & Alerts",
-     "published": "2026-12-18T01:00:20+00:00"
+     "published": "2026-12-17T22:45:56+00:00"
+    },
+    {
+     "title": "Haotong Li becomes internet's favorite golfer with Optum Golf Games antics",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYWppcGlTSUo5RG5ubEpiRlZ6V3RPZ2g4WjFvTWlkUmtMYnV5czY0Q2tBTzJnT25PMjEwcjJpeFJxenU2c1BMTjRNQjVFM3JjVElGNUlmTE9YZmhFaXpFVnFRNmhzT3BMLXlUdzJ4SXBhZjEwQ0xqaEZZMGhoMWItejFmeVhhMlN4OWtmUzlTQWxMbERKQy1rUTdjcGtLX1VoR1BfaXpUb2d0MjdCZjBEd0pJOGFpVGdDdFNUSEM2cnNGNXNqTl9wNnh1cm9HWWUtNlE?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2026-12-17T11:33:34+00:00"
     },
     {
      "title": "Rory McIlroy almost made incredible hole-in-one with putter",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmg4WWNNSUs0VDNiZHE2TXFKZVBad2hMMGVfY25lUXBRaG1nODhwOGM3S0FqQWRHVWtDWUQ0eUJPX3d6LVlzVTFPektUcHo1MFpyS2EwVXNlbnVhNTJwdV93ZjM4aU8yNHQ3cXQ5Q3hMYzN5a1NTNzdHekN0MDR5VGxpaS1DVHYxY1lGV1NObUdWYTg?oc=5",
      "source": "Yahoo Sports",
-     "published": "2026-12-17T08:00:00+00:00"
-    },
-    {
-     "title": "Haotong Li becomes internet's favorite golfer with Optum Golf Games antics",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcjZXWktNNGl4UDFxUVdnY1Z0VGlhNUlIZHA2Q1Z3Y1V4NWZHZVBRYWxyT05DN0tJVTJSX1otUTExYVV0WXhHcE5yc2FKamRSTEd4RUFyYjFsTWVNOWN0RlFmZXJOSXFiWGozRjVCdVBoZ2R4d2ZfN0dubVhlTS10dHlqbEVZYXc?oc=5",
-     "source": "AOL.ca",
      "published": "2026-12-17T08:00:00+00:00"
     },
     {
@@ -617,9 +617,9 @@
   {
    "label": "Dow Jones",
    "symbol": "^DJI",
-   "price": 49520.78,
-   "change": -441.73171875000116,
-   "change_pct": -0.884126325026665,
+   "price": 49520.8,
+   "change": -441.7117187499971,
+   "change_pct": -0.884086295013529,
    "currency": "USD",
    "spark": [
     50935.3281,
@@ -681,9 +681,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 49294.78,
-   "change": -28.407500000001164,
-   "change_pct": -0.0575946151087684,
+   "price": 49342.6,
+   "change": 19.412499999998545,
+   "change_pct": 0.03935775643047916,
    "currency": "USD",
    "spark": [
     46930.4453,
@@ -707,15 +707,15 @@
     48033.0781,
     49938.2031,
     49323.1875,
-    49294.7812
+    49342.6016
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1597.1,
-   "change": -0.509375000000091,
-   "change_pct": -0.03188357604624666,
+   "price": 1600.68,
+   "change": 3.0706250000000637,
+   "change_pct": 0.19220123817814122,
    "currency": "USD",
    "spark": [
     1448.6273,
@@ -739,15 +739,15 @@
     1536.2314,
     1594.5569,
     1597.6094,
-    1597.1
+    1600.6801
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7413,
-   "change": 0.0021919739723205156,
-   "change_pct": 0.296570175824126,
+   "price": 0.7425,
+   "change": 0.0033919739723206055,
+   "change_pct": 0.4589280393220323,
    "currency": "USD",
    "spark": [
     0.7747,
@@ -771,15 +771,15 @@
     0.7495,
     0.7569,
     0.7391,
-    0.7413
+    0.7425
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 60.06,
-   "change": 0.2985330200195335,
-   "change_pct": 0.4995409836902754,
+   "price": 60.2,
+   "change": 0.4385330200195341,
+   "change_pct": 0.7338056479879227,
    "currency": "USD",
    "spark": [
     57.2734,
@@ -803,7 +803,7 @@
     59.279,
     60.3658,
     59.7615,
-    60.06
+    60.2
    ]
   }
  ]
