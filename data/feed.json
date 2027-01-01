@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-01T02:35:49+00:00",
+ "generated": "2027-01-01T03:27:00+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2027-01-01T02:35:49+00:00",
+  "updated": "2027-01-01T03:27:00+00:00",
   "state": {
    "regular": 2.9442,
    "midgrade": 3.4798,
@@ -93,22 +93,22 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "'Bittersweet announcement': Texas TV reporter exits after 4 years",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd0wwRk50LWctZ0dkQkRsNjRKVU1lVWlOd2IwZ3NieVl3V2JrNDFlT2hPWElwQ2pBTGtFQklzZzJXUERuZU5faWM1bHpWNkRkUEJ0dWZfTXladHdDaXlhM2ZxVTlHd3NhNkxhT3UyOUxIYjJyMXVXSWw3djdZOFhjQ19ERVFtajJpSGlkbXNDdFhNdkFXbEdv?oc=5",
+     "source": "MySA",
+     "published": "2027-01-01T03:07:04+00:00"
+    },
+    {
+     "title": "Community remembers man killed in fiery Jourdanton crash",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS1lzQnFSWlNXdjlwZ0oxcmtlai1YQlpSQ016N2hNSmpNeXBOb2hBQU5OazBfdEpISWVXVy1STWQ2QjcxWXZjR0o0UTNPRHAwNWtrWG1XYTZfNjFXN1cwcmFtVzd4T1lnWmRaWXhGX0hIaVAxdi1tSG1oNmNmV1BKekE1Nk9BdUpwdDVPZ3dVcmxrZnBpYTlxR3htMTVNMHBYMkNrS2NCR1Y3eDFsNVVPZmhpU1pXb0h2TnlBTm90c0JvTUZiWGl3N29BMFpxZ2FCWHVqWGQ2cFJpVjBmRVE?oc=5",
+     "source": "WOAI",
+     "published": "2027-01-01T02:45:27+00:00"
+    },
+    {
      "title": "Blood donations Jan. 1-8 earn Spurs swag through South Texas Blood & Tissue",
      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZEhLYUpMQWJlZ0VYdVZCbnRtWi1LSHJRbzA0NVBXOTFqWVZlb1ZFMVN5VGkxRkctOGtZVVV0eTA4ekRuZGN5cmRpcldPRGtXV0NSeFdfT3lkOGFCbEtTWjE2c09BSVMtdy1EbExodmtyZkR3Mm1icWYyZjJxZk5KOUgyZDdtNjI5anl3RTVpY1g1WGhvMm05SmxQckN5c19NQmdzd1Y0cXlzVHhaU0lKZjgwakdCbDJyRV9vTlJXWFpQdE5ndzlQeEp4OXdxRXlsZTJOSVBHMVNFSDhjOEFRRzFMWQ?oc=5",
      "source": "WOAI",
      "published": "2027-01-01T02:23:23+00:00"
-    },
-    {
-     "title": "Bears, blue dragons and more: South Texas\u2019 wild year",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUVFTU0o5N2RGMXZaTl9SVDJ0VmNlVmdpNlJZOTVzNFhpR2RUU2lQSk9ydnp2SnZGRFRHVXZZblFQbjVBRDhKZHNFb05fZDRJSnh2NTlnUUcwVlRoQ2pZYXJRaEc1VGRhdlBlaFU0SS13bXdraTkyVllyelZEQmdsOGR3aU1OaGxWN3ltb21WWnFRM3B3M3JuNXZkUl85YjcxM2cwRTFSeXI?oc=5",
-     "source": "MySA",
-     "published": "2027-01-01T02:09:40+00:00"
-    },
-    {
-     "title": "AMBER ALERT: Missing 4-month-old E'ziyah Dickerson last seen Monday",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSU1vVFlvOTEtc3Fqdi0zZG94RlhRc2RHRVB5R1phYy1JdlhtUDdIb0gwcmpSUWpwZEM1NjV4cUx5R0IzMGU4TC1uNmlINmVqbTJvTXpxVVlNY21mUmpNVHRvYzRvQ1lUUXZ5VjR0cEk2SUVTOGdBank2dmxYS0p5dFY4SzlMZXMtM2ZQemtLRWJIYUpfN1VnZkVjR09TSDFkblY5a3lxMnB3SjRPUlQyM1A3bWFrb09xOHZ4U0M2dDl1TkdQVFpMY3JuWGUweWdKbGpPR3lqYVh2UQ?oc=5",
-     "source": "WOAI",
-     "published": "2027-01-01T01:57:29+00:00"
     }
    ]
   },
@@ -151,10 +151,10 @@
      "published": "2027-01-01T02:29:00+00:00"
     },
     {
-     "title": "How Does Wemby Deal With Impossible Expectations?",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORF9icGZLU3JQSlVqVFZIRWMtaVpraGJ3YkdvUFE3bm9VU1otWVlOT0xKaDFFeV9qcEpDcnAyTmI5S29NcG1PTVdpMHlPTVZTcE5ld3F1cEdhOFBkdEFzUl9hSjhFbWY0UDVBNGxUZl91S3kyNmdweGlfM2NBMDltSEsyY2M2ZTN3dUpGMG5iNGI3a3pSZm52S1ptRDhSNENyY0hZeFFpaUhERHVtcjhpdFdfVEg?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2027-01-01T02:10:22+00:00"
+     "title": "Wembanyama Sets Franchise Record As Spurs Swat Away Hornets 115-93",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcTB6MENROXJtRGVGWXRRZ1pGZjNVTXJtLVVYcUxxVFlvNWV3TXVCNmR2eEFlM2VDNnBHMDV5OFBiRnRpZ2xYMi1BVVFTS2RXNHRTM3pjTFNtYXBSaFJ6bngyVjdaaXRQRzZUYU84N2g5NDJ6Z1pEbzFFRjdBRGtCeFJsRzQ2aTMxY2k2clJUMVdqRVNWNWhyU3U3WFJ6aG1zem1LMkstaWwzaXlCUE9TYzRhYkRpd0tfVm9yMTQ0akJyTEN5bTFTcFVFY0RfUHRrWUxoS090cjNieGM?oc=5",
+     "source": "News Radio 1200 WOAI",
+     "published": "2027-01-01T02:26:00+00:00"
     }
    ]
   },
@@ -162,22 +162,22 @@
    "label": "Cowboys",
    "items": [
     {
+     "title": "Jerry Jones Calls 33-Year-Old Dak Prescott A \u2018Big Cornerstone\u2019 Of Dallas Cowboys\u2019 Future",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONHJaOFloRlF2cmZISDFTMi14UXZKNDhKcE55dkFLeVh6d1EwNm5CRW5hX2I0YUc5X2RDbHcyMTF1VDFwaU5rbTNjdEhlZlk4aHVRdTQ0QkJZMFd1ZHlEblY5VWZXQWVoSzdyZll4MVBlRWN0dlNSRHNlNU1FVzQyOW45dUVhTGplUWZNRjdta0tOWEgtT0R3VDFGZGl1cTE3emdwaU0ydTJEUnRDZENyZzBUQmNZSno2R0YxVi0zZlNpcE5jUko3NVdjQ0NadjFlcGVseg?oc=5",
+     "source": "Forbes",
+     "published": "2027-01-01T02:45:36+00:00"
+    },
+    {
      "title": "Cowboys receiver George Pickens breaks silence with cryptic remark about Brian Schottenheimer",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeVI5RU0xZkFRUDRWZUVkcVhpdkdJZ3FmR0xPbUFjdUNTRFRKRlBwcm1BdHlnZGFoTjhvMi0yZU9PY1l4bmpnRi1WalN6NldscWpkbE1xQjRLVEZHM0tHNkZvWE41UGlZQXhMb21YNmJ3Ylc0MURFNl94WUZqSlpMUkFnQXNaMEhzcFFkd21tRjN6dzIxczFGd2Fwc3dicUtpNFN3?oc=5",
      "source": "New Haven Register",
-     "published": "2027-01-01T02:06:13+00:00"
+     "published": "2027-01-01T02:25:08+00:00"
     },
     {
      "title": "\u2018Their Sights Set Elsewhere\u2019: Adam Schefter Says Bill Belichick Would Make Dallas Cowboys\u2019 List If They Search",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYnNSMVZuR1RtOFFpSXA4YkJfZkdMY0JTY2lHMTdmc1pySUFCQnF3UTdJNGJRRjVnZHNoRmFoSnQwdUZ3bUI2ZFkxTEJFMTBXMFVIbWNFR0NkaFRTaklwSjlHM3JyZk1iSnluWEdSX1lfVWt0dS1zbk1XVzN3bkZ4c1VHdURQNDUw?oc=5",
      "source": "Dallas Hoops Journal",
      "published": "2027-01-01T02:05:16+00:00"
-    },
-    {
-     "title": "Cowboys receiver George Pickens breaks silence with cryptic remark about Brian Schottenheimer",
-     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOYTlndWV2aW1waDhFVFJYY0RhdjdyeTl1SHJGNzFKbGFQc3RROFllM2JIdnR3SW5VckwwUGdfaXlBVE1ZT0xpU3pHZldYc0xpWVA1dlRYT3RTUWtZXzBzcE1sd3g1OUxVZlJiWmJ0M3U2WHlIV3FuLWctczlKR19obVN3a1lkTDZUazlsdXVIMnhkdUJQT3phSGJ4cGY2S3E3dDA4QXlDbU5vY19UcFlqS2tXUUxQbF9zVnJMNmRWbEtpOThZRG9LOWhITUd2dFlLX2N1anp5VGxJd01ZUW5FbTFLaXNRQk5jSE9Nd3Z3ZExxUWZ3LTBfdTBvcTdiUV9CY1htTWFLM1J1N21JWlFBSHBpZDJ4TWVWZlduQXhn?oc=5",
-     "source": "Bozeman Daily Chronicle",
-     "published": "2027-01-01T01:38:58+00:00"
     }
    ]
   },
@@ -185,22 +185,22 @@
    "label": "Notre Dame",
    "items": [
     {
-     "title": "Photos: Iowa and Notre Dame Goodyear Cotton Bowl Media Day",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbWhmQ2xaZEQyTHhQQWFsTU0zdUMxOWlSZU9ndU5YVnZxWl9DWTl1dWhLaHNqcEphSVlfcXRLVDIyZWVjWjJXQTBVRmNhZUZENm1RSTA3eUNuN0xpRXZwd1FMYm42XzNkcU1wQjJyaHFkRW5uS2VNZ3VQdTJPSFlkWGdGVUtmSFRkaUcw?oc=5",
-     "source": "The Daily Iowan",
-     "published": "2027-01-01T02:26:15+00:00"
+     "title": "Notre Dame QB CJ Carr Says He\u2019s \u2018100%\u2019 Ahead of Iowa Matchup in Cotton Bowl",
+     "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPNFB2cXZhZjlNNlVLdGstM0ZiakZyMGlKbFhuclo1VkdzTG9yNlZPTnpUNnNBSUk1cDMzR2hxWXlaMEEzcXpLVnlxRDh3V1RWR05Fam9KRUgxV2x5ekp4UWItNDVyV2xxVVplanNva0tWeTUxOERWMWNmR2lKR2MyM0lSZU9tYXZBWTBPdm5vNFd3cE10TDk2RzEyTXdBbVpUdzRLcmtfaVpKcG5JVVM5T0t3ZkVqRE9CLTVWdnhtaXdEamFUZE83bVpNRTZTcWRwb0lzdTN0YmY5WDk0LTVjNE5EdV9EQUIyVnBMWHFBQ2JucDVGU20tRkJKUXBBci1GOFhnOEJNbGoxT0FUUXlBRjFCdkU5V3lxb3BkQXBQdFFmMmhZN296aw?oc=5",
+     "source": "247Sports",
+     "published": "2027-01-01T03:05:04+00:00"
     },
     {
-     "title": "Hawkeyes-Irish rivalry left fingerprints on history",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZzVqU0o4VjRGV09TU0hsa3NpRkNIUXNReEJtUERwUVJMVXAtOEREeXFTWGFzVUZKOHl4ak1lNkNnNjkwRDhqNUpCU0dYWFItVU9JVGYtajlOUGl6NHdJZkhuaXktbHJRT1UyYW9SUHJzNzdFLVZoRkdQd05yS29xc1JSdW5KcUFjMS10djVGV2NzSDR4MHp1Vy00TXphaVh6MVF4NEVEaUZJeVdDUXZXQjlQaUlzdGh5ZmpqZG55UnFpQy16anlPTnpKVHYtbTdWbTNzX0pNU3FIbHlveTNCZlBvMFVlMDcyUkNIMnFn?oc=5",
-     "source": "The Gazette",
-     "published": "2027-01-01T02:11:50+00:00"
+     "title": "Ranking New Year\u2019s Day\u2019s 3 College Football Playoff Games From Best to Worst",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQlF4a0x1VjRWTnpVZEV2WGFLcUhWR3ZJeV93QzdhRy1OOXRnSVYtRUlnaU5iR2otVjhycUdPd3hBVGxjOHN1dTZYS2lUWVByRFJndXZmR1ZGb2oyWkZ2X3pTWEFmZXJTSWFNV05BUDg2Vnc2SHJaZDNEYUt4RXoyeks2ZlBuUk5DaE9ubUtzalByUnJlSkxRbmtLZnBtR2dwR0pQM1JNQmFQRVVRVER6Tg?oc=5",
+     "source": "The Spun",
+     "published": "2027-01-01T03:00:00+00:00"
     },
     {
-     "title": "The Fainting Irish: Notre Dame and Iowa\u2019s historic battle",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMnV3VFRJUGJvY0dEYUoybHhERmh3dUFEaWZNRTljaFJCZGF6V2dGMlpXWUpwRm9Vdzl6Wnl4WjhkNXZoV2Z4NmxwRFQwR3dKNk9LTzNxQkFHVGExSDFQUTVQUnp6THl0T2F2bXJaT2YzNlowNnB1WXlhYk1QQkZVYVR5MnlGUEYyeEtCZzhZb1MzNGZ4cHg0TzdpSmlmdVNaQUdfLXdn?oc=5",
-     "source": "www.ndsmcobserver.com",
-     "published": "2027-01-01T02:08:44+00:00"
+     "title": "Notre Dame players eager for Cotton Bowl",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNWx0UXlSbHBfMG11ekN2S21hTTYzMnJkeXBDb2tydC0xbHR4OWZQNGRNemhfS2o5aF9QVVZ4RElTYUR1X3VFTFUwTEJobDd0enFSRjRfYzg2ZzUyeFp6ZGZUYUdubHVZbGE4MWctcVAtNlRTS3BtXzh1WU5wTVJ1eDRSMEZ6aHlORlVIS1ozRW9FZjM3ck5DVk9nYll3aFA1VG1CeXNwMnQwaGloQnkzVg?oc=5",
+     "source": "WSBT",
+     "published": "2027-01-01T02:40:13+00:00"
     }
    ]
   },
@@ -632,6 +632,12 @@
      "published": "2026-12-31T23:29:44+00:00"
     },
     {
+     "title": "2027 Cadillac Championship - PGA Tour",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3WGhkQ1ptYXMzNXhrUWowYmIwVzh4MUNfZzlheHllS3NtR0RUQXV6Rkw5bzBsY0gyRlYwLVkwSF91cTltSXVLdGFWc1hpeEh4OG5KckZ1X2ZSX3NMTWJ0SXN1dGNlWDc3T0VmWXI0MEc?oc=5",
+     "source": "Golf Channel",
+     "published": "2026-12-31T23:19:12+00:00"
+    },
+    {
      "title": "\"Roaming the World's Pastures Like Sheep\"... \"Golf Stars Born in the Year of the Sheep\"",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40dDlvZjJVTnpqdnZzcUZjTHpENnZNU2tKUGJoODBReHhUbVY0YmFiRmZkLWFOeUlLRjZtYkZ0ZFZTVzdOMFB1elNCdmZqUHFSQkxEblgwVUp5NXNGZXMwVjF4bWc?oc=5",
      "source": "\uc544\uc2dc\uc544\uacbd\uc81c",
@@ -642,12 +648,6 @@
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTEx0M0NuTnlnMUVtZmZnYlJNNW5SNVBscTNaTEtCNzlERGVmNWI2eFk4VnR6dDBBOUFCcndfU3ZnLTRmZzl5T0h5R3dSM3VHTTA2My11eVlIVUtFTW5FbnZEZ3pDYnd6MjZUZTBaMmYtcWtwb2ZLYjM1cHY3bEJhTHdGeHF4SnNjdlZZ?oc=5",
      "source": "Yahoo Sports",
      "published": "2026-12-31T21:59:40+00:00"
-    },
-    {
-     "title": "Jay Monahan's 10 years as PGA Tour commissioner: Triumphs, turmoil and the LIV Golf war",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONWNmVHdFeV9PWVVyVjVBaWJfaV9RYWxnLS1RTXA5XzAzenpLRm00ZlQ0Snh1eHBhUVBNemlzcVRPR2N6OGZ4QXN3VjNaMkVJRmZGaDNLdktWZmNLb0hhX2xWcjVTMHBjVWJtNkkwbGZfS3luTnFzeUQ0QWUwYjBWSTlobVdBaFowS1g4SlhUdjV3aTVjckpaUXhqcGFNS2xGb1A1S0g0Qjh1UVRkTGdwSzdvamU0STdfNk5DcXFCaE5jYmptX2ZMeGljSHI5cFZ6?oc=5",
-     "source": "Golfweek",
-     "published": "2026-12-31T21:55:00+00:00"
     }
    ]
   },
@@ -781,9 +781,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 49236.3,
-   "change": -701.9031249999971,
-   "change_pct": -1.4055434138130036,
+   "price": 49259.53,
+   "change": -678.6731250000012,
+   "change_pct": -1.359025921099361,
    "currency": "USD",
    "spark": [
     46876.6289,
@@ -807,15 +807,15 @@
     48965.0312,
     48033.0781,
     49938.2031,
-    49236.3008
+    49259.5312
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1590.5,
-   "change": -4.056884765625,
-   "change_pct": -0.2544208240160274,
+   "price": 1593.14,
+   "change": -1.4168847656249,
+   "change_pct": -0.08885758665380945,
    "currency": "USD",
    "spark": [
     1448.0616,
@@ -839,15 +839,15 @@
     1572.8896,
     1536.2314,
     1594.5569,
-    1590.5
+    1593.14
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7403,
-   "change": -0.016619026374816936,
-   "change_pct": -2.1956148274422422,
+   "price": 0.7418,
+   "change": -0.01511902637481688,
+   "change_pct": -1.9974430352514518,
    "currency": "USD",
    "spark": [
     0.7805,
@@ -871,15 +871,15 @@
     0.7722,
     0.7495,
     0.7569,
-    0.7403
+    0.7418
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 59.9,
-   "change": -0.46581802368164205,
-   "change_pct": -0.7716585957617614,
+   "price": 59.99,
+   "change": -0.37581802368163864,
+   "change_pct": -0.6225675986602291,
    "currency": "USD",
    "spark": [
     57.8792,
@@ -903,7 +903,7 @@
     60.0131,
     59.279,
     60.3658,
-    59.9
+    59.99
    ]
   }
  ]
