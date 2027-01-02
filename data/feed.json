@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-02T06:51:30+00:00",
+ "generated": "2027-01-02T07:39:48+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2027-01-02T06:51:30+00:00",
+  "updated": "2027-01-02T07:39:49+00:00",
   "state": {
    "regular": 2.9318,
    "midgrade": 3.4645,
@@ -124,6 +124,12 @@
    "label": "Bruins",
    "items": [
     {
+     "title": "Bruins Fall to Blackhawks in New Year's Day Matinee",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUUt0R0Q3aVZIbEJmOExIN1FCeHVkNENLSGFFcV83cU5wd3pVX0ZKbXhLaVlvSFNFWmV3anhHSVJJSVJtc211QTg1NS1XdjI2SHhGcmV6T0thRU40VzNMcXZGSWZ2QkZObXZkWTFqbGM3VnkyOGJJeldCbmRlVl9DNG5jbGRXUVhXekdNX3Z4TmFyNGoxZ2lkc0owU2M?oc=5",
+     "source": "NHL.com",
+     "published": "2027-01-02T06:38:24+00:00"
+    },
+    {
      "title": "Blackhawks goalie Drew Commesso gets the win against hometown Bruins",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOTRPZGVrR2NlbFlFSm9UbTY5WDNhcHpVMW4tR1daN3RlYUlYd0Y3R3JwWVhuSlh1M0RDUEFqNkU4MUxxaE1CdHFzVTIwTnVXT0ZxaFdJUEpaQklpa3FNUTlZU0Q0THRYZldvbE1yd2JKNmdnb2pPY283MjJxZjZ0WVJWWnpTZzdSVzlJRmJ1dkdYemNBcFVXcHdn?oc=5",
      "source": "Chron",
@@ -134,12 +140,6 @@
      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTXY4cWhmTG9ZQmRNb09CRXItU2NqMWlqeFduZ3Y2MXJTWGhIT3JFcUR6TjdkS0NhdDkwT1dsSElfdjB4UkJpMVF0VFEzMlp0OTcwVGZucXkwNDRBNnRVeXBzdFh1Y044T0dTZE42ZlFnUlQwQWRsMTlEelRPcUh1QkNQZTJreXFQRldLV2FlcUI2UXVTMW9qem9CdjAwMXNJVXd4OVpwQnR1dkgzYmktWkhpR29MblFmajhXUzNCbjhMclU3X3BBbjV4aFlxSFV1QnEtNGF2a2lYSVd0aGc3SA?oc=5",
      "source": "NDTV Sports",
      "published": "2027-01-02T04:26:31+00:00"
-    },
-    {
-     "title": "Game Preview: Battling with the Bruins",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0weGoxVTQ2TjFpUkhnYzFlRjc1bWJhcTdqaU51MjI5LUNSaTdZZEsxT19GUG5RaERMRVl3U2VSYWw0TFRTRlR5cDlRZzlBcXFfZEgzV0N5Z2tNcEczaGdFekZuZ19CRkk?oc=5",
-     "source": "NHL.com",
-     "published": "2027-01-02T03:45:42+00:00"
     }
    ]
   },
@@ -149,7 +149,7 @@
     {
      "title": "San Antonio Spurs Make Impressive Statement With Second 8-Game Winning Streak of the Season",
      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaVZueEtvN0xvTzhocWMxTk1seDJjdC05eHhjVVV0Vl9YdW9KUlJUZHlSR3lQdlBHME5tN0J2c0Vua3dWRnhuMk5rcUV5VDFFeGpFTHFfcXBwbjVzTjRjcEt1ZWJyZmZVRHBGVEc1b2o0Q2hVNU43S2ozOG9WX3hRTmhhMlF3UVM3cVRwVDlONFRWRnRsZGFfVWdzZXNkeGVMeVNDaElrdnJ0c2FUUlR3a3RQdExiYlNPSmlaVmlkT1FUQU5aWW5zZktrMUdROWhoYXpTakh3?oc=5",
-     "source": "heavy.com",
+     "source": "Heavy.com",
      "published": "2027-01-02T06:48:24+00:00"
     },
     {
@@ -176,16 +176,16 @@
      "published": "2027-01-02T06:27:06+00:00"
     },
     {
+     "title": "Jerry Jones says changes are coming for Cowboys but still isn\u2019t getting more specific",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CUnBhd0o3M2RGVkJydU14Y2ZHQ0FVVEpCTkItOG9vRE9SdF9RRjF0S29oRmtYam1Cc0FwcWlucTZBTEZBbWRHa1E1TDJ2MXFuOE5laEV3?oc=5",
+     "source": "TribLIVE.com",
+     "published": "2027-01-02T05:44:31+00:00"
+    },
+    {
      "title": "Cowboys\u2019 James Pearce Jr. Waiver Decision Comes Into Focus",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX2F5T19ULXBjTFVKNG5tbU5MTEpzNThZb2VfNUpXQ3hxem94SFNmUk1GNDk5ODZnQ3U1VjJuTGw0R19tcmhuVXpmZjA2MmlXbjhRVmNVa3NtajNSd3ZLSlBlZkdOSmE4b0phNEpSU0tGQmlEd1JBeFhKcjFSbmFNUzM5SGhFUGh3ZmtKQU5IeXY?oc=5",
      "source": "Dallas Hoops Journal",
      "published": "2027-01-02T04:46:33+00:00"
-    },
-    {
-     "title": "Cowboys OC Reveals What He Learned About Quinnen Williams",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQakJTVnkxdWc1Q0VkZ3J1SUZxbnVHbTlfQ3lpU0Z4MVlsR056Y24zcGRDTndXS2s2VzF5M2FKRVkzdnhjemR0OVZKX3AxX1pOclEyeXNSNVk2OUM4ZnZLWU9OVm9SMkFZRHlsalktNnBwamdJVWlZa2lMOTU3WDhIWjJfUEJxS3pFREhJVERtMFk?oc=5",
-     "source": "Dallas Hoops Journal",
-     "published": "2027-01-02T04:11:39+00:00"
     }
    ]
   },
@@ -548,9 +548,9 @@
      "published": "2027-01-02T01:41:21+00:00"
     },
     {
-     "title": "Lucas Glover Gets a Vote on the PGA Tour and a Fight for Starts",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT3hpdWpQZDNHeEdPQ05aNHhfU0VKaDRUVS1rTE8yQjVwTGlxTGhDZ2p1UWhQTGZqMXR3STRSVEEtNXp2QVhWVE0teDNsSUlFWkFXbm1ZWGdGYUYwd3ZqT0cybFFMUkFtQ1Z3RlVZeW5ZZjN6ZmU1NTd3RGNyU19yekg0RVRua2c?oc=5",
-     "source": "Yahoo Sports",
+     "title": "Lucas Glover Has a Board Seat. What About a Tee Time?",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdzVaOUNscVRocEZXcTJsZ2dHME9FRVdibk5Ud2xHcTdPTU9CdjlJNVVZZ0p4ME82SHBEUXh1VEwzeExYSlpfa29SbTZFdjNoMml1cGJyS1MxVFVtUmZnakExV1RuY3RyOVgwa1kzdUo5RjVzUlRlX1k0MVAtZkRhUjVSTWc3VWJO?oc=5",
+     "source": "Athlon Sports",
      "published": "2027-01-02T01:06:00+00:00"
     }
    ]
@@ -685,12 +685,11 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 46850.93,
-   "change": -2472.2574999999997,
-   "change_pct": -5.012363606873541,
+   "price": 46767.18,
+   "change": -578.6676562499997,
+   "change_pct": -1.2222141642734141,
    "currency": "USD",
    "spark": [
-    46930.4453,
     47602.0625,
     47585.7734,
     45696.6406,
@@ -711,18 +710,18 @@
     48033.0781,
     49938.2031,
     49323.1875,
-    46850.9297
+    47345.8477,
+    46767.1797
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1522.55,
-   "change": -75.05937500000005,
-   "change_pct": -4.698230754936579,
+   "price": 1520.6,
+   "change": -28.15939941406259,
+   "change_pct": -1.8181907031341378,
    "currency": "USD",
    "spark": [
-    1448.6273,
     1457.7064,
     1469.5276,
     1383.4368,
@@ -743,18 +742,18 @@
     1536.2314,
     1594.5569,
     1597.6094,
-    1522.55
+    1548.7594,
+    1520.6
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.717,
-   "change": -0.022108026027679473,
-   "change_pct": -2.9911765600082294,
+   "price": 0.7161,
+   "change": -0.013284005069732707,
+   "change_pct": -1.8212635562885275,
    "currency": "USD",
    "spark": [
-    0.7747,
     0.7775,
     0.7859,
     0.745,
@@ -775,18 +774,18 @@
     0.7495,
     0.7569,
     0.7391,
-    0.717
+    0.7294,
+    0.7161
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 57.36,
-   "change": -2.4014669799804693,
-   "change_pct": -4.018420399192908,
+   "price": 57.28,
+   "change": -1.289934844970702,
+   "change_pct": -2.2023839507164253,
    "currency": "USD",
    "spark": [
-    57.2734,
     57.0893,
     57.4743,
     55.7936,
@@ -807,7 +806,8 @@
     59.279,
     60.3658,
     59.7615,
-    57.36
+    58.5699,
+    57.28
    ]
   }
  ]
