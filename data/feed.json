@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-02T14:10:22+00:00",
+ "generated": "2027-01-02T14:51:08+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2027-01-02T14:10:22+00:00",
+  "updated": "2027-01-02T14:51:08+00:00",
   "state": {
    "regular": 2.9229,
    "midgrade": 3.4435,
@@ -101,6 +101,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "LIVE: Trump to speak following U.S.-Israeli strikes on Iran",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRm5EUUFhWUgtM0NqNkVXTU9QMnpsU0NQeVR3OGpnYjNFX2xJOENtZl83SVNNaW1NRHpNSDhDamp3cmlqTWNoRmJJb3l3YmVXZ0dGbmpoZjF6bGZ2S2MwYzJGdUZuaGgwa2Rpb3A2WWxtQWRlVXZ3bDJSTTV3NllGM1l2ZC1EYl9FNEEtMC1hSHhMQ3RReHlocDNwTQ?oc=5",
+     "source": "WOAI",
+     "published": "2027-01-02T14:23:53+00:00"
+    },
+    {
      "title": "KENS 5 News - Saturday Morning",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVnplMGwyNkJyUm5fRU9EX2ZaakNMTllYQU5xMlE4aXVkdkY2MGVlY1ltZ0JGbi10MFRYQzVySUEzRDdYR1NTc0NhZXY2QmlMQkZjWmg5aGdtTl9DeXV3SGZrS2ZCTDI4MllzYUs5RmVFVkRCNmlidHM5VS1EQktqZmZ0ZFZfUmU3SzVjWHpnb2Q0eXFpRGlDSnN2Uk91WWxGWmhLTlF5V0Z4Q05aWjlmdFZxWDQ?oc=5",
      "source": "kens5.com",
@@ -111,12 +117,6 @@
      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZTZfeDdDdDVubENjLWlHNnA4aU1yV3ctUWtmcndyckhIRXlUcmJleGVsb3I5V1pHS0p1eXJ3aDVHSnhiZHZXdk92d01XdE81S3BBOWk0TzZza3BKZDB0RzVfU1pWQWNIcXRheWU5Y29HZnk3Y3FLNnhaSE0wZHpQeTNZX3NvQ09OQ0pXMU5aeWtNdFN2TjMyaW8wRHBjdDdQVHZ6RVpNelc0OS11ZVZicTh6VW9RRVE0Y2pyemlGWnRjQndOSmgwVGdsaUc1WXFXUjRLS1pDdHJUZHFlLVpCc3p3dUZiUQ?oc=5",
      "source": "WOAI",
      "published": "2027-01-02T13:45:53+00:00"
-    },
-    {
-     "title": "Where can I go recycle my Christmas tree in San Antonio?",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQenVtQnZ0UzkzSlNpX3pyN2hXMklfRnNScHd5cGRpT0x3Rm5PTFBzUE5pcmNpT3o3ZFNPb0xvLTJwUWU1Z21mLXdZUHJwTjF0M0xsSGRDMG9fWmt2YU02S2NPVU01VXd6bjVUMGcyb2JnUzZqcXdsWEVWTTNqOXVMZ2FRY2JOdFZCTXhRLXJLMk00emphR2N4Y2ZrNkZSQQ?oc=5",
-     "source": "MySA",
-     "published": "2027-01-02T13:12:10+00:00"
     }
    ]
   },
@@ -124,22 +124,22 @@
    "label": "Bruins",
    "items": [
     {
-     "title": "Daily Bean: Bruins Lose, Another Gameday; Red Wings Waive Gibson; Malkin Scratched",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY0NoZ2lVOFJ0ZlY1N0gwcTJsdEkxSk54RTNnZHRoSjk3UmZCZV9TZGtlR09GRHc2SW96aVhGdmFYVFhVVFRWTW5mdHpySFNNQW1DM0RTYlcyanl5Y0JUV216SXBNU0tBN0NjZ2xINVBQLTFRUlJ2amFJZzJocVVPbGpVMHdPZEhLSmh1ck12MmNweDhiQURFR0V1VmdlSlRuUXBxeUktVQ?oc=5",
-     "source": "Boston Hockey Now",
-     "published": "2027-01-02T14:00:37+00:00"
+     "title": "The Blue Jackets kick off 2027 against the Boston Bruins",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNk1oYkxZWVNUQlJob2FxZEZqMjdTQXlfUjJkdF9WNG9Sd0pfYU1NZGJWTE1Tc3FhUGV2Z0hmVmtuZUNaVXpfYVo2QUNSZVFRa0d6c21UZjgyZmNkSk1xM2pvdlRuRnRCTmlBek9XOXRVbHp4alJGd3dzSkZ5dVBHZ1UwWjRoU1Zz?oc=5",
+     "source": "Union and Blue",
+     "published": "2027-01-02T14:45:40+00:00"
     },
     {
-     "title": "Bruins continue maddening pattern in loss to Chicago",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdHVWM0l0R1ZTZS0ySHZXVXpaQ1psRlBzUWpvZ1Rheko5d3BuQmQ0VW1PbWNGcnRKYzdLRXU5blFuVUp2a0kyc1gyNVIyMkVWOEdDcWwxWkRsYlhmTTRfcGpQRmtuQ1hwa0R4aGloX0RwbE9wSUdwNVR0N2VDVGxTQUtR?oc=5",
-     "source": "98.5 The Sports Hub",
-     "published": "2027-01-02T14:00:22+00:00"
+     "title": "NHL Game Preview: Boston Bruins at Columbus Blue Jackets with Line Combinations 01/02/2027",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaXplU0plck9PTFVZUWxNTm9EdDhOQmlYOGt0UUM2ZGNiMXFjQ0xYcm9XczdhRzVCbjdKV0tybjl1Yml3NlY0eDhVMW5hWTVlSW5WR2JSSEktNmpBMmdzQWJab3lpQkpfeVMzS0lXeDdtaDR6bHBCVDdnQWdVTmhtZ01oN2VRa2t4Vk9yZVVkRzJZUFRPTEpocV9LdDgtY2NYMjh4LVFST3czUEs1Qld6OU5CeDBFd28?oc=5",
+     "source": "Inside The Rink",
+     "published": "2027-01-02T14:42:59+00:00"
     },
     {
-     "title": "Columbus Blue Jackets (40 pts) vs. Boston Bruins (43 pts) Game Preview",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcUJxUExSMzBFdEg2NG1wS1VzTUhZekhGYjlfU3RDUGR5ajVzb3ZyaTBiLXZYN0FyT0VUb0lXWDQwR1pRSmxVZzQydDBfak01VjFDM1AxQlVQeGZhTFpHS3ZJMXUxd2pkdFJWZ0taM0g4NjBGUUlxdFlpTFdGX2lmb1FydS1RWEVnLUQ5ZnJpbkNQVl95WjdTUk8yY2w4a1JTMkFOU2ZOTDdaNDVlU2hkR29wQ01DZ0dsRXg4TmxzWTV6MjgxX2Y0QQ?oc=5",
-     "source": "The Hockey News",
-     "published": "2027-01-02T13:32:38+00:00"
+     "title": "David Pastrnak rips officials after Bruins' frustrating loss to Blackhawks",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX0dPX0N5c2IwbTdsQ21TUzlMX0M1OVhXUTVucl8tX3pGUzFQRU5sUnVBZ3FndTZsUFdwbXVab3EzN2tMVkxvTkprQWVvaHBsN3lobF9SWkVCekpNLXFseTI1X21EbzdmNlB2MGFLYURsRlJ2c00yN1c2Q1AyemlDVVdJN251YlN3LTcxc3N0ZXRWcGRwVVN4ZUxfTFNPaFEt?oc=5",
+     "source": "Causeway Crowd",
+     "published": "2027-01-02T14:40:16+00:00"
     }
    ]
   },
@@ -159,9 +159,9 @@
      "published": "2027-01-02T13:22:57+00:00"
     },
     {
-     "title": "Open Thread: What the Anthony Davis trade means for the Spurs",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT3NtdkhiT2lqWFk0bjhybjVzQUhjMlcyZWNyVVFRLUFCbnJzVy1wYWdBUlhfSEswZ0V1TklkV2V1aHFESVowam82MDdja1FFRUFUeVhveFFFWHFFY3hzck02MW00OC1sX1Y5bWpyTDdzdWp3bWh6NVZQdFR6TEtUQjVsTGlnREZZN1JBQndkWV9MWkdfV1N5YXVnaERiQUF1cFpjU1BFN2dISUZsMnp2aG43MVZHOHdoY1JtLTBjbGhPdw?oc=5",
-     "source": "Pounding The Rock",
+     "title": "Wembenya, Harper lead Spurs stomping of the Washington Wizards",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRjJpRjJ0eGxHZlBNcl9OamJhelhCcFJnSld0SU9CcHdLbWUzWncwanZMVE9kNTRPUVp4ZGZrY0FGWXF5dXJpM1A1TG4tLU1yWXNUY3V5NEdrTjU1MHh5RFBPTEFKTFVfcUVjMkRRSmRCNmtRMERBZi1Xc010MWRZTnlFYnNiR2ZBRjlyZmFldG5LMlJZZmw0ZEF0YVRtOXN4V0Vxd05Vb0tQLUFjNzMwaklKZHJqNE0yVm1BeWNxOXlRVmJ4RmlzNTRmbWpXemlZWUJXQg?oc=5",
+     "source": "Bullets Forever",
      "published": "2027-01-02T12:00:00+00:00"
     }
    ]
@@ -169,6 +169,12 @@
   {
    "label": "Cowboys",
    "items": [
+    {
+     "title": "Insider's Skepticism Over Bill Belichick's NFL Return is Good News For Cowboys",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXhHRWoyRUZEZU9zb2FEY09GcWxKSVJPWDIyTmlIZmd6UGs3NjVIOHNhallJTXFYeXFQRlZHcGF4alZReGlSSTNxTUhZU3U1R3gwbVVUZXpRWUFwOVJPMDBEM3hBQXdKNzY2NDBWRWJHM0luZ085UnVqMXJWZjhjM1J6M2VZU2tiSlh6d3VDMGR2TmxsODNUZXJwcklYQVJENXliV0Z4MV8?oc=5",
+     "source": "Sports Illustrated",
+     "published": "2027-01-02T14:45:00+00:00"
+    },
     {
      "title": "Dallas Cowboys fans render a verdict on Caleb Downs\u2019 rookie season",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ1IzVFk5NHVvUXVZREtFeWZRSDMwbkJYdm9YZlg1STFybHl4YzVva09tSkhMU0Nuc3pHNWhXZWNOVEFDR1VISy10SzI4TUVJdzBKaWNnYzhYWWhWc1NZQmtDNFU5UUdyV3ZsRnZPT0oySy1DVWFHajlfOWVqMUloX3pHWmk5azhJajRuLTJqNmtaMzJ4VnpPcjNRY0c1WFhfbGxpM1d6OXo?oc=5",
@@ -180,12 +186,6 @@
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2N0U2w4akNmSllLRXFOTDNqOXdZdVZ0czRLdVp6QWlXUmVFUFpHZnRiaTJhTjQ0bEhMRU9RdzhTaS1wdFRIY3ByYmxISzdvbG00TFVKZlFsVWlfblBiMWI0eFdpYU9RUUdSaTJjcEZMZDNCbG9OZjhObWQyaW1kakpYSTdLenN1dHBIV3NKVGpvcTFkeVJSb0ZIbw?oc=5",
      "source": "The Landry Hat",
      "published": "2027-01-02T14:00:00+00:00"
-    },
-    {
-     "title": "NFL Insider Details George Pickens' Chronic Lateness, Unreported Cowboys Punishments",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcWxEb01EX2I5WjdyeHJsNEZWNkM5U2loTnREc0dtcnJxRXh1dk1tLWZqRTRjTFJnQ3pfZDZLQ24wZzI4Tlo0TmliTHZYa1pGNUJ0YXk1Q29PNlVXckhLcE0wVjItd1Z2QVhjbHZlZUJMTm1LSjRYTmNDc0VqNlI1QjVnNUdRRVFjWFo1dGljRkFaNktYMjkzQ0tXa0pQNnlHcTdVS19oRVJKM0xEQWxr?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2027-01-02T13:55:40+00:00"
     }
    ]
   },
@@ -193,28 +193,34 @@
    "label": "Notre Dame",
    "items": [
     {
+     "title": "Notre Dame dispatch of Iowa Hawkeyes to set up a Sugar Bowl clash with Utah",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRnJXNi1xMV9hWjMwdjk4ay10V3pCd0tIWE5WSnJma0VjREM0WDFrVFY5cnlmQkRNMkhmM0Z0T2g5aXN3ZkMzeFdlSU9PWDJKLXBwTkpycnMwRVJId0lSYm56SzdkODlfODZZUFNjRXdqSU8tbkRGQXlrTWJNZzh5MjN4ZVhoR2FsVEljekdiZ1BaYTl3bkZLTDV1Qk5Fbm16SzhxZnp5RWc1eW1kZnh6M2dMVlg4RU9ZNzV1RUJTeGtNUlFjQWRiT0ozeWdHT2JIQnlmcGpEVUNxeGpUaDZBNnRNNTl1dw?oc=5",
+     "source": "DAZN",
+     "published": "2027-01-02T14:30:00+00:00"
+    },
+    {
+     "title": "Iowa Football Final Report Card: Grading the Hawkeyes' CFP Loss to Notre Dame",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcFBkRzh1SEhZTnBreV8wMlN2NW1KbFlIUUdQenJ2SGZ1V243d1kzeEhxMEVhV25oekx4dE5tNnYxekp5Z0pBTWQwYTNOOTBIYXFyaEpYUldzcm9CR21rX1BUUUFwMV9RUlZKbEtqdHFtQ3laWlE4c3o0SDdIektBenhzMDQtTW02?oc=5",
+     "source": "Sports Illustrated",
+     "published": "2027-01-02T14:26:52+00:00"
+    },
+    {
      "title": "Jaylen Addai could be lining up another NFL legacy player for Notre Dame football",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX1VRSTJ1OEVfUnhCTDJMNDJHLS1pc3dHd1o3aHhFTEtSQ1FIT2pHX3AzOWs0TzRkRzRnbHo2WkV3a0RFdE5rdzJXWHdNaE5YRl8yVlA5MXo2SXdLV3ZFbkM1dDE2S1VOWGY5ZkF2MTJ1aDNwN1I1VkFJRHM3T255N0tmdjMwTDhtQmFsak9MRm1LU09VWmR3TUV0LUNDbnpzS0FSc01GS2VlUUVGRHJFcFJhQ0Q2Zzhr?oc=5",
      "source": "Slap the Sign",
      "published": "2027-01-02T13:31:42+00:00"
-    },
-    {
-     "title": "Notre Dame\u2019s Captain Shares Emotional Pregame Ritual",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMHNkemxULVotN2VZaVRDYTRMSFhrUUtZbEU2Nnh4V1VqUGc4WGVTR1o1OVV5N3JHdDkya1A3NjBWdzZFNm54M0w1X0pJOEFlLWdhRHhBRTd3aWJhdVlQY25Fc2tqREVCSmxTejhQMVJGTGRyRGxIb0h3MW5wRTIwOHNCeFl3emh0bWtYWEsxR0lzRWlyblhsdE9OemU0a21DMnRET3lna0luVWZTME5oVE55enFPTnF1Z2lPOQ?oc=5",
-     "source": "Heavy.com",
-     "published": "2027-01-02T13:20:20+00:00"
-    },
-    {
-     "title": "Iowa HC Kirk Ferentz explains the second fake punt vs. Notre Dame",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc0llQnRHaE9VQUNEOGpNRmRzQlctMk9vYVNHOFR2blJBcjZPTks1akdJUTFoSzlUTVZBOUNuclYxSFAyR1VFTFc1cVpVejl5T3RMbHE2WGtFdWs5NlVRWTJ5Skt6VGpZVDF6UU9FMWRGb3FkbTJFQVJZaGszSFVNcXItSXNmU3BGakxWUWxlU1FSTVlLVVkxMVNJTQ?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2027-01-02T13:01:22+00:00"
     }
    ]
   },
   {
    "label": "Golf",
    "items": [
+    {
+     "title": "Tiger Woods Eyes Phil Mickelson Feat After PGA Tour Decision",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rbHN5T29fa09QeGJBVEk3UUpWUXRkc09sOUhZbUwyaGNrTFdKc0Jvc0FNaUFTTTV6N0NyZE1ZbElyYW5JVW1fUEFHa0xoTFQxLUVneFJPVzhYTlhvUjFzNnpLbzFFME45NDNvbHAzVFg5clItVGVBXzFB?oc=5",
+     "source": "Heavy.com",
+     "published": "2027-01-02T14:24:47+00:00"
+    },
     {
      "title": "Four men, one title: A look at the commissioners who shaped six decades of PGA Tour history",
      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSTE3RmhBMHkzNURCRDRkZHNtdFh3SkhDNlZlYlZERTFQZHVTT3MzV1V5SE9MRUN5ckpZQkhyRHFMU01hN3NlQ0FXdHRzcGxLSXVZZjlNNmJHUnJFUU9Pdl9teHlZVXVEbDFrNDQ5VUk3dWVXeXNYR2RGZF90eG1jdWFkZjBhbDY0WWxrT0hJTmtjT3NYUTlRTnBzNkVEMmJWbGJHYmtpd2lhZm1uS2V0di1EQkdNMXRfYlNqWGdVN3hTdDN0UDJhMFB5RmpfaVVvV1IyZk40WmxnTzRBVzFrYmVaeTF4clM0eEVz?oc=5",
@@ -226,12 +232,6 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDF1Qzc3R2RpdmxDVWFhYWU3dGdSWHRsVWZwNUswZjRUSWROTkNxdTlaNVNZR1diX1ZJNUg5ZXFtQWZyRjBkd3NieFlzSE15MFB3eENSMGJOWDFCZUQ1RnRWWmN6WW9kN3NtX0Q0VHRQa0xUTEZRRXd4ZWRMY0ZoRHpFSDE1ZnM?oc=5",
      "source": "Golf Digest",
      "published": "2027-01-02T02:31:25+00:00"
-    },
-    {
-     "title": "Hoag Classic\u2019s Dick Yuhnke named 2026 PGA Tour Champions Volunteer of the Year",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uejBLSEI5N1VhR3c3Unlzd292bHlEMVp4M1dRYUxhQ1QyeUctWDE5VUx5M2xzU1lfY01XeVFKRWM1RzUxenBXT2JpOUhxbk5hOEE?oc=5",
-     "source": "Newport Beach Indy",
-     "published": "2027-01-02T01:41:21+00:00"
     }
    ]
   }
@@ -523,6 +523,12 @@
    "label": "Golf",
    "items": [
     {
+     "title": "Tiger Woods Eyes Phil Mickelson Feat After PGA Tour Decision",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rbHN5T29fa09QeGJBVEk3UUpWUXRkc09sOUhZbUwyaGNrTFdKc0Jvc0FNaUFTTTV6N0NyZE1ZbElyYW5JVW1fUEFHa0xoTFQxLUVneFJPVzhYTlhvUjFzNnpLbzFFME45NDNvbHAzVFg5clItVGVBXzFB?oc=5",
+     "source": "Heavy.com",
+     "published": "2027-01-02T14:24:47+00:00"
+    },
+    {
      "title": "John Daly\u2019s pre-round tip for struggling amateur golfers to use on the driving range",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSldRZzdjRGplWjluOFZDZlpjUVA1cVd3eUM3U2swSzZ5R3Jia090R2dDVjFOdldibG9aWG1EemFSaVhQbENUdENrdlpyU09CZnlhbFRsaU5jNjM1ZThtZkNjVktCYnpveGZNNVZYa2x1eWZmcElSRl9OTzZUT0xlV0YzWGlqXzBQdTg4cElJdGNLeW1IWjh4X1VNS2RqYk1oWnpDUHRuOFlFSW9FLXdBa1M0ak9nNUdWOW1raEhqX1JpT1JXOGMw?oc=5",
      "source": "The Golfing Gazette",
@@ -539,12 +545,6 @@
      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSTE3RmhBMHkzNURCRDRkZHNtdFh3SkhDNlZlYlZERTFQZHVTT3MzV1V5SE9MRUN5ckpZQkhyRHFMU01hN3NlQ0FXdHRzcGxLSXVZZjlNNmJHUnJFUU9Pdl9teHlZVXVEbDFrNDQ5VUk3dWVXeXNYR2RGZF90eG1jdWFkZjBhbDY0WWxrT0hJTmtjT3NYUTlRTnBzNkVEMmJWbGJHYmtpd2lhZm1uS2V0di1EQkdNMXRfYlNqWGdVN3hTdDN0UDJhMFB5RmpfaVVvV1IyZk40WmxnTzRBVzFrYmVaeTF4clM0eEVz?oc=5",
      "source": "PGA Tour",
      "published": "2027-01-02T03:26:11+00:00"
-    },
-    {
-     "title": "A PGA Tour pro decided to play a round left-handed. Guess what he shot",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWpoUXJoaVhyZGNBaU9vTjVVc1U2d0x5U3RhNlVPTkRmWDVTay01SkVOamtBVjlkbVpBUnUyVUxvekNteTBYeUQtNmNhbjRpaFZCZDJPYkNNTlZUelFaOTVqSHVvV09GVjZsZ3Q0UFluX0owdG9sRWR6OGZjUVdfdjlIcG44UQ?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2027-01-02T02:31:00+00:00"
     }
    ]
   },
@@ -678,9 +678,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 46695.1,
-   "change": -650.7476562500015,
-   "change_pct": -1.3744556037409923,
+   "price": 46648.52,
+   "change": -697.3276562500032,
+   "change_pct": -1.4728380433969288,
    "currency": "USD",
    "spark": [
     47602.0625,
@@ -704,15 +704,15 @@
     49938.2031,
     49323.1875,
     47345.8477,
-    46695.1016
+    46648.5195
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1507.57,
-   "change": -41.189399414062564,
-   "change_pct": -2.659509245247882,
+   "price": 1505.28,
+   "change": -43.47939941406253,
+   "change_pct": -2.8073695262486837,
    "currency": "USD",
    "spark": [
     1457.7064,
@@ -736,7 +736,7 @@
     1594.5569,
     1597.6094,
     1548.7594,
-    1507.5699
+    1505.28
    ]
   },
   {
@@ -774,9 +774,9 @@
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 57.07,
-   "change": -1.4999348449707028,
-   "change_pct": -2.5609296799473897,
+   "price": 57.05,
+   "change": -1.519934844970706,
+   "change_pct": -2.5950768922551055,
    "currency": "USD",
    "spark": [
     57.0893,
@@ -800,7 +800,7 @@
     60.3658,
     59.7615,
     58.5699,
-    57.07
+    57.05
    ]
   }
  ]
