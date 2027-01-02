@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-02T02:19:08+00:00",
+ "generated": "2027-01-02T03:03:33+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2027-01-02T02:19:08+00:00",
+  "updated": "2027-01-02T03:03:33+00:00",
   "state": {
    "regular": 2.9318,
    "midgrade": 3.4645,
@@ -97,6 +97,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "PHOTOS: San Antonio Spurs secure 8th straight win in matchup against Washington Wizards",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMV9vQzdpSnRlRDhaLVFWcjdEMUUzX2ZVR0dtdzA2NjVYR1FBZFNXVEZKQ09zemJOYndRamxRN1N6dXV2V0taRFRfYVYxdGd1VGNNRVVKOFR0NVQwWHpfeFNuYTFvVXNoV1NRWkxnR3luVzYyenUwZHNnb213cGlaUHN4b21XMC1HSlJlYVFMaTBaRkZ3TnNENXVzbWR5WTFIYm5QQ3FYSlJPWEFZeUE?oc=5",
+     "source": "KABB",
+     "published": "2027-01-02T02:54:19+00:00"
+    },
+    {
      "title": "S.A. locals want one thing to change, and you may already know what it is",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOGJfMHpId0xhM2ZoWkZ2YXBJSk90UlFzVzh0UXE4UndiMHNGQ0lYZGpvVWJKRHFkSGxaOV84d0ZFZE9pczBya3VQMVNTVGVtNkVJdU1TWW8xcFdLVFJISlowUHlCU21RbERMSUV6cHlTQm5DWFJOOXpETjhPQmZEbDhvelNEdw?oc=5",
      "source": "MySA",
@@ -107,12 +113,6 @@
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbkhTQjF4WGZQT0VuNEtPSUpvUFVhNHM2a3J4RlgwZmkzS3RLTzhUSWZkdXlHelNBdG5HMlM5MjVqUnV4RUtmbk1QamlrbmJvVmFOTl9Ic1ZVczlCT200LVpvbkxFa3dsUWVPQ2thaVAwd1o2VXpLVi0wOVFXcHVQcnlTekwyQWZMMmxLM2ZDMnloQS1XUGg3TVlLSFdKSUZjbTdNNHo2T3NFUEs5M1ZKNHJraVFOYUp5Vnc4dTBlT0hCakU?oc=5",
      "source": "WOAI",
      "published": "2027-01-02T01:31:29+00:00"
-    },
-    {
-     "title": "Highlights: Washington Wizards vs. San Antonio Spurs",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOUd3NUpKTWhxX1BKTzRwT3J5WHBTc1l2M0ZlcGhOSmtDU05IS01NVHRuWnpreF9teTJ3cmJfMGw2Y2ZfMU9oMmdIaFhCYnJTaWFtbEwtbl9Lak83LWhtOFVUNHBNNGRLeFlsLWk2VXRMRGZYUExMRTROTGw2eUNIdWVsMjJ5QUFwM2hIbEJB?oc=5",
-     "source": "NBA.com",
-     "published": "2027-01-02T01:27:28+00:00"
     }
    ]
   },
@@ -120,22 +120,22 @@
    "label": "Bruins",
    "items": [
     {
-     "title": "Blackhawks 3, Bruins 2: Swayman returns but it doesn't help vs. lowly Chicago",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMm9hU3hYejZTMGhUYnJjbFZZZkhRYlhPYy1Gdkx4S1BhQTBpZTIxZVowVk1PX3AtYVk1S3B5dG0xVXJCdDBUU0hTRmdFTUNPMlpDRk9vNG8xR3BIV19HRHhQTmJsMjRMUlZJbjVHLTc5enB3NjRoSlFMQkp4V1RsdHIxRmp5WnNmVzEwWS1najJQRE5qTUdDSm80TEJqdmpBNjNiVzQ3elU2YUZ0NVhaaTc1cGhLbC1SbVFPNA?oc=5",
-     "source": "Boston Sports Journal",
-     "published": "2027-01-02T01:44:38+00:00"
+     "title": "Bruins Postgame: Sleepy Start Overshadows Swayman\u2019s Return",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdkVQbXZNbmVmVnFNSXYzMlRaLUViRmhRU0VEMktnM2d3dUxnYlRkWF9LTk42clM1NDBmVUJqS01JaDd2VHYtNDNfMXZyVUtxelBfUzdpLTdtLXFMcWtIQjV2anBrQVN5NTBnVUFjd3NPMjZUZEVUSUVqQmlpMHpGX3NzeFZqY2g2cTJaN2lvMVhpcUVaS2M3UFc2XzlFbk1OYWZmVFNqZGg1UQ?oc=5",
+     "source": "Boston Hockey Now",
+     "published": "2027-01-02T03:00:27+00:00"
     },
     {
-     "title": "Oliver Moore scores twice and Patrick Kane nets 1st home goal of season in Chicago Blackhawks\u2019 3-2 win",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObGFxcWgzZVNBQlI4ekFsUEMtWWRjZW5NdllCSVM1aXVLbzRXRjh2bXRzZGFELUVWc2ZTbDhoY2JqQ2x6OXBpc3hCYzk0RzB1ZUtvUW0zLUpWbjVkVEhHdXJ5TC1yekRRM3IxMzZEakdUT2Z4S1EzclA3T1FBUUNSSDB1akVHSHMxMVR1NHlqd29RZw?oc=5",
-     "source": "Chicago Tribune",
-     "published": "2027-01-02T01:33:40+00:00"
+     "title": "Bruins fail to turn page on New Year\u2019s Day in road loss against Blackhawks and other observations",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEVsYkpKQ3lCQXdLSWRwQUZ2R2VCc2MzU1oxeVlmamhvanktaUVjTjVBSDNsWW5FLUlPUVFqUmxrMEx6cmVYTDZpWWZic09NNlVFVkh0VEYxcnFHNklwT3hELW93OWwtWjRYLTFDLXkydC1tSkt0NEhuZklsa3BHYg?oc=5",
+     "source": "The Boston Globe",
+     "published": "2027-01-02T02:48:45+00:00"
     },
     {
-     "title": "Watch NHL Minis: Boston Bruins vs Chicago Blackhawks",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaGdiektpaEdPSHZIQTEwTUVWWG9yTGFTYjhZWEFqSWl2ZjJnSnVtcWF2YzZYNEhDTHVnMnJqMVU2UWVRS294WUZVekx3LTNNTkpsZEFya0pqdlEzTVBJWktOcDQtSkpQY1hPSGYybkM4WHJtU3JKOUdPbEw0RkUwek5iTWZHSzUya240?oc=5",
-     "source": "Disney+",
-     "published": "2027-01-02T01:06:31+00:00"
+     "title": "Moore scores twice, Blackhawks hold off Bruins",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQWFsUHk5S2xablRveUVUSUFOdzFZNXVhYUk2dlNEeHNqV2tLNkY5anVqY3JZbTAyREtXY2NNajFscG84R2tTOVF6Ym5ucVdmMlBTcUV0N2JzVDNfN091VTY0WXp1Zm5kckJld2dhekthS05OalNoT3NMVHNsQlUtRGFYUldpOG5iaXYw?oc=5",
+     "source": "NHL.com",
+     "published": "2027-01-02T02:29:02+00:00"
     }
    ]
   },
@@ -166,22 +166,22 @@
    "label": "Cowboys",
    "items": [
     {
-     "title": "Dez Bryant Responds To Ryan Clark On Cowboys\u2019 George Pickens",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSDhGZmF1ejFiOFBYQ2MxaHpCRFY4VGl3SkxyT2dEZ19TZmM0TzJBQmhIV1UzdzVpMkZwMTVMejNieGRtMWlDV1VJTmFKU1ZEY21mZ1R5NldsVnhHRjI4RUZkVXk4aXZva2xISlJ5UVZzemdGS0dTTHJrZy1PWlV2aDFmV3ExaUZmV3hCU1REQQ?oc=5",
+     "title": "Why Practice Can\u2019t Settle Cowboys\u2019 Special Teams Fill-Ins",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUzVrLVNuMm1USEZjVzRHZHNCLXY0X0o0bDdOeGh0WnRTSjZ4QVF4SmJyc1RvXzAxN2ltc2t0ak1oSTNfV0FmWl8yZ2V0NkdUb012T3FSZGVpOWNuRE93TmdCTFgyeDBObW0yOTJVNzFRZlNiMmYxMXhxVWRqdlE2RTJfX1R5ZExTREhnSmZyNjRTcDFvcDhEdmZhazJwdw?oc=5",
      "source": "dallassportsjournal.com",
-     "published": "2027-01-02T02:10:58+00:00"
+     "published": "2027-01-02T02:47:06+00:00"
     },
     {
-     "title": "Dallas adds Eli Pancol to practice squad",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd3FycTl4VmtRWGlpbGtydXpwek5KcTlDYWVTd3JMRW13QWhOQ0VGemtnX0k4QXVlSHg4UHg5WTN1T19BMlkzUjJUU3FYS0RUN1g5TmowRzF6NmNiUjY0MTJvOElvS29xSHJPajdrcF9aYVZRS29aV2k2aU5GT21aWUdiUHJVQlJibUw5dw?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2027-01-02T02:02:00+00:00"
+     "title": "Dak Prescott Compares Giants\u2019 Defense To Harbaugh\u2019s Ravens",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa1kydmcwaDVVdHBIcUo5RlAwT0owTENGQUE3bnJRUjRQcUlpRXZDa1RPZ2Ywb0tpR1VRWlViblI0anN3M2tHSXNYUHBvdGZHVWVBbkRIZ1ZuNFhpM01tTUtLRnpHNk1xRmVIWk1vTlNzaXVEekRmZ0RkTXhTbThjMkNSNGlCSUdoZTc5QkwtVy1ERjByTDljUXBOSQ?oc=5",
+     "source": "dallassportsjournal.com",
+     "published": "2027-01-02T02:32:02+00:00"
     },
     {
-     "title": "Luke Schoonmaker placed on IR",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTnowMC1XN2k3ZmQwNDVPRzdpM3lvNEs1LWpRYllYdW41eDRHU1YteS1icnhwOENYZ05Gd2s0ZkFTU2FhX2N6RWJCQ3hJOWZIWGFkcm9uOHlQZEhYTjhzUFVuYmtWR1daeU42V1pvUG9SVklwWHREa2pFaXI1NE9BdGZYaEtzUQ?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2027-01-02T01:49:00+00:00"
+     "title": "Dak Prescott Explains Why He Trusts Cowboys\u2019 Ryan Flournoy",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXp2LXRnTzBaWFppWHVORHFUemZPU3JreTg1X1pSeVBNNl9mTnp2cGxWZXlQWndUUDg1T3ZCbEdtR2tRWm03TUFMOUs3d2F4UzFucEJvakFjYkYzUFpjRC1ZVEdzczMxblpKdjJnT1BDVEVacmVNNHhpRnV0YlpQYzlUeDN4SjlGZngtOUtuOVd2WTRUY3pxT2RuQXhNa3VFRnJEVGQyWQ?oc=5",
+     "source": "dallassportsjournal.com",
+     "published": "2027-01-02T02:23:30+00:00"
     }
    ]
   },
@@ -189,28 +189,34 @@
    "label": "Notre Dame",
    "items": [
     {
-     "title": "Everything Notre Dame coach Marcus Freeman said after Cotton Bowl win over Iowa",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZlNnT2RZa3FFUHVUTVNlZzh4SktsYk83eTU2cU1BQ0hBYjZaTnZMaVJMUUFfZHRQUi0wQzZMamFzMG1TVnZYMzI0bGR3ZldZMXlrN085V2FZeUNfS0k5QkpZSWpYVWw1Q1QyUjVwdFhqcHJiTjZObjNoX2dQQUJVT2h1OGd1dFIxZmpqMkM0cVp1U0lSeWdMbVR1YTdQd3ZqRjR6dXBBbXVWNFBHMVRKZkw5c2pTTG9Nb1IxcDJmQVkwVHI2MU5OeTZyM3pyeENGcEF4Vld4Z3JQY2pqdHotdHFQUDc1Slc2RkJR?oc=5",
-     "source": "On3",
-     "published": "2027-01-02T02:09:14+00:00"
+     "title": "Notre Dame Is In A Familiar Position. Marcus Freeman Can't Squander This Chance.",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV2tMUkZzU2JSNHBVQ25UcGhWQzFCWHpSQzVnX3dBTnZzMWIySnNKLWV1VmF1V1NwcFBVUEN2RjB6R2tRZ1BxQXo0QUlvbDByUFkyTmNkQlloWHhPR015bU1UaWZXRWYwNGdMS3g0bTFicms0dFpsYW5nclpZYXJ5LUwtaDJNN0tqTkNhdlk3eXpDRUJGVjJlc3pFcXNpNklIWEVJZ3pmZ3pYeWwybUl6TGJsWGhFM3hSZUHSAboBQVVfeXFMUHFhZkowb1Jpa093V1ZmMmdobG5LRlZZR3MzX3c2YTJJeV9EQW1TS2ZnWnBqMlM5d0VlSVhIY1FwUU5NVC15QWRGYzJPdkFxRk4xZHJaRXZkYW11WlJnTjdaOHE4ejJubEJMRGVRUGVYd090RTRfT0cyWXhUOEcxRzVraDNPaXl2dFd2b0lMckZSNVBueDRTS2dwd3BVOGRQSGsxR0ZwRHVCWGhreTF3WmVkWHJKaGx5OWNn?oc=5",
+     "source": "FOX Sports",
+     "published": "2027-01-02T02:49:52+00:00"
     },
     {
-     "title": "5 Thoughts on Notre Dame's CFP Cotton Bowl Win Over Iowa",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQXzI0UHpUbHRnMF8zaVc5Tk1TVF9YRWZKZ1hrdFVqQmVSOVU5QU9uNk56TXFtOGx2bWxjNl9YM2tRUGV0NXByUG9LWGV2NWc0ODhEbHprMkU5cnc1c2hBWDhKY3ZDdTlsaG5wdEc0Vngwc21FTFcwYkNMbFBHWE5URDNXVnU1bFdsZld1LUE3d2FpZHVXN2pr?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2027-01-02T01:39:00+00:00"
+     "title": "Notre Dame Receives Massive Recruiting News After Eliminating Iowa",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY3NGWXdJQU9OZk1aVDBTOHRJS3FiSkQ1bVB0TDhVYk56ZlIxSGFBU01FcENYUUZGZ3RLeTQtWWRub0VCcG5SQURyTERtMjdyT0wwT0tGOVBOQ2ZkenhMS25fdlVvUXVOWERqUE5VWEVkT3E2LUdwcGxtR0tZeDFWMU1kOFFNem5VeGZGMno2ampjSm9tRFdmcnZSemhzMkxmNDB6c2EwNTA4Qnhnb0hfX2ZGZUNpY0FtNWt1NS12em9oSnhnUFpfbjRpRll0SlVX?oc=5",
+     "source": "Heavy.com",
+     "published": "2027-01-02T02:30:00+00:00"
     },
     {
-     "title": "Notre Dame WR Elijah Burress\u2019 TD has fans thinking about his father\u2019s famous Super Bowl grab",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeU5GUFNNbnlhWmI3MkNfSWduODd6aWl4UE9LNW1EZjVBZi1IZTRWQjh1SkZvQVprV2xMUlRtb192V3JyZ3NpZnNlWW1ldFhEclJzbmdhT0FKM0pOckNscTAzdzFQODA4QU5pTVMzTkxNS3JKRDBHREt3S3A2bDZhRmt0ZV9Kd3FFblpsWjlyaUMtLW1NbE1oQ0F3?oc=5",
+     "title": "Notre Dame Pulls Away From Iowa To Advance",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFlYN2dBazYxMkZwLVgwQ1BpakoyMVd5UmsyYkJQSlBmeHFWRTNuZVdBdF9ablNqcGVlTGE5XzdNN0QtR3ROZmREcC01djVtV0Vtc2VKSWtYb1hfdTBCWFdNd1RJbTFTZ3ZnOXhyVUg0blhUUkxTSTZNTUE1QW1YZmNGc2ttVGVxMlRxd1FKQ0hzWjZzdFRB?oc=5",
      "source": "Yahoo Sports",
-     "published": "2027-01-02T01:29:00+00:00"
+     "published": "2027-01-02T02:15:00+00:00"
     }
    ]
   },
   {
    "label": "Golf",
    "items": [
+    {
+     "title": "A PGA Tour pro decided to play a round left-handed. Guess what he shot",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWpoUXJoaVhyZGNBaU9vTjVVc1U2d0x5U3RhNlVPTkRmWDVTay01SkVOamtBVjlkbVpBUnUyVUxvekNteTBYeUQtNmNhbjRpaFZCZDJPYkNNTlZUelFaOTVqSHVvV09GVjZsZ3Q0UFluX0owdG9sRWR6OGZjUVdfdjlIcG44UQ?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2027-01-02T02:31:00+00:00"
+    },
     {
      "title": "Hoag Classic\u2019s Dick Yuhnke named 2026 PGA Tour Champions Volunteer of the Year",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uejBLSEI5N1VhR3c3Unlzd292bHlEMVp4M1dRYUxhQ1QyeUctWDE5VUx5M2xzU1lfY01XeVFKRWM1RzUxenBXT2JpOUhxbk5hOEE?oc=5",
@@ -222,12 +228,6 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdzVaOUNscVRocEZXcTJsZ2dHME9FRVdibk5Ud2xHcTdPTU9CdjlJNVVZZ0p4ME82SHBEUXh1VEwzeExYSlpfa29SbTZFdjNoMml1cGJyS1MxVFVtUmZnakExV1RuY3RyOVgwa1kzdUo5RjVzUlRlX1k0MVAtZkRhUjVSTWc3VWJO?oc=5",
      "source": "Athlon Sports",
      "published": "2027-01-02T01:06:00+00:00"
-    },
-    {
-     "title": "\u2018Have a Real Chance\u2019: Tiger Woods Still Believes His 2027 Schedule Can Deliver Another PGA Tour Win, Per Analyst",
-     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSkliREI2cmtRUzRpN2VvdDNvVFlRNFRLbjZPUkZ3WFhLbFdOT2E4NHJkMVFQMHZuZFJib0tWc3drbVQxb3hOcmVqYzJJNDItV0x4RHhWbTVRak1vS00zN3gteDBiSzJyYXQ2WHp6aWFjN0JDQlNmeFhzMUpUUkZrTUoyQkVaeERSNjdVTHNYU29HM25FeThjdFJVZWdRb21BVzI5QmJKbG8xelIwT0JHdmIxdmFwY2o2M2JKcjdTUUtSeG9fbFJESDJiUk00YkVCc01mRUpaYjBzRmlzQnNHeFNHWUphT1BBYVNaRDItWGdkUjE4NTcyQkhJM1QzdTBwTVNtaQ?oc=5",
-     "source": "EssentiallySports",
-     "published": "2027-01-02T00:40:00+00:00"
     }
    ]
   }
@@ -526,6 +526,12 @@
    "label": "Golf",
    "items": [
     {
+     "title": "A PGA Tour pro decided to play a round left-handed. Guess what he shot",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWpoUXJoaVhyZGNBaU9vTjVVc1U2d0x5U3RhNlVPTkRmWDVTay01SkVOamtBVjlkbVpBUnUyVUxvekNteTBYeUQtNmNhbjRpaFZCZDJPYkNNTlZUelFaOTVqSHVvV09GVjZsZ3Q0UFluX0owdG9sRWR6OGZjUVdfdjlIcG44UQ?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2027-01-02T02:31:00+00:00"
+    },
+    {
      "title": "Hoag Classic\u2019s Dick Yuhnke named 2026 PGA Tour Champions Volunteer of the Year",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uejBLSEI5N1VhR3c3Unlzd292bHlEMVp4M1dRYUxhQ1QyeUctWDE5VUx5M2xzU1lfY01XeVFKRWM1RzUxenBXT2JpOUhxbk5hOEE?oc=5",
      "source": "Newport Beach Indy",
@@ -542,12 +548,6 @@
      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSkliREI2cmtRUzRpN2VvdDNvVFlRNFRLbjZPUkZ3WFhLbFdOT2E4NHJkMVFQMHZuZFJib0tWc3drbVQxb3hOcmVqYzJJNDItV0x4RHhWbTVRak1vS00zN3gteDBiSzJyYXQ2WHp6aWFjN0JDQlNmeFhzMUpUUkZrTUoyQkVaeERSNjdVTHNYU29HM25FeThjdFJVZWdRb21BVzI5QmJKbG8xelIwT0JHdmIxdmFwY2o2M2JKcjdTUUtSeG9fbFJESDJiUk00YkVCc01mRUpaYjBzRmlzQnNHeFNHWUphT1BBYVNaRDItWGdkUjE4NTcyQkhJM1QzdTBwTVNtaQ?oc=5",
      "source": "EssentiallySports",
      "published": "2027-01-02T00:40:00+00:00"
-    },
-    {
-     "title": "\"More Fun, Faster Golf\"... Global Golf Changes in the New Year",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKYmZHSkRkcVo5RC1pLXZxejBxWEVqdEFiWFFVam92dmpEU3N1VHExNExkbjZqcFpJR3RaYTJCTS1wSVBkODVfZnB2b3RVRFdVWkg1cElBU3dvUUVtYmtiSFQzQ2ZYeEVaaGl0M0UyRm5iemVfbHNN?oc=5",
-     "source": "\uc544\uc2dc\uc544\uacbd\uc81c",
-     "published": "2027-01-01T23:00:00+00:00"
     }
    ]
   },
@@ -681,9 +681,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 47219.73,
-   "change": -2103.457499999997,
-   "change_pct": -4.264642263843951,
+   "price": 47101.6,
+   "change": -2221.5875000000015,
+   "change_pct": -4.504144222228139,
    "currency": "USD",
    "spark": [
     46930.4453,
@@ -707,15 +707,15 @@
     48033.0781,
     49938.2031,
     49323.1875,
-    47219.7305
+    47101.6016
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1547.13,
-   "change": -50.47937499999989,
-   "change_pct": -3.1596819466585746,
+   "price": 1540.22,
+   "change": -57.38937499999997,
+   "change_pct": -3.592203194225746,
    "currency": "USD",
    "spark": [
     1448.6273,
@@ -739,15 +739,15 @@
     1536.2314,
     1594.5569,
     1597.6094,
-    1547.13
+    1540.22
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7232,
-   "change": -0.01590802602767949,
-   "change_pct": -2.1523275986024455,
+   "price": 0.7212,
+   "change": -0.01790802602767949,
+   "change_pct": -2.4229240377656023,
    "currency": "USD",
    "spark": [
     0.7747,
@@ -771,15 +771,15 @@
     0.7495,
     0.7569,
     0.7391,
-    0.7232
+    0.7212
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 58.09,
-   "change": -1.6714669799804653,
-   "change_pct": -2.796897506783746,
+   "price": 57.77,
+   "change": -1.9914669799804656,
+   "change_pct": -3.3323595966069384,
    "currency": "USD",
    "spark": [
     57.2734,
@@ -803,7 +803,7 @@
     59.279,
     60.3658,
     59.7615,
-    58.09
+    57.77
    ]
   }
  ]
