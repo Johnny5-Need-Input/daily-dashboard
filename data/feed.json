@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-02T16:20:46+00:00",
+ "generated": "2027-01-02T16:56:10+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2027-01-02T16:20:46+00:00",
+  "updated": "2027-01-02T16:56:10+00:00",
   "state": {
    "regular": 2.9229,
    "midgrade": 3.4435,
@@ -101,6 +101,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "\u2018People Had Enough\u2019: Beto O\u2019Rourke reflects on the blue wave and what\u2019s next for Texas",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTWl4NV9jRHhMVnBxU0g5Vk1GNHZ2RGxQM2lZRUlTZWhIVVYwcHlkY2poeF84MzlHdlF0Sjlza0t3VVppS3p5dTFiQzFnaHpRelFxSE5KVkQtVUtyT3dLMW5FMmNPeU9GWkhDZnpuV2RiY2tTX191WmpHTU1KdkJkZW1VUTdHd1ZiUmUtT2VyekVPUFh6d1diTy0xNzFpRXpoU09fcjE5WmNkYlVxWnlRMWxDbUxYUXZDYm5uSVBfT2dLdmlC?oc=5",
+     "source": "San Antonio Current",
+     "published": "2027-01-02T16:29:38+00:00"
+    },
+    {
      "title": "Warm weekend ahead before rain chances return to San Antonio | KENS 5 Weather Impact Forecast",
      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNbTRfWmxJXzNQeWRISEg3V00xVGRqVmpkZTdQQ0N2d1djb0lBS0RjT0NRWWo4UDBxUlp6d0w1Z1gyWjZ0YUgyODE2QWFnSWh4X0VlT2hxYlhrTENmd1VDUmJsUzNNVVY4eGgyNUh2MVFaR0JZOGg0dnR2UFI2WEQwS2lrSlkycFNYcmRDSEYtelFPYTNxSXRTRUhHaVUxQ1U0UFRzQjFyUWhZNDhJb3YwRWIzOURBeUt4a3J1X1VDdWxmRENxYWtPVlpka1ZKX0hGTGt0WUVENTR1eVR4bE5OUkg2a3h6b1dGdzB6Nndudnd1Y3c0ZDNzNUxQdFo?oc=5",
      "source": "kens5.com",
@@ -111,12 +117,6 @@
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVXFydGMwWW1lSmtZSGhBQXI2RDF2ajRqSXZZbE1YaFBKOVlBNTJGRlhtUXVGX1BsUFFoRTd6S2stWVF5aGw0TjFnLVZBZEh4Z2ptcDQ4a2piZE8yVzN1Z1VudzJ6WUR4dWVKTnZDT05CVG5SLVhVZWlGMFhNckxPTDc4aHFBdw?oc=5",
      "source": "San Antonio Express-News",
      "published": "2027-01-02T15:54:48+00:00"
-    },
-    {
-     "title": "Ken Paxton reaches 30-year deal with Trump officials to expand use of floating barriers on border",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaEpYWVUxMVgzNDRpaldhZ1dxVm9JcUNaVGxYdDRPME5yRjZ6N3pzUzFKckZjQWdnYXQ3VGVCWUZ4bHgzeUk4c1NOdlphUDlNWFVWTVBMZVE2QWRneTlTZ3VCbk5wZ2FJNUM2NzJWV05abUZYaDRMT3R6OHpmUDNxM19DeEl5bmd1NXdJWHY4MkNxN3YybU1Rcl9Cd1BiOTZ4NmVhbWpaSkh0TTllTlJxMkdvQ2pGQUxnWEhYc0JEdGxXTGg3WVk5R0cyekpWV0tFNlNBdGlPdw?oc=5",
-     "source": "San Antonio Current",
-     "published": "2027-01-02T15:48:29+00:00"
     }
    ]
   },
@@ -124,28 +124,34 @@
    "label": "Bruins",
    "items": [
     {
-     "title": "Bruins prospect Dean Letourneau need look no further than the Sabres\u2019 Tage Thompson for career inspiration",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONXhDS29SSzFvVmQ1V0Qwd0h5ZTdKTENqWGZYeU5LTXBvLU5UX0tFRUZESVhlajB1ZVVzTVFlTXFnOFNlOWxVeDZGSHZKVVV6aVRfNjRvSE50NlZkazllY01vOWZIT3RxY2YyaE1YTHYwQ1BJVjZhN1pXclBYdXk4dUlSYU4xN0tBMVBpdnBDcjJlVHc?oc=5",
-     "source": "The Boston Globe",
-     "published": "2027-01-02T16:19:33+00:00"
+     "title": "How to watch Bruins vs. Blue Jackets: TV channel and streaming options for January 2",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVUJUenZEMW0taFZMcl9LNWhMT0xWd3F4SDZZRk5wZDdNWnctckNKU1llRzlNbW51MDNTcVVhbDk2Vl81RVB2Y1Vsem1kcnc1cVNXMW1lY3lZYUZpeXpwLWVtTU5IT1JLQ2RDa1k4NDVOUlQ5UHlPQTgyRm1VcE51enlvTjl5VVFTT1V0dnlVanJqTGduWkdfbHpKMGxKWVdlT0NZ?oc=5",
+     "source": "The New York Times",
+     "published": "2027-01-02T16:47:56+00:00"
     },
     {
-     "title": "Blue Jackets, Bruins hope to get back on winning track",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLXZyRVkycUt6Zjg2SHgxT1BGcW9qS0ZIc1Bqb0xjNnU0UmY0ZG1OZGJIcVVlQzh5UUZ5MkRYSklDNmlyLTZZaGZKY2lvTXZOdjNYcEtiOXpxcktJQlJtSENaVlhSX2poQ2tHWWxTeTdyQ3pTbHFTbTZSbUVWdFlaZnFpazFjZVh4V1VBdFpWNlY3LUxPbnJBWUZpb1Z3Ni1qM2J3?oc=5",
-     "source": "Southern Sports Today",
-     "published": "2027-01-02T15:59:04+00:00"
+     "title": "JJ Peterka Profile: Career, Contract and Bruins Fit",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YcEd0TUlmZnB6aEk0VE51M2Q4dE9SQTA0cnBsQTk4a09IcW5uZEVaLUNUUTRPYTY5andOTFh0ZDFZeGU3dDRUVnpKRTNYVlkzcWtaWjlQanI3QmpxRDh6a3dqd2VSMW8wNmpJc042UGRXM091M2pF?oc=5",
+     "source": "Inside The Rink",
+     "published": "2027-01-02T16:40:00+00:00"
     },
     {
-     "title": "Blue Jackets, Bruins hope to get back on winning track",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbHhYREd5OXNjYTVnT0pJVU5BLXBRVDRZVkotdWg2WDUtNGpfTWZfeFdzaTF4SHNUNDYwbUtKMW5zVWFPS1JIbnlHcFNFR1IzZC11aWZYMXIwMk9sQU1UM2RobEhCTTVnTWRpdTAwUFBjRkk3bGozMWJvOERTclpQWnZoTnQ1TnUyNmJBMnlNQXRQNHVUeE5Mc2tPOThyVU5fRUNHWHducEJXSm1WQ3k4UVlGZk9SenZnTkl4c0RDRm84bzlZekNUcmhUaVRUNWhCekU1WjFSMUd6bE52eVBQbGFxNlhkUQ?oc=5",
-     "source": "The Lufkin Daily News",
-     "published": "2027-01-02T15:42:09+00:00"
+     "title": "\u2018We Deserved the Loss\u2019: Bruins Players, Coach React to 3-2 Defeat at Blackhawks",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ0tocVFzWTN5WXVOcE4wNlpKZndhUUIxMWp4VjV1azJMRGdvY0IxWjllRWtRMVVyRVNtcm0wTmZybmxYTjJOcXNDX0hkWEcyX3BpM1h1bm9RTGhEUmVoRUdiRjNJbWxfYmU0YklCWDlwQ01KcmdiU3c1X0xNM3hJd1JMTXl0UVN4Wlk0dU1oSzluSG9C?oc=5",
+     "source": "Sports Illustrated",
+     "published": "2027-01-02T16:34:44+00:00"
     }
    ]
   },
   {
    "label": "Spurs",
    "items": [
+    {
+     "title": "Highlights: Balanced scoring attack powers Spurs over Wizards in blowout win",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUmFOZEZydUVuRDJ2UkhRNmVJYmVjbml5c1ZicEREZ3RhVlpESzh5My1CRk9PaEYydGdacUxIemJaSTlaSDVGcVhDTFloVzVfdDJsS19lV2hULWxZYWtESGFabEl3TXlyUnB4bzlWMTJIeU5kMEJObk53djdPd0dXSjM2S0R0bnozZ2Zsd2M1STBKS2ZsekdqdXBYLTBIV3lfdnA0RTZNY1A1SDBERGFCUk1OTlJ3eGRNazJyTW94WFk4bTUxQ1N3d2psYw?oc=5",
+     "source": "Pounding The Rock",
+     "published": "2027-01-02T16:49:17+00:00"
+    },
     {
      "title": "Unconventional Spurs Trade Idea Lands Julius Randle To Bolster Frontcourt Scoring",
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYmVyNEs3Yk9yVVpaMFZnZWdrb3NwbGo4cFptdkIxVVo3aFhBTHNEcmMzVUxYUU5oZTdvVDhXWHR5YWtiLTdNZmRITHJBdkw5UGRYZUZBNEQwSWdGV0VPZkNsZmR0TGdVMk53a21sbjE5VHZNMkRzNVlHSXdQa3pyX0VIc1hRYW9nT3BSSlZ3TkhWMmVHNmVIRlZFdVdzT1NkdmhBOUxGTmZmRlQ4aWRXVUw3VDFjOHdSdjczMURrUmVMVXFka083b1F4YW5acWhBS0poTW9kWnVfZw?oc=5",
@@ -157,18 +163,18 @@
      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLOWttejd3WEQ4UmEwQVhtaWstbFQ1SWZYQ2hTaUhvLVpWY0hXejRsMFQyR2pHT2xuQWk0WVlIMUdtYU9jVkpVV1VrSHVzOHM1c216UE84TDFPb1F0dFFaQnNoTGhaRHlaME1qTkJqWnVXbU1MZE5MWg?oc=5",
      "source": "Taipei Times",
      "published": "2027-01-02T16:00:00+00:00"
-    },
-    {
-     "title": "Starting 5: Celtics win 14th straight, LeBron makes history",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FVWtxcHhnWV9oM2FkQk5VelZlZC1vWHRRWURZMWVHa3J5NjMzOXEtRVFwbGl1SGpIa28zOV9FOXBPbGdqOGxPWHVlU3Fid0IyeXlINzNYbktuYkVxaWJN?oc=5",
-     "source": "NBA.com",
-     "published": "2027-01-02T15:49:24+00:00"
     }
    ]
   },
   {
    "label": "Cowboys",
    "items": [
+    {
+     "title": "Cowboys Week 17 injury report vs. Giants: CeeDee Lamb still in concussion protocol for fantasy football championship",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa0FyQTZYY1VaSWZmRmNyd0Nya09ITVMwWG84Y3hJLVRkbkhGeDFaRTZkUzEwQllkeGppaVRFUUZKdkNTaHI5N3BXMWxMNjhXUjVCbHhYUDBSbjhOZlRGOGhTQ2FGN2VMWHBLc1l4NmR1TUFOSHA0bFQ4bnVXUUpnTVNENTJwQzZfUjQ1VmZGWQ?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2027-01-02T16:24:24+00:00"
+    },
     {
      "title": "Predicting the Dallas Cowboys All-Pro Nominations",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbEUtbWxpNFRmR3lTdzFFVWVwMVU1MlVhLWVYVmxHWkpfSkFNRndQRlJIQVk3S01TS01pT2d0cDk3V0JSOHlsal9vM1d6VHBfSkFoOXNwb1dVMmxxb1doSEY1Mmw1cUNMM1Q4QXZGNUJjMk9uLTlKV2Njd3RQV2lnNw?oc=5",
@@ -177,21 +183,21 @@
     },
     {
      "title": "CeeDee Lamb is likely to miss Week 17 against the New York Giants due to concussion",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSDF1NGM4SzRuVEZlTVRyWUktUUpIT0xTNk9GN3Jtc3FQTUpjcXZ3aGZMZ0Q2LWlqRFRNTjRFZVVKTFBvTnpIcG9uRUNMLXFHdHRydHJ4b1R4QksyZzYyZ3pvaGJjT1dNTzZwT3R0Wkk1dmF3UUxFNVR6NmU2UHhMR2kwcWVMMXE0SE5UZDg1aVBHNHpsQmlNQkpJT01fcGJpVUo1ek5MUGx0ZTFHX2FfbTU0N2xiOXpLbU1BVFVYZHB2Vjh5THRMNGRhZ2NDTWpMd0xoZkFB?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUXdLYWphRFVwemx1eW1IS28yVnoyZG5NN2FheW5hbDhMM2tPZzloZy1xNGtDMU1DbzF3dTBYalhHU3RXOURHM2JrUDRNUVl5SG5fYjhJWm1ZbDhkZUlIV2h3ZHUzU21mdHhHY1BzR0JKTGRKcS1tMklLdmRDallVWHN0b1o3ZTI0SGdkcThRTXU5UkduZVZIcTNhMnFaLWp4QThndjlSTjVnVzE1X3dZSkpoUVdGZ3ItVkpjZ2NJTFdOd0lNZXQ2VWNjT0NPbmNEdXppOGExcGJMb0JL?oc=5",
      "source": "DAZN",
      "published": "2027-01-02T16:00:00+00:00"
-    },
-    {
-     "title": "Cowboys Sign Promising Rookie Tight End; Pull The 'Trigg-er' Vs. Giants?",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQamN6YXlBc2txcHo5dm4zSGdWaF8zQ3Y0MDBoenBMUEU1Vzgxbk1nWjhRV0VOUlpLTWlTVW1GOXlEVW5HVjFIVWpZbXZ1UkFUWVVsRmNjUjdMQ0NOSkdsdjJmWDVVaFdKTUNTazVORjhaZTQ4QmxwdjJuYVZZS1NmUHB3d1NlbjNrWUl6NVFqRGNFdw?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2027-01-02T15:46:10+00:00"
     }
    ]
   },
   {
    "label": "Notre Dame",
    "items": [
+    {
+     "title": "Marcus Freeman Endorsed as Historic Football Franchise's Next Coach by Colin Allred",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcXVCOTJFT0I3TzM1SDVpU0lLOURFSkJGQTFvNUt1eFZfRnJBcWVnNWItS2pSZWt1VkxVU1BhRFhOLUN3M2hEeHNJWjg3OTN5V1lIcms2eGp2TmhobjBVZkF4THIzeVBOdmVveVRjQ1duMHpHMjRHMkd0RUZvQVNYX1F1LXFSUGhjYm1mTktxQVVTM2MxNzB4V2JiRGxPUDY4dTdhQ1paZ1dLU1JhUXk2Ni1XTWxPTndRMTdyNWJRcjVKQQ?oc=5",
+     "source": "Sports Illustrated",
+     "published": "2027-01-02T16:30:00+00:00"
+    },
     {
      "title": "Paul Finebaum Makes His Feelings Clear After Big Ten\u2019s College Football Playoff Exit",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTThBaXZ0bEY5VFJJblAxY1RWbTc1Q2VqaFA1NTZvb3dOQ0NCci1kaHEtV0VFalJfTGwtcjJjRHhJbkFhNmtRVjhNT1JNdXNMUTZWWDhpS2RUMVhhd2JlY3NMVnVDTVZnZ1RRNHZmMUhIUnJLOFU5NXdyNnRZWU1DcFFKZE9ZWENiQUl0REMtZEVXRl9vM2pQUmNEbElselM5MmJJM1pYTmw5eS01MWc?oc=5",
@@ -203,18 +209,18 @@
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPak9WYl9kcDNZSndvT3V5T3JjeFpHcl9HWHZUcUEyRDE5bmpYQzBta1hTYTd4UEhydXgwQTh6dzJwdDRvQ1hOYkQySV9rTk9TYnJLd2pOWVVFem9YaDZJdkdiVk95NHlzU0Y1aEZZczBNNWJLWUM2TkllQ1Z1NEROWWcxRDhBMzBvNWU0MUl0SFI0SzlCZGQ1M3dLcFQ0ZEVQNGc?oc=5",
      "source": "Sports Illustrated",
      "published": "2027-01-02T15:17:00+00:00"
-    },
-    {
-     "title": "Notre Dame's Offense Overcame Turnovers With Explosive Plays And Efficiency Against Iowa",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdnRhWjVyVXppendvemUwSDRxdnBXYlNrR2tmMEdHSU5BMUFhcFpSX2x2SFZESEhSZmNvWFE2czE5QU43R04zZVlNcEV0YlZzQ1Q5WE0xTXdUcmJWWlQ3c0hXR3VRS3VLakM0amVtcGZNRnZPbW96T3BaLTlQVHl4V2JrSzZRMWtMN3d0MXc0dWM4eDBTQkJtNmFkRDRNQllpYlh1UkZGTQ?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2027-01-02T15:00:35+00:00"
     }
    ]
   },
   {
    "label": "Golf",
    "items": [
+    {
+     "title": "Golf analyst makes bold claim about Tiger Woods' ambitions for new season",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbjd5UkcxQnozNlNTd3BjVlZCYV9BZW0xU18yZFo4bkZrY3lRMFBZRjUzYzFXM0REdnBvX3hTcTRNNkpsRmZMbHpRUmxJU24tY0h6YjI2eFJaMTVkS3NrdFk3VUU1d3pvUThNSlpnNWtJaWVmWk1qTUwyM0IyalZiY1AwbkktV0kyaTBfY04wMnplbEI3ZGRJRTV2RUtSMUxDLW9XQ3RYTldRMExZbFBxVkk4R3VrVHlucVY2d01hNUZOZzBoQUE?oc=5",
+     "source": "Tennis World USA",
+     "published": "2027-01-02T16:45:31+00:00"
+    },
     {
      "title": "Tiger Woods Eyes Phil Mickelson Feat After PGA Tour Decision",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rbHN5T29fa09QeGJBVEk3UUpWUXRkc09sOUhZbUwyaGNrTFdKc0Jvc0FNaUFTTTV6N0NyZE1ZbElyYW5JVW1fUEFHa0xoTFQxLUVneFJPVzhYTlhvUjFzNnpLbzFFME45NDNvbHAzVFg5clItVGVBXzFB?oc=5",
@@ -226,12 +232,6 @@
      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSTE3RmhBMHkzNURCRDRkZHNtdFh3SkhDNlZlYlZERTFQZHVTT3MzV1V5SE9MRUN5ckpZQkhyRHFMU01hN3NlQ0FXdHRzcGxLSXVZZjlNNmJHUnJFUU9Pdl9teHlZVXVEbDFrNDQ5VUk3dWVXeXNYR2RGZF90eG1jdWFkZjBhbDY0WWxrT0hJTmtjT3NYUTlRTnBzNkVEMmJWbGJHYmtpd2lhZm1uS2V0di1EQkdNMXRfYlNqWGdVN3hTdDN0UDJhMFB5RmpfaVVvV1IyZk40WmxnTzRBVzFrYmVaeTF4clM0eEVz?oc=5",
      "source": "PGA Tour",
      "published": "2027-01-02T03:26:11+00:00"
-    },
-    {
-     "title": "A PGA Tour pro decided to play a round left-handed. Guess what he shot",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb3o3VVhyY3dPYVJjcFdxbEYxMFFVMmd5el9tRU1Hak43V3JpQUxweklseDduUE9pdkpHdEtZbUFEeFFPWk0wbm84QlRodzE3MWh4T21ETm94LURuaEs0bVo2NnJfR2dlSmFhQ0ZPOGk5S1lVS2UwcjdwdTNXdGhXZzhRck1GaWFKRjdPQU9oWkpLdw?oc=5",
-     "source": "Australian Golf Digest",
-     "published": "2027-01-02T03:13:54+00:00"
     }
    ]
   }
@@ -523,6 +523,12 @@
    "label": "Golf",
    "items": [
     {
+     "title": "Which courses will host a women's golf major in 2027? Congressional, Royal St. George's on the slate",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOHpVVFBVb2dIM2VmeGd5eWoyZjVUZWQ5cjlSVzRKNE1JRUxxaG9ETmQxSHdOVC1SSmVEMllHN1FqX210azBBckFYZEYxX19FTnlnOGRnSXozRnkyTUxMbDdjXzdtc20zWktsRVVoQ002RV9hQlFkRXZndjRqWXpvYUlGSGh4TkpkcjZmbTktUUlmZHJNS0RiLXJkQklkT20yR0JpWUpwX1hVRDhMMW81STVXeXVSQ2U4MXVV?oc=5",
+     "source": "Golfweek",
+     "published": "2027-01-02T16:00:00+00:00"
+    },
+    {
      "title": "Tiger Woods Eyes Phil Mickelson Feat After PGA Tour Decision",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rbHN5T29fa09QeGJBVEk3UUpWUXRkc09sOUhZbUwyaGNrTFdKc0Jvc0FNaUFTTTV6N0NyZE1ZbElyYW5JVW1fUEFHa0xoTFQxLUVneFJPVzhYTlhvUjFzNnpLbzFFME45NDNvbHAzVFg5clItVGVBXzFB?oc=5",
      "source": "Heavy.com",
@@ -539,12 +545,6 @@
      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYThNc24xdk1DWE5HRTFzbVFpc2lOMlZsalgtem9LWl90alducmJ4c3FpMlFXS2tDaFNIVnFGazZxXzBjN09rTkx5azl6US1LamNUVE9LRGNzelM2UHhkcXJZZi1XX3VOMVFkenNsbTQ1QVhWZFJ4cS1Pam55b2lLcmFJZHB2STRSWEN6NTJhdi1fa2hqTG9fMXVQVGZoYXhrb1RGZ1d5MWdLcVRnNS1zTUoxT2xuLTY4cEpEbnBtMHpFOHk3M3RreUhvYUpid3F3cDkwc2tyYnF6S2U4MVR6VU12T2o4ZnRoY3JvT1BEQ0dRaHR5NEhtdHF3?oc=5",
      "source": "Mid Florida Newspapers",
      "published": "2027-01-02T07:45:00+00:00"
-    },
-    {
-     "title": "Four men, one title: A look at the commissioners who shaped six decades of PGA Tour history",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSTE3RmhBMHkzNURCRDRkZHNtdFh3SkhDNlZlYlZERTFQZHVTT3MzV1V5SE9MRUN5ckpZQkhyRHFMU01hN3NlQ0FXdHRzcGxLSXVZZjlNNmJHUnJFUU9Pdl9teHlZVXVEbDFrNDQ5VUk3dWVXeXNYR2RGZF90eG1jdWFkZjBhbDY0WWxrT0hJTmtjT3NYUTlRTnBzNkVEMmJWbGJHYmtpd2lhZm1uS2V0di1EQkdNMXRfYlNqWGdVN3hTdDN0UDJhMFB5RmpfaVVvV1IyZk40WmxnTzRBVzFrYmVaeTF4clM0eEVz?oc=5",
-     "source": "PGA Tour",
-     "published": "2027-01-02T03:26:11+00:00"
     }
    ]
   },
@@ -678,9 +678,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 46764.36,
-   "change": -581.4876562499994,
-   "change_pct": -1.228170336017289,
+   "price": 46692.45,
+   "change": -653.3976562500029,
+   "change_pct": -1.3800527154861268,
    "currency": "USD",
    "spark": [
     47602.0625,
@@ -704,15 +704,15 @@
     49938.2031,
     49323.1875,
     47345.8477,
-    46764.3594
+    46692.4492
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1490.63,
-   "change": -58.12939941406239,
-   "change_pct": -3.753287917804038,
+   "price": 1489.55,
+   "change": -59.209399414062545,
+   "change_pct": -3.823021150765126,
    "currency": "USD",
    "spark": [
     1457.7064,
@@ -736,15 +736,15 @@
     1594.5569,
     1597.6094,
     1548.7594,
-    1490.63
+    1489.55
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7114,
-   "change": -0.017984005069732634,
-   "change_pct": -2.4656429185081015,
+   "price": 0.7083,
+   "change": -0.021084005069732625,
+   "change_pct": -2.890659093589102,
    "currency": "USD",
    "spark": [
     0.7775,
@@ -768,15 +768,15 @@
     0.7569,
     0.7391,
     0.7294,
-    0.7114
+    0.7083
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 56.84,
-   "change": -1.7299348449706997,
-   "change_pct": -2.953622621486058,
+   "price": 56.69,
+   "change": -1.8799348449707054,
+   "change_pct": -3.2097267137938976,
    "currency": "USD",
    "spark": [
     57.0893,
@@ -800,7 +800,7 @@
     60.3658,
     59.7615,
     58.5699,
-    56.84
+    56.69
    ]
   }
  ]
