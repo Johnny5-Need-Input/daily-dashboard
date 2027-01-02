@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-02T11:34:32+00:00",
+ "generated": "2027-01-02T12:03:54+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2027-01-02T11:34:33+00:00",
+  "updated": "2027-01-02T12:03:54+00:00",
   "state": {
    "regular": 2.9229,
    "midgrade": 3.4435,
@@ -101,6 +101,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Warm, Muggy, and a Little Rainy This Weekend",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWndEVmtUZGRFeGY5ZGQ2YUU3WFFIRU1Bd1ZoWmtYVE11cVpVTWxsSUZsc3RIOElTTXR2SFZnclhCanJHVXl1Nkh1S2MtQXU4WHVyQVl5bUl4Rlo2TUJPZm9abkcxYllWQUhnUmFRTVoyamFwejN3b2tZV0ZZdy1MaHM2V1NXVER1dnFz?oc=5",
+     "source": "KSAT",
+     "published": "2027-01-02T12:00:11+00:00"
+    },
+    {
      "title": "Lattes at the lake: Park cafe coming soon to San Antonio\u2019s scenic Woodlawn",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ0dhZGdsYkh1WFlEU0xXYTFIRGtGX1J4d0FlX2xLLUhaellPakRaS1dBTFppekRjRDdBNzBvN1l1bmlYcHRvdVpLcncyYlN5bkktOHZ6WHUxUFpzQ0pTcUdULWlGbk1ET1V6RXhRMl9kQWdfTGVHUVQxcG96ZS1Ic2YtblI?oc=5",
      "source": "San Antonio Report",
@@ -111,12 +117,6 @@
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRnhWVDhhZnlLbDBHelotclBSTXlJS1hha3BZcTFFc3BuaWs2a2J4X3RCV0xoY0pTS3JTRW5Fb0RHVUU3S1hscWh0ekVUVFFpV19WbnZ6OXUxcVBCd3hrUExma2dOMXA3VDN5eHdlQVgybHZrRWpESTRjQlJZcnhpeXBsM2Rkc3N3cENydUlRNkxsQzNZc2NQUDdRTWlZcWNTeHBQd21KTUtkOExm?oc=5",
      "source": "MySA",
      "published": "2027-01-02T10:44:13+00:00"
-    },
-    {
-     "title": "For these Texas cities, 2026 was the hottest year ever recorded",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQlY5T2loV1JYT0s0ajBoNFdtVUczZm5sTjg3SkpRUlRKUWJMa1pscXJIX2NETjBKMk1hVWlHY0R5N0VpVU9KOXdaRmxKT3dpbUVScWFfLVFtTjFrc2VwSmphYWFjU3N4OVBGamVMc3hUTFl1cHJWdEYxQjBGaFVCNGhpRnJPdEtZMVBxaEk1YkJjZ2hkZmYzMXFWYVgzbWk4VWR4OHBuc0xOc0xz?oc=5",
-     "source": "San Antonio Express-News",
-     "published": "2027-01-02T10:18:26+00:00"
     }
    ]
   },
@@ -124,22 +124,22 @@
    "label": "Bruins",
    "items": [
     {
-     "title": "Bruins kryptonite exposed in embarrassing loss to Blackhawks",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWDctRGN6VVlHR3VsSEJ5TTd5Z1dpdnRMNUlqRTFJZDBGN2FjV2FFSGkzZEJuWkhyLXFmMDJwbEhSekdjVDU1bEpSVnBqSFNmTXNCUEU2aHRHN3liZEJoLUpRMWVIMkFnVjVHN0w3ZFczYVdGa2o1UFlZa0dHQmdfWVd1TGtWTTJXc1hwV3RBSQ?oc=5",
-     "source": "Causeway Crowd",
-     "published": "2027-01-02T11:00:02+00:00"
+     "title": "Bruins Game 42: Notes, Lines, and How to Watch vs. Blue Jackets",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT0d1SjFNR3d2V3dFQXNJNGh5ZTJ1dDhTdUZhb2liX0pjVTFoT1NjV05xekVOWGZVMDItQURvUW9VTVJRUDdqVE1PVUJBeE4yYzBFN25IVlB5c1N6dDR3SjQybFFvc09HMkFhUUZ0a3U0T1lKMWtEdThBazZLM3FWWFVVWHVHYXNlMkJXUlBn?oc=5",
+     "source": "Boston Hockey Now",
+     "published": "2027-01-02T12:00:37+00:00"
     },
     {
-     "title": "How to Watch Bruins vs. Blue Jackets Tonight: Channel, Live Stream & Start Time for NHL Game",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUlBXVlJER0VVcDJ0bWlSZVJRdkVKQ2FhRzNZQWlpV1VueURycVczY0R6NGc5STF5UURkV1NOdmJELVQxZ2RNQktOWk1lbkROZEhyaHp1Sk9uMUxvYWlRZkdKdXRnNEVCRFdxSWtRNXFfVXY5bHhVd29wN3lRa21UTWs2SFN5YmpsMXRaQ1FJMjRrTzVMcXZxakdLZEllTWx5UFBCQ0hDa3dLcHUyYXJfeF80RjJhVUUwV09aQmtSV0N2dw?oc=5",
-     "source": "NESN",
-     "published": "2027-01-02T10:00:01+00:00"
+     "title": "3 Bruins Who Could Be Gone if Boston\u2019s Slide Continues",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWlCc0toQmp2dHNuTU1lNGQwOXdZaUttY3ZQQXk2U2lTRkp6ZUZCdGFMU3Vxb1JmVE1Wd3IwTEl5dHAwd3pRSTZfN2dGdXotMUxVZFhVLTBCRFRmQXZhRXRPaUxmSWo5QnktUFJLcWxyM2ZfU1p5Z0tETnhQWVRKWTRiNFFGdw?oc=5",
+     "source": "Heavy.com",
+     "published": "2027-01-02T12:00:33+00:00"
     },
     {
-     "title": "Blue Jackets play the Bruins following Coyle's 2-goal showing",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNVV4cnFBWlE5M0pPWjB5eGtwMV8xNVBHX2ZUN2VFZTNieFlfeEtoWGlPVUFFNF8zamE5c1UyWWRROURVdXI4WnVpVVpXTkNwbm02YjZWWDZxcjB2WXBMajdYUDY0WnBkNzZJLTM2NUpYRmY1b29MNVpXRVBtektIZjNSbWotdjdXTHBvR3BQQUo3NXRTV0tNU1FOcHJrYWc?oc=5",
-     "source": "FOX Sports",
-     "published": "2027-01-02T09:11:04+00:00"
+     "title": "Preview: Bruins set for tilt against Blue Jackets to reverse course",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWWJ3dWZEZjRtaUJ2VE5ETzlGdGJkOVJzWXlKenBLOE14WlNFZnR0MzJxQ19PWjBXU1JqcXViWG1peVMyQ2R0SHZlYjRyTWZBU2prNXhHX1lpbFk4Rmg1VWxHVDByZ2IzZHBmSWEzWHNZM2Z6TVNYbXhWN2xUbzRMZ3JVVkxScXBiR1E1c1Z4UUJIUDJUQzBkZ0tmVllvcFY5RUJSck00Z1llNjJYNm1Ec3NQcGY5RWJXcWFGN3o3cXZtS1I4clJN?oc=5",
+     "source": "Stanley Cup of Chowder",
+     "published": "2027-01-02T12:00:00+00:00"
     }
    ]
   },
@@ -147,22 +147,22 @@
    "label": "Spurs",
    "items": [
     {
+     "title": "Open Thread: What the Anthony Davis trade means for the Spurs",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT3NtdkhiT2lqWFk0bjhybjVzQUhjMlcyZWNyVVFRLUFCbnJzVy1wYWdBUlhfSEswZ0V1TklkV2V1aHFESVowam82MDdja1FFRUFUeVhveFFFWHFFY3hzck02MW00OC1sX1Y5bWpyTDdzdWp3bWh6NVZQdFR6TEtUQjVsTGlnREZZN1JBQndkWV9MWkdfV1N5YXVnaERiQUF1cFpjU1BFN2dISUZsMnp2aG43MVZHOHdoY1JtLTBjbGhPdw?oc=5",
+     "source": "Pounding The Rock",
+     "published": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Wembenya, Harper lead Spurs stomping of the Washington Wizards",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRjJpRjJ0eGxHZlBNcl9OamJhelhCcFJnSld0SU9CcHdLbWUzWncwanZMVE9kNTRPUVp4ZGZrY0FGWXF5dXJpM1A1TG4tLU1yWXNUY3V5NEdrTjU1MHh5RFBPTEFKTFVfcUVjMkRRSmRCNmtRMERBZi1Xc010MWRZTnlFYnNiR2ZBRjlyZmFldG5LMlJZZmw0ZEF0YVRtOXN4V0Vxd05Vb0tQLUFjNzMwaklKZHJqNE0yVm1BeWNxOXlRVmJ4RmlzNTRmbWpXemlZWUJXQg?oc=5",
+     "source": "Bullets Forever",
+     "published": "2027-01-02T12:00:00+00:00"
+    },
+    {
      "title": "NBA roundup: Unstoppable Spurs and Wembanyama, Aldama pushes Dallas over Houston",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTWpmS0JFLXFSb3F3RF9CTG81bHowZGJadV9hS0YyLTByYVRoeENMN29iRWFtdGQyXzRlYzdwUm5fbU54ZWV0UzVqWUkzaGI0UnRmX3lhbnFrMXhxU21CQXd4dTd2UWdrd0Znd2ZFYmdvQW9ScE5zc1ZMcHVHTEczcFU1Mjljb3l4QVNJX3dxa25keEhiZFhkZXNzZDJWWVpzX2J2NTBXc0hLZGxaREEyZUlUR28tUXUtbVFZTzBoODhaSWM?oc=5",
      "source": "Eurohoops",
      "published": "2027-01-02T11:12:00+00:00"
-    },
-    {
-     "title": "Ja'Kobi Gillespie starts for Spurs on New Year's Day",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMEh4QXk3TmdOa2ZsZU51ZkZKdlc4LXZXS2dHYWU3bWd6X3B0bDBjTGZVbjdXamtVUlZJbU1hRk9zbFoxX2FHVlRfTzBvSGpZUXVnaFBzT3ZjLUtQbEJBeGpLRzA4dm5vUVZmUFI4MjVCb1BuXzVlelpBQ08xMl9kQ3ZlY00xRlRvZ0c0ZFgxd3JBZw?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2027-01-02T11:08:28+00:00"
-    },
-    {
-     "title": "Spurs\u2019 Dylan Harper\u2019s dimes during winning streak will give flashbacks to Tony Parker",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUGJ6UU5FYVJRR0Fqbm5pOWdsQkFyOEN1YkZsYzQ1SEtrVTBjdTVHVzFCSjBtMDl1RDhIell1TXhiSEZvamRHSnlWbmpXbU5xVVpMc2xNalJwX1V0T2luWG9SYXhKSHBBNHJJeVY5MFRBVmUxVFlmbTMxWlR5dks3aDN5MGNEbjRxYXdnUg?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2027-01-02T10:41:57+00:00"
     }
    ]
   },
@@ -170,22 +170,22 @@
    "label": "Cowboys",
    "items": [
     {
+     "title": "Dallas Cowboys news: CeeDee Lamb unlikely to play vs Giants",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVmxIUTU2SC16MUhEQWN6ZjRldVRuZjk3UWktOGR5SFdpRHR4dEgxc0loNUdfV0phcW5vUU9GVUdFSjFDX2k0V25Sa0RmR2ptRlBsT2NhcUJVUjFsOVVCVkFBenZCdV9fVmdudkhrWk1aY3pIY0FSNWZudWgtQ0tsMVB2cmwtdlZubzhaMVFzY3JmRUp4X2tXTGx6TlppLWFrc3IwXzJNTQ?oc=5",
+     "source": "Blogging The Boys",
+     "published": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Jerry Jones, hand Troy Aikman the Dallas Cowboys' reins",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3JLVlY0RTJTNWNRN1lGQWUyOFFQaWpUaW5NQUNnY0FCbVpiN0tfbkVydlF0ckJocFZ5VHExT2Y2dkUzYVlHN3BpdzJBN0FZRml4NHY5MkVTaHRnQW9qWGZraTNiOGxNYklIbzZvclV5YzRyalYxTjg4WXZLUXRCdFJaUkFwc1czSXJSVF9IUXQ0dGtFaEl0N3R2VDdiYlJvcTRvbnhqeUk?oc=5",
+     "source": "Dallas News",
+     "published": "2027-01-02T11:35:27+00:00"
+    },
+    {
      "title": "Dak Prescott TD Runs Built Two Cowboys Leads That Vanished",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NXzdMZTBUNVlqZjVWb3V3cllPSmo4cG1lekMxekNOenRUYWNfRDhGZlZkbF9HYjdKM25hTG56ZzRrTjNJZUVZaDR1RlQ0eV9udjlRaHRQeS1aM2gtc0haUFJ2T0xEbEtLQzFGSmFPbHNyVTFoNEZzX0djQktkbVU?oc=5",
      "source": "Dallas Hoops Journal",
      "published": "2027-01-02T11:16:53+00:00"
-    },
-    {
-     "title": "Injury Report: Statuses for Giants vs. Cowboys",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbjQ3ck5YQnhsR3RKTUxhdmRlT1Y3ZFItcm9Hd3gtMFZ1YVdwY0tXSXN4VnhGeFNQZUNiS3JBdUE0aUlFNERWNzQ5aGJCalFZY002THpmLUxRWDdsd0RvcUx0NmtTaVZ6S1VTcmZBMUNUcUZtTWoyWTdjaVZDcVdPQ1NUQ04zUWs?oc=5",
-     "source": "Giants.com",
-     "published": "2027-01-02T11:13:10+00:00"
-    },
-    {
-     "title": "Cowboys Weigh George Pickens Future Amid Production and Conduct Concerns",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbWZqV21qZU01bWFMdmJYMDI0VzJvRFRHQVNYTjNQSXpBTXFERVI1dmUwYmM0RjVZYWppdVprRjcwcHNkdmV3ZHJpNHozczlFLW9FTGVqZzhXQzkyMjI3Wm1DY2Fndi1JZW10NTlKZW52bFMtRGJMNWxsMm5lMWgtY1F4aks3bUJRSUZTM20wMTZoMmlyRU1qU3VKYVo0MXl5eGswLVNoT1FUNnhsSW85a3hLdVZFYVBBVE90QXJ2cmJiV3hEbFpacWpnVXYwRXBSMmpuRA?oc=5",
-     "source": "NewsBreak: Local News & Alerts",
-     "published": "2027-01-02T11:00:55+00:00"
     }
    ]
   },
@@ -193,22 +193,22 @@
    "label": "Notre Dame",
    "items": [
     {
+     "title": "He Was a Zero-Star Recruit. Now He\u2019s Notre Dame\u2019s Biggest Gamebreaker.",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdXJCQUduYjlpSmxmc282OUFsQ1Z5cXF5aVU2OVRyMTVBdXpyMXpVUGdUMXNWZkFKTGYwNkJBZ2pMWWQ2NG9TcjE5Ymw4QnJueGZ0OHRoZ1YxWDF2eG9NWjlzM1JUWXdIQkdKYWFRaVhxY1R4Vko3MlE0SDZmYWNpTnQ0Yi1VZEZsNmNMZTRxN3BGVDdVRzRPX1ZB?oc=5",
+     "source": "WSJ",
+     "published": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Iowa football explains failed fake punt vs. Notre Dame",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb1pNQkM0OGJrTFNuQnJJLUxnbkU1dXJyYjZSOFhreHllaXlvYzdQX0pXWXlxNTNOdUJYeDlfZzhTY21Ndng5ZFNadlJPQ2VXMXgzUFA2T0V6VGRuQWt2SnFnUlRkU2dnR1pZSHpCWVpNQnlMbVM1aDM1TVRKWGY0Y3B0dzdEd21FX1ExMnhxLVBPdFVzamtBdlBzblI0bmtVUVE?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2027-01-02T11:15:24+00:00"
+    },
+    {
      "title": "Notre Dame Players of the Game From The Cotton Bowl Win Over Iowa",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeEI5WDgzY0ZTMm9zVVhnS29ObXRNQ2R6azQzNWZxS3FyX3RKSzVMSjRYcnMzc1B5YXE1a1cwSUdSMzlRNnJnUVB1OWR1a1d2cGt0SXFtd1lkMWFVdTRabnBZODVObUlzay00TUtTYVFBWkpRaXZra2M0MXM3VHhaZndRNjF2RzYxaExWUjZiOGpVcmNxaWVFamtVSDA?oc=5",
      "source": "Yahoo Sports",
      "published": "2027-01-02T11:00:32+00:00"
-    },
-    {
-     "title": "Notre Dame vs Iowa: Inside The Numbers Behind the CFP Quarterfinal Win",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZTlaSXQwaHB3TnZFbUFoOXR6cHNra0gzbDFUUUFZSEk5ejgtcFdOb0ZfRVAweGdFLWJSeG9GdUQ0R2N5bzYyeGI3Q01XYkRMdFlXNlJFOG41N1Rldi0xbGI5ekdodFRnWElQbUhzQXp3bW1hQzFCaTR4a3NvODh4R0hsNjBuMHFfbU9UdkZJQkEwN3V4VGpPeWZoWQ?oc=5",
-     "source": "Sports Illustrated",
-     "published": "2027-01-02T10:16:00+00:00"
-    },
-    {
-     "title": "Notre Dame\u2019s late surge sends Fighting Irish past Iowa and into CFP semifinals",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbV9kVlFfSEJGLVpkTHp1WDJSNzdYNXVLcVBLMG5XOUhpMmRLem9pQlN2aWFlXzM4dVI1S0E3M0loUjFrVGdZUVlNS1Y4TnljOVZtbWVfSV80TllMNmRNbFB2UG96UElHelE1MngxYWREQThCZHlDTHZFYnBWMmQycERQZHdLREZ1RlNKTFJFV0k1MHZjeDBtRTlhbUtEcUE?oc=5",
-     "source": "Laredo Morning Times",
-     "published": "2027-01-02T09:54:12+00:00"
     }
    ]
   },
@@ -685,9 +685,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 47105.78,
-   "change": -240.06765625000116,
-   "change_pct": -0.5070511314803982,
+   "price": 47091.68,
+   "change": -254.1676562499997,
+   "change_pct": -0.5368319901997735,
    "currency": "USD",
    "spark": [
     47602.0625,
@@ -711,15 +711,15 @@
     49938.2031,
     49323.1875,
     47345.8477,
-    47105.7812
+    47091.6797
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1530.1,
-   "change": -18.65939941406259,
-   "change_pct": -1.2047965243098409,
+   "price": 1530.5,
+   "change": -18.2593994140625,
+   "change_pct": -1.1789694009909173,
    "currency": "USD",
    "spark": [
     1457.7064,
@@ -743,15 +743,15 @@
     1594.5569,
     1597.6094,
     1548.7594,
-    1530.1
+    1530.5
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7192,
-   "change": -0.010184005069732716,
-   "change_pct": -1.3962473812075267,
+   "price": 0.7203,
+   "change": -0.009084005069732615,
+   "change_pct": -1.2454351900497378,
    "currency": "USD",
    "spark": [
     0.7775,
@@ -775,15 +775,15 @@
     0.7569,
     0.7391,
     0.7294,
-    0.7192
+    0.7203
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 57.62,
-   "change": -0.9499348449707057,
-   "change_pct": -1.621881341485349,
+   "price": 57.53,
+   "change": -1.039934844970702,
+   "change_pct": -1.775543796870041,
    "currency": "USD",
    "spark": [
     57.0893,
@@ -807,7 +807,7 @@
     60.3658,
     59.7615,
     58.5699,
-    57.62
+    57.53
    ]
   }
  ]
