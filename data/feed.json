@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-02T15:19:07+00:00",
+ "generated": "2027-01-02T15:52:11+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2027-01-02T15:19:07+00:00",
+  "updated": "2027-01-02T15:52:11+00:00",
   "state": {
    "regular": 2.9229,
    "midgrade": 3.4435,
@@ -101,6 +101,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Deputy shoots man who raised shotgun during domestic dispute call",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM3NfNlU1U3VGLXBNQ0J1NFVpMGJhLWhKdkFiNnB2QzEyclhVOTc0d3ZUWEE4Qm9VZzQ5emNNTzhzRDB4VkpEZG8yZnFfclV4VTNCNm1SUndiZXhmVExmOXJzaGRMQzA2LTdwMjhoNG5qa0dBV3p6N1hkWXhhd0hFRmY4VFp1SlR6OHc?oc=5",
+     "source": "MySA",
+     "published": "2027-01-02T15:20:35+00:00"
+    },
+    {
      "title": "Online sales meeting ends in armed robbery",
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT3psc3RrRzRkNVJNRnRudHdIVHQydkt3c29QS1UxTm5CSDR2WWk1bU9ESUEzNDNGY200RFhkN2JKbmlqaXZ5aU1YcTEtM1YxdndSTDk0MUFyUDVwaWEyR2xRV3AwZXFYbVVtamNTZk9qeXhrcEtYVWxwa0V2dkkzMVE3SGVfbUFWY1dtektJcXRQTzFmZFY0a2pWNExrdWxnNm43ZnFoMUROa1oxZHdfeG5XeXlzUUNzbjhaYlE1SENybkloSXFWY1FEb3hLR282d0Nn?oc=5",
      "source": "KABB",
@@ -111,18 +117,18 @@
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOEUtOUJSODl0VFFRNEVBYlJaemNhZnFpUHRhTWVlWGJFeUJtNVFhMEVoUzBhbmZIVm5zMGM5cF9OQ2xNNmJHZlRER1lpTFNvZHcxZFlPdkRWSFIxVkZmSXMtQkRLTVB4dVpNc2ZNQnI1MFY1Q0oyQXNENkNENFFybGx5WXNkSnlLWUF4d2Z2aFd5NTNyTUN3dGFLb25SdGJ1WXdsWEIzU1JaUk01?oc=5",
      "source": "MySA",
      "published": "2027-01-02T14:56:14+00:00"
-    },
-    {
-     "title": "Woman arrested after man fatally shot during dispute on East Side",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORXpqeGZ2U1pId0gtMDVnM1RneWtubWhVREFDQjdyZVVDUzdMS3ZQWC1nLThlV0ZORFJwUjRxT2VGd0hhOUJFMWI3TVBOeldhMWZCTnRBRDM0LVpyVVU5bjZrdUZmNUpzZVdhSTkzT3R5T01COXNOYVM1MnA5Ty1ZNnA5VUU3emFlWnpFcU5tTWJFOEVfblh4WkYtNXVYUHF6VVhuejNvbElxMDNreG1GeUtpQzJpN0NWNXYtMHM4bEZmTkRzQmRDZG96dHNFeUk?oc=5",
-     "source": "WOAI",
-     "published": "2027-01-02T14:52:55+00:00"
     }
    ]
   },
   {
    "label": "Bruins",
    "items": [
+    {
+     "title": "Bruins Facing Pivotal Stretch That Could Define Their 2027 Playoff Outlook",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbU14LVBjZlNJMmNCRVl3enB0MFYtYjA4My1jQlJqcVI0WmliZmZfN0VIUnhOTFBXWnE1N2lVcXlPZnhwaFBlbHl1clkxbjdSUm53ZUdhajdKaUFDbElSX1NiUDRYWDRvUk05S01OVlpveUM2cUlOT0I4YmUwdHZyREVGVDhodHZESmRZQndqRWNad1AzNHhtZnBYdXFaSUItbnVGY05DT1RyUHBqYU53MDlpc2gwS25zeEg4cHgxRG5TX1pBTEdYTGNn?oc=5",
+     "source": "NESN",
+     "published": "2027-01-02T15:13:19+00:00"
+    },
     {
      "title": "Bruins at Blue Jackets preview: Boston looks for quick turnaround in Columbus",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYUpEVmQzM19wc3JUcWhvX3YzVTZvenFBd19QNWc4Wnowbnh5dlhCb2lLSDQ0aHQyaGxXLTlHRUVCQkxKZ21BQU1sRkdnVEtaXzRNSmJNTGxYTXg4X0tqeWJ2WVhoNzNDSVdZcF9hR2Fpb2I3Z0gxVEItVEFUblUta1BwcGVubnBHTUw2Sw?oc=5",
@@ -134,12 +140,6 @@
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNEdSVEJWdVRmZng5T0N3dE1DM0kzTHo1YkkyZzE5MkhXWURoY2RJV0hyREk5a0R5cGFqMUV1LXNuNTNkeDBVdnNlQVA0LVFzUUNCRVJFN1RyUnNXajNZV1dTRm91Z25DT3dDX1pMWVVfczhPMzc3dWx0bVhiWWc0WlUyMEdWaFFsODFzQ3Bxd2h3NTF2SXo3VFBldkh1TXdyOFlUcl9xYXcyd3NySFM3RW8wXzJPNGNXYk14S0NkNE0?oc=5",
      "source": "Inside The Rink",
      "published": "2027-01-02T15:00:00+00:00"
-    },
-    {
-     "title": "The Blue Jackets kick off 2027 against the Boston Bruins",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNk1oYkxZWVNUQlJob2FxZEZqMjdTQXlfUjJkdF9WNG9Sd0pfYU1NZGJWTE1Tc3FhUGV2Z0hmVmtuZUNaVXpfYVo2QUNSZVFRa0d6c21UZjgyZmNkSk1xM2pvdlRuRnRCTmlBek9XOXRVbHp4alJGd3dzSkZ5dVBHZ1UwWjRoU1Zz?oc=5",
-     "source": "Union and Blue",
-     "published": "2027-01-02T14:45:40+00:00"
     }
    ]
   },
@@ -147,28 +147,34 @@
    "label": "Spurs",
    "items": [
     {
+     "title": "Spurs\u2019 Dylan Harper\u2019s dimes during winning streak will give flashbacks to Tony Parker",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX0lxQnV0ekhWOXc2cG53RTZMbDJHSVZPZWZOUHpENFExTjdDcTR2d2ZHbmpmelNyZ3JTQnphRUEtbVVJVzZhWHBXa0htUEtRSW9MT3pXTzB4eWhfQ1FIUkNWQ001UmR2Rkp6VzFQVlNzX1JDQ0JVY3NvMVVTRFM0Yk1jU3lwTTFRamtzWkRQTEdlMDdMVXJ2Mlo0cnB2T3B5TmJRdXZQblM?oc=5",
+     "source": "ClutchPoints",
+     "published": "2027-01-02T15:01:04+00:00"
+    },
+    {
      "title": "Lakers Receive Bad News as Spurs Emerge as Top Destination for 6x All-Star Wing",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbV9qdmtUbG9zS2pYTEhoMWlKTVZRLWx2anpLOXN4VGdXWTlEUHZTV24xVkIwVnd3QWdjRnlpYy1sTnpfSnJ5WmtTT0Eyd01xLXliZjRKbEc5WTB3aXJBUnpQNWFsUm9LYmZvUjh5b09KX1ZpWWFuRjhCZVVPRlNhZnp6b1c0SmZTYk9NQg?oc=5",
      "source": "Heavy.com",
      "published": "2027-01-02T14:00:08+00:00"
     },
     {
-     "title": "Wembenya, Harper lead Spurs stomping of the Washington Wizards",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdGp5VUZsYkl4aFQwb09xYmU3TkJ4OHBlYkJtVk5OcFBrUTdKeEtINkZjNExIT3JRdUw0MHlIcEVQcDloYzBKU1pQMUUtcTZxTlR3UWJNVE5CZ3pNcExBRlRsa3ZPUDl6SWgwc2EyT2dJVVk5aU5rbnJNWnlNTFRCbllWMFFPLUJBZWRCWXJ6cGlRQQ?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2027-01-02T12:00:00+00:00"
-    },
-    {
-     "title": "Open Thread: What the Anthony Davis trade means for the Spurs",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT3NtdkhiT2lqWFk0bjhybjVzQUhjMlcyZWNyVVFRLUFCbnJzVy1wYWdBUlhfSEswZ0V1TklkV2V1aHFESVowam82MDdja1FFRUFUeVhveFFFWHFFY3hzck02MW00OC1sX1Y5bWpyTDdzdWp3bWh6NVZQdFR6TEtUQjVsTGlnREZZN1JBQndkWV9MWkdfV1N5YXVnaERiQUF1cFpjU1BFN2dISUZsMnp2aG43MVZHOHdoY1JtLTBjbGhPdw?oc=5",
-     "source": "Pounding The Rock",
-     "published": "2027-01-02T12:00:00+00:00"
+     "title": "Video - NBA Legend Doubles Down on Victor Wembanyama: 'Knock Their Teeth Out'",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVmI2ZTNBRHlaUm96ZXZHUGZEUHFoQXg1X0wxeGZVcVF2Vklzd1BnbXNHMlpoWEdaR0tWOS1rZ3hYQ3JHNkc3bF8zYkh1RXRLWDZnM0ZYNEdUYU9mRkZWSy16clNTcWZvRnQzc0hyWFhNM3VQaDZ2RmY5eDF5dXlmdGdEZloxanFFV0NLNmtVcVBfdTUwX25jeXpOTkJRaTVESERWUm1WTW5DZDlJYXJ2cg?oc=5",
+     "source": "roundtable.io",
+     "published": "2027-01-02T13:20:17+00:00"
     }
    ]
   },
   {
    "label": "Cowboys",
    "items": [
+    {
+     "title": "Cowboys HC Brian Schottenheimer Addresses George Pickens Situation",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRGFZMl9nR3AxRGE1cVpHVWlOYmVyenRDRUs5Q3JaS0hqM0FyWHZqX3hDVUV2WTI2T2NWU1BCR1liTWZqRnMtbHc1NWlRNXgwVEtlZ1EyUHQ3XzBNRndoNE14Y3RJRjV0ai03MlhDaWhhWmFWQXY5NlJpQmFPdXFoYkZKVUZPcElmUWI5SV9hMXVrTnc4TUNONnVJUTVMeWZCWUhCRFJTRlViVTkxTlE?oc=5",
+     "source": "Sports Illustrated",
+     "published": "2027-01-02T15:35:00+00:00"
+    },
     {
      "title": "Insider Sets Clear Expectation for Cowboys\u2019 Potential Brian Schottenheimer Decision",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTU1QR1N3V3Z2VEJnNmRiOTFuT25iNC1Qb2F6WjJRYlpZM1Q0UTE5UVFTV1lBcE5DOFlsQ3hoT0xlTnAzWDVIcUhHWHhzZ0cwNWQtMDBYcEdoVkpzc0Itd2x5VGVwbzRpSDVGX2Q5SlVpc1N5YVhld3lrcEdlc3N2VnVMUG5BWThMeUEyazFYOVd3TjljYWtiRVQ0UW9ucE8xeEN0U28zTQ?oc=5",
@@ -180,12 +186,6 @@
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXhHRWoyRUZEZU9zb2FEY09GcWxKSVJPWDIyTmlIZmd6UGs3NjVIOHNhallJTXFYeXFQRlZHcGF4alZReGlSSTNxTUhZU3U1R3gwbVVUZXpRWUFwOVJPMDBEM3hBQXdKNzY2NDBWRWJHM0luZ085UnVqMXJWZjhjM1J6M2VZU2tiSlh6d3VDMGR2TmxsODNUZXJwcklYQVJENXliV0Z4MV8?oc=5",
      "source": "Sports Illustrated",
      "published": "2027-01-02T14:45:00+00:00"
-    },
-    {
-     "title": "Dallas Cowboys fans render a verdict on Caleb Downs\u2019 rookie season",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ1IzVFk5NHVvUXVZREtFeWZRSDMwbkJYdm9YZlg1STFybHl4YzVva09tSkhMU0Nuc3pHNWhXZWNOVEFDR1VISy10SzI4TUVJdzBKaWNnYzhYWWhWc1NZQmtDNFU5UUdyV3ZsRnZPT0oySy1DVWFHajlfOWVqMUloX3pHWmk5azhJajRuLTJqNmtaMzJ4VnpPcjNRY0c1WFhfbGxpM1d6OXo?oc=5",
-     "source": "Blogging The Boys",
-     "published": "2027-01-02T14:00:00+00:00"
     }
    ]
   },
@@ -199,16 +199,16 @@
      "published": "2027-01-02T15:17:00+00:00"
     },
     {
+     "title": "Notre Dame's Offense Overcame Turnovers With Explosive Plays And Efficiency Against Iowa",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdnRhWjVyVXppendvemUwSDRxdnBXYlNrR2tmMEdHSU5BMUFhcFpSX2x2SFZESEhSZmNvWFE2czE5QU43R04zZVlNcEV0YlZzQ1Q5WE0xTXdUcmJWWlQ3c0hXR3VRS3VLakM0amVtcGZNRnZPbW96T3BaLTlQVHl4V2JrSzZRMWtMN3d0MXc0dWM4eDBTQkJtNmFkRDRNQllpYlh1UkZGTQ?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2027-01-02T15:00:35+00:00"
+    },
+    {
      "title": "Notre Dame football escaped Iowa with a win, but the Fighting Irish need to get back to their identity before facing Utah",
      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNU0NBWWllNlJBakppREFFcldpVEw5VUlSQ0M0b0JUb2h2NTZKSE05RmFDaXZORkFvbXhyM2RPMzhNV1RQM1Z3cHNmb1VwUExWVG54RDI3SndCc056c3VNNzdWdGJPUWxBemxyYWRHd0p0X3hVUnRIU01WUW5Na0pyY2xXYTFNb3dMUlJCQmpyaFoxczYzcW1iTEVpU2s4YXE1bm9tY0lTWms0Q3VnMlVJQ1M3NmtjcnFtb1pvamo0Q2JpZzFET3ZETlhxOGpBVTM3NVB3RlJkdGlBRG5aOE95YnhENlBfQ0taWGhNdjZkUFNoT0JtQ2xDLTZLRkk5eWthaDhFTzhJQ09fQy1uZmR3bWh5ZW84UQ?oc=5",
      "source": "A to Z Sports",
      "published": "2027-01-02T14:58:35+00:00"
-    },
-    {
-     "title": "Notre Dame dispatch of Iowa Hawkeyes to set up a Sugar Bowl clash with Utah",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRnJXNi1xMV9hWjMwdjk4ay10V3pCd0tIWE5WSnJma0VjREM0WDFrVFY5cnlmQkRNMkhmM0Z0T2g5aXN3ZkMzeFdlSU9PWDJKLXBwTkpycnMwRVJId0lSYm56SzdkODlfODZZUFNjRXdqSU8tbkRGQXlrTWJNZzh5MjN4ZVhoR2FsVEljekdiZ1BaYTl3bkZLTDV1Qk5Fbm16SzhxZnp5RWc1eW1kZnh6M2dMVlg4RU9ZNzV1RUJTeGtNUlFjQWRiT0ozeWdHT2JIQnlmcGpEVUNxeGpUaDZBNnRNNTl1dw?oc=5",
-     "source": "DAZN",
-     "published": "2027-01-02T14:30:00+00:00"
     }
    ]
   },
@@ -229,9 +229,9 @@
     },
     {
      "title": "A PGA Tour pro decided to play a round left-handed. Guess what he shot",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDF1Qzc3R2RpdmxDVWFhYWU3dGdSWHRsVWZwNUswZjRUSWROTkNxdTlaNVNZR1diX1ZJNUg5ZXFtQWZyRjBkd3NieFlzSE15MFB3eENSMGJOWDFCZUQ1RnRWWmN6WW9kN3NtX0Q0VHRQa0xUTEZRRXd4ZWRMY0ZoRHpFSDE1ZnM?oc=5",
-     "source": "Golf Digest",
-     "published": "2027-01-02T02:31:25+00:00"
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb3o3VVhyY3dPYVJjcFdxbEYxMFFVMmd5el9tRU1Hak43V3JpQUxweklseDduUE9pdkpHdEtZbUFEeFFPWk0wbm84QlRodzE3MWh4T21ETm94LURuaEs0bVo2NnJfR2dlSmFhQ0ZPOGk5S1lVS2UwcjdwdTNXdGhXZzhRck1GaWFKRjdPQU9oWkpLdw?oc=5",
+     "source": "Australian Golf Digest",
+     "published": "2027-01-02T03:13:54+00:00"
     }
    ]
   }
@@ -678,9 +678,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 46682.34,
-   "change": -663.5076562500035,
-   "change_pct": -1.4014062248232144,
+   "price": 46776.29,
+   "change": -569.5576562499991,
+   "change_pct": -1.2029727725759987,
    "currency": "USD",
    "spark": [
     47602.0625,
@@ -704,15 +704,15 @@
     49938.2031,
     49323.1875,
     47345.8477,
-    46682.3398
+    46776.2891
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1500.44,
-   "change": -48.319399414062445,
-   "change_pct": -3.1198777184075834,
+   "price": 1491.81,
+   "change": -56.949399414062555,
+   "change_pct": -3.6770979040132414,
    "currency": "USD",
    "spark": [
     1457.7064,
@@ -736,15 +736,15 @@
     1594.5569,
     1597.6094,
     1548.7594,
-    1500.4399
+    1491.8101
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7138,
-   "change": -0.015584005069732676,
-   "change_pct": -2.1365981378002346,
+   "price": 0.7122,
+   "change": -0.01718400506973261,
+   "change_pct": -2.355961324938807,
    "currency": "USD",
    "spark": [
     0.7775,
@@ -768,15 +768,15 @@
     0.7569,
     0.7391,
     0.7294,
-    0.7138
+    0.7122
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 56.9,
-   "change": -1.6699348449707045,
-   "change_pct": -2.851180984562934,
+   "price": 56.96,
+   "change": -1.6099348449707023,
+   "change_pct": -2.7487393476397974,
    "currency": "USD",
    "spark": [
     57.0893,
@@ -800,7 +800,7 @@
     60.3658,
     59.7615,
     58.5699,
-    56.9
+    56.96
    ]
   }
  ]
