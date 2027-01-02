@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-02T03:03:33+00:00",
+ "generated": "2027-01-02T03:45:56+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2027-01-02T03:03:33+00:00",
+  "updated": "2027-01-02T03:45:56+00:00",
   "state": {
    "regular": 2.9318,
    "midgrade": 3.4645,
@@ -97,28 +97,34 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRHF0T3NXQ0wzbEppWnRPM0xqNUtqMDZ0SlRSWmZ2eE1waXJLUHZSb0RWaV9WejA2RGY3TzZUWkRzRG1hdlh0bkVmdnpWeDFPdDJWNDBtUTMzVW95VFVLcV9YaHdHSFlxYUJnOTBzeFRUQkJGb3ZXX2lTUk1FS0gxNm1HZ0w1YU9BWHNiSEVhTm1yUzAydnhGUnhhWE50WlRlMTRhTW1WUjdNcjZFRC1J?oc=5",
+     "source": "MySA",
+     "published": "2027-01-02T03:19:15+00:00"
+    },
+    {
+     "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdVZhY3dSMGJlMkhRNnFTejEwS1M4alF0WGRsZ2M4Mkt0UGlhcWswbkVuOU5HWC1nMVI0RzZRWmNld3VIZVFtZWFVenBzWDF0a0ZBUVdYcWJQOHVoSThFVUh5RWdaVGlfSVAyOXMyLTl1Ukp3c0hkUFJuYmVWMzFmRzV1cmlBS3RNdnpDV2VNdjZsU1NnQXQtd0laUE5zeTdNQkE?oc=5",
+     "source": "MySA",
+     "published": "2027-01-02T03:19:15+00:00"
+    },
+    {
      "title": "PHOTOS: San Antonio Spurs secure 8th straight win in matchup against Washington Wizards",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMV9vQzdpSnRlRDhaLVFWcjdEMUUzX2ZVR0dtdzA2NjVYR1FBZFNXVEZKQ09zemJOYndRamxRN1N6dXV2V0taRFRfYVYxdGd1VGNNRVVKOFR0NVQwWHpfeFNuYTFvVXNoV1NRWkxnR3luVzYyenUwZHNnb213cGlaUHN4b21XMC1HSlJlYVFMaTBaRkZ3TnNENXVzbWR5WTFIYm5QQ3FYSlJPWEFZeUE?oc=5",
      "source": "KABB",
      "published": "2027-01-02T02:54:19+00:00"
-    },
-    {
-     "title": "S.A. locals want one thing to change, and you may already know what it is",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOGJfMHpId0xhM2ZoWkZ2YXBJSk90UlFzVzh0UXE4UndiMHNGQ0lYZGpvVWJKRHFkSGxaOV84d0ZFZE9pczBya3VQMVNTVGVtNkVJdU1TWW8xcFdLVFJISlowUHlCU21RbERMSUV6cHlTQm5DWFJOOXpETjhPQmZEbDhvelNEdw?oc=5",
-     "source": "MySA",
-     "published": "2027-01-02T02:14:22+00:00"
-    },
-    {
-     "title": "Ron Nirenberg sworn in as County Judge, outlining challenges ahead and promising change",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbkhTQjF4WGZQT0VuNEtPSUpvUFVhNHM2a3J4RlgwZmkzS3RLTzhUSWZkdXlHelNBdG5HMlM5MjVqUnV4RUtmbk1QamlrbmJvVmFOTl9Ic1ZVczlCT200LVpvbkxFa3dsUWVPQ2thaVAwd1o2VXpLVi0wOVFXcHVQcnlTekwyQWZMMmxLM2ZDMnloQS1XUGg3TVlLSFdKSUZjbTdNNHo2T3NFUEs5M1ZKNHJraVFOYUp5Vnc4dTBlT0hCakU?oc=5",
-     "source": "WOAI",
-     "published": "2027-01-02T01:31:29+00:00"
     }
    ]
   },
   {
    "label": "Bruins",
    "items": [
+    {
+     "title": "Bruins Could Wind Up Landing a World Juniors Phenom",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV3VPRDM1aEFGRWxDVmNTLUR2VGJ6VXVnbDgtYU03RkVJNWd3RTduV01Wc2NacG02YjQtbVNoaHVrOVVZdkdKaXVNdlB4dUdkZFg3bFU4MzRiaFlZQU11Q2NrZFU2WGdrYlhMQlhpcmRVNGswYk5iYk9CS2JEc3dNNGFtNnNPMFJGWndBWQ?oc=5",
+     "source": "Heavy.com",
+     "published": "2027-01-02T03:44:00+00:00"
+    },
     {
      "title": "Bruins Postgame: Sleepy Start Overshadows Swayman\u2019s Return",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdkVQbXZNbmVmVnFNSXYzMlRaLUViRmhRU0VEMktnM2d3dUxnYlRkWF9LTk42clM1NDBmVUJqS01JaDd2VHYtNDNfMXZyVUtxelBfUzdpLTdtLXFMcWtIQjV2anBrQVN5NTBnVUFjd3NPMjZUZEVUSUVqQmlpMHpGX3NzeFZqY2g2cTJaN2lvMVhpcUVaS2M3UFc2XzlFbk1OYWZmVFNqZGg1UQ?oc=5",
@@ -130,18 +136,18 @@
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEVsYkpKQ3lCQXdLSWRwQUZ2R2VCc2MzU1oxeVlmamhvanktaUVjTjVBSDNsWW5FLUlPUVFqUmxrMEx6cmVYTDZpWWZic09NNlVFVkh0VEYxcnFHNklwT3hELW93OWwtWjRYLTFDLXkydC1tSkt0NEhuZklsa3BHYg?oc=5",
      "source": "The Boston Globe",
      "published": "2027-01-02T02:48:45+00:00"
-    },
-    {
-     "title": "Moore scores twice, Blackhawks hold off Bruins",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQWFsUHk5S2xablRveUVUSUFOdzFZNXVhYUk2dlNEeHNqV2tLNkY5anVqY3JZbTAyREtXY2NNajFscG84R2tTOVF6Ym5ucVdmMlBTcUV0N2JzVDNfN091VTY0WXp1Zm5kckJld2dhekthS05OalNoT3NMVHNsQlUtRGFYUldpOG5iaXYw?oc=5",
-     "source": "NHL.com",
-     "published": "2027-01-02T02:29:02+00:00"
     }
    ]
   },
   {
    "label": "Spurs",
    "items": [
+    {
+     "title": "Victor Wembanyama had referees lost & confused during Spurs-Wizards game",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORUdETDRQZmo0MU5NMU5MdUFYcmZReGs4c3ppUFM0Z1pBMU02bUNvSHhtVUZ2bUhxMlE2WGVSaW9nc0Q5R01feU1rMUNIaE5GTmdXeVpQTW9FTjFKTzBuYzctY3hLaUdkUzNLUFlGdFlFS00tZ3gzOHk1R19vazktbjlWdWI?oc=5",
+     "source": "The Big Lead",
+     "published": "2027-01-02T03:00:05+00:00"
+    },
     {
      "title": "Ja'Kobi Gillespie Earns First NBA Start, Spurs Dismantle Wizards to Kick Off 2027",
      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeGVVNnJsUmpyNVpLOE42VVdDUm1JcEhPdDJSdnlveHE3S2tPZ3d6aFN4RU1SRTdTSTU3NXAwaWN4d0tXS1BrU2ZsQ0pUUHNDbGo2RUpweGRpb29vQnNoLXFWb01GLV9NeDRhanRlVFpTVmpuYWZpNXpRNHBrUjZRUW1hWkgydElWZGg5TmFKeDFBOHVMTkdtVmpEUzU5N1RpVm5RWldOQV92VzU3SlVaNzh1NWZSVnYySml3aDlYRUg2Z2hzWWZVdHNvY1haM2s?oc=5",
@@ -150,15 +156,9 @@
     },
     {
      "title": "Spurs win eight straight as Wembanyama scores 24",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYVVuVGc1V280R0o5dk44cjUzVEROcWk5Z1JvT256ZmxlMzFrckJwajd2UjEtczBMSjdiXzRrS1RadzBTNnZoaFVJRnNXT2FHbGFESUxjS1pyc1RkcThLUE16UlQ1RzRjX2k0dGQwZWJuT0RTaTBTUC0xRUtsWU9BZ2twN3oxdkRJejFGZlRFdUtGZw?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2027-01-02T02:01:00+00:00"
-    },
-    {
-     "title": "Short-handed Spurs blow out the Wizards",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaGRYT0tEX3BQMUYwUlFWSDJGa0wxWlRadFE5OXNXTlB1R2ZRVm8yRzFaOFpYYzdPQVZSOHVFS2lzVGlUUXpnUkJyV0FGamlLNWZCNkJBeDZjaXpUQnN2Z3c4WDR1cTdxeF9NRUVydjZNX2VNZ3BrMVdaQmthUVZuQmlDUF95bUx0MDdnbGxUNW1WTGJf?oc=5",
-     "source": "Pounding The Rock",
-     "published": "2027-01-02T02:00:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV0hyWTlGTUIwVVRMeF9YUWdtRWozbWNMdkE0TXhfVXA0UHhUQTU2MlFzRzRxYU8tMTVpY1BnOWJBSGkwUkNCMlFIM09tRWZ2YVRUTlJCTU9kTXA5OVJwNUwzZXdiTHdDaGtpb0p5dWxOcF9LbnAybzN0eVozQlUtQ0FyUDZoSk9xVkZZZ3Y3cmZSYl9NeDJHMTRScw?oc=5",
+     "source": "France 24",
+     "published": "2027-01-02T02:04:02+00:00"
     }
    ]
   },
@@ -166,22 +166,22 @@
    "label": "Cowboys",
    "items": [
     {
-     "title": "Why Practice Can\u2019t Settle Cowboys\u2019 Special Teams Fill-Ins",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUzVrLVNuMm1USEZjVzRHZHNCLXY0X0o0bDdOeGh0WnRTSjZ4QVF4SmJyc1RvXzAxN2ltc2t0ak1oSTNfV0FmWl8yZ2V0NkdUb012T3FSZGVpOWNuRE93TmdCTFgyeDBObW0yOTJVNzFRZlNiMmYxMXhxVWRqdlE2RTJfX1R5ZExTREhnSmZyNjRTcDFvcDhEdmZhazJwdw?oc=5",
+     "title": "Cowboys\u2019 Shavon Revel Jr. Can Still Develop In Rehab: Parker",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcEV5aXR2c1ZJSm1xWmNWRUFkcklIQnZkWEtBWlJqSHU4X0FscFN0dW9lS25iVEVzUUI5Zjh1ajZpaU9qSDdvYlRXak8zN1JYN19IU1M2bElkUzM0U1RpUzJuYzNKdUlxVU5SQl9ZUUpySlNjTjktRm9WalFzQkhTbDBiLV9BNlFVSHNtMmZsTTY2QQ?oc=5",
      "source": "dallassportsjournal.com",
-     "published": "2027-01-02T02:47:06+00:00"
+     "published": "2027-01-02T03:33:11+00:00"
     },
     {
-     "title": "Dak Prescott Compares Giants\u2019 Defense To Harbaugh\u2019s Ravens",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa1kydmcwaDVVdHBIcUo5RlAwT0owTENGQUE3bnJRUjRQcUlpRXZDa1RPZ2Ywb0tpR1VRWlViblI0anN3M2tHSXNYUHBvdGZHVWVBbkRIZ1ZuNFhpM01tTUtLRnpHNk1xRmVIWk1vTlNzaXVEekRmZ0RkTXhTbThjMkNSNGlCSUdoZTc5QkwtVy1ERjByTDljUXBOSQ?oc=5",
-     "source": "dallassportsjournal.com",
-     "published": "2027-01-02T02:32:02+00:00"
+     "title": "Injury Report: Statuses for Giants vs. Cowboys",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbjQ3ck5YQnhsR3RKTUxhdmRlT1Y3ZFItcm9Hd3gtMFZ1YVdwY0tXSXN4VnhGeFNQZUNiS3JBdUE0aUlFNERWNzQ5aGJCalFZY002THpmLUxRWDdsd0RvcUx0NmtTaVZ6S1VTcmZBMUNUcUZtTWoyWTdjaVZDcVdPQ1NUQ04zUWs?oc=5",
+     "source": "Giants.com",
+     "published": "2027-01-02T03:24:37+00:00"
     },
     {
-     "title": "Dak Prescott Explains Why He Trusts Cowboys\u2019 Ryan Flournoy",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXp2LXRnTzBaWFppWHVORHFUemZPU3JreTg1X1pSeVBNNl9mTnp2cGxWZXlQWndUUDg1T3ZCbEdtR2tRWm03TUFMOUs3d2F4UzFucEJvakFjYkYzUFpjRC1ZVEdzczMxblpKdjJnT1BDVEVacmVNNHhpRnV0YlpQYzlUeDN4SjlGZngtOUtuOVd2WTRUY3pxT2RuQXhNa3VFRnJEVGQyWQ?oc=5",
-     "source": "dallassportsjournal.com",
-     "published": "2027-01-02T02:23:30+00:00"
+     "title": "Why Cowboys Used Overshown, Barham On The Edge Differently",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUDJYb2FySVRPSmhrcURIQVJ5ZE5OSmpzQmVXekkyb1otdmY2ZFJrTm1IM29GM3lyS3F6RDQ3QnVZWFFNMEY5eEV5S3UzMWtJbm1BcXNvd2pUUV9uY0Fsb0NhbWZsNF9fSkh2eXpIVjZFa0tZM1hJNUFLOEZ0OThOSWJ6bnhPZzRENmsxSDJOczU5SGpjRmt5S2pxLVMzcmR1MGd1cENubEo5aW52Y0FlSEtIaXh3cG8?oc=5",
+     "source": "Dallas Hoops Journal",
+     "published": "2027-01-02T03:16:25+00:00"
     }
    ]
   },
@@ -189,22 +189,22 @@
    "label": "Notre Dame",
    "items": [
     {
+     "title": "Notre Dame Cotton Bowl Victory - Photo Gallery",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOHEwck1CbktVNTZtektuUXBnMi1KZGNjUGRodXdNTXVzRkdvdmY3U0xkRTh3QU45OUczR1JFQ0dlck9Xam1nUFBwQ1VXeGpJcmZ3cl9sXzhWVkhOaWVlLXl5cU5IYTRzVnV3QVdpNzdXaHlDSUJhdDFoVnNack1uRlR4cm9xZ0dNYzI4aTZtYw?oc=5",
+     "source": "Notre Dame Athletics",
+     "published": "2027-01-02T03:41:22+00:00"
+    },
+    {
+     "title": "No. 3 Notre Dame Fights Off No. 11 Iowa, Advances to CFP Semifinals",
+     "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPUW82N3lsUUM3aFZNbVlRZTNfZW5lRXJkUGY2eHZYYjFVcVF1Y3J5dWZ4Um1FdEliQXFfcUxzRzVTRG96eG9yMTZrOUxYd3g5OUUwVFIxbURYdTFmc0stZUlHVkFxWXdjamY3dWhLemk1NTVfSHZIZ0EtaWh3QlhFbFZSMC13UGF2WVpja3JKMjR6TmtwZjBQakdya1JIbEc3Si1iNmRaS0pNOUtwN1JMbG1hb09VX25QaldNd3dGWlA1d284T0VVN3ZjUTcwQjVNaHdhbEhZbmpoU2tNOFlDOHRxVUpDQndLWEpCUGNKZDV4REZOS25ocnZReHpBdEwwQ2RZNkNLNXBOWE1SamJZY3QyRWprQk9aQWFyS1R4WVNZSkhtZkFyZzVnaFVaZHotSzl4UmJvWUFpcFBP?oc=5",
+     "source": "247Sports",
+     "published": "2027-01-02T03:00:04+00:00"
+    },
+    {
      "title": "Notre Dame Is In A Familiar Position. Marcus Freeman Can't Squander This Chance.",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV2tMUkZzU2JSNHBVQ25UcGhWQzFCWHpSQzVnX3dBTnZzMWIySnNKLWV1VmF1V1NwcFBVUEN2RjB6R2tRZ1BxQXo0QUlvbDByUFkyTmNkQlloWHhPR015bU1UaWZXRWYwNGdMS3g0bTFicms0dFpsYW5nclpZYXJ5LUwtaDJNN0tqTkNhdlk3eXpDRUJGVjJlc3pFcXNpNklIWEVJZ3pmZ3pYeWwybUl6TGJsWGhFM3hSZUHSAboBQVVfeXFMUHFhZkowb1Jpa093V1ZmMmdobG5LRlZZR3MzX3c2YTJJeV9EQW1TS2ZnWnBqMlM5d0VlSVhIY1FwUU5NVC15QWRGYzJPdkFxRk4xZHJaRXZkYW11WlJnTjdaOHE4ejJubEJMRGVRUGVYd090RTRfT0cyWXhUOEcxRzVraDNPaXl2dFd2b0lMckZSNVBueDRTS2dwd3BVOGRQSGsxR0ZwRHVCWGhreTF3WmVkWHJKaGx5OWNn?oc=5",
      "source": "FOX Sports",
      "published": "2027-01-02T02:49:52+00:00"
-    },
-    {
-     "title": "Notre Dame Receives Massive Recruiting News After Eliminating Iowa",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY3NGWXdJQU9OZk1aVDBTOHRJS3FiSkQ1bVB0TDhVYk56ZlIxSGFBU01FcENYUUZGZ3RLeTQtWWRub0VCcG5SQURyTERtMjdyT0wwT0tGOVBOQ2ZkenhMS25fdlVvUXVOWERqUE5VWEVkT3E2LUdwcGxtR0tZeDFWMU1kOFFNem5VeGZGMno2ampjSm9tRFdmcnZSemhzMkxmNDB6c2EwNTA4Qnhnb0hfX2ZGZUNpY0FtNWt1NS12em9oSnhnUFpfbjRpRll0SlVX?oc=5",
-     "source": "Heavy.com",
-     "published": "2027-01-02T02:30:00+00:00"
-    },
-    {
-     "title": "Notre Dame Pulls Away From Iowa To Advance",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFlYN2dBazYxMkZwLVgwQ1BpakoyMVd5UmsyYkJQSlBmeHFWRTNuZVdBdF9ablNqcGVlTGE5XzdNN0QtR3ROZmREcC01djVtV0Vtc2VKSWtYb1hfdTBCWFdNd1RJbTFTZ3ZnOXhyVUg0blhUUkxTSTZNTUE1QW1YZmNGc2ttVGVxMlRxd1FKQ0hzWjZzdFRB?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2027-01-02T02:15:00+00:00"
     }
    ]
   },
@@ -681,9 +681,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 47101.6,
-   "change": -2221.5875000000015,
-   "change_pct": -4.504144222228139,
+   "price": 47298.24,
+   "change": -2024.947500000002,
+   "change_pct": -4.105467636291758,
    "currency": "USD",
    "spark": [
     46930.4453,
@@ -707,15 +707,15 @@
     48033.0781,
     49938.2031,
     49323.1875,
-    47101.6016
+    47298.2383
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1540.22,
-   "change": -57.38937499999997,
-   "change_pct": -3.592203194225746,
+   "price": 1544.02,
+   "change": -53.58937500000002,
+   "change_pct": -3.354347804825571,
    "currency": "USD",
    "spark": [
     1448.6273,
@@ -739,15 +739,15 @@
     1536.2314,
     1594.5569,
     1597.6094,
-    1540.22
+    1544.02
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7212,
-   "change": -0.01790802602767949,
-   "change_pct": -2.4229240377656023,
+   "price": 0.7233,
+   "change": -0.01580802602767939,
+   "change_pct": -2.1387977766442736,
    "currency": "USD",
    "spark": [
     0.7747,
@@ -771,15 +771,15 @@
     0.7495,
     0.7569,
     0.7391,
-    0.7212
+    0.7233
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 57.77,
-   "change": -1.9914669799804656,
-   "change_pct": -3.3323595966069384,
+   "price": 58.1,
+   "change": -1.6614669799804673,
+   "change_pct": -2.7801643164767746,
    "currency": "USD",
    "spark": [
     57.2734,
@@ -803,7 +803,7 @@
     59.279,
     60.3658,
     59.7615,
-    57.77
+    58.1
    ]
   }
  ]
