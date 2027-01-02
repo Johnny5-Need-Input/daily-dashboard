@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-02T12:03:54+00:00",
+ "generated": "2027-01-02T12:45:52+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2027-01-02T12:03:54+00:00",
+  "updated": "2027-01-02T12:45:53+00:00",
   "state": {
    "regular": 2.9229,
    "midgrade": 3.4435,
@@ -101,22 +101,22 @@
    "label": "San Antonio",
    "items": [
     {
-     "title": "Warm, Muggy, and a Little Rainy This Weekend",
+     "title": "WEEKEND FORECAST: Warm, muggy, and a little rainy",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWndEVmtUZGRFeGY5ZGQ2YUU3WFFIRU1Bd1ZoWmtYVE11cVpVTWxsSUZsc3RIOElTTXR2SFZnclhCanJHVXl1Nkh1S2MtQXU4WHVyQVl5bUl4Rlo2TUJPZm9abkcxYllWQUhnUmFRTVoyamFwejN3b2tZV0ZZdy1MaHM2V1NXVER1dnFz?oc=5",
      "source": "KSAT",
      "published": "2027-01-02T12:00:11+00:00"
-    },
-    {
-     "title": "Lattes at the lake: Park cafe coming soon to San Antonio\u2019s scenic Woodlawn",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ0dhZGdsYkh1WFlEU0xXYTFIRGtGX1J4d0FlX2xLLUhaellPakRaS1dBTFppekRjRDdBNzBvN1l1bmlYcHRvdVpLcncyYlN5bkktOHZ6WHUxUFpzQ0pTcUdULWlGbk1ET1V6RXhRMl9kQWdfTGVHUVQxcG96ZS1Ic2YtblI?oc=5",
-     "source": "San Antonio Report",
-     "published": "2027-01-02T11:00:00+00:00"
     },
     {
      "title": "Venezuelans torn between hope and frustration a year after Maduro\u2019s capture",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRnhWVDhhZnlLbDBHelotclBSTXlJS1hha3BZcTFFc3BuaWs2a2J4X3RCV0xoY0pTS3JTRW5Fb0RHVUU3S1hscWh0ekVUVFFpV19WbnZ6OXUxcVBCd3hrUExma2dOMXA3VDN5eHdlQVgybHZrRWpESTRjQlJZcnhpeXBsM2Rkc3N3cENydUlRNkxsQzNZc2NQUDdRTWlZcWNTeHBQd21KTUtkOExm?oc=5",
      "source": "MySA",
      "published": "2027-01-02T10:44:13+00:00"
+    },
+    {
+     "title": "For these Texas cities, 2026 was the hottest year ever recorded",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQlY5T2loV1JYT0s0ajBoNFdtVUczZm5sTjg3SkpRUlRKUWJMa1pscXJIX2NETjBKMk1hVWlHY0R5N0VpVU9KOXdaRmxKT3dpbUVScWFfLVFtTjFrc2VwSmphYWFjU3N4OVBGamVMc3hUTFl1cHJWdEYxQjBGaFVCNGhpRnJPdEtZMVBxaEk1YkJjZ2hkZmYzMXFWYVgzbWk4VWR4OHBuc0xOc0xz?oc=5",
+     "source": "San Antonio Express-News",
+     "published": "2027-01-02T10:18:26+00:00"
     }
    ]
   },
@@ -137,8 +137,8 @@
     },
     {
      "title": "Preview: Bruins set for tilt against Blue Jackets to reverse course",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWWJ3dWZEZjRtaUJ2VE5ETzlGdGJkOVJzWXlKenBLOE14WlNFZnR0MzJxQ19PWjBXU1JqcXViWG1peVMyQ2R0SHZlYjRyTWZBU2prNXhHX1lpbFk4Rmg1VWxHVDByZ2IzZHBmSWEzWHNZM2Z6TVNYbXhWN2xUbzRMZ3JVVkxScXBiR1E1c1Z4UUJIUDJUQzBkZ0tmVllvcFY5RUJSck00Z1llNjJYNm1Ec3NQcGY5RWJXcWFGN3o3cXZtS1I4clJN?oc=5",
-     "source": "Stanley Cup of Chowder",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ2hISkVjcnh6QjhjM0s0NnNycUpMMVdnTzhETTNfcWtXSms2Yk1PeDdRTV81b1kwNFplWVFQVDBZRGhIcG96YWVldnVlT2NaV041RUp6ck1mc3QtMHZQTEwwWFVERFp0aDM5UVBOaGkwdjB3aEl0ajkyTkRmVkQwV2Fxamh3X3ViLVFvNg?oc=5",
+     "source": "Yahoo Sports",
      "published": "2027-01-02T12:00:00+00:00"
     }
    ]
@@ -159,10 +159,10 @@
      "published": "2027-01-02T12:00:00+00:00"
     },
     {
-     "title": "NBA roundup: Unstoppable Spurs and Wembanyama, Aldama pushes Dallas over Houston",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTWpmS0JFLXFSb3F3RF9CTG81bHowZGJadV9hS0YyLTByYVRoeENMN29iRWFtdGQyXzRlYzdwUm5fbU54ZWV0UzVqWUkzaGI0UnRmX3lhbnFrMXhxU21CQXd4dTd2UWdrd0Znd2ZFYmdvQW9ScE5zc1ZMcHVHTEczcFU1Mjljb3l4QVNJX3dxa25keEhiZFhkZXNzZDJWWVpzX2J2NTBXc0hLZGxaREEyZUlUR28tUXUtbVFZTzBoODhaSWM?oc=5",
-     "source": "Eurohoops",
-     "published": "2027-01-02T11:12:00+00:00"
+     "title": "San Antonio Spurs vs Washington Wizards Jan 1, 2027 Game Details",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOWlxLTYyRTJkX2NHdk1qUE9mc2NwNHF1N0NGUmJjMjBUeWxnT01vMFpCTG5DcEpWVWN2a2JlZVBGai1mZzM0YVJJcGJqeXRIQjBNNUJkc2hJUkFFekdaNnFWV0NwZGZiMmNjM3pBQk1QZG1QWG5Wa0Njd3BlY2ZISllRNW9ub2FaVHJmOHlodWFTeC02WlA1YUxMZw?oc=5",
+     "source": "NBA.com",
+     "published": "2027-01-02T11:38:41+00:00"
     }
    ]
   },
@@ -170,22 +170,22 @@
    "label": "Cowboys",
    "items": [
     {
-     "title": "Dallas Cowboys news: CeeDee Lamb unlikely to play vs Giants",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVmxIUTU2SC16MUhEQWN6ZjRldVRuZjk3UWktOGR5SFdpRHR4dEgxc0loNUdfV0phcW5vUU9GVUdFSjFDX2k0V25Sa0RmR2ptRlBsT2NhcUJVUjFsOVVCVkFBenZCdV9fVmdudkhrWk1aY3pIY0FSNWZudWgtQ0tsMVB2cmwtdlZubzhaMVFzY3JmRUp4X2tXTGx6TlppLWFrc3IwXzJNTQ?oc=5",
-     "source": "Blogging The Boys",
-     "published": "2027-01-02T12:00:00+00:00"
+     "title": "Cowboys Dealt Unfortunate News on Landing Ex-$50 Million, 193-Win Super Bowl Champ Coach",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOFVQRFpMRFVEWTZyb1paQWJWSW0ta3htWktBU21iY0pjTWR5eFBWME9MczNuOG94X2xZTmNRdXdJejJ5XzZsaXRxbEQtT2hrUmtiMnVEU1pkUEpjTi12X2dja182SXI2b01RQndXLVpubDhFZWR0U05IR1p4RlFVa1pSZ3B3enBWN2RGM2c0SnljcExnNnRyb3cxdno4RFE?oc=5",
+     "source": "Heavy.com",
+     "published": "2027-01-02T12:34:19+00:00"
     },
     {
-     "title": "Jerry Jones, hand Troy Aikman the Dallas Cowboys' reins",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3JLVlY0RTJTNWNRN1lGQWUyOFFQaWpUaW5NQUNnY0FCbVpiN0tfbkVydlF0ckJocFZ5VHExT2Y2dkUzYVlHN3BpdzJBN0FZRml4NHY5MkVTaHRnQW9qWGZraTNiOGxNYklIbzZvclV5YzRyalYxTjg4WXZLUXRCdFJaUkFwc1czSXJSVF9IUXQ0dGtFaEl0N3R2VDdiYlJvcTRvbnhqeUk?oc=5",
+     "title": "5 final thoughts on Cowboys-Giants: Another backup QB visits Dallas in home finale",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMURZVUp6N3l6WlNhOG9mUm4wM1kyb0ZzcGt3b2Q3Z2dSU1YzVkdlNjU3MGd3N2M1dlJrQlJVNHBiN0JPY0tKLUVKajJ2TkxHU01SQktmV2JwRFZQeEhjWHF1YUgyN0w1QmNCaFhGeGl5Z0NHODJIRHJIX1E5eHFySXYwRkx0czhXVEdhNE9TcU1RR1RobUVFNWpJUW50eDFibGNvT0U4aXhNMjNxY2c?oc=5",
      "source": "Dallas News",
-     "published": "2027-01-02T11:35:27+00:00"
+     "published": "2027-01-02T12:03:58+00:00"
     },
     {
-     "title": "Dak Prescott TD Runs Built Two Cowboys Leads That Vanished",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NXzdMZTBUNVlqZjVWb3V3cllPSmo4cG1lekMxekNOenRUYWNfRDhGZlZkbF9HYjdKM25hTG56ZzRrTjNJZUVZaDR1RlQ0eV9udjlRaHRQeS1aM2gtc0haUFJ2T0xEbEtLQzFGSmFPbHNyVTFoNEZzX0djQktkbVU?oc=5",
-     "source": "Dallas Hoops Journal",
-     "published": "2027-01-02T11:16:53+00:00"
+     "title": "CeeDee Lamb not expected to play tomorrow against New York Giants",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdmxqdmdaMVdranJhazZ2LVZNX1J0YWp6cVRnY01sTkNzMWprTE9SUER0d3doSHkxQWJHTnBpbUxxRHdHUGtocm5LamJRVFMyRW1FdVJlR0tEUVAwclNwYzhTcWVBNHVQeElQcEZqZEZDeEpGaUpjbEQ1cURuMVJXOUlaYnpUNjMyQ21SUzNVWHdibG95RWc?oc=5",
+     "source": "Inside The Star",
+     "published": "2027-01-02T12:00:23+00:00"
     }
    ]
   },
@@ -193,22 +193,22 @@
    "label": "Notre Dame",
    "items": [
     {
+     "title": "Day after: Last thoughts on Notre Dame\u2019s CFP quarterfinal win vs. Iowa",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcjc1YU5QQWVFZ1EtMU84c181dUh6cEtiaXR2bTgzbFlYeDB1OGoweWJoOTdYS29hVFZoMFEtSzhkbmlEek9RMnZkejhpVVdzZWYtOHZYWHlWVmY0MTg3RlZxX3BESThvYk9adlVTM2lEakNxRnZwalg4Q2tNVHNHR0ZqMzk3YWJTZjRXSFFHNzBGX3U2ZlktOVF3?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2027-01-02T12:02:27+00:00"
+    },
+    {
+     "title": "Marcus Freeman says Notre Dame decision-makers \u2018look like geniuses\u2019 after storm postpones Rose Bowl",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOGppa3NWa01rb1FpcFNmT1RvOGpXeVNJdVFCYVFOVnQ4dzJrMFVfZmpzWHNQNjFpNHBHN1ZYVnE2dDZIbVE1VC0yaDVQbmtMcDRWZGVyOTloV2hNZlBNRjVYb210dmJhWnk1bE1yTnJfanpqZVprUEdzVE1rZkRESXo1Y1pLeEp5YU1vakRkM0h6WHdTMVoxSXJFU1o?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2027-01-02T12:01:55+00:00"
+    },
+    {
      "title": "He Was a Zero-Star Recruit. Now He\u2019s Notre Dame\u2019s Biggest Gamebreaker.",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdXJCQUduYjlpSmxmc282OUFsQ1Z5cXF5aVU2OVRyMTVBdXpyMXpVUGdUMXNWZkFKTGYwNkJBZ2pMWWQ2NG9TcjE5Ymw4QnJueGZ0OHRoZ1YxWDF2eG9NWjlzM1JUWXdIQkdKYWFRaVhxY1R4Vko3MlE0SDZmYWNpTnQ0Yi1VZEZsNmNMZTRxN3BGVDdVRzRPX1ZB?oc=5",
      "source": "WSJ",
      "published": "2027-01-02T12:00:00+00:00"
-    },
-    {
-     "title": "Iowa football explains failed fake punt vs. Notre Dame",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb1pNQkM0OGJrTFNuQnJJLUxnbkU1dXJyYjZSOFhreHllaXlvYzdQX0pXWXlxNTNOdUJYeDlfZzhTY21Ndng5ZFNadlJPQ2VXMXgzUFA2T0V6VGRuQWt2SnFnUlRkU2dnR1pZSHpCWVpNQnlMbVM1aDM1TVRKWGY0Y3B0dzdEd21FX1ExMnhxLVBPdFVzamtBdlBzblI0bmtVUVE?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2027-01-02T11:15:24+00:00"
-    },
-    {
-     "title": "Notre Dame Players of the Game From The Cotton Bowl Win Over Iowa",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeEI5WDgzY0ZTMm9zVVhnS29ObXRNQ2R6azQzNWZxS3FyX3RKSzVMSjRYcnMzc1B5YXE1a1cwSUdSMzlRNnJnUVB1OWR1a1d2cGt0SXFtd1lkMWFVdTRabnBZODVObUlzay00TUtTYVFBWkpRaXZra2M0MXM3VHhaZndRNjF2RzYxaExWUjZiOGpVcmNxaWVFamtVSDA?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2027-01-02T11:00:32+00:00"
     }
    ]
   },
@@ -216,10 +216,10 @@
    "label": "Golf",
    "items": [
     {
-     "title": "A PGA Tour pro decided to play a round left-handed. Guess what he shot",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb3o3VVhyY3dPYVJjcFdxbEYxMFFVMmd5el9tRU1Hak43V3JpQUxweklseDduUE9pdkpHdEtZbUFEeFFPWk0wbm84QlRodzE3MWh4T21ETm94LURuaEs0bVo2NnJfR2dlSmFhQ0ZPOGk5S1lVS2UwcjdwdTNXdGhXZzhRck1GaWFKRjdPQU9oWkpLdw?oc=5",
-     "source": "Australian Golf Digest",
-     "published": "2027-01-02T03:13:54+00:00"
+     "title": "Four men, one title: A look at the commissioners who shaped six decades of PGA Tour history",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSTE3RmhBMHkzNURCRDRkZHNtdFh3SkhDNlZlYlZERTFQZHVTT3MzV1V5SE9MRUN5ckpZQkhyRHFMU01hN3NlQ0FXdHRzcGxLSXVZZjlNNmJHUnJFUU9Pdl9teHlZVXVEbDFrNDQ5VUk3dWVXeXNYR2RGZF90eG1jdWFkZjBhbDY0WWxrT0hJTmtjT3NYUTlRTnBzNkVEMmJWbGJHYmtpd2lhZm1uS2V0di1EQkdNMXRfYlNqWGdVN3hTdDN0UDJhMFB5RmpfaVVvV1IyZk40WmxnTzRBVzFrYmVaeTF4clM0eEVz?oc=5",
+     "source": "PGA Tour",
+     "published": "2027-01-02T03:26:11+00:00"
     },
     {
      "title": "A PGA Tour pro decided to play a round left-handed. Guess what he shot",
@@ -247,22 +247,11 @@
      "published": "2026-12-31T21:40:35+00:00"
     },
     {
-     "title": "TV Shows Action Figures \u2013 Page 10",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10ajJRbmVpZGpCQ1AtZ0J4SWJHcWJrc0xPWmNTSFFJN2NoZHpVTDhmUUlGRFNtTmZWcWJ3el8yeklSOEt4WVhlZFpLMFlBOUdRajN4bnVKTUFzQ215TFdORzNxRHFJZEZpc2IycUxKbThnWERwZUl5bjZR?oc=5",
-     "source": "Elbenwald",
-     "published": "2026-12-29T12:32:00+00:00"
-    },
-    {
      "title": "Sirius Dice Unveils New Metal Minis Based on the 1980s D&D Cartoon",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tLXRtYWQtSERHUVJYeFJ0bWJ5N2h0Q0NfcmFQenBXSXFLak8xdFotcnh2WllseWtpanBsYjJGM0k5NWYxUFBySURpLVRnSkZuQUxHTjVtVW1wWlphOEdPclNUcXo5S0dqbWpxbnV4dmdGSlU?oc=5",
      "source": "Dungeons & Dragons Fanatics",
      "published": "2026-12-26T21:09:58+00:00"
-    }
-   ]
-  },
-  {
-   "label": "NECA reveals",
-   "items": [
+    },
     {
      "title": "NECA Debuts New Childhood Nightmares with Ultimate Buddy the Unicorn",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaVI1ekhlTlpkWHFUbm94UXQ2VGs0dzNpekZFUUJtTDlBdUlkR2VrZjdIMm1YUFgtR2tUdjdLSDRDQ0hLalkzQ2JYVGgybFpqLUJjdW5ONi0xTkE5NTBORF9lbmdfZkt1V2ZmcWxtWjJlUFZRLVk1bEVob3ZCLWI3NjQ4R18tWlFId2IxVjdYVkxjN2FsN005dkZQOTdEUTBsaXBodUdnZFMtdk0?oc=5",
@@ -270,6 +259,10 @@
      "published": "2026-12-23T16:22:08+00:00"
     }
    ]
+  },
+  {
+   "label": "NECA reveals",
+   "items": []
   },
   {
    "label": "Collectibles",
@@ -542,16 +535,16 @@
      "published": "2027-01-02T07:45:00+00:00"
     },
     {
-     "title": "A PGA Tour pro decided to play a round left-handed. Guess what he shot",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb3o3VVhyY3dPYVJjcFdxbEYxMFFVMmd5el9tRU1Hak43V3JpQUxweklseDduUE9pdkpHdEtZbUFEeFFPWk0wbm84QlRodzE3MWh4T21ETm94LURuaEs0bVo2NnJfR2dlSmFhQ0ZPOGk5S1lVS2UwcjdwdTNXdGhXZzhRck1GaWFKRjdPQU9oWkpLdw?oc=5",
-     "source": "Australian Golf Digest",
-     "published": "2027-01-02T03:13:54+00:00"
+     "title": "Four men, one title: A look at the commissioners who shaped six decades of PGA Tour history",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSTE3RmhBMHkzNURCRDRkZHNtdFh3SkhDNlZlYlZERTFQZHVTT3MzV1V5SE9MRUN5ckpZQkhyRHFMU01hN3NlQ0FXdHRzcGxLSXVZZjlNNmJHUnJFUU9Pdl9teHlZVXVEbDFrNDQ5VUk3dWVXeXNYR2RGZF90eG1jdWFkZjBhbDY0WWxrT0hJTmtjT3NYUTlRTnBzNkVEMmJWbGJHYmtpd2lhZm1uS2V0di1EQkdNMXRfYlNqWGdVN3hTdDN0UDJhMFB5RmpfaVVvV1IyZk40WmxnTzRBVzFrYmVaeTF4clM0eEVz?oc=5",
+     "source": "PGA Tour",
+     "published": "2027-01-02T03:26:11+00:00"
     },
     {
      "title": "A PGA Tour pro decided to play a round left-handed. Guess what he shot",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDF1Qzc3R2RpdmxDVWFhYWU3dGdSWHRsVWZwNUswZjRUSWROTkNxdTlaNVNZR1diX1ZJNUg5ZXFtQWZyRjBkd3NieFlzSE15MFB3eENSMGJOWDFCZUQ1RnRWWmN6WW9kN3NtX0Q0VHRQa0xUTEZRRXd4ZWRMY0ZoRHpFSDE1ZnM?oc=5",
-     "source": "Golf Digest",
-     "published": "2027-01-02T02:31:25+00:00"
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWpoUXJoaVhyZGNBaU9vTjVVc1U2d0x5U3RhNlVPTkRmWDVTay01SkVOamtBVjlkbVpBUnUyVUxvekNteTBYeUQtNmNhbjRpaFZCZDJPYkNNTlZUelFaOTVqSHVvV09GVjZsZ3Q0UFluX0owdG9sRWR6OGZjUVdfdjlIcG44UQ?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2027-01-02T02:31:00+00:00"
     }
    ]
   },
@@ -685,9 +678,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 47091.68,
-   "change": -254.1676562499997,
-   "change_pct": -0.5368319901997735,
+   "price": 46966.41,
+   "change": -379.4376562499965,
+   "change_pct": -0.8014169669215078,
    "currency": "USD",
    "spark": [
     47602.0625,
@@ -711,15 +704,15 @@
     49938.2031,
     49323.1875,
     47345.8477,
-    47091.6797
+    46966.4102
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1530.5,
-   "change": -18.2593994140625,
-   "change_pct": -1.1789694009909173,
+   "price": 1524.6,
+   "change": -24.15939941406259,
+   "change_pct": -1.5599194699449601,
    "currency": "USD",
    "spark": [
     1457.7064,
@@ -743,7 +736,7 @@
     1594.5569,
     1597.6094,
     1548.7594,
-    1530.5
+    1524.6
    ]
   },
   {
@@ -781,9 +774,9 @@
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 57.53,
-   "change": -1.039934844970702,
-   "change_pct": -1.775543796870041,
+   "price": 57.43,
+   "change": -1.1399348449707034,
+   "change_pct": -1.946279858408597,
    "currency": "USD",
    "spark": [
     57.0893,
@@ -807,7 +800,7 @@
     60.3658,
     59.7615,
     58.5699,
-    57.53
+    57.43
    ]
   }
  ]
