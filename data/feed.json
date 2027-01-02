@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-02T11:05:07+00:00",
+ "generated": "2027-01-02T11:34:32+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2027-01-02T11:05:07+00:00",
+  "updated": "2027-01-02T11:34:33+00:00",
   "state": {
    "regular": 2.9229,
    "midgrade": 3.4435,
@@ -101,6 +101,12 @@
    "label": "San Antonio",
    "items": [
     {
+     "title": "Lattes at the lake: Park cafe coming soon to San Antonio\u2019s scenic Woodlawn",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ0dhZGdsYkh1WFlEU0xXYTFIRGtGX1J4d0FlX2xLLUhaellPakRaS1dBTFppekRjRDdBNzBvN1l1bmlYcHRvdVpLcncyYlN5bkktOHZ6WHUxUFpzQ0pTcUdULWlGbk1ET1V6RXhRMl9kQWdfTGVHUVQxcG96ZS1Ic2YtblI?oc=5",
+     "source": "San Antonio Report",
+     "published": "2027-01-02T11:00:00+00:00"
+    },
+    {
      "title": "Venezuelans torn between hope and frustration a year after Maduro\u2019s capture",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRnhWVDhhZnlLbDBHelotclBSTXlJS1hha3BZcTFFc3BuaWs2a2J4X3RCV0xoY0pTS3JTRW5Fb0RHVUU3S1hscWh0ekVUVFFpV19WbnZ6OXUxcVBCd3hrUExma2dOMXA3VDN5eHdlQVgybHZrRWpESTRjQlJZcnhpeXBsM2Rkc3N3cENydUlRNkxsQzNZc2NQUDdRTWlZcWNTeHBQd21KTUtkOExm?oc=5",
      "source": "MySA",
@@ -111,18 +117,18 @@
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQlY5T2loV1JYT0s0ajBoNFdtVUczZm5sTjg3SkpRUlRKUWJMa1pscXJIX2NETjBKMk1hVWlHY0R5N0VpVU9KOXdaRmxKT3dpbUVScWFfLVFtTjFrc2VwSmphYWFjU3N4OVBGamVMc3hUTFl1cHJWdEYxQjBGaFVCNGhpRnJPdEtZMVBxaEk1YkJjZ2hkZmYzMXFWYVgzbWk4VWR4OHBuc0xOc0xz?oc=5",
      "source": "San Antonio Express-News",
      "published": "2027-01-02T10:18:26+00:00"
-    },
-    {
-     "title": "Timeline: Cold front sweeps Texas, bringing San Antonio rain",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV3JoaHNCYmw4UjR2elYzZ3AySjdPRlhHZmlxVjBjUVBoQlNpdnM4aW92TVJpdWdYaHZIa3gtcURKcnJLNWlQVnJhaGhUV1pmTXZqR2xFbG5LcFQtcWh5YWVOMVNqYmFhMzJoQ0dWTlhpUEJYM2c3YUVBOExMOWJDZG13dFQtVTB5ZE96WA?oc=5",
-     "source": "MySA",
-     "published": "2027-01-02T10:09:55+00:00"
     }
    ]
   },
   {
    "label": "Bruins",
    "items": [
+    {
+     "title": "Bruins kryptonite exposed in embarrassing loss to Blackhawks",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWDctRGN6VVlHR3VsSEJ5TTd5Z1dpdnRMNUlqRTFJZDBGN2FjV2FFSGkzZEJuWkhyLXFmMDJwbEhSekdjVDU1bEpSVnBqSFNmTXNCUEU2aHRHN3liZEJoLUpRMWVIMkFnVjVHN0w3ZFczYVdGa2o1UFlZa0dHQmdfWVd1TGtWTTJXc1hwV3RBSQ?oc=5",
+     "source": "Causeway Crowd",
+     "published": "2027-01-02T11:00:02+00:00"
+    },
     {
      "title": "How to Watch Bruins vs. Blue Jackets Tonight: Channel, Live Stream & Start Time for NHL Game",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUlBXVlJER0VVcDJ0bWlSZVJRdkVKQ2FhRzNZQWlpV1VueURycVczY0R6NGc5STF5UURkV1NOdmJELVQxZ2RNQktOWk1lbkROZEhyaHp1Sk9uMUxvYWlRZkdKdXRnNEVCRFdxSWtRNXFfVXY5bHhVd29wN3lRa21UTWs2SFN5YmpsMXRaQ1FJMjRrTzVMcXZxakdLZEllTWx5UFBCQ0hDa3dLcHUyYXJfeF80RjJhVUUwV09aQmtSV0N2dw?oc=5",
@@ -134,12 +140,6 @@
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNVV4cnFBWlE5M0pPWjB5eGtwMV8xNVBHX2ZUN2VFZTNieFlfeEtoWGlPVUFFNF8zamE5c1UyWWRROURVdXI4WnVpVVpXTkNwbm02YjZWWDZxcjB2WXBMajdYUDY0WnBkNzZJLTM2NUpYRmY1b29MNVpXRVBtektIZjNSbWotdjdXTHBvR3BQQUo3NXRTV0tNU1FOcHJrYWc?oc=5",
      "source": "FOX Sports",
      "published": "2027-01-02T09:11:04+00:00"
-    },
-    {
-     "title": "Boston Bruins at Tampa Bay Lightning - NHL Game Summary - Dec 10, 2026",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWF9iS1M3OHJ4bklPWHlVZW9nMEt5bXJKMFhYbnczY0t5c1Y5N20yLVNvNmZTQXZIeXVDYTd6cVh1UEJHMWtydndsWnV6QVk3Mm1YWWVrdzRIYkM0eXZ5SWdjZjV4ZHloT1g3aGJoZHRMR1MzLS1Lajd1dzRiNzl5TnR5aWNwMUxNaUxRZHFfdGdWbGR3Ni1oNWZ1YTFSMVdvQVVXRjJSN2RlLUswTE5QNEthWlpuTmNtaklURWNUVkZza0ZGd2NQcXNlNlVOZnJsbHpnLUp5czlwdkFCN1QxUzdQVHBjZGs5N2lNWDVB?oc=5",
-     "source": "USA Today",
-     "published": "2027-01-02T09:05:40+00:00"
     }
    ]
   },
@@ -147,22 +147,22 @@
    "label": "Spurs",
    "items": [
     {
+     "title": "NBA roundup: Unstoppable Spurs and Wembanyama, Aldama pushes Dallas over Houston",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTWpmS0JFLXFSb3F3RF9CTG81bHowZGJadV9hS0YyLTByYVRoeENMN29iRWFtdGQyXzRlYzdwUm5fbU54ZWV0UzVqWUkzaGI0UnRmX3lhbnFrMXhxU21CQXd4dTd2UWdrd0Znd2ZFYmdvQW9ScE5zc1ZMcHVHTEczcFU1Mjljb3l4QVNJX3dxa25keEhiZFhkZXNzZDJWWVpzX2J2NTBXc0hLZGxaREEyZUlUR28tUXUtbVFZTzBoODhaSWM?oc=5",
+     "source": "Eurohoops",
+     "published": "2027-01-02T11:12:00+00:00"
+    },
+    {
+     "title": "Ja'Kobi Gillespie starts for Spurs on New Year's Day",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMEh4QXk3TmdOa2ZsZU51ZkZKdlc4LXZXS2dHYWU3bWd6X3B0bDBjTGZVbjdXamtVUlZJbU1hRk9zbFoxX2FHVlRfTzBvSGpZUXVnaFBzT3ZjLUtQbEJBeGpLRzA4dm5vUVZmUFI4MjVCb1BuXzVlelpBQ08xMl9kQ3ZlY00xRlRvZ0c0ZFgxd3JBZw?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2027-01-02T11:08:28+00:00"
+    },
+    {
      "title": "Spurs\u2019 Dylan Harper\u2019s dimes during winning streak will give flashbacks to Tony Parker",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUGJ6UU5FYVJRR0Fqbm5pOWdsQkFyOEN1YkZsYzQ1SEtrVTBjdTVHVzFCSjBtMDl1RDhIell1TXhiSEZvamRHSnlWbmpXbU5xVVpMc2xNalJwX1V0T2luWG9SYXhKSHBBNHJJeVY5MFRBVmUxVFlmbTMxWlR5dks3aDN5MGNEbjRxYXdnUg?oc=5",
      "source": "Yahoo Sports",
      "published": "2027-01-02T10:41:57+00:00"
-    },
-    {
-     "title": "Victor Wembanyama, AJ Dybantsa laud Dylan Harper after Spurs crush Wizards",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbDdQVm9tZDlrc19DUGxBMlE1QzB2SUgyN1VZd3hoYXphYTBDRUZOTmVKSUtDM2JaeXdyeUFkRXFEU3hxaS1uWFZQUlRGSjZpaVZBSFh0anUwZmw4LWlKdk52Q21nYXl6QWY0VHJFalI4ZW9RSnVKbHYyenNlMjlKLXlaenVpM3pjUkJUQ0t1ckJMVVpwSnpGVGlZa2NwM3EzSDI3UFVBSTdld2Y4TExmcTZUYXg5eWsyUkRPeDJoUUdvNG55eUZjTE0zMXBGR2ZZMVpYZG5nLXhBa21rQS1WMklENHM?oc=5",
-     "source": "DAZN",
-     "published": "2027-01-02T10:00:00+00:00"
-    },
-    {
-     "title": "Washington Wizards vs San Antonio Spurs: previous stats | NBA 2026/2027",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTWVSNzlhUUo3OE4xMlJRRGFpbWFkZ2JvNlFuVW1NTjBzUUk4NmhURko1Q3dMT1U0MlRIU2d3LUwwZXVBRkVKMVdyZjNJc3hFVnZyME9jQTdjbzJIa3l3RnJpVm50SnBQX0lMaVdOYUJtR0FlaGRXZWR3b0dxeWdOLVVoVWJINWE0bVpidnpWNGNJNE9PTjN4OTB5UVoxQXM?oc=5",
-     "source": "Diario AS",
-     "published": "2027-01-02T09:48:34+00:00"
     }
    ]
   },
@@ -170,28 +170,34 @@
    "label": "Cowboys",
    "items": [
     {
-     "title": "Liam Coen gave Giants the blueprint to run up the score on Cowboys in Week 17",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeVkzR1lES0tidVNOS3FocWpucUFRSmJJdHZDYm1IX04tUjM4WkhHOE4yX1V5VFcwWnlUTW5pZGZIR2RPQWFYc1V6SVZObDdjMUdrMV9qa0ZhRF92T3dvejFvY3F0b3JlOVdweWx3cGN4Wk1hZjhIUEdCbHNTeUU3QndaaEtCVmFMUWhTME9LLURybm5SWDhudHFnbw?oc=5",
-     "source": "GMEN HQ",
-     "published": "2027-01-02T11:00:00+00:00"
+     "title": "Dak Prescott TD Runs Built Two Cowboys Leads That Vanished",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NXzdMZTBUNVlqZjVWb3V3cllPSmo4cG1lekMxekNOenRUYWNfRDhGZlZkbF9HYjdKM25hTG56ZzRrTjNJZUVZaDR1RlQ0eV9udjlRaHRQeS1aM2gtc0haUFJ2T0xEbEtLQzFGSmFPbHNyVTFoNEZzX0djQktkbVU?oc=5",
+     "source": "Dallas Hoops Journal",
+     "published": "2027-01-02T11:16:53+00:00"
     },
     {
-     "title": "Letters \u2014 Artificial intelligence, Cuba, Elon Musk, Dallas Cowboys",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWh4UWtjYVZsOTM0Z2puNkxHeVd6bjM2MHNBUWlXT1czZnl6S2JBUGtuOUxzUWZuNzlDLU1iOWlmYkJXVGJGOEhMaGhqYjVrellITG1PdU9FM3dzWFo2XzhUTGVlWXBfaVg0SkxORnJFYjJkT1I4aFltZGl2OVp5Z204enJ2bUFwM1V1dGQ0d01pTEZ1dGMyVG4xa2E1R2xUMWlNdTk0dFlVajRwV2owT2VCaHhyNFZDVjQteHM0dzFPQQ?oc=5",
-     "source": "Dallas News",
-     "published": "2027-01-02T10:34:06+00:00"
+     "title": "Injury Report: Statuses for Giants vs. Cowboys",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbjQ3ck5YQnhsR3RKTUxhdmRlT1Y3ZFItcm9Hd3gtMFZ1YVdwY0tXSXN4VnhGeFNQZUNiS3JBdUE0aUlFNERWNzQ5aGJCalFZY002THpmLUxRWDdsd0RvcUx0NmtTaVZ6S1VTcmZBMUNUcUZtTWoyWTdjaVZDcVdPQ1NUQ04zUWs?oc=5",
+     "source": "Giants.com",
+     "published": "2027-01-02T11:13:10+00:00"
     },
     {
-     "title": "Giants\u2019 Deonte Banks injury update raises questions about secondary for Cowboys game",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeU1WSHRLYVZvMUNrQzlaMy0wb1FuSWFLY0tFODFfODl0Nm5pT3NsemdJcmxoSjBZY1pLb3JZNW9VS0ZNRUNzSXJ3OXZoRzExU1pvanNGWWxCUUN4dGdRWktmbFp3X3BQbU9md0FHSVZvSHNVbDh0NUpKNEo4RGtPOUdPdHdZcUJTLUZvaDlKZw?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2027-01-02T09:58:52+00:00"
+     "title": "Cowboys Weigh George Pickens Future Amid Production and Conduct Concerns",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbWZqV21qZU01bWFMdmJYMDI0VzJvRFRHQVNYTjNQSXpBTXFERVI1dmUwYmM0RjVZYWppdVprRjcwcHNkdmV3ZHJpNHozczlFLW9FTGVqZzhXQzkyMjI3Wm1DY2Fndi1JZW10NTlKZW52bFMtRGJMNWxsMm5lMWgtY1F4aks3bUJRSUZTM20wMTZoMmlyRU1qU3VKYVo0MXl5eGswLVNoT1FUNnhsSW85a3hLdVZFYVBBVE90QXJ2cmJiV3hEbFpacWpnVXYwRXBSMmpuRA?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2027-01-02T11:00:55+00:00"
     }
    ]
   },
   {
    "label": "Notre Dame",
    "items": [
+    {
+     "title": "Notre Dame Players of the Game From The Cotton Bowl Win Over Iowa",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeEI5WDgzY0ZTMm9zVVhnS29ObXRNQ2R6azQzNWZxS3FyX3RKSzVMSjRYcnMzc1B5YXE1a1cwSUdSMzlRNnJnUVB1OWR1a1d2cGt0SXFtd1lkMWFVdTRabnBZODVObUlzay00TUtTYVFBWkpRaXZra2M0MXM3VHhaZndRNjF2RzYxaExWUjZiOGpVcmNxaWVFamtVSDA?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2027-01-02T11:00:32+00:00"
+    },
     {
      "title": "Notre Dame vs Iowa: Inside The Numbers Behind the CFP Quarterfinal Win",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZTlaSXQwaHB3TnZFbUFoOXR6cHNra0gzbDFUUUFZSEk5ejgtcFdOb0ZfRVAweGdFLWJSeG9GdUQ0R2N5bzYyeGI3Q01XYkRMdFlXNlJFOG41N1Rldi0xbGI5ekdodFRnWElQbUhzQXp3bW1hQzFCaTR4a3NvODh4R0hsNjBuMHFfbU9UdkZJQkEwN3V4VGpPeWZoWQ?oc=5",
@@ -203,12 +209,6 @@
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbV9kVlFfSEJGLVpkTHp1WDJSNzdYNXVLcVBLMG5XOUhpMmRLem9pQlN2aWFlXzM4dVI1S0E3M0loUjFrVGdZUVlNS1Y4TnljOVZtbWVfSV80TllMNmRNbFB2UG96UElHelE1MngxYWREQThCZHlDTHZFYnBWMmQycERQZHdLREZ1RlNKTFJFV0k1MHZjeDBtRTlhbUtEcUE?oc=5",
      "source": "Laredo Morning Times",
      "published": "2027-01-02T09:54:12+00:00"
-    },
-    {
-     "title": "\u201cBuilt Around Doing Boring Stuff Exceptionally Well\u201d: NFL Scout Makes Thoughts Clear on CJ Carr\u2019s 300-Yard Outing vs. Iowa in Cotton Bowl Win",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdHBVam9SUUJ3QUJZY1BId1N0WUpqYlJjNHhfRzYzZTNvLUJQQ29UZDRlbEkwTFdSdThWWXM3TTNpVUpfMWZLUGxadnFkaUplTzdidHpxZXk0Z2JpQzFCcVhyOFZfQWVDdVY2bDYyX2t3QlVfV3dSMFVvS3ZIdUk3STh3UE1lVXU4cXhNb1RzMEhodmZDYWY1cV8wR0JFUQ?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2027-01-02T09:10:42+00:00"
     }
    ]
   },
@@ -247,11 +247,22 @@
      "published": "2026-12-31T21:40:35+00:00"
     },
     {
+     "title": "TV Shows Action Figures \u2013 Page 10",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10ajJRbmVpZGpCQ1AtZ0J4SWJHcWJrc0xPWmNTSFFJN2NoZHpVTDhmUUlGRFNtTmZWcWJ3el8yeklSOEt4WVhlZFpLMFlBOUdRajN4bnVKTUFzQ215TFdORzNxRHFJZEZpc2IycUxKbThnWERwZUl5bjZR?oc=5",
+     "source": "Elbenwald",
+     "published": "2026-12-29T12:32:00+00:00"
+    },
+    {
      "title": "Sirius Dice Unveils New Metal Minis Based on the 1980s D&D Cartoon",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tLXRtYWQtSERHUVJYeFJ0bWJ5N2h0Q0NfcmFQenBXSXFLak8xdFotcnh2WllseWtpanBsYjJGM0k5NWYxUFBySURpLVRnSkZuQUxHTjVtVW1wWlphOEdPclNUcXo5S0dqbWpxbnV4dmdGSlU?oc=5",
      "source": "Dungeons & Dragons Fanatics",
      "published": "2026-12-26T21:09:58+00:00"
-    },
+    }
+   ]
+  },
+  {
+   "label": "NECA reveals",
+   "items": [
     {
      "title": "NECA Debuts New Childhood Nightmares with Ultimate Buddy the Unicorn",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaVI1ekhlTlpkWHFUbm94UXQ2VGs0dzNpekZFUUJtTDlBdUlkR2VrZjdIMm1YUFgtR2tUdjdLSDRDQ0hLalkzQ2JYVGgybFpqLUJjdW5ONi0xTkE5NTBORF9lbmdfZkt1V2ZmcWxtWjJlUFZRLVk1bEVob3ZCLWI3NjQ4R18tWlFId2IxVjdYVkxjN2FsN005dkZQOTdEUTBsaXBodUdnZFMtdk0?oc=5",
@@ -261,12 +272,14 @@
    ]
   },
   {
-   "label": "NECA reveals",
-   "items": []
-  },
-  {
    "label": "Collectibles",
    "items": [
+    {
+     "title": "Ahsoka and Jesse Figure Set Lets Fans Recreate Order 66 From \u2018The Clone Wars\u2019",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdDl1SkZNdmdMUTBKNm80bWlxNE9lSjdWZllqTG95M2Vmc1FITHBRR25TMm5Bcjg0aVlHX3ByS3B1ZnNSRHpZaGhzNU4tQkV1NHlqckVvZDZSSUEzeGVtb0JlTDdhanVoTkp5YXFqVDNwcnpOT1pxRURTOWZucVhCcDlLYjktS09hdDF0ZzA4Z3pzLXk3RVdtbUUyZ1lWT1NHMVhOZXFSMndIaWMzeWV3MUFXN2dTRWMwVGN5bThzaWc2eHJDTThLeQ?oc=5",
+     "source": "Inside the Magic",
+     "published": "2027-01-02T11:00:47+00:00"
+    },
     {
      "title": "Mattel Reveals New Superman Figures and DC Legacy Collection Releases",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nOThWU29RVnk3WGFicE1rbGVmSWFCYWp5Q2lfNjA3SzkwNE8zSzRtSEhBdE9Ia2lRUmRrTDZHT1dHclFQVUoyd2ZXRF8wMmh0X2JaSHNsZ0xHTng0STRiSjlwLS1DZDRBX1A3dlFlSnhRLVg0WnVub3ducw?oc=5",
@@ -278,12 +291,6 @@
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWVdVUFplaXdTRTF2Slp2XzZaTFQ2dkZ1M3VsWVBMMUVwVG0zaWZEM2piYmoxNHVDVDdLQU1YSTYyVHJGZ1ppX3hDT0NWcy1DQkpVYi1ueGlWc2t0c2VlamJJLS14R0Y1Z1NoOFphalNYOEVRTlZMa0hQa25mQ3NHaGpSTFdfczFkOUVjeWNFMjI4ckNrS28wYkFyX2tJS0l6TlVoSnVMbVZvdw?oc=5",
      "source": "Bleeding Cool News",
      "published": "2027-01-01T19:52:09+00:00"
-    },
-    {
-     "title": "DC Absolute Hawkman Legacy Collection Action Figure is now up for pre-order!",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVU5EODNHcnViaWFERUMzcVJ5cG5kVVM3VVBzSktuQTdVZWRCY0I2SFVHa2MtYUtUNU1yeFZ2LW81Mm1zbXptd2RTR0JHOUxENzMxVUJpUk1CRlVlLUc0R2ZMMjNSdThYXzZ2UFQxRV9LSjJTd044b2RFT3hvUFlqSHRYaTlGZkF2ZTYwdDdYZ3lJdHhsZjN6MlJvRkY5VkxDRDNPMDhlVnI?oc=5",
-     "source": "GamingTrend",
-     "published": "2027-01-01T19:26:37+00:00"
     }
    ]
   }
@@ -292,6 +299,12 @@
   {
    "label": "H-E-B",
    "items": [
+    {
+     "title": "All the TX cities where H-E-B is opening in 2027",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNHBVanZxcVB2b21zaVBWWWYxYnhsTjlOV3p5OUZwS09mYTROaFhpcmJnWjlmczVTSWROazFTR0o1QkN3MTEtMm1pYmh0bGYxS0d1cExrUDRKeTNTTHpuamJCbEU5YnpPX3B3bGlyMHZ1NUlNU1VrMU1RWTRNSTZaQ1ZsVQ?oc=5",
+     "source": "MySA",
+     "published": "2027-01-02T11:25:18+00:00"
+    },
     {
      "title": "H-E-B opened at least 8 Texas supermarkets in 2026, including 5 around Dallas-Fort Worth. Arlington is next in its sights",
      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOcE91WUR3a2lCcG1SdEdJYTlXNEx1SXNJMGF3S2RJN3R4UUltQlpGQ2VkdlJuNXNaRXk5aV8tQWItMTFxMTFpSGxsVWlNbjVpaEJIWFRrUFBsdWlNU082M1pFTUM4UU5VcjZJVWlfc2NHajBDNlp1cmR1VnAzeEtkZXFRTk5RSEM0eTA3VmpxcVlDc1MycUJRQndUMGR1VlNsMTRjQ2JkelRWZ2F5c25oaC1sTmptM2pQYVEtclotczU1ek9xQUVIakloV3hNcUNrdC1QVnFEZXpkdy1oOTdiTkt5T0lmLUp1TXh0dW1wUW9mSDhLYVdFMUthZGpMLWRrQjMwdGhpT1NHaVlXem9Bem44b2c?oc=5",
@@ -315,12 +328,6 @@
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcE9ZeEpqaWdma0VEb252LWlDNEVkMnQyZk5XU2dNNWotbWstcGFKT2YxMkVpcExlTm5JRVA2bDh6cE9sT2dGQzl3UHVRTGpQbDkwWEx2eEp3ZlZ4RE9mRVNUSm42TWM5UURiM3o3Unh3SVM1VE5xQnNvWXBCYkFNTHBlNmVFZno0akRaUFV5VS1Td2tWQVBuZkZ3?oc=5",
      "source": "MySA",
      "published": "2027-01-01T12:40:28+00:00"
-    },
-    {
-     "title": "Is H-E-B open on New Year's Day?",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeHdkajg5TzVQTmZ1eERwNjdWRG16UF9naUhBTmtPdmszbkFmaWlQbzl2ZHNxUTF5aXF6MTRPMmJYOFRqbUhIcXYtZWNHV2pZN3lReTc5Uk9CbkticTVZZXFtdHc3Q3lWS3ZncERuRmhvdW16WFo0dVd0TXRPSTE3Rm1JS3pOc040RFE?oc=5",
-     "source": "MySA",
-     "published": "2027-01-01T10:42:53+00:00"
     }
    ]
   }
@@ -523,6 +530,12 @@
    "label": "Golf",
    "items": [
     {
+     "title": "John Daly\u2019s pre-round tip for struggling amateur golfers to use on the driving range",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSldRZzdjRGplWjluOFZDZlpjUVA1cVd3eUM3U2swSzZ5R3Jia090R2dDVjFOdldibG9aWG1EemFSaVhQbENUdENrdlpyU09CZnlhbFRsaU5jNjM1ZThtZkNjVktCYnpveGZNNVZYa2x1eWZmcElSRl9OTzZUT0xlV0YzWGlqXzBQdTg4cElJdGNLeW1IWjh4X1VNS2RqYk1oWnpDUHRuOFlFSW9FLXdBa1M0ak9nNUdWOW1raEhqX1JpT1JXOGMw?oc=5",
+     "source": "The Golfing Gazette",
+     "published": "2027-01-02T11:00:00+00:00"
+    },
+    {
      "title": "Tales from the tour: A look back a golf's best moments of 2026",
      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYThNc24xdk1DWE5HRTFzbVFpc2lOMlZsalgtem9LWl90alducmJ4c3FpMlFXS2tDaFNIVnFGazZxXzBjN09rTkx5azl6US1LamNUVE9LRGNzelM2UHhkcXJZZi1XX3VOMVFkenNsbTQ1QVhWZFJ4cS1Pam55b2lLcmFJZHB2STRSWEN6NTJhdi1fa2hqTG9fMXVQVGZoYXhrb1RGZ1d5MWdLcVRnNS1zTUoxT2xuLTY4cEpEbnBtMHpFOHk3M3RreUhvYUpid3F3cDkwc2tyYnF6S2U4MVR6VU12T2o4ZnRoY3JvT1BEQ0dRaHR5NEhtdHF3?oc=5",
      "source": "Mid Florida Newspapers",
@@ -539,12 +552,6 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDF1Qzc3R2RpdmxDVWFhYWU3dGdSWHRsVWZwNUswZjRUSWROTkNxdTlaNVNZR1diX1ZJNUg5ZXFtQWZyRjBkd3NieFlzSE15MFB3eENSMGJOWDFCZUQ1RnRWWmN6WW9kN3NtX0Q0VHRQa0xUTEZRRXd4ZWRMY0ZoRHpFSDE1ZnM?oc=5",
      "source": "Golf Digest",
      "published": "2027-01-02T02:31:25+00:00"
-    },
-    {
-     "title": "Hoag Classic\u2019s Dick Yuhnke named 2026 PGA Tour Champions Volunteer of the Year",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uejBLSEI5N1VhR3c3Unlzd292bHlEMVp4M1dRYUxhQ1QyeUctWDE5VUx5M2xzU1lfY01XeVFKRWM1RzUxenBXT2JpOUhxbk5hOEE?oc=5",
-     "source": "Newport Beach Indy",
-     "published": "2027-01-02T01:41:21+00:00"
     }
    ]
   },
@@ -678,9 +685,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 47147.29,
-   "change": -198.55765624999913,
-   "change_pct": -0.41937712825759926,
+   "price": 47105.78,
+   "change": -240.06765625000116,
+   "change_pct": -0.5070511314803982,
    "currency": "USD",
    "spark": [
     47602.0625,
@@ -704,15 +711,15 @@
     49938.2031,
     49323.1875,
     47345.8477,
-    47147.2891
+    47105.7812
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1526.96,
-   "change": -21.799399414062464,
-   "change_pct": -1.4075394423633372,
+   "price": 1530.1,
+   "change": -18.65939941406259,
+   "change_pct": -1.2047965243098409,
    "currency": "USD",
    "spark": [
     1457.7064,
@@ -736,15 +743,15 @@
     1594.5569,
     1597.6094,
     1548.7594,
-    1526.96
+    1530.1
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7196,
-   "change": -0.009784005069732649,
-   "change_pct": -1.3414065844228722,
+   "price": 0.7192,
+   "change": -0.010184005069732716,
+   "change_pct": -1.3962473812075267,
    "currency": "USD",
    "spark": [
     0.7775,
@@ -768,15 +775,15 @@
     0.7569,
     0.7391,
     0.7294,
-    0.7196
+    0.7192
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 57.63,
-   "change": -0.9399348449707006,
-   "change_pct": -1.6048077353314847,
+   "price": 57.62,
+   "change": -0.9499348449707057,
+   "change_pct": -1.621881341485349,
    "currency": "USD",
    "spark": [
     57.0893,
@@ -800,7 +807,7 @@
     60.3658,
     59.7615,
     58.5699,
-    57.63
+    57.62
    ]
   }
  ]
