@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-02T05:56:15+00:00",
+ "generated": "2027-01-02T06:51:30+00:00",
  "gas": {
   "source": "AAA (daily)",
-  "updated": "2027-01-02T05:56:15+00:00",
+  "updated": "2027-01-02T06:51:30+00:00",
   "state": {
    "regular": 2.9318,
    "midgrade": 3.4645,
@@ -19,7 +19,7 @@
    "week_ago_regular": 2.965
   },
   "history": {
-   "days": 16,
+   "days": 17,
    "avg_30": 2.946,
    "avg_7": 2.942,
    "min": 2.881,
@@ -88,6 +88,10 @@
     {
      "d": "2027-01-01",
      "v": 2.951
+    },
+    {
+     "d": "2027-01-02",
+     "v": 2.951
     }
    ]
   }
@@ -109,10 +113,10 @@
      "published": "2027-01-02T04:53:18+00:00"
     },
     {
-     "title": "80-year-old San Antonio woman fires shot at suspected intruder after stray cat wakes her up",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQYzFuaWh3U1dkZkUtS2hJVV9Kb3YtZGViYS1XbDBXck91YnpiUDlYcWIwRk5CdDVyeXdMWlV1VUx2YzdKVjVSNmpFYjNYeHJfTUF0cGJQdVQxQUdFZVR1NTdxc0ZHQk9mbUlURy1qcENwQ1gwTkRLam5MWHRjZ3M0dXIwTEVpbldqUFVFd0ZHN2dLZ1NFdW0zX3huaWZLT0xlNlVYaXZ4MS01Nk5pejVJMWVUbjNlM3FxOFQwWS1XZ0pMZHpYR01fRWppbmNWbEh5c0U1Sng5dnpnM0V6ZjNEcEt3Y0RKdFgzQU85QmdVRjFyVTRSS1RYWXNxV2lTWFgx?oc=5",
-     "source": "kens5.com",
-     "published": "2027-01-02T04:52:02+00:00"
+     "title": "Driver stabbed, robbed by stranger he was giving a ride to, San Antonio police say",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZEFjb3Iwa3lGeXJrckRiLXk2aTNRX2o4VTdKRXBwNE9YSkQ0WXl6b0UwVUVsX29kSTc2Yng3RDNFbDdpVmZKWHN1NkhOYXE3LTVGb09PSGhGRFdMR0NjLXhreXduU1NzclNQU0RTcDZUYmhvYUtjTVNxTnBuOEZQblB6dHNYOFUxaV80czVGNmVrVVNmeEkwSFFrY3VqNEVENWZIelhIS2VUaTdTODhudDMwMFN6LUlKR1pHU01laWVFZw?oc=5",
+     "source": "KSAT",
+     "published": "2027-01-02T04:49:58+00:00"
     }
    ]
   },
@@ -143,22 +147,22 @@
    "label": "Spurs",
    "items": [
     {
-     "title": "SPURS POSTCAST: Wembanyama, Dylan Harper's Near Triple-Double Leads Dominance in DC over Washington Wizards",
-     "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPdF9wTWRLTWx2VXMwdE9BTmhqWmpCSklNREM2bzdiZHlBMXBVYk8tc3RvZFA1SlhyU1RmRTZXMDZvOFliVmFBRGFycUxTb2VPd1J1NjktVUFtbzVvY3BkRnM4S0tFem1aOHBMSlpnbjZJVVQ4YTFhNDVnZm5KQWZpR093eUdxRHE2eHBVbWhHcmZLS3A0VGEwM3NzWG9xNjhzQjRfSmtvVllEZTVYblE1YzdaWDFJdldkbGt6Tks0QVoyUWZNY2RkTkJ1cWlWdFNkVlRrbHVLanFuS2YyemtlVDRISzVVNFRNenYwMnludzlMN3JlYnpTTXlMajFWeVRfVWNncTNSMzhpdXpqMjNwSmNiT19lMFV5T1VMb2NwYzZQWnQwNkpTQ0lnczFHbXpjYWFZME94a3R2Wmt4NDRvVnBn?oc=5",
-     "source": "fox61.com",
-     "published": "2027-01-02T05:24:00+00:00"
+     "title": "San Antonio Spurs Make Impressive Statement With Second 8-Game Winning Streak of the Season",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaVZueEtvN0xvTzhocWMxTk1seDJjdC05eHhjVVV0Vl9YdW9KUlJUZHlSR3lQdlBHME5tN0J2c0Vua3dWRnhuMk5rcUV5VDFFeGpFTHFfcXBwbjVzTjRjcEt1ZWJyZmZVRHBGVEc1b2o0Q2hVNU43S2ozOG9WX3hRTmhhMlF3UVM3cVRwVDlONFRWRnRsZGFfVWdzZXNkeGVMeVNDaElrdnJ0c2FUUlR3a3RQdExiYlNPSmlaVmlkT1FUQU5aWW5zZktrMUdROWhoYXpTakh3?oc=5",
+     "source": "heavy.com",
+     "published": "2027-01-02T06:48:24+00:00"
     },
     {
-     "title": "Celtics, Spurs extend winning streaks into 2027",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaUlnMTNPQ0tmQ0FLXzBCV3F4WjNFQWRxVG01TjZzOUhjNkw3SWZkdzhaZk9ITF9Zd1J4UVQ1cDlrRG01RTFSNnhHM3p2X0FHQTBjQ3VybHhGbGNMWkRRcmRDU1VMR1NhUkJYWUp6bVBlQ1pFV1FRUllJSUljLWNQa3VZaFU4YXF3bDRZ?oc=5",
-     "source": "Yahoo",
-     "published": "2027-01-02T05:22:00+00:00"
-    },
-    {
-     "title": "3 Takeaways as shorthanded Spurs whip Washington to keep win streak alive",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0tZZnAxcVFEVEhVcGdrWUVaeGFSd0UxZm8wSHVubmNETThtMkxoaVRjQnNkT1hJQmtMa2d1d0NBWl9ub2hNRzIwTDBQNnJON3NPdFVtVU5uNTBNVURtYmtiWnVrZzQzbWp2dEQtaEFyeGJqcW9GQUJ2MGU1cWx6T1E5SjVCOV9Ea2o0ZmFTNlg?oc=5",
+     "title": "NBA rumors: Chris Haynes names Heat, Spurs as DeMar DeRozan possibilities",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNT0gtU2ZJN3dubVhNalkwT1VRVXh4VEExUjY5TWNvcHlITW54eE1vU25acXFzYnJvckFwcjBNSC16RDBJZWJXYkQ3LWpOQTZ6Qm93TVBzcDlXVnJXTThucm5WbWxiMkhodXJMZDlLVWEzRnB3bTFqYndXdEtmZUdmakFzeTdPekNWZFE?oc=5",
      "source": "Yahoo Sports",
-     "published": "2027-01-02T05:09:00+00:00"
+     "published": "2027-01-02T06:13:00+00:00"
+    },
+    {
+     "title": "Wemby scores 41 as Spurs edge Knicks, Celtics thrash Heat",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLY3VGeGZWVHprQk9aU3VuMHhkNlF1TDV3Znk2cVlPQldSa3N5NVdkVTYxVmsxR0Z2SFZSbnhLRGh5djN5TUh3TGExOA?oc=5",
+     "source": "AFP.com",
+     "published": "2027-01-02T06:01:19+00:00"
     }
    ]
   },
@@ -169,7 +173,7 @@
      "title": "Injury Report: Statuses for Giants vs. Cowboys",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbjQ3ck5YQnhsR3RKTUxhdmRlT1Y3ZFItcm9Hd3gtMFZ1YVdwY0tXSXN4VnhGeFNQZUNiS3JBdUE0aUlFNERWNzQ5aGJCalFZY002THpmLUxRWDdsd0RvcUx0NmtTaVZ6S1VTcmZBMUNUcUZtTWoyWTdjaVZDcVdPQ1NUQ04zUWs?oc=5",
      "source": "Giants.com",
-     "published": "2027-01-02T05:13:10+00:00"
+     "published": "2027-01-02T06:27:06+00:00"
     },
     {
      "title": "Cowboys\u2019 James Pearce Jr. Waiver Decision Comes Into Focus",
@@ -189,22 +193,22 @@
    "label": "Notre Dame",
    "items": [
     {
-     "title": "Notre Dame\u2019s Traore receives Cotton Bowl defensive MVP recognition",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORG11OFNlUG9iYWxvNjhkcTJzQXBaYmJZVjZhVUVMaXk0QmZfNTRmcExWSk9HamZYQ2ZjZUt6dW5HcG54QXhWS1lNTWtBTHpLRmgxaDRDRnR1VEFLS2VVMUpfS1FMOXNyTmJPZUktX244THhzTzVCSXZDUzQyX3BwZWpjX3RtRWM4MjB3dGhhdnhYbFZuZ2lFS3RaMFVIVWNJ?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2027-01-02T05:30:17+00:00"
+     "title": "Notre Dame beat Iowa on Friday in the CFP quarterfinals, but the Irish were far from crisp in the victory.",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdWQ0VmFQWjJJN1hZZk13c1BHbHlNSVlJN1JKUVVsVDZOSmdvYVBvNnRSWVU5eDVTaUpGaEM0WmlMVXJ0QjNOUFpNSjI0TzVzVVZ3VEFuWkdsbm1VYUhYSHpOWnB4bjRCMFdaQWZ2YVo1am1IckNfYXFnVU9mcXcyQTA2aWZMcXBacjNJSXQzUQ?oc=5",
+     "source": "Sports Illustrated",
+     "published": "2027-01-02T06:26:57+00:00"
+    },
+    {
+     "title": "Instant Analysis: No. 3 Notre Dame Defeats No. 11 Iowa, 34-21, in Cotton Bowl",
+     "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNOC1pZ2kyTDdXbzhpS3ZybzZOWUlEREp3YzlnTWwxTy1IdlpPaTdlOFF6R1c0SXpNdVV1aFBiOExFR0pPdVNjcTV0enR2enJhX2V0ZXdabjY2UG12c3JqS0VLMUxNbVFaMklRdGtaeDJ5WDdnX1prcnlJa2F2VkNxWjl6anZHeUd2NE1vY0RYQXFmbnZwUDExeWFuYnZmSFM2cDdBOV8tLXQxNXJWWl9WWHRRdU9Pdlc0WnVfNkViODRWZG9mbVpyYlg5T2pQSGlOT2laRHVoTG8xQlZSRjQwNE5HZU9iT0ZyZW9aU2RJbjBJQThHSUl5VXlfWGxfYk5hTzUzcE1PQnJnbEpSbndPQkpGQUUxTW5wNUJVUGE3RmtwbTNldTZhVVdhdmh5RDA?oc=5",
+     "source": "247Sports",
+     "published": "2027-01-02T06:10:04+00:00"
     },
     {
      "title": "Notre Dame Fighting Irish make CFP history seen just 1 other time in gritty win over Iowa",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcTlYNksyQl9FcUZkVU8zZU5RRlRITlVESExhYmRxd3BfQk5tcFJtbjA0QjNEWmZ5ckpMTjYtR3A3WEl3NUc2dmc1MlhORENVVDUxSXoxYjhvRGM1TEN0Wnhzb2VIMUxXXzJEU0JmX0tHMHpxMDRabjd6UWlIU0V6ZlNFcTFOUHRxRjRVRnpTTkxMVW90UVNGQ3U4bnMydld4X0s3WFV5d21pMVJXdGl0bFg1dElPQ1p0SlJQYg?oc=5",
-     "source": "ClutchPoints",
-     "published": "2027-01-02T05:01:58+00:00"
-    },
-    {
-     "title": "Notre Dame\u2019s CJ Carr named Cotton Bowl offensive MVP",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbXNReGluZnF2bXNVSzRPZkRaenpVTTdIYXFHWEduUHNSd2dZcWtaUDZCczZHWVZLMGd3M2xjWk42dWIyb01WWG1YM1djTS1JQ3prMkZmMURVaVNGWjdWZ2x3Q0pNdGJXUG5rakdVcWI1enY0TjZMR3dfZnd1NkdOOHNTV2lfaXU1X1phOFdSMFR2cXcy?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1I5UDdJaDJNUkc4M2VmaGJRU01HWlV4cUJEUHdwTFdtNnJqNTlvZlRsbGdCaHZUdERfSTNBdFVGMGVtNjZUOHdtWmFyczhpbHdERUFFSmZZUEtNZi1lMnZOSnExSUxxZWpyNjc2Q0VRZnNEYWtobWhNSkRyVWQ5SjZEaWxYaW0tNmhGYkhWcGdqcUhUTERzSmgtYw?oc=5",
      "source": "Yahoo Sports",
-     "published": "2027-01-02T05:01:00+00:00"
+     "published": "2027-01-02T06:01:00+00:00"
     }
    ]
   },
@@ -219,9 +223,9 @@
     },
     {
      "title": "A PGA Tour pro decided to play a round left-handed. Guess what he shot",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWpoUXJoaVhyZGNBaU9vTjVVc1U2d0x5U3RhNlVPTkRmWDVTay01SkVOamtBVjlkbVpBUnUyVUxvekNteTBYeUQtNmNhbjRpaFZCZDJPYkNNTlZUelFaOTVqSHVvV09GVjZsZ3Q0UFluX0owdG9sRWR6OGZjUVdfdjlIcG44UQ?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2027-01-02T02:31:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDF1Qzc3R2RpdmxDVWFhYWU3dGdSWHRsVWZwNUswZjRUSWROTkNxdTlaNVNZR1diX1ZJNUg5ZXFtQWZyRjBkd3NieFlzSE15MFB3eENSMGJOWDFCZUQ1RnRWWmN6WW9kN3NtX0Q0VHRQa0xUTEZRRXd4ZWRMY0ZoRHpFSDE1ZnM?oc=5",
+     "source": "Golf Digest",
+     "published": "2027-01-02T02:31:25+00:00"
     },
     {
      "title": "Hoag Classic\u2019s Dick Yuhnke named 2026 PGA Tour Champions Volunteer of the Year",
@@ -533,9 +537,9 @@
     },
     {
      "title": "A PGA Tour pro decided to play a round left-handed. Guess what he shot",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWpoUXJoaVhyZGNBaU9vTjVVc1U2d0x5U3RhNlVPTkRmWDVTay01SkVOamtBVjlkbVpBUnUyVUxvekNteTBYeUQtNmNhbjRpaFZCZDJPYkNNTlZUelFaOTVqSHVvV09GVjZsZ3Q0UFluX0owdG9sRWR6OGZjUVdfdjlIcG44UQ?oc=5",
-     "source": "Yahoo Sports",
-     "published": "2027-01-02T02:31:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDF1Qzc3R2RpdmxDVWFhYWU3dGdSWHRsVWZwNUswZjRUSWROTkNxdTlaNVNZR1diX1ZJNUg5ZXFtQWZyRjBkd3NieFlzSE15MFB3eENSMGJOWDFCZUQ1RnRWWmN6WW9kN3NtX0Q0VHRQa0xUTEZRRXd4ZWRMY0ZoRHpFSDE1ZnM?oc=5",
+     "source": "Golf Digest",
+     "published": "2027-01-02T02:31:25+00:00"
     },
     {
      "title": "Hoag Classic\u2019s Dick Yuhnke named 2026 PGA Tour Champions Volunteer of the Year",
@@ -681,9 +685,9 @@
   {
    "label": "Bitcoin",
    "symbol": "BTC-USD",
-   "price": 46889.61,
-   "change": -2433.5774999999994,
-   "change_pct": -4.933942073390937,
+   "price": 46850.93,
+   "change": -2472.2574999999997,
+   "change_pct": -5.012363606873541,
    "currency": "USD",
    "spark": [
     46930.4453,
@@ -707,15 +711,15 @@
     48033.0781,
     49938.2031,
     49323.1875,
-    46889.6094
+    46850.9297
    ]
   },
   {
    "label": "Ethereum",
    "symbol": "ETH-USD",
-   "price": 1525.98,
-   "change": -71.62937499999998,
-   "change_pct": -4.48353496924115,
+   "price": 1522.55,
+   "change": -75.05937500000005,
+   "change_pct": -4.698230754936579,
    "currency": "USD",
    "spark": [
     1448.6273,
@@ -739,15 +743,15 @@
     1536.2314,
     1594.5569,
     1597.6094,
-    1525.98
+    1522.55
    ]
   },
   {
    "label": "XRP",
    "symbol": "XRP-USD",
-   "price": 0.7189,
-   "change": -0.02020802602767946,
-   "change_pct": -2.734109942803229,
+   "price": 0.717,
+   "change": -0.022108026027679473,
+   "change_pct": -2.9911765600082294,
    "currency": "USD",
    "spark": [
     0.7747,
@@ -771,15 +775,15 @@
     0.7495,
     0.7569,
     0.7391,
-    0.7189
+    0.717
    ]
   },
   {
    "label": "Solana",
    "symbol": "SOL-USD",
-   "price": 57.44,
-   "change": -2.321466979980471,
-   "change_pct": -3.884554876737113,
+   "price": 57.36,
+   "change": -2.4014669799804693,
+   "change_pct": -4.018420399192908,
    "currency": "USD",
    "spark": [
     57.2734,
@@ -803,7 +807,7 @@
     59.279,
     60.3658,
     59.7615,
-    57.44
+    57.36
    ]
   }
  ]
